@@ -319,7 +319,7 @@ The live indexed Tower Hub pages were rechecked on 2026-12-07. This section reco
 | [Labs Wiki](https://www.tower-hub.com/wiki/lab) | 230 labs / 6,037 levels | Aggregate base research time and coin totals; base lab speed and before Labs Coin Discount, relics and boosts |
 | [Lab Calculator](https://www.tower-hub.com/tools/lab-calculator) | 217 labs | Per-level calculations and planning, values as of v29; selected inputs modify output |
 | [Vault](https://www.tower-hub.com/wiki/system/the-vault) | 3 trees, 15 groups, 116 nodes, 1,368 levels; 72,987 Keys | Power 47/223; Harmony 33/65; Enemy 36/1,080; v29.0.1 structure |
-| [Relics](https://www.tower-hub.com/wiki/system/relics) | 332 relics | Current indexed page reports v29.2.1 and 30 aggregate bonus rows; older opened HTML snapshot remains separately dated |
+| [Relics](https://www.tower-hub.com/wiki/system/relics) | 332 relics | Current indexed page reports v29.2.1; 16 order rows matched to SDK and 11 Tower Hub-only names captured; full join pending |
 | [Cards](https://www.tower-hub.com/wiki/card) | 32 cards | Seven card levels each; Level 1/Level 7 effects and mastery stone costs in the indexed overview |
 | [Modules](https://www.tower-hub.com/wiki/module/modules) | Four module families | Acquisition, merge progression, main effects, sub-module effects and unique effects; dedicated page is last verified 2026-10-28 |
 | [Module Sub-Module Effects](https://www.tower-hub.com/wiki/module/sub-module-effects) | 73 substats | Rarity tables for Cannon, Armor, Generator and Core; last verified 2026-10-28 |
@@ -364,7 +364,7 @@ The Tower Hub home page separately displays **199 labs tracked** as an account/s
 
 ### New relic rows captured
 
-The Tower Hub Relics search-index result now exposes the complete tail rows **322–332** under its v29.2.1 / 332-relic statement. Those 11 names and values are transcribed in [Relics.md](Relics.md) in a separate Tower Hub-only table because none occurs by name in the pinned SDK relic catalogue.
+The Tower Hub Relics search-index result now exposes rows **306–332** under its v29.2.1 / 332-relic statement. Orders 306–321 are matched by name/effect/unlock context to 16 pinned SDK templates; orders 322–332 are 11 names absent by name from the SDK catalogue and are transcribed separately in [Relics.md](Relics.md). The full 305:332 one-to-one join remains pending.
 
 The search result labels the page **Last verified 2026-11-27**. The older opened HTML snapshot still says **Last verified 2026-07-29** and exposes 288 rows. Do not merge those snapshots or replace the older source record.
 
