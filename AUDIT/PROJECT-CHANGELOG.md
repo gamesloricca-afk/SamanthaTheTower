@@ -811,3 +811,13 @@ Owner authorization received for README alignment across all seven branches and 
 - Re-fetched all changed TestAccount and AUDIT documents and confirmed the expected report-format markers and project records.
 - Marked documentation verification complete in the task checkpoint/progress.
 - Remaining acceptance gates are exact SDK field/catalog/formula reconciliation and a ten-section golden-output validation. No code or CI was run because this was a documentation-only task.
+
+
+## 2026-12-07 — SJI attachment handoff decision and backlog update
+
+- Updated PROJECT-RECOMMENDATION-BACKLOG.md with REC-SJI-ATTACHMENT-HANDOFF-001 and a superseding status overlay for REC-SJI-REPORT-001.
+- Recorded Project Owner decision to skip/defer live attachment testing. Deferral is explicitly not a PASS.
+- Recorded static attachment-handoff reconciliation as complete and verified; eight TestAccount task artifacts were re-fetched.
+- Preserved the distinction between historical TowerSDK 0.14.1 execution (2026-12-06 session), UO-11 synthetic UAP presentation validation, fresh live SDK execution, and ten-section report acceptance.
+- Remaining SJI work: static source-bound field/catalog/formula reconciliation and synthetic ten-section report validation. Samantha remains NOT OPERATIONAL.
+- AUDIT documentation only. No non-AUDIT branch, implementation, SDK/parser/runtime/schema/CI, player data, PR, or merge changed.
