@@ -481,3 +481,8 @@ Vault.md now records a Tower Hub internal aggregate discrepancy: the dedicated V
 ## Vault node-cost appendix completion — 2026-12-07
 
 Vault.md now contains all 116 SDK-generated v29.0.0 node entries and all 1,368 per-level Key-cost rows, with group unlock costs and dependencies. This completes the pinned SDK cost-reference table, not the MyTower direct page capture or every per-level effect description. The generated SDK data remains explicitly unverified in-game; Tower Hub's internal 72,987 vs 73,022 total conflict remains documented.
+
+
+## Vault revision and reference table update — 2026-12-07
+
+Vault.md now includes all 116 SDK v29.0.0 nodes / 1,368 level-cost entries, the Tower Hub Glossary aggregate conflict, and a version boundary between the current three-tree indexed Vault page and the older two-tree HTML snapshot (last verified 2026-07-29). MyTower direct page capture remains four node examples; reference-side completion does not imply MyTower page completeness.
