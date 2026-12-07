@@ -758,3 +758,8 @@ Scope: all 21 files listed in `MyTower.App/` on `TestAccount`. This is a file-le
 ## UW Help mechanics cross-source pass — 2026-12-07
 
 [Help.md](Help.md) now compares MyTower's UW timer and damage-model wording with Tower Hub's current UW overview and SDK 0.14.1's Effective Paths critical multiplier implementation. Tower Hub and SDK explicitly include Critical Chance in the super-critical factor; MyTower Help's phrase “same form applies to super crits” does not specify whether that conditional factor is implicit. It is recorded as AMBIGUOUS / POTENTIAL_CONFLICT, not resolved. SDK tests validate against Effective Paths sheet fixtures, not independent game captures.
+
+
+## Path planner cross-source pass — 2026-12-07
+
+[Paths.md](Paths.md) now distinguishes MyTower's documented one-step greedy Lab Damage Path, the pinned SDK Effective Paths formula/planner layer, Tower Hub's own Tower Advisor (personalized ROI-ranked UW/lab advice), and the separate community Effective Paths link in Tower Hub's directory. The public Tower Hub summary does not expose its full inputs, formulas or result schema. Bot Paths and Module Paths remain unverified MyTower route leads.
