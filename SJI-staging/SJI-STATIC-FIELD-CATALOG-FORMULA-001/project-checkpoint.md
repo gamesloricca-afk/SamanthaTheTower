@@ -49,3 +49,32 @@ Newly verified: schema-level current balance field names; `tournamentPreset` sel
 Still blocked: report extractor integration for balances; mapping Tournament selector to global/domain preset and a Guardian selector; account-specific Min Range and WS+ preset resolution; all Core effect→consumer formula paths; non-Core module→Workshop contribution formulas; typed Tournament Records rank/latest-result interpretation.
 
 No player IDS or save was used. No report assembly/live test executed. Samantha remains NOT OPERATIONAL.
+
+
+
+## 2026-12-07 — Consolidated checkpoint (latest)
+
+### Verified
+- Pinned TowerSDK 0.14.1 schema contains current-balance fields `coins`, `cash`, `gems`, `stones`, `cells`, `keys`, `medals`, and `tokens`; module reroll currency and shard balances are distinct.
+- `tournamentPreset:int` exists; full consumer/index mapping not yet proven.
+- IDS parser provides named Cards preset rows and ordered slots; Min Range requires account IDS data.
+- IDS parser provides Workshop+ (`WS+`) enhancement rows and preset names; this is not evidence of a save-root WS+ reader.
+- Module effect ID resolves through catalog row and cluster index to label/category/rarity; this does not by itself prove final gameplay formulas.
+- Tournament schema includes `leagueID`, `highestLeague`, `lastAttempt`, and `tournamentRecords`; inner result/rank interpretation remains unverified.
+- Earlier formula, typed-reader, positional, and Workshop scaling findings remain as documented in the reconciliation registers.
+
+### Still open
+- SJI report extractor consumption of current balances.
+- Tournament preset → global/domain loadout consumer and Guardian selector.
+- Account-specific Min Range and Workshop+ preset resolution.
+- Complete Core effect→consumer→formula coverage.
+- Complete non-Core module→Workshop contribution mapping.
+- Typed Tournament Records rank/latest-result reader.
+- Full synthetic ten-section report assembly.
+
+### Execution boundaries
+- Ten synthetic case registry: 6/6 structural assertions PASS only.
+- Full report assembly: NOT RUN.
+- Live attachment/report acceptance: DEFERRED BY OWNER, NOT PASS.
+- No player data published; no runtime/parser/SDK implementation changed.
+- Samantha remains NOT OPERATIONAL.
