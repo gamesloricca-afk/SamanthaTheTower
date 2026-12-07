@@ -812,3 +812,8 @@ Two exact source copies now supplement the incomplete MyTower direct numeric tab
 - [SDK-Workshop-Enhancement-Costs-0.14.1.json](SDK-Workshop-Enhancement-Costs-0.14.1.json): all 18 Enhancement price arrays / 8,360 level costs. Array index 0 is the price to reach level 1.
 
 Both are pinned to SDK 0.14.1 commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`. They fill the SDK reference-data gap only; they do not alter the MyTower direct capture counts or convert SDK values into MyTower observations.
+
+
+## Cards reference ladders completed — 2026-12-07
+
+[Cards.md](Cards.md) now includes all seven SDK card levels and all ten mastery effect levels (M0–M9) for 32 cards, plus the shared nine-level Mastery Lab time/coin schedule from the Tower Hub opened HTML snapshot. The full card/mastery ladders are SDK-derived from `src/data/cards/data.ts`; M0 is granted at mastery unlock, while M1–M9 are the nine lab levels. Tower Hub's opened HTML page remains a 31-card historical snapshot; its newer indexed result and the SDK include Cells as card 32. The complete mastery table is not independently visible in the older Tower Hub HTML capture, so provenance remains separated.
