@@ -87,11 +87,11 @@ if (pinnedFixture) {
   assert.equal(uap.extracts.cards.presetSlots.length, 0);
 }
 
-console.log("PASS — TowerSDK 0.14.1 UAP structural contract");
+console.log("PASS — TowerSDK 0.14.1 raw extraction contract + 16-section chat UAP heading validator");
 console.log(`Input: ${inputPath}`);
 console.log(`Bytes: ${raw.length}`);
 console.log(`SHA-256: ${actualSha256}`);
 console.log(`sdkRoot fields: ${result.diagnostics.sdkRootFieldCount}`);
 console.log(`Extractors: ${result.diagnostics.extractorNames.join(", ")}`);
 console.log(`Battle History records: ${result.diagnostics.battleHistoryCount}`);
-console.log("Note: structural pass does not certify semantic correctness or game-version compatibility.");
+console.log("Note: raw-shape and heading checks do not certify semantic mappings, section coverage truthfulness, calculations, or game-version compatibility.");
