@@ -837,3 +837,11 @@ Owner authorization received for README alignment across all seven branches and 
 - Executed 6 static assertions against the ten synthetic section case registry; 6/6 PASS.
 - Clarified that this is registry structure/coverage validation only, not execution of the cases, SDK, or full ten-section report assembly.
 - Live acceptance remains deferred by Owner and is not a PASS.
+
+
+
+## 2026-12-07 — SJI mapping closure review
+- Updated TestAccount SJI static field/formula reconciliation with additional pinned TowerSDK source findings.
+- Verified Cards positional preset contract, Workshop base/enhancement preset structure, thirteen target-specific Core→UW formula behaviors, Workshop value unit/refusal rules, and battle-history normalization boundary.
+- Kept current balances, semantic presets, Workshop+, full effect crosswalks, and Tournament Results source explicitly OPEN.
+- Full synthetic report assembly remains blocked; live test deferred; no player data or runtime changes.
