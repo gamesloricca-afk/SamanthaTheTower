@@ -1107,47 +1107,21 @@ The two remaining review cases are distinct:
 
 Accounting remains: 205 of 211 candidates have SDK per-level arrays (including four Primary Module Bonus arrays from a separate SDK file); four are research-index identity-only; two remain name/subject review. This is the exact 211-candidate partition and not a MyTower direct-page completion count.
 
+## Health Mastery — Tower Hub effect values — 2026-12-07
 
-## Additional P1 fallback reference tables — Health and Death Wave Health — 2026-12-07
+**Source:** [Tower Hub Health Card](https://www.tower-hub.com/wiki/card/cards-health), last verified 2026-11-01. This is a card mastery effect table, not a MyTower individual lab-page capture. Tower Hub states that Card Mastery requires 30 maxed cards and the Tier 16, Wave 100 Card Mastery milestone; the mastery applies only while the Health card is equipped.
 
-These two MyTower Lab EHP candidates were not previously transcribed in the Tower Hub fallback appendix. The tables below are **Tower Hub reference snapshots**, not MyTower page captures. Each table exposes the first 10 rows of a longer progression; no remaining rows are inferred.
+| Mastery level | Value |
+|---:|---:|
+| 0 | x1.2 |
+| 1 | x1.4 |
+| 2 | x1.6 |
+| 3 | x1.8 |
+| 4 | x2.0 |
+| 5 | x2.2 |
+| 6 | x2.4 |
+| 7 | x2.6 |
+| 8 | x2.8 |
+| 9 | x3.0 |
 
-### Health — Tower Hub rows 1–10 of 100
-
-Source: [Tower Hub Health](https://www.tower-hub.com/wiki/workshop/health), last verified 2026-11-01. Tower Hub labels the section “Lab — Health”. Costs are base coins; durations are shown at base research speed.
-
-| Level | Time | Coins | Value |
-|---:|---|---:|---:|
-| 1 | 0d 0h 0m | 30 | 1.03 |
-| 2 | 0d 0h 6m | 71 | 1.06 |
-| 3 | 0d 0h 16m | 178 | 1.09 |
-| 4 | 0d 0h 32m | 398 | 1.12 |
-| 5 | 0d 0h 53m | 772 | 1.15 |
-| 6 | 0d 1h 21m | 1,335 | 1.18 |
-| 7 | 0d 1h 56m | 2,124 | 1.21 |
-| 8 | 0d 2h 40m | 3,171 | 1.24 |
-| 9 | 0d 3h 32m | 4,508 | 1.27 |
-| 10 | 0d 4h 33m | 6,165 | 1.30 |
-
-**Pinned SDK 0.14.1 cross-check:** slug `health`, category Defense, cap 100, formula base 1 + 0.03 × level. SDK rows 1–10 costs are 30, 71, 178, 398, 772, 1,340, 2,120, 3,170, 4,510, 6,170; durations are 00:00:14, 00:06:24, 00:16:24, 00:31:32, 00:52:45, 01:20:00, 01:56:00, 02:39:00, 03:31:00, 04:32:00. Tower Hub values agree with the SDK formula at displayed precision. Minor cost/time differences are retained as source display/rounding differences; no source has been silently normalized to the other.
-
-### Death Wave Health — Tower Hub rows 1–10 of 30
-
-Source: [Tower Hub Death Wave](https://www.tower-hub.com/wiki/uw/death-wave), retrieved 2026-12-07. Tower Hub describes this lab as raising the maximum health bonus from Death Wave-tagged/killed enemies, with a maximum of 12.5× the base value.
-
-| Level | Time | Coins | Value |
-|---:|---|---:|---:|
-| 1 | 0d 20h 0m | 250,000 | 525% |
-| 2 | 1d 4h 21m | 560,000 | 550% |
-| 3 | 1d 12h 53m | 1,101,067 | 575% |
-| 4 | 1d 21h 55m | 2,804,299 | 600% |
-| 5 | 2d 7h 49m | 7,753,460 | 625% |
-| 6 | 2d 19h 6m | 19,541,418 | 650% |
-| 7 | 3d 8h 17m | 43,583,965 | 675% |
-| 8 | 3d 23h 59m | 87,406,201 | 700% |
-| 9 | 4d 18h 50m | 160,909,043 | 725% |
-| 10 | 5d 17h 32m | 276,620,352 | 750% |
-
-**Pinned SDK 0.14.1 cross-check:** slug `death_wave_health`, category Ultimate Weapon, cap 30, formula base 500 + 25 × level (percent). SDK rows 1–10 costs are 250,000; 560,000; 1,100,000; 2,800,000; 7,750,000; 19,540,000; 43,580,000; 87,410,000; 160,910,000; 276,620,000. SDK durations are 19:59:59, 28:21:09, 36:53:11, 45:54:33, 55:49:19, 67:06:05, 80:17:16, 95:58:44, 114:49:30, 137:31:29. Tower Hub values match the SDK progression; displayed coin amounts are rounded/varied at source precision and Tower Hub durations are minute-rounded. The small differences are retained, not treated as evidence of a gameplay conflict.
-
-**Coverage accounting:** these are two more external-reference tables for the P1 backlog. They do not increase the count of MyTower direct captures (still 18 complete + one partial) and do not close either individual MyTower route.
+The pinned SDK 0.14.1 catalogue identifies `Health Mastery` (`health_mastery`) as a 9-level Card Mastery record. The SDK level catalogue's cost/time schedule is separate from this effect-value table; the shared Card Mastery schedule is already documented in [Cards.md](Cards.md). Do not treat this Tower Hub effect table as evidence that MyTower's individual `/labs/Health%20Mastery` route has been opened or captured.
