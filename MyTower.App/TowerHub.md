@@ -453,3 +453,36 @@ The current Tower Hub Glossary search result states **73,022 Keys** and **67 Har
 ## Vault page snapshot divergence — 2026-12-07
 
 The current indexed Vault page (last verified 2026-10-28) describes the v29 three-tree structure with 116 nodes, 1,368 levels and 72,987 Keys across 16 data tables. Opening the same public URL through the older HTML capture returns a page last verified 2026-07-29, with only Power and Harmony trees and one Harmony description table. This is a historical pre-rework snapshot, not a contradiction to the later v29 index. Keep both captures separately dated; do not combine their row contents or count their visible tables as if they came from one revision. See [Vault.md](Vault.md#tower-hub-page-rendering-snapshot-caveat--2026-12-07).
+
+
+## Current Tower Hub index revalidation — 2026-12-07
+
+A fresh retrieval of the Tower Hub public wiki index and its separate Tier List Maker confirms several different counting systems. These counts must not be merged:
+
+| Tower Hub surface | Current displayed count / version | Interpretation |
+|---|---|---|
+| Main Wiki index | 239 reference pages | Number of wiki articles, not game objects |
+| Wiki category listing | Ultimate Weapons 10; Workshop Upgrades 48; Labs 21 category/overview entries; Bots 5; Cards 37; Modules 6; Enemies 14; Currencies 11; Guides 35; Patch Notes 28; Game Systems 24 | Article/category navigation counts; not a card/bot/module item count |
+| Tier List Maker | Cards 32; Ultimate Weapons 9; Modules 24; Perks 34; Labs 201; Relics 332; Enemies 12 | Rankable item-set counts in that tool, not the wiki article count or Tower Hub Lab catalogue count |
+| Labs wiki | 230 labs / 6,037 levels | Detailed lab catalogue |
+| Relics page | 332 relics; v29.2.1; last verified 2026-11-27 | Current aggregate relic snapshot |
+| Tiers page | 24 tiers; v29.1.2; last verified 2026-11-19 | Current retrieved tier/condition snapshot |
+| Module Sub-Module Effects | 73 effects across four families; last verified 2026-10-28 | 17 Cannon, 17 Armor, 13 Generator, 26 Core |
+| Vault page | 116 nodes; 1,368 levels; 72,987 Keys; last verified 2026-10-28 | Dedicated Vault page; glossary separately states 73,022 Keys / 67 Harmony levels |
+| Cards index | 32 cards | Newer indexed result includes Cells; opened HTML page remains 31-card snapshot |
+| Workshop | 48 base upgrades and 18 Enhancements | Enhancement caps are described as v29 / v29.0.5; page last verified 2026-10-28 |
+
+**Important count rule:** Tower Hub's wiki category "Cards 37" is a page/navigation count and must not be interpreted as 37 in-game cards. The Tier List Maker's 32 cards and the Cards page's newer 32-card index are item counts. Similarly, Tier List Maker's 201 Labs is not the 230-lab detailed research catalogue.
+
+The current index refresh does not replace the dated detail-page captures already stored in the domain files. Where the same public URL returns an older opened HTML snapshot and a newer search-index result, both versions remain separately recorded. No MyTower observation is inferred from Tower Hub.
+
+Sources:
+- [Tower Hub Wiki index](https://www.tower-hub.com/wiki)
+- [Tower Hub Tier List Maker](https://www.tower-hub.com/tierlist)
+- [Tower Hub Labs](https://www.tower-hub.com/wiki/lab)
+- [Tower Hub Relics](https://www.tower-hub.com/wiki/system/relics)
+- [Tower Hub Tiers](https://www.tower-hub.com/wiki/system/tiers)
+- [Tower Hub Module Sub-Module Effects](https://www.tower-hub.com/wiki/module/sub-module-effects)
+- [Tower Hub Vault](https://www.tower-hub.com/wiki/system/the-vault)
+- [Tower Hub Cards](https://www.tower-hub.com/wiki/card)
+- [Tower Hub Workshop Upgrades](https://www.tower-hub.com/wiki/workshop/workshop-upgrades)
