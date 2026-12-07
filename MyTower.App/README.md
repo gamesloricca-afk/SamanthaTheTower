@@ -582,3 +582,8 @@ The Owner has declared the remaining 211 P1–P3 MyTower route checks complete a
 
 **Provenance:** the text was supplied by the repository owner; the live URL was not independently readable in this pass. It is labelled USER-PROVIDED / EXTERNAL-UNVERIFIED, not a direct MyTower capture or verified game behavior. The /help/enemies-and-waves route remains a separate route with its prior access status. No new file was created and no canonical GKB publication is implied.
 
+## Tower Stats Help notes — 2026-12-08
+
+[Help.md](Help.md#tower-stats--condensed-owner-provided-notes) now contains the owner-provided condensed Tower Stats summary attributed to https://mytower.app/help/tower-stats.md. [Data.md](Data.md#tower-stats--help-reference) indexes it. The summary preserves the supplied attack and defense formulas, numbers, hit-resolution order, frame-rate caveats and related links.
+
+**Provenance:** USER-PROVIDED / EXTERNAL-UNVERIFIED. The live URL was not independently retrieved during this update. This is not a direct page capture or independent gameplay verification. No SDK/Tower Hub values were substituted, no game-version applicability was inferred, and no canonical GKB publication is implied.
