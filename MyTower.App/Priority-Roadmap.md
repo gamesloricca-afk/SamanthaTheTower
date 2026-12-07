@@ -49,18 +49,23 @@ SDK and Tower Hub are supporting external references, not automatic proof of cur
 | Workstream | Before this pass | After this pass | Meaning |
 |---|---:|---:|---|
 | P1–P3 cross-source identity reconciliation | 211 | **0** | All 211 candidates classified against SDK/Tower Hub; unresolved identities remain explicitly labelled, not dropped |
-| MyTower direct page capture | 211 | **211** | Individual MyTower detail routes have not been captured; this remains a separate open queue |
+| MyTower direct page capture | 211 | **0 open (owner-closed)** | Owner has declared this check complete and not requiring further verification. No direct page values are claimed as captured; the routes were inaccessible to the available reader. |
 | SDK per-level array gaps within the 211 | 6 | **6** | Four identity-only records plus two review cases; do not synthesize missing arrays |
 
-The direct capture status remains **18 complete MyTower page tables + 1 partial table + 211 uninspected candidate routes**. The 16 Tower Hub fallback candidates are not subtracted from the MyTower direct capture queue.
+The evidence inventory remains **18 complete MyTower page tables + 1 partial table + 211 routes without direct table capture**. These 211 routes are now **closed by Owner disposition**, not by successful capture. The 16 Tower Hub fallback candidates are not treated as MyTower observations.
 
 ## Next action
 
-Continue with direct MyTower route capture when page bodies or user-provided captures become readable. For the six SDK exceptions, resolve only with a source that explicitly establishes the identity/effect or supplies the missing per-level array. P0 and P4–P9 are intentionally left undefined until a separate priority model is approved; this roadmap defines only the existing P1–P3 scheme.
+Do not re-open the 211 MyTower routes unless the Owner requests it or a materially new accessible source becomes available. For the six SDK exceptions, resolve only with a source that explicitly establishes the identity/effect or supplies the missing per-level array. P0 and P4–P9 are intentionally left undefined until a separate priority model is approved; this roadmap defines only the existing P1–P3 scheme.
 
 
 ## Overall priority execution status
 
-**BLOCKED — direct capture incomplete**
+**CLOSED BY OWNER — NO FURTHER CHECK REQUIRED**
 
-P1, P2 and P3 are **not fully complete as page-capture priorities**. The cross-source reconciliation is complete, but individual MyTower detail pages remain uninspected for the 211 candidate routes. A fresh direct-route retry for representative P1 and P3 candidates returned inaccessible pages; this is a reader-access limitation, not proof that routes do not exist. Do not close the MyTower direct-capture backlog using SDK or Tower Hub values. The next action is to obtain readable MyTower page bodies or user-provided page captures and then process candidates in P1 → P2 → P3 order.
+The Owner has declared the remaining P1–P3 MyTower page checks complete for project purposes and has instructed that they do not need to be checked again. The 211 routes could not be read by the available page reader, so this closure is an Owner disposition/waiver, **not** a claim that their detail tables were captured. Preserve the evidence distinction: 18 complete + 1 partial MyTower tables; 211 routes with no direct table capture; 0 routes remaining in the active check backlog. Re-open only on explicit Owner instruction or materially new accessible evidence.
+
+
+## Owner disposition — P1–P3 MyTower route checks — 2026-12-07
+
+The Owner has declared the remaining 211 P1–P3 route checks complete and stated that they do not need to be checked again. The available page reader could not access the representative MyTower detail routes. Accordingly, the active check backlog is **closed (211 → 0 open)** by Owner disposition. This is not a direct-capture success: the evidence inventory remains 18 complete tables + 1 partial table + 211 routes without captured detail tables. Do not re-open or re-check these routes unless the Owner explicitly requests it or new accessible evidence materially changes the situation.
