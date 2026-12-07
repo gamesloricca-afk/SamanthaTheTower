@@ -73,17 +73,49 @@ test("manual-first observations remain user-reported and do not become validated
   assert.equal(manual.uap.provenance["workshop.attackDamage"].valueKind,"APPROXIMATE");
 });
 
-test("hybrid conflicts preserve both values and never overwrite the JSON value", () => {
+test("player declaration is authoritative while the JSON observation remains preserved", () => {
   const json = parseAccountJson(fixture,{manifest,registry});
   const hybrid = mergeHybrid(json,{
     "account_identity.economy.Coins":{value:999,observedAt:"2030-01-03T00:00:00.000Z"}
   });
   assert.equal(hybrid.status,STATUS.PARTIALLY_AVAILABLE);
-  assert.equal(hybrid.uap.account_identity.economy.Coins,123456);
-  assert.equal(hybrid.conflicts.length,1);
-  assert.equal(hybrid.conflicts[0].jsonValue,123456);
-  assert.equal(hybrid.conflicts[0].manualValue,999);
-  assert.equal(hybrid.uap.provenance["account_identity.economy.Coins"].fieldState,FIELD_STATE.CONFLICTED);
+  assert.equal(hybrid.uap.account_identity.economy.Coins,999);
+  assert.equal(hybrid.discrepancies.length,1);
+  assert.equal(hybrid.discrepancies[0].jsonValue,123456);
+  assert.equal(hybrid.discrepancies[0].manualValue,999);
+  const provenance=hybrid.uap.provenance["account_identity.economy.Coins"];
+  assert.equal(provenance.fieldState,FIELD_STATE.PLAYER_DECLARED_JSON_DISCREPANCY);
+  assert.equal(provenance.decisionSource,"PLAYER_DECLARATION");
+  assert.equal(provenance.jsonObservedValue,123456);
+  assert.equal(provenance.playerDeclaredValue,999);
+});
+
+test("latest player declaration is retained and earlier declaration is recorded", () => {
+  const json = parseAccountJson(fixture,{manifest,registry});
+  const first = mergeHybrid(json,{
+    "account_identity.economy.Coins":{value:999,observedAt:"2030-01-03T00:00:00.000Z"}
+  });
+  const second = mergeHybrid(first,{
+    "account_identity.economy.Coins":{value:1001,observedAt:"2030-01-04T00:00:00.000Z"}
+  });
+  assert.equal(second.uap.account_identity.economy.Coins,1001);
+  assert.equal(second.uap.provenance["account_identity.economy.Coins"].jsonObservedValue,123456);
+  assert.equal(second.uap.provenance["account_identity.economy.Coins"].playerDeclaredValue,1001);
+  assert.equal(second.uap.correction_history.length,1);
+  assert.equal(second.uap.correction_history[0].previousPlayerDeclaration,999);
+  assert.equal(second.uap.correction_history[0].newPlayerDeclaration,1001);
+});
+
+test("current Loricca export tuple remains unsupported until separately validated", () => {
+  const payload=JSON.parse(fixture);
+  payload.ExportVersion=1;
+  payload.VersionNumber=1301;
+  payload.DataVersion=35;
+  const result=parseAccountJson(JSON.stringify(payload),{manifest,registry});
+  assert.equal(result.status,STATUS.UNSUPPORTED_VERSION);
+  assert.equal(result.schema.supportLevel,"NONE");
+  assert.equal(Object.keys(result.uap.provenance).length,0);
+  assert.equal(JSON.parse(result.rawSource).VersionNumber,1301);
 });
 
 test("rejects prototype-pollution paths in manual observations", () => {
