@@ -33,8 +33,8 @@ if (pinnedFixture) {
 }
 
 const sectionMarkdown = UAP_PRESENTATION_SECTIONS
-  .map((section, index) => `## ${index + 1}. ${section}\\n\\nSection status: NOT_INSPECTED`)
-  .join("\\n\\n");
+  .map((section, index) => `## ${index + 1}. ${section}\n\nSection status: NOT_INSPECTED`)
+.join("\n\n");
 const sectionResult = validateUapMarkdownSections(sectionMarkdown);
 assert.equal(sectionResult.valid, true, sectionResult.errors.join("\\n"));
 assert.equal(sectionResult.sectionHeadings.length, 16);
