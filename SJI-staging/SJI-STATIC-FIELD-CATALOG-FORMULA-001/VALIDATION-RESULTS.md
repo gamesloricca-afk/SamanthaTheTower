@@ -43,3 +43,27 @@ This verifies the synthetic test registry's structure and coverage only. It does
 
 ## Completion interpretation
 This task is complete as a static source reconciliation and synthetic-case registry check, not as complete report implementation or operational validation. Open mapping items remain backlog work.
+
+
+## 2026-12-07 — Mapping closure review results
+
+**Review mode:** static source inspection only; pinned TowerSDK 0.14.1 / `9a95672578fa064d71ddd54fad2ce5027a310b3a`.
+
+| Item | Result | Evidence / limitation |
+|---|---|---|
+| Lifetime current balances | NOT FOUND in Lifetime reader | Reader exposes lifetime earned counters; no current-balance mapping established. |
+| Workshop active/preset index structure | PASS | `currentWorkshopPreset`, `workshopPresetName`, five-snapshot cap and base/enhancement matrices. |
+| Tournament/Guardian semantic preset selector | OPEN | No source evidence in inspected reader. |
+| Cards preset positional resolution | PASS | Assigned boolean gates card index; typed rows retain preset and slot indices. |
+| Min Range semantic preset identification | OPEN | SDK contract does not assign that label to a preset index. |
+| Workshop+ reader | OPEN | No reader/key established in inspected source. |
+| Core → UW listed formula functions | PASS | Thirteen target behaviors documented in FORMULA-RECONCILIATION.md. |
+| Complete Core effect-ID → UW target crosswalk | OPEN | Formula functions do not prove full effect-ID coverage. |
+| Workshop unit/refusal behavior | PASS | Per-stat scales, seven diverging stats, one absent stat, null refusal behavior. |
+| Complete module effect-ID → Workshop target crosswalk | OPEN | Workshop adapter does not establish module-effect support mapping. |
+| Battle history normalization | PASS | Canonical run-field mappings confirmed. |
+| Tournament rank/league/latest result | OPEN | Tournament-specific source not established. |
+
+No synthetic report assembly was run. No player JSON, live SDK execution, or live attachment test was used. Existing six synthetic-case-registry structural assertions remain 6/6 PASS; they are not evidence of ten-section rendering.
+
+**Gate decision:** DO NOT START full synthetic ten-section report assembly yet. Required source mappings remain open for balances, semantic presets, Workshop+, complete effect crosswalks, and Tournament Results. Samantha remains **NOT OPERATIONAL**.
