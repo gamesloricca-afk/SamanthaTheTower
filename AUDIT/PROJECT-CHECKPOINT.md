@@ -1437,3 +1437,12 @@ New schema/catalog coverage: current balances; Tournament selector existence; na
 Still open: balance report integration; Tournament global/domain preset consumer and Guardian selector; account-specific Min Range/WS+ preset selection; full Core effect→formula consumers; non-Core module→Workshop contribution formulas; Tournament Records rank/latest-result reader.
 
 No player data, live test, or report assembly used. Samantha remains NOT OPERATIONAL.
+
+
+## 2026-12-07 — SJI static mapping latest checkpoint
+
+Newly verified at schema/parser/catalog level: current balance field names and separate module currencies; Tournament selector field existence; IDS named Cards preset parser; IDS Workshop+ parser; module effect-ID catalog resolver; Tournament current-league schema candidates.
+
+Remaining gates: SJI report balance integration; Tournament global/domain preset consumer and Guardian selector; account-specific Min Range/WS+ resolution; full Core effect→consumer formulas; non-Core module→Workshop contribution formulas; typed Tournament Records rank/latest-result parsing.
+
+Synthetic case registry structural checks remain 6/6 PASS. Full ten-section assembly NOT RUN. Live test deferred by Owner. No player data/runtime changes. Samantha remains NOT OPERATIONAL.
