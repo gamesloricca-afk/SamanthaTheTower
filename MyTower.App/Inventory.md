@@ -798,3 +798,8 @@ The Tower Hub external fallback set in [Labs.md](Labs.md) now covers **15 MyTowe
 ## Labs MyTower route-search retry — 2026-12-07
 
 A fresh site-restricted search for 10 P1 lab names returned the Lab EHP discovery page but no individual numeric lab-detail tables. The search result contained save-derived personal states and was not copied. No new MyTower rows were captured; the direct count remains 18 complete + 1 partial and 211 candidates without complete detail tables.
+
+
+## Labs SDK identity-only gap clarification — 2026-12-07
+
+The four candidates without SDK `LAB_CATALOG` per-level cost/time arrays are Overcharge Exponent Reducer, Commander Radius, Saboteur Attack Speed and Global Presets. The generated research index provides identity/cap only. Two additional candidates require separate review: Presets vs Card Presets (identity) and Overcharge Enemy Attack vs Overcharge Enemy Damage (subject). No values are inferred; the 205-array / 4-identity-only / 2-review partition is now explicit in Labs.md and the crosswalk.
