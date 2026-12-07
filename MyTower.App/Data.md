@@ -488,3 +488,16 @@ The current indexed Tower Hub sources now add a version-labelled enemy/tier cros
 The pinned SDK 0.14.1 source separately declares 24 campaign tiers, Tier 1–24 data/conditions, enemy behavior, boss cadence, Fleet spawn/reward rows and elite spawn calculations. Those code/data declarations are not a substitute for the missing MyTower page cells. The existing MyTower Tournament Heat coverage remains 17 directly indexed condition rows with selected heat checkpoints; no missing MyTower value has been filled from Tower Hub or SDK.
 
 **Open:** full MyTower heat table, complete Data route inventory, all currently unexposed Tower Hub tier/enemy rows, and version/context-aligned numeric comparisons. Keep the reported 150-enemy on-screen cap marked community-reported/unconfirmed.
+
+
+## Enemy Types and Enemy Effects — Help reference copy
+
+A full owner-provided transcription attributed to **MyTower Help — Enemy Types and Enemy Effects** is recorded in [Help.md](Help.md#enemy-types-and-enemy-effects--owner-provided-help-transcription), with the supplied source URL https://mytower.app/help/enemies.md.
+
+The supplied transcription covers:
+- 13 enemy types, their stated health/contact-damage multipliers, groups, and behavior notes;
+- per-enemy affected / partly affected / not affected lists, including each enemy's Ultimate condition;
+- a quick immunity matrix for Plasma Cannon, Energy Net, Orbs, Death Ray, Thunder Bot stun, Guardian effects, Black Hole capture, and Shockwave push.
+
+**Provenance boundary:** the full text was supplied by the repository owner; the live Help URL was not independently readable in this pass. These statements are recorded as user-provided, external-unverified reference text, not as direct MyTower page capture or verified game behavior. The supplied note says exact health/damage at a tier and wave should be obtained from https://mytower.app/tools/enemy-stats. Do not infer missing values from SDK or Tower Hub records, and do not treat the existing Elite Spawns table as a substitute for per-enemy stats.
+
