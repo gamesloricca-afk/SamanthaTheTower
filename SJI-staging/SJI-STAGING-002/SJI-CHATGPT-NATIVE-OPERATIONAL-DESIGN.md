@@ -1,15 +1,15 @@
-# SJI — Simplified SDK-to-UAP Operating Flow
+# SJI — Raw SDK Extraction to Interpreted UAP Presentation
 
-**Status:** Approved operating direction; current-session Data Analyst SDK execution verified; automatic upload trigger pending  
+**Status:** Approved 16-section chat UAP contract; current-session Data Analyst SDK extraction verified; full UAP presentation acceptance and automatic upload trigger pending  
 **Branch:** `TestAccount`  
 **Folder:** `SJI-staging/SJI-STAGING-002/`  
 **Owner function:** SJI
 
 ## 1. Objective
 
-Use the player's uploaded Tool Export JSON, read it through the public TowerSDK API, treat the actual SDK output as the player's UAP, and provide that UAP to Samantha for analysis and decision support.
+Use the player's uploaded Tool Export JSON, read it through the public TowerSDK API, preserve the exact SDK return value as the raw extraction payload, and let Samantha interpret supported observations into the mandatory 16-section UAP displayed directly in chat.
 
-Do not introduce a second parser, a parallel canonical schema, or a field-renaming/mapping layer into this flow.
+The raw SDK extraction and interpreted UAP are two distinct layers of the same account reading. Do not rewrite the raw SDK payload. Do not introduce a second parser or a separately hosted runtime. The interpreted presentation may use verified/candidate labels and derived values only when their provenance and uncertainty are retained.
 
 ## 2. The complete flow
 
@@ -23,13 +23,16 @@ TowerSDK public JSON reader
 TowerSDK public extractors
         |
         v
-Actual TowerSDK return values = UAP
+Immutable raw SDK extraction payload
         |
         v
-Samantha receives UAP in active conversation context
+Samantha interpretation and coverage assessment
         |
         v
-Samantha analyzes UAP
+All 16 UAP sections displayed directly in chat
+        |
+        v
+Ask whether the player wants optional UAP-Structured-Data.json
         |
         v
 Findings, reasoning, recommendations, limitations
@@ -51,11 +54,9 @@ Findings, reasoning, recommendations, limitations
 - Retain the exact SDK version and actual execution result.
 - Do not claim execution if the runtime did not invoke the SDK against this uploaded file.
 
-### 3.3 UAP
+### 3.3 Raw TowerSDK extraction
 
-For this flow, **UAP is the actual output returned by TowerSDK**.
-
-Preserve without alteration:
+The actual output returned by TowerSDK is the **immutable raw extraction payload** used to build the interpreted UAP. Preserve without alteration:
 - exact property/field names;
 - values and native types;
 - object and array structure;
@@ -72,7 +73,7 @@ Do not:
 - fill absent values or reinterpret `null`;
 - claim that retained fields are semantically understood merely because the SDK returned them.
 
-No second UAP mapping, Python compatibility parser, legacy SJI parser, or hand-authored crosswalk is part of this simplified path.
+No alternate parser is part of this simplified path. The interpreted UAP presentation is not a replacement raw schema: it is a traceable, human-readable view over the raw SDK payload. Apply only mappings supported by the pinned SDK catalogs or explicitly sourced declarations; keep candidate and unmapped identifiers visible.
 
 ### 3.4 Preset-aware account interpretation
 
@@ -90,14 +91,16 @@ Associate configurations with farming, Tournament, or other situations only when
 
 Recommendations must be conditional on actual account unlocks, saved contents, selected configuration, and target play condition. Explain which category preset or Global Preset is involved and preserve trade-offs between different purposes.
 
-### 3.5 Samantha analysis
+### 3.5 Interpreted UAP and Samantha analysis
 
-- Samantha consumes the SDK output as account context.
-- Analyze only fields and relationships present in, or authoritatively defined by, the SDK output.
-- Base recommendations and decisions on the available UAP.
-- Explain when missing, null, partial, or unknown data limits a conclusion. Do not treat unknown game version as a blocker; accept SDK output and SDK-provided catalogs as the best available basis until a specific limitation notice is issued.
-- Keep player-specific account information separate from universal GKB knowledge.
-- The UAP is working context in the active conversation; this design does not create permanent storage or cross-session persistence.
+- Build the human-readable UAP from the raw SDK extraction and supported interpretation sources without modifying the raw payload.
+- Always display these 16 sections, in this exact order: Account Overview; Progression & Economy; Workshop & Enhancements; Research & Labs; Ultimate Weapons; Cards & Masteries; Modules & Equipment; Guardians & Chips; Bots; Perks; Relics; Milestones & Unlocks; Tournament & Battle Records; Data Quality & Coverage; Unmapped / Candidate Identifiers; Provenance & Reader Metadata.
+- Never omit a section. State its actual section-level condition when content is absent, empty, not inspected, unsupported, unavailable, or partial. Keep section coverage distinct from field states ZERO, MISSING, EMPTY, UNKNOWN, UNSUPPORTED, CONFLICTED, and NOT_INSPECTED.
+- Preserve raw values/types separately from labels, display values, derived calculations, and strategic interpretation. Keep mapping states and provenance; candidate labels must not become verified without evidence.
+- Mark derived values and disclose formula, inputs, units, assumptions, and rounding. Do not infer zero from missing data or fabricate labels.
+- Display the complete UAP directly in the ChatGPT conversation as copy-friendly Markdown. `Unified-Account-Profile.md` is a format designation, not a required downloadable Markdown file.
+- Only after the full UAP is displayed, ask: “Apakah Anda ingin dibuatkan file UAP-Structured-Data.json untuk disimpan dan digunakan kembali oleh ChatGPT?” Create that JSON only if the player agrees. If declined, create no file. Both representations must contain the same interpretation.
+- Keep player-specific account information separate from universal GKB knowledge. Conversation context is not durable storage and cross-session persistence must not be claimed.
 
 ## 4. Execution statuses
 
@@ -153,16 +156,17 @@ The simplified flow is operational only when all criteria are demonstrated:
 1. A player uploads a JSON file in ChatGPT.
 2. The supported runtime invokes the pinned TowerSDK JSON reader on those exact uploaded bytes.
 3. The public extractors run against the SDK reader's returned root.
-4. Their actual return values are handed to Samantha as UAP without field renaming or structural rewriting.
-5. Samantha can analyze those returned values and identify extraction limitations.
-6. The execution report identifies SDK version, input, extractor outcomes, and SDK metadata. The player's game version is not required.
-7. No player save is sent to GitHub or persisted outside the authorized active-conversation context.
+4. The raw SDK payload is retained unchanged and is not confused with the final interpreted profile.
+5. Samantha displays all 16 UAP sections directly in chat, including truthful section/field coverage and provenance.
+6. The optional `UAP-Structured-Data.json` is created only after explicit player consent and matches the chat UAP interpretation.
+7. Samantha can analyze the returned values and identify extraction limitations. The execution report identifies SDK version, input, extractor outcomes, and SDK metadata. The player's game version is not required.
+8. No player save is sent to GitHub or persisted outside the authorized active-conversation context.
 
 Synthetic tests, CI runs, and prior local extraction do not alone satisfy this end-to-end acceptance test.
 
 ## 8. Current implementation status
 
-**CURRENT-SESSION SDK EXECUTION VERIFIED / AUTOMATIC UPLOAD TRIGGER NOT ESTABLISHED.**
+**CURRENT-SESSION SDK EXTRACTION VERIFIED / 16-SECTION UAP PRESENTATION CONTRACT DOCUMENTED / PRESENTATION AND OPTIONAL-JSON ACCEPTANCE NOT VERIFIED / AUTOMATIC UPLOAD TRIGGER NOT ESTABLISHED.**
 
 Existing evidence:
 - TowerSDK 0.14.1 public API has been exercised in browser/CI tests against synthetic inputs and repository fixtures.
