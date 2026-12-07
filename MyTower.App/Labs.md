@@ -732,7 +732,7 @@ SDK total to max: **745.23B coins** and **130d 7h 14m** base time. Tower Hub's w
 | Source surface | Count | Meaning |
 |---|---:|---|
 | MyTower Lab EHP / LabIndex.md | 230 | Unique first-party discovery names; not 230 opened detail pages |
-| TheTowerSDK literal `catalog.data.ts` | 230 records / 5,959 stored level entries | Stored entries include 36 level-0 Mastery baseline rows; excluding those, 5,927 positive levels |
+| TheTowerSDK literal `catalog.data.ts` | 230 records / 5,959 stored level entries | Stored entries include 36 level-0 Mastery baseline rows; excluding those, 5,923 positive levels |
 | TheTowerSDK runtime catalogue | 234 records / 6,043 positive levels | Adds four separate Primary Module Bonus records (30 levels each) |
 | Tower Hub Lab Calculator | 217 labs | Calculator surface, values labelled v29; advertises every level for those 217 |
 | Tower Hub Labs wiki | 230 labs / 6,037 levels | Separate wiki index; aggregate base-time and coin totals before lab-speed/relic/discount modifiers |
