@@ -1,5 +1,5 @@
 /**
- * SJI UAP structural contract for the pinned TowerSDK 0.14.1 output shape.
+ * SJI raw SDK extraction structural contract for the pinned TowerSDK 0.14.1 output shape.
  *
  * This describes the UAP envelope and the seven extractor result boundaries
  * observed from the official SDK. It deliberately does not impose fixed
