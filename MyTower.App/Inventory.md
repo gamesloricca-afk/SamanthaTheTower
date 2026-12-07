@@ -892,3 +892,8 @@ Scope rechecked: all 23 files in `MyTower.App`: 21 Markdown files and two SDK Wo
 - Tower Hub detail-page fallback coverage is now 16 lab candidates (15 multi-level first-10 tables plus one complete one-level table). Health Mastery effect values are a separate effect reference.
 - Backlog de-duplication: P1–P3 cross-source reconciliation backlog is 0/211. The separate MyTower direct-page capture backlog remains 211 uninspected routes, alongside 18 complete and one partial direct MyTower table. External reference work is not subtracted from direct capture.
 - No canonical GKB or main branch changes were made. These are TestAccount source notes only.
+
+
+## P1–P3 direct capture blocker — 2026-12-07
+
+A direct-route retry for four representative candidate pages (P1 Standard Perks Bonus, P1 Assist Module Bonus - Armor, P1 Basic Enemy Attack, P3 Damage) returned inaccessible page-reader results. This does not prove the routes are absent, but no direct MyTower table values could be captured from them. The 211-route MyTower capture backlog remains open; do not reduce it using SDK/Tower Hub reference rows. P1–P3 cross-source reconciliation is complete, but P1–P3 page-capture execution is blocked pending readable MyTower pages or user-provided captures.
