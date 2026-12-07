@@ -393,3 +393,8 @@ Important scope distinctions:
 - The 11 relic rows reduce the unjoined headline count difference from 27 to a nominal 16, but do not resolve the remaining 16 by identity. The older 288-row Tower Hub HTML snapshot remains preserved separately from the later 332-row v29.2.1 search-index result.
 
 No Tower Hub values were represented as direct MyTower observations or SDK declarations. The remaining MyTower page-capture gaps are unchanged.
+
+
+## Relics aggregate comparison update — 2026-12-07
+
+The current Tower Hub v29.2.1 indexed Relics page exposes aggregate totals that are now cross-referenced against the pinned SDK 0.14.1 literal totals in [Relics.md](Relics.md). The captured rows include Damage 144% vs SDK 116%, Damage / Meter 98% vs 83%, Critical Factor 120% vs 107%, and Bot Range 12m vs 10m; Lab Speed and Super Critical Chance match in the visible extract. These are dated source deltas, not direct MyTower values or independent game verification. The full Tower Hub aggregate table and the 332-to-305 relic identity join remain incomplete.
