@@ -475,3 +475,16 @@ The SDK formula for ELS Reduction subtract is `bcModifier209 × heatLevelField �
 - No missing MyTower Tournament Heat cell has been filled from SDK or Tower Hub. The SDK index and formula tables above remain separately labelled reference data.
 
 Source links: [SDK generated heat BC index](https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/generated/heat-bc-index.generated.ts) · [SDK tournament heat model](https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/battle-conditions/tournament-heat-bc.ts) · [SDK BC name aliases](https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/battle-conditions/names.ts).
+
+
+## Tower Hub enemy and tier refresh — 2026-12-07
+
+The current indexed Tower Hub sources now add a version-labelled enemy/tier cross-check in [TowerHub.md](TowerHub.md#enemy-and-tier-reference-refresh--current-indexed-snapshots--2026-12-07):
+
+- Enemy Stats Calculator: v29 scenario outputs by tier/league/wave, explicitly before enemy labs, Vault and battle conditions; level skips and trade-off perks are input-dependent.
+- Enemies wiki: 16 data tables, last verified 2026-11-01. Its Tier 16–24 wave tables are stated to be v29.1.2 defaults, server-overridable, and only Tier 18 is said to have been checked against real runs.
+- Tiers wiki: 24 tiers, static farming Battle Conditions from Tier 14, and a v29.1.2 label. The retrieved text exposes only part of the tier and Battle Condition tables.
+
+The pinned SDK 0.14.1 source separately declares 24 campaign tiers, Tier 1–24 data/conditions, enemy behavior, boss cadence, Fleet spawn/reward rows and elite spawn calculations. Those code/data declarations are not a substitute for the missing MyTower page cells. The existing MyTower Tournament Heat coverage remains 17 directly indexed condition rows with selected heat checkpoints; no missing MyTower value has been filled from Tower Hub or SDK.
+
+**Open:** full MyTower heat table, complete Data route inventory, all currently unexposed Tower Hub tier/enemy rows, and version/context-aligned numeric comparisons. Keep the reported 150-enemy on-screen cap marked community-reported/unconfirmed.
