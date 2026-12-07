@@ -569,3 +569,8 @@ The current full file-by-file status is recorded in [Inventory.md](Inventory.md)
 ## Workshop reference-artifact integrity recheck — 2026-12-07
 
 [Workshop.md](Workshop.md) records a fresh JSON parse of both pinned SDK Workshop artifacts on `TestAccount`: the base catalogue parses as 48 table objects / 31,155 level-keyed records, and the Enhancement cost file parses as 18 arrays / 8,360 prices. This confirms file structure and documented counts only; it is not a gameplay validator or a MyTower parity result.
+
+
+## P1–P3 MyTower route-check disposition — 2026-12-07
+
+The Owner has declared the remaining 211 P1–P3 MyTower route checks complete and stated that no further checking is required. The available page reader could not access the representative detail routes. The active route-check backlog is therefore **closed by Owner disposition (211 → 0 open)**. This does not mean the 211 detail tables were captured: the evidence inventory remains 18 complete + 1 partial direct MyTower tables, with 211 routes lacking direct table capture. Do not re-check unless the Owner explicitly requests reopening. See [Priority-Roadmap.md](Priority-Roadmap.md) and [LabBacklog-Crosswalk-2026-12-07.md](LabBacklog-Crosswalk-2026-12-07.md).
