@@ -334,3 +334,44 @@ The live indexed Tower Hub pages were rechecked on 2026-12-07. This section reco
 - Module Sub-Module Effects is a distinct 73-entry dataset; do not conflate its effect count with the number of named modules.
 - UW overview and individual UW pages may carry different last-verified dates and version labels. Preserve each page's date and don't assume every stone table was refreshed together.
 - Tower Hub is an unofficial fan reference. Its indexed snippets and opened HTML can expose different revisions; record retrieval date and page's own verification date separately.
+
+## Tower Hub wiki index and relic recheck — 2026-12-07
+
+A further read of the public Tower Hub wiki index and its current search-indexed pages adds a distinct page-inventory snapshot. This supplements, and does not overwrite, the 2026-12-05 source captures and the earlier 2026-12-07 count table.
+
+### Wiki index snapshot
+
+The opened [Tower Hub Wiki index](https://www.tower-hub.com/wiki) identifies **234 reference pages** and breaks them into these page categories:
+
+| Category | Linked pages |
+|---|---:|
+| Ultimate Weapons | 10 |
+| Workshop Upgrades | 48 |
+| Labs | 21 |
+| Bots | 5 |
+| Cards | 35 |
+| Modules | 6 |
+| Enemies | 14 |
+| Currencies | 11 |
+| Guides | 32 |
+| Patch Notes | 28 |
+| Game Systems | 24 |
+| **Total** | **234** |
+
+These are category-page/link counts, not counts of unique game mechanics or numeric tables. In particular, the Cards category includes overview/system pages such as Cards, Card Slots, Card Presets and Card Masteries; do not interpret its 35 links as 35 individual cards. The Labs category is a directory of lab pages/categories, not a total lab research count.
+
+The Tower Hub home page separately displays **199 labs tracked** as an account/site metric. This is not interchangeable with the previously captured **230-lab wiki index** or **217-lab Lab Calculator** counts. Keep all three counts with their own page, date and scope.
+
+### New relic rows captured
+
+The Tower Hub Relics search-index result now exposes the complete tail rows **322–332** under its v29.2.1 / 332-relic statement. Those 11 names and values are transcribed in [Relics.md](Relics.md) in a separate Tower Hub-only table because none occurs by name in the pinned SDK relic catalogue.
+
+The search result labels the page **Last verified 2026-11-27**. The older opened HTML snapshot still says **Last verified 2026-07-29** and exposes 288 rows. Do not merge those snapshots or replace the older source record.
+
+### Scope and provenance controls
+
+- The current wiki index snapshot was opened from [tower-hub.com/wiki](https://www.tower-hub.com/wiki); its category counts describe indexed reference pages.
+- The current relic search-index result is a separate page snapshot with its own last-verified date and v29.2.1 count.
+- The Tower Hub homepage's 199-lab metric is a site/account metric, not a lab-table completeness claim.
+- Existing 230 wiki / 217 calculator / 234 SDK runtime lab counts remain separate source datasets; the current index's 21 Labs links are directory pages and cannot be compared numerically to those lab-record totals.
+- Tower Hub is an unofficial fan project. Values remain external reference data and must not be relabelled as MyTower observations or SDK declarations.
