@@ -859,3 +859,13 @@ Owner authorization received for README alignment across all seven branches and 
 - Clarified that current balances, Workshop+ parsing, and Core effect target identity have schema/parser/catalog-level evidence; report integration and complete consumer/formula contracts remain open.
 - Full synthetic ten-section report assembly remains NOT RUN; only synthetic case registry structure is 6/6 PASS.
 - Live test remains deferred by Owner. No player data or runtime implementation changed; Samantha remains NOT OPERATIONAL.
+
+
+## 2026-12-07 — SJI player-value and Account Profile review
+
+- Recorded the Project Owner's clarified objective: Samantha must translate account data into useful player understanding and development guidance; “JSON readable” is only an input prerequisite, not a product acceptance result.
+- Reviewed the supplied Loricca report as an intermediate Account Profile candidate and registered REC-SJI-PLAYER-VALUE-001 in the recommendation backlog.
+- Recorded the required acceptance layers: Account Reconstruction (source-bound and provenance-preserving), Account Analysis (strengths/weaknesses/bottlenecks and farming/tournament context), and Strategic Recommendation (prioritized, costed, evidence-backed alternatives and action plan).
+- Flagged source reconciliation for Tier 12 highest wave 10,333/tier progression and Tournament identifiers 312–315; retained UW/UW+ combinations as anomalies requiring semantic verification rather than declaring corruption.
+- Evidence boundary: report text supplied in the conversation only. No underlying JSON re-read, fresh SDK/SJI execution, synthetic report assembly, or end-to-end acceptance is claimed. Existing live-test deferral remains unchanged; Samantha remains NOT OPERATIONAL.
+- AUDIT-only documentation update. No new branch/folder; no non-AUDIT files, code, schema, runtime, workflow, player data, PR, merge, or deployment changed.
