@@ -351,11 +351,11 @@ The existing SDK catalogue lists all 52 module names but does not put every uniq
 | Core | Om Chip | 2 / 4 / 7 / 15 | Spotlight will rotate to focus a boss. Boss reflects the light around it to nearby enemies, increasing by x15 the damage they receive. |
 | Core | Harmony Conductor | 15 / 20 / 25 / 30 | 30% chance of poisoned enemies to miss attack. Boss chance is halved. |
 | Core | Dimension Core | 5 / 10 / 15 / 20 | Chain Lightning have 60% chance of hitting the initial target. Shock chance and miltiplier is doubled. If the shock is applied to the same enemy the shock multiplier will add up to a max stack of 20. |
-| Core | Multiverse Nexus | 20 / 10 / 1 / -10 | Death Wave, Golden Tower and Black Hole will always activate at the same time, but the cooldown will be the average of those ${value !== undefined && value >= 0 ? '+' : ''}-10s. |
+| Core | Multiverse Nexus | 20 / 10 / 1 / -10 | Death Wave, Golden Tower and Black Hole will always activate at the same time, with the shared cooldown adjusted by rarity: +20s (Epic), +10s (Legendary), +1s (Mythic) or -10s (Ancestral). |
 | Core | Magnetic Hook | 1 / 2 / 3 / 4 | 4 Inner Land Mines are fired when Fleets and Bosses enter Tower range. 25% of Elites have Inner Land Mines fired at them as they enter tower range. |
 | Core | Primordial Collapse | 60 / 65 / 75 / 90 | Spawns one additional Black Hole. Damage from enemies within a Black Hole is decreased by 90%. |
 | Armor | Sentry Protocol | 1 / 2 / 3 / 4 | Reduces orb speed to zero; orbs fire 4 mini orbs at enemies instead. |
-| Cannon | Gilded Sniper | 0.1 / 0.2 / 0.3 / 0.4 | On enemy death, has a 0.4%% chance to apply all active coin bonuses, even outside their range. |
+| Cannon | Gilded Sniper | 0.1 / 0.2 / 0.3 / 0.4 | On enemy death, has a 40% chance (Ancestral; rarity values are 10%, 20%, 30%, 40%) to apply all active coin bonuses, even outside their range. |
 | Core | Tactical Barrage | 14 / 10 / 6 / 2 | Doubles Smart Missile's Radius and Amplifier lab bonuses. Fires a Homing Missile every 2s, targeting the enemy with highest missile stack and focusing active Smart Missiles to the new target. |
 | Generator | Infinity Threshold | 1000 / 2000 / 3000 / 4000 | Free upgrades can grant 4000 extra levels to Damage, Health, and Health Regen. |
 
