@@ -768,3 +768,8 @@ Scope: all 21 files listed in `MyTower.App/` on `TestAccount`. This is a file-le
 ## Modules Core damage-substat formula check — 2026-12-07
 
 [Modules.md](Modules.md) now records Tower Hub's explicit rule that Core UW Damage [x] substats are added to the weapon's own damage multiplier, not multiplied by it. SDK 0.14.1 Effective Paths functions for Chain Lightning, Death Wave, Smart Missiles and Inner Land Mines implement `(base + substat)` before subsequent modifiers. This is distinct from the Core module main-effect multiplier. Tower Hub's Core table still exposes only 10/26 rows in the current text capture, and MyTower standalone module pages remain incomplete.
+
+
+## Vault aggregate source conflict — 2026-12-07
+
+[Vault.md](Vault.md) and [TowerHub.md](TowerHub.md) now preserve a newly found Tower Hub internal discrepancy: the dedicated Vault wiki / Vault Planner state 72,987 Keys and 65 Harmony levels, while the current Glossary extract states 73,022 Keys and 67 Harmony levels. The SDK generated v29 tree agrees with 72,987 / 65 but is explicitly marked unverified in-game. The 35-Key / two-level difference remains unresolved; it is not filled by arithmetic inference. MyTower direct node coverage remains four examples.
