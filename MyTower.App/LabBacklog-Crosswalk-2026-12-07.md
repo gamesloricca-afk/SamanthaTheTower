@@ -342,3 +342,26 @@ The following category indexes were readable in this pass. Tower Hub labels each
 ### Current disposition
 
 No new MyTower direct page table could be captured in this browser session. External cross-reference work advanced, but direct-capture counts do not change: **18 complete, 1 partial (5/20), 211 candidates without complete detail tables**. Next useful step is to obtain a readable MyTower route/session or a page export from the source environment; until then, maintain the capture backlog and do not promote external level data as MyTower-observed.
+
+
+## Tower Hub detail-page sample map — 2026-12-07
+
+The selected P1 fallback pass found individual Tower Hub tables for the following crosswalk candidates. Each is an external reference, not a MyTower page capture:
+
+| MyTower candidate | Tower Hub source page | Rows retained | Stated table cap |
+|---|---|---:|---:|
+| Health | [Health](https://www.tower-hub.com/wiki/workshop/health) | 10 | 100 |
+| Wall Health | [Wall Labs](https://www.tower-hub.com/wiki/lab/wall-labs) | 10 | 50 |
+| Wall Fortification | [Wall Labs](https://www.tower-hub.com/wiki/lab/wall-labs) | 10 | 60 |
+| Protector Health | [Protector Labs](https://www.tower-hub.com/wiki/enemy/protector-labs) | 10 | 30 |
+| Protector Damage Reduction | [Protector Labs](https://www.tower-hub.com/wiki/enemy/protector-labs) | 10 | 20 |
+| Chain Thunder | [Chain Lightning](https://www.tower-hub.com/wiki/uw/chain-lightning) | 10 | 30 |
+| Chrono Field Damage Reduction | [Chrono Field](https://www.tower-hub.com/wiki/uw/chrono-field) | 1 | 1 |
+| Chrono Field Reduction % | [Chrono Field](https://www.tower-hub.com/wiki/uw/chrono-field) | 10 | 30 |
+| Chrono Field Range | [Chrono Field](https://www.tower-hub.com/wiki/uw/chrono-field) | 10 | 20 |
+| Death Wave Health | [Death Wave](https://www.tower-hub.com/wiki/uw/death-wave) | 10 | 30 |
+| Death Wave Coin Bonus | [Death Wave](https://www.tower-hub.com/wiki/uw/death-wave) | 10 | 20 |
+
+The captured first-10 coin costs and effect values agree with the pinned SDK 0.14.1 rows at displayed precision. Tower Hub duration values are rounded to the minute on several pages, while the SDK stores seconds. Do not treat those rounded durations as exact equality. Tower Hub page verification labels in the opened snapshots range from 2026-07-29 to 2026-08-02.
+
+This supplement does not reduce the MyTower backlog: the 211 candidates still require direct MyTower page tables or explicit account/export evidence. The full row-level tables are in [Labs.md](Labs.md#tower-hub-detail-page-fallback--priority-p1-sample-tables--2026-12-07).
