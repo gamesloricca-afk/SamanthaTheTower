@@ -1082,3 +1082,15 @@ Owner authorization received for README alignment across all seven branches and 
 - [ ] Complete post-write verification of all TestAccount and AUDIT files.
 - [ ] Reconcile exact field paths and formulas with pinned TowerSDK source.
 - [ ] Establish golden-output regression coverage and validate all ten sections against a fresh SDK execution.
+
+
+
+## 2026-12-07 — SJI report standard v1.1.0 documentation alignment
+
+- [x] Updated task specification and template to the Owner-confirmed report layout.
+- [x] Added single combined Bots-Tourney table rule and full-report/no-artificial-stop rule.
+- [x] Updated SJI staging entry point and task records.
+- [x] Recorded current status overlay in REC-SJI-REPORT-001.
+- [ ] Re-fetch and verify every changed TestAccount and AUDIT path.
+- [ ] Reconcile all field paths and formulas with the pinned TowerSDK source.
+- [ ] Establish and pass a ten-section golden-output acceptance test.
