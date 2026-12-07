@@ -6,15 +6,16 @@
 
 ## Current approved operating flow
 
-`Player uploads Tool Export JSON → TowerSDK public API reads and extracts it → the unmodified SDK output is treated as the account UAP → Samantha analyzes that UAP → Samantha returns findings and recommendations.`
+`Player uploads Tool Export JSON → TowerSDK public API reads and extracts it → immutable raw SDK extraction → Samantha interprets it into the 16-section UAP shown directly in chat → after the UAP, Samantha offers optional structured JSON with the player's consent.`
 
 ### Responsibilities
 
 - **Input:** the JSON file uploaded by the player in the active ChatGPT conversation.
 - **Reader/extractor:** pinned TowerSDK public API. Do not silently substitute Python, native JSON parsing, `src/sji.js`, or a hand-written parser and call it SDK output.
-- **UAP:** the actual TowerSDK return value. Preserve its property names, values, types, nulls, arrays, object nesting, and extractor boundaries. Do not rename, translate, normalize, or invent fields.
-- **Samantha:** consume the SDK output as the account context, analyze what the output supports, and explain missing, partial, warning, or unknown data. Use SDK-provided catalogs/lookups as a separate interpretation layer when available; do not rewrite the UAP.
-- **Output:** analysis and recommendations grounded in the available UAP, with material limitations stated.
+- **Raw extraction:** the actual TowerSDK return value is the immutable source payload. Preserve its property names, values, types, nulls, arrays, object nesting, and extractor boundaries.
+- **Interpreted UAP:** Samantha produces a separate, human-readable 16-section account profile from supported raw observations and verified/candidate mappings. Keep raw values, labels, derived values, and interpretation distinct.
+- **Samantha:** use SDK catalogs/lookups as a separate interpretation layer where available; retain unknowns and disclose incomplete or unsupported coverage.
+- **Output:** display all 16 UAP sections directly in chat. Only after the complete UAP is displayed, ask whether the player wants an optional `UAP-Structured-Data.json` file.
 
 ## Runtime truth and execution gate
 
@@ -71,10 +72,10 @@ When analyzing a particular run, first establish the run's observed/selected con
 
 Recommendations must be conditional on the account's actual unlocks, saved preset contents, selected configuration, and the target play condition. Explain which category preset or Global Preset a recommendation concerns. Do not recommend replacing a farming setup with a Tournament setup (or vice versa) without comparing their purposes and trade-offs. Preserve raw UAP; all labels, comparisons, and recommendations belong in the separate interpretation layer.
 
-## UAP preservation rules
+## Raw extraction and interpreted UAP rules
 
-1. Treat the SDK output itself as UAP; do not create a second canonical schema or field crosswalk in this flow.
-2. Preserve exact SDK property names and returned structure.
+1. Treat the TowerSDK return value as the immutable raw extraction payload, not as the finished 16-section human-readable UAP.
+2. Preserve exact SDK property names and returned structure in the raw layer. The interpreted UAP is a separate presentation layer governed by the AUDIT 16-section contract; it must not rewrite or replace the raw extraction.
 3. Preserve `null`, `false`, zero, empty strings, and empty arrays.
 4. Keep extractor results separate by their actual SDK API names.
 5. Do not infer game meaning from enum/index values without SDK-supported definitions.
@@ -82,9 +83,9 @@ Recommendations must be conditional on the account's actual unlocks, saved prese
 7. Keep player account data in the active conversation context only; do not commit it to GitHub, fixtures, CI logs, artifacts, or GKB.
 8. Do not claim permanent or cross-session storage.
 
-## Standard player report
+## Separate detailed player report
 
-Use [SJI-PLAYER-REPORT-STANDARD-001](SJI-PLAYER-REPORT-STANDARD-001/README.md) as the default format for player-account reports. Its ten-section specification, full template, SDK mapping procedure, calculation rules, and validation checklist are normative. Deliver all ten sections in one completed response. The Bots-Tourney values must appear in one combined table. Do not add a Raw JSON fields table or unsolicited explanatory raw-field footnotes.
+[SJI-PLAYER-REPORT-STANDARD-001](SJI-PLAYER-REPORT-STANDARD-001/README.md) remains a separate, specialized ten-section player report. It is **not** the 16-section Unified Account Profile and is not the default UAP output. Use it only when the player explicitly requests that detailed report. Its ten-section order and table/calculation rules remain applicable to that distinct deliverable.
 
 ## Existing staging assets
 
@@ -107,7 +108,7 @@ Use [SJI-PLAYER-REPORT-STANDARD-001](SJI-PLAYER-REPORT-STANDARD-001/README.md) a
 
 ## Current readiness
 
-**Current-session Data Analyst → Node.js → TowerSDK execution is verified for the documented upload; automatic upload trigger and future-session availability are not guaranteed. Game-version knowledge is not a prerequisite for analysis.**
+**Current-session Data Analyst → Node.js → TowerSDK extraction is verified for the documented upload. The final 16-section interpreted UAP presentation, optional structured JSON handoff, automatic upload trigger, and future-session availability are not thereby proven. Game-version knowledge is not a prerequisite for analysis.**
 
 The current session successfully ran the existing TowerSDK 0.14.1 browser bundle through Node.js 22.16.0 against the uploaded JSON. This is direct current-session execution evidence, not an automatic upload hook or a guarantee for future sessions. See [the operational design](SJI-STAGING-002/SJI-CHATGPT-NATIVE-OPERATIONAL-DESIGN.md), [upload runtime probe](SJI-CHATGPT-UPLOAD-RUNTIME-001/README.md), and [SDK extraction record](SJI-SDK-UPLOADED-JSON-EXTRACTION-001/README.md).
 
