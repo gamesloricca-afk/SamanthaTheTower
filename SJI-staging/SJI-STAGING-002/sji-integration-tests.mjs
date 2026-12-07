@@ -48,7 +48,7 @@ test("registry fingerprint matches the exact manifest snapshot consumed by the p
   const manifestText = await readFile(new URL("../schemas/uap-schema-snapshot.json", import.meta.url), "utf8");
   const registryText = await readFile(new URL("../schemas/version-registry.json", import.meta.url), "utf8");
   const manifestBlobSha = createHash("sha1")
-    .update(`blob ${Buffer.byteLength(manifestText)}\\0`)
+    .update(`blob ${Buffer.byteLength(manifestText)}\0`)
     .update(manifestText)
     .digest("hex");
   const registry = JSON.parse(registryText);
