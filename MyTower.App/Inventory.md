@@ -683,3 +683,8 @@ Reopened the raw attached save JSON after the earlier Bot audit. The prior state
 ## Ultimate Weapons ILM cost-snapshot correction — 2026-12-07
 
 UltimateWeapons.md now preserves three separate Inner Land Mines ordinary-upgrade snapshots: Tower Hub opened HTML (2026-07-29) at 30 Damage levels / 13,522 total stones; Tower Hub indexed v29.0.5 (2026-11-01) at 35 levels / 23,032; and pinned SDK 0.14.1 at 35 levels / 23,042. The SDK vs Tower Hub 10-stone Damage-track difference remains unresolved because the current Tower Hub text extract exposes only 10 of 37 rows. This does not close the MyTower direct ILM table gap.
+
+
+## Ultimate Weapons direct-route retry — 2026-12-07
+
+Seven previously uncaptured individual UW routes were retried. Black Hole, Chain Lightning, Inner Land Mines, Smart Missiles, and Spotlight were not accessible to the current page reader; Death Wave and Golden Tower returned page shells with zero readable lines. No numeric table was extracted. These results describe retrieval access only and do not establish that the routes are missing. Current direct numeric table coverage in UltimateWeapons.md remains Chrono Field and Poison Swamp only; all UW+ per-level tables remain unextracted. The readable Help article supplies mechanics and unlock prose but not the missing per-level cost rows.
