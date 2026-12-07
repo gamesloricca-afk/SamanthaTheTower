@@ -804,9 +804,9 @@ Tower Hub's Module Labs table lists level 1 = 62d 12h, level 2 = 125d, and level
 **Audit effect:** this adds version/level localization for two known timing conflicts. It does not add a direct MyTower table, change the 18 complete + 1 partial count, reduce the 211-candidate backlog, or certify any SDK/Tower Hub value as official game truth.
 
 
-## Tower Hub detail-page fallback — priority P1 sample tables — 2026-12-07
+## Tower Hub detail-page fallback — selected backlog sample tables — 2026-12-07
 
-This section adds individual Tower Hub lab rows for selected candidates in the MyTower Analyzed/P1 backlog. These are **Tower Hub external-reference snapshots**, not MyTower page captures. The opened pages identify their own last-verification dates (mostly 2026-07-29; Chain Lightning 2026-08-02). Tables below retain only the first 10 rows where Tower Hub exposes “Show all N rows”; they are deliberately marked partial when the cap exceeds 10. SDK comparisons use the pinned `thetowersdk@0.14.1` appendix at commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`.
+This section adds individual Tower Hub lab rows for selected candidates in the 211-row MyTower backlog. The set spans priority classes P1, P2 and P3 as recorded in the crosswalk. These are **Tower Hub external-reference snapshots**, not MyTower page captures. The opened pages identify their own last-verification dates (mostly 2026-07-29; Chain Lightning 2026-08-02). Tables below retain only the first 10 rows where Tower Hub exposes “Show all N rows”; they are deliberately marked partial when the cap exceeds 10. SDK comparisons use the pinned `thetowersdk@0.14.1` appendix at commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`.
 
 ### Health — Tower Hub rows 1–10 of 100
 
@@ -1073,7 +1073,7 @@ Source: [Tower Hub Recovery Packages](https://www.tower-hub.com/wiki/workshop/re
 
 ### Reconciliation update
 
-- The selected Tower Hub fallback set now covers **15 MyTower backlog candidates**: 14 multi-level candidates with the first 10 rows transcribed, plus the complete one-level Chrono Field Damage Reduction table.
+- The selected Tower Hub fallback set now covers **15 MyTower backlog candidates**: 11 P1, 2 P2 and 2 P3. Fourteen are multi-level tables with the first 10 rows transcribed; Chrono Field Damage Reduction is a complete one-level table.
 - The first-10 coin costs and effect values for Defense Absolute, Defense %, Dissonant Echo - Defense and Recovery Package Max agree with the pinned SDK 0.14.1 rows at the precision shown. Duration values are Tower Hub display snapshots; do not force exact equality where the SDK retains seconds or the Tower Hub page rounds to minutes/hours.
 - Recovery Package Max is based on a search-indexed extract because its page body could not be reopened; this provenance is weaker than the opened HTML tables above and must remain labelled accordingly.
 - No MyTower page was newly captured. The MyTower direct-table count remains 18 complete + 1 partial, and 211 candidates remain without complete MyTower detail tables.
