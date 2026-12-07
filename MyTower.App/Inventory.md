@@ -622,7 +622,7 @@ This checkpoint records what is complete on the **reference side** versus what r
 | Modules.md | 52 named modules and 73 substat definitions (72 chart-mirrored + 1 SDK data-only) | Four families and 73 substats | Nine named MyTower modules are Help/path references, not full detail-page captures; Critical Chance and other literal mismatches retained |
 | Paths.md | Generic planner and formula source inspected | Supporting calculators referenced | Internal MyTower formulas and path-family coverage remain partial |
 | Profile.md | No directly matching SDK dataset | No directly matching Tower Hub table | Account/profile display notes; no external numeric table to import |
-| Relics.md | Full 305-template SDK catalogue transcribed | Tower Hub v29.2.1 count 332; 11 additional named rows 322–332 transcribed separately | 16 nominal count difference remains identity-unresolved; MyTower individual relic pages absent |
+| Relics.md | Full 305-template SDK catalogue transcribed | Tower Hub v29.2.1 rows 306–321 matched to 16 SDK templates; rows 322–332 are 11 named Tower Hub-only records | Full 305:332 one-to-one join still pending; MyTower individual relic pages absent |
 | SDK-Lab-Catalog-0.14.1.md | Full SDK lab tables | Crosswalk to Tower Hub counts | SDK reference appendix complete for its pinned source, not a MyTower capture |
 | TheTowerSDK.md | Pinned source index and code/data provenance | Links to Tower Hub comparisons | SDK source comments/version variants retained; not official game verification |
 | Tools.md | Calculator registry and selected SDK implementations | Tool inventory and selected calculator outputs | MyTower formulas/output edge cases not fully validated |
@@ -648,10 +648,10 @@ A second Tower Hub index/relic check was added after the earlier cross-source ch
 | Wiki index | 234 reference pages: 10 UW, 48 Workshop, 21 Labs, 5 Bots, 35 Cards, 6 Modules, 14 Enemies, 11 Currencies, 32 Guides, 28 Patch Notes and 24 Game Systems | Directory-link counts only; do not treat them as game-item counts or table counts |
 | Labs | Homepage shows 199 labs tracked; wiki directory has 21 linked category/pages; earlier wiki/calculator snapshots list 230 / 217 lab records | Three different scopes; preserve separately, do not normalize into one count |
 | Cards | Cards directory has 35 linked pages including overview, slots, presets and mastery pages | Not 35 individual card items; existing card catalogue remains separately reconciled |
-| Relics | v29.2.1 page states 332 relics; 11 rows (322–332) transcribed; visible aggregate totals cross-checked against SDK 0.14.1 | 11 named late rows captured; nominal residual 16 remains identity-unresolved; aggregate deltas recorded separately |
+| Relics | v29.2.1 page states 332 relics; 16 rows (306–321) matched to SDK; 11 rows (322–332) captured as Tower Hub-only; visible aggregate totals cross-checked against SDK 0.14.1 | The earlier nominal 16-row residual is now identified as SDK-overlapping rows; exhaustive 305:332 join still pending |
 | Relics historical snapshot | Opened HTML says 288 rows / last verified 2026-07-29; later index says 332 / last verified 2026-11-27 | Preserve as separate page revisions |
 
-The 11 relic rows are a reference-side addition only. The 16 residual count difference is arithmetic, not proof of 16 specific missing relics. Direct MyTower page-capture gaps remain open and no external values have been inserted into MyTower-observed tables.
+The 16 Tower Hub rows 306–321 are now explicitly matched to SDK templates; the 11 rows 322–332 are a separate Tower Hub-only reference addition. The full 305:332 identity join remains pending. Direct MyTower page-capture gaps remain open and no external values have been inserted into MyTower-observed tables.
 
 
 ## Tower Hub relic aggregate refresh — 2026-12-07
@@ -732,7 +732,7 @@ Scope: all 21 files listed in `MyTower.App/` on `TestAccount`. This is a file-le
 | `Modules.md` | Standalone MyTower module detail pages not captured | 52 named records; 72 chart entries + 1 Core data-only exception | Four families total 73; text capture exposes only first 10 rows per family | Remaining Tower Hub row values and full MyTower module pages need capture; Critical Chance rarity mismatch remains |
 | `Paths.md` | Four individual paths identified; broader route list incomplete | Related Effective Paths planner/model inspected | No one-to-one Tower Hub path equivalent established | Bot Paths / Module Paths and complete route inventory remain unknown; do not equate SDK planner with MyTower |
 | `README.md` | Folder-level status and links | Pinned SDK provenance | Tower Hub provenance | Update only after domain batches and verify all linked counts |
-| `Relics.md` | No full MyTower relic catalogue/detail tables | 305 templates and literal aggregate arrays | 332 v29.2.1 headline; 11 extra named rows captured; aggregates partial | Residual 16 count delta not identity-resolved; aggregate differences and MyTower catalogue gap remain |
+| `Relics.md` | No full MyTower relic catalogue/detail tables | 305 templates and literal aggregate arrays | 332 v29.2.1 headline; 16 Tower Hub rows matched to SDK; 11 Tower Hub-only rows; aggregates partial | Full 305:332 identity join and aggregate table remain incomplete; MyTower catalogue gap remains |
 | `SDK-Lab-Catalog-0.14.1.md` | Not a MyTower observation file | 234 runtime records and level rows documented | Tower Hub lab counts compared in Labs files | Keep as pinned SDK appendix; no mixing with later SDK wiki/version rows |
 | `TheTowerSDK.md` | Source/provenance guide for MyTower comparisons | Package 0.14.1, commit pinned; data/mechanics/source layers sampled across domains | Cross-reference pointers | Continue auditing any SDK family not yet represented in its domain file; retain SDK's own warnings and tests' fixture provenance |
 | `Tools.md` | Four principal MyTower tools and Help-linked utilities | Selective calculator registry/runner compared | Current tools directory mapped to closest MyTower tools | MyTower formula/result contracts remain incomplete for Gem Calculator, Enemy Stats, Perk Monte Carlo and UW Simulator |
