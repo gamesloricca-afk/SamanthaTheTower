@@ -451,3 +451,8 @@ The active Labs review has localized two known cross-source timing discrepancies
 ## Folder-wide source audit register — 2026-12-07
 
 A first-pass coverage register now accounts for all 21 files in this folder. It distinguishes reference-side coverage (SDK/Tower Hub) from MyTower page capture, records known source conflicts, and lists per-file remaining work in [Inventory.md](Inventory.md#folder-wide-source-comparison-register--first-pass-2026-12-07). `Profile.md` is excluded from content inspection under the repository's personal-data privacy boundary. This is an inventory checkpoint, not a declaration that every row-level comparison is complete.
+
+
+## Enemy and tier source refresh — 2026-12-07
+
+Data.md and TowerHub.md now compare the current Tower Hub Enemies and Tiers indexed references with the pinned SDK 0.14.1 enemy/tier source layer. Tower Hub's Tier 16–24 enemy waves are labelled v29.1.2 defaults, server-overridable, with only Tier 18 checked against real runs; its Tiers page lists 24 tiers and static farming Battle Conditions from Tier 14. The current text extract does not expose every table row. MyTower Tournament Heat remains 17 directly indexed condition rows with incomplete full-table coverage; no external value has been relabelled as MyTower evidence.
