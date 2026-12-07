@@ -901,3 +901,17 @@ The follow-up source trace in `TestAccount/SJI-staging/SJI-STATIC-FIELD-CATALOG-
 - **Dependencies:** GitHub Actions run against final TestAccount HEAD; resolve any failures without widening scope.
 - **Next action:** verify the combined CI result and record exact test count/outcome. Keep 1/1301/35 unsupported unless separately validated against authoritative schema/semantic evidence.
 - **Approval boundary:** No parser runtime, workflow YAML, player data, canonical GKB, SJI owner branch, live attachment, or cross-branch integration changes were authorized or performed by this item.
+
+
+### REC-SJI-UAP-CHAT-OUTPUT-001 — implement and validate chat-first 16-section UAP delivery
+
+- **Category:** SJI / UAP presentation / user handoff
+- **Priority:** P2
+- **Status:** PLANNED — Owner-approved design is documented; implementation and acceptance are not authorized or verified by this task.
+- **Origin:** Project Owner discussion and AUDIT documentation task `SJI-UAP-CHAT-OUTPUT-001` on 2026-12-07.
+- **Decision:** The 16-section UAP is displayed directly in chat as copy-friendly Markdown. All 16 sections are mandatory with truthful section-level states. `UAP-Structured-Data.json` is offered only after UAP display and generated only on affirmative user consent.
+- **Required behavior:** JSON must be readable by ChatGPT, use descriptive stable keys, preserve raw/display separation, mapping/validation/field states, provenance and derived formula inputs, and represent the same interpreted profile as the chat output. Later reuse should prefer the saved/re-uploaded JSON or copied UAP text; original player JSON is requested again only for new export/source-level revalidation.
+- **Dependencies:** Reconcile the 16-section UAP with the separately documented ten-section SJI Player Report v1.1.0; resolve any contract/acceptance overlap without silently merging the two deliverables.
+- **Next action:** After separate implementation authorization, update the SJI owner documentation/schema/output contract as appropriate and define synthetic acceptance for all 16 sections, optional offer/decline/accept branches, JSON readability/re-ingestion, provenance consistency, and persistence disclaimers.
+- **Affected owner:** SJI; AUDIT tracks project decision and acceptance.
+- **Approval boundary:** This item does not authorize parser, schema, tests, workflows, TestAccount, SJI owner-branch, player data, GKB, or runtime changes. No third environment or persistent server/database is permitted.
