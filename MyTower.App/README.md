@@ -525,3 +525,8 @@ These are external SDK reference artifacts, not MyTower captures. See [Workshop.
 ## Tower Hub index revalidation — 2026-12-07
 
 [TowerHub.md](TowerHub.md) now records the current 239-page Wiki index and distinguishes article/category counts from game-object counts in the Tier List Maker. In particular, "Cards 37" on the wiki navigation is not the in-game card count; the item catalogue and Tier List Maker show 32 cards. The current retrieved version anchors include Relics v29.2.1 (332), Tiers v29.1.2 (24), Labs wiki 230 labs / 6,037 levels, Module Sub-Module Effects 73 rows, and Vault 116 nodes / 72,987 Keys (with the separate glossary discrepancy retained). No MyTower data is inferred from these sources.
+
+
+## Modules unique-effect reference matrix completed — 2026-12-07
+
+[Modules.md](Modules.md) now records all 28 SDK unique module templates with rarity values at Epic, Legendary, Mythic and Ancestral, plus the SDK effect descriptions. The table is pinned to `thetowersdk@0.14.1` and is external reference data, not MyTower-observed page content. The Tower Hub vs SDK Critical Chance substat mismatch remains preserved separately.
