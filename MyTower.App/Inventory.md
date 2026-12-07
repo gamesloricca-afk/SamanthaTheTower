@@ -923,3 +923,13 @@ The Owner declared the remaining 211 route checks complete and not requiring fur
 - Source URL: https://mytower.app/help/tower-stats.md.
 - The text was supplied by the repository owner. The live page was not independently retrieved during this update; status is **USER-PROVIDED / EXTERNAL-UNVERIFIED**, not direct MyTower page capture and not independent gameplay verification.
 - No SDK/Tower Hub data was substituted, no game-version applicability was inferred, and no canonical GKB claim was created or published. Account/save-dependent values remain excluded from universal reference claims.
+
+
+## Glossary Help transcription — owner-provided — 2026-12-08
+
+- Added the supplied Glossary content to [Help.md](Help.md#glossary--owner-provided-transcription), source URL https://mytower.app/help/glossary.
+- Coverage includes notation grammar (Plus, r/p prefixes, stat suffixes, card mastery #, trade-off TO and numeric suffixes); abbreviations and terms across UWs, Bots/Guardian, Workshop/stats, Cards, Modules, Perks, Enemies/Battle Conditions, Resources, Runs/build styles and site UI; commonly misnamed terms; and condensed lab-name vocabulary.
+- [Data.md](Data.md#glossary--help-reference) now indexes the glossary reference.
+- The text was supplied by the repository owner. The live page was not independently retrieved in this update; status is **USER-PROVIDED / EXTERNAL-UNVERIFIED**, not a direct MyTower capture and not independent gameplay verification.
+- Preserve the glossary's distinction between time-based UW Sync and spatial bot Synchronicity, context-sensitive abbreviations (e.g. CC, GC, PC, SW, WS, TB), and the explicit account/save-specific data caveat.
+- No SDK/Tower Hub values were substituted, no game-version applicability was inferred, no new files were created, and no canonical GKB claims were created or published.
