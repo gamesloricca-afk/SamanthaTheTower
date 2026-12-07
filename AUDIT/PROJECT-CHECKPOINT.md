@@ -1415,3 +1415,15 @@ Owner authorization received for README alignment across all seven branches and 
 - Executed six static assertions against the ten synthetic report case registry; 6/6 PASS.
 - Assertions cover count, uniqueness, ordering, table shape, expected behavior text, and negative guardrails.
 - This does not execute the SDK or full report assembly; live testing remains deferred, not passed.
+
+
+
+## 2026-12-07 — SJI mapping closure review
+
+SJI source-only mapping review updated in TestAccount `SJI-STATIC-FIELD-CATALOG-FORMULA-001`.
+
+Verified: Cards preset positional assignment contract; Workshop base/enhancement five-preset structure; thirteen target-specific Core→UW formula behaviors; Workshop unit scales/refusal boundaries; battle-history canonical field normalization.
+
+Still open: current Lifetime balances, Tournament/Guardian preset selector, Min Range semantic preset, Workshop+, complete Core effect-ID target crosswalk, complete module→Workshop effect crosswalk, Tournament rank/league/latest result source.
+
+Full synthetic ten-section report assembly is blocked pending those source mappings. No live test; owner deferral remains. No player data or runtime implementation changed. Samantha remains NOT OPERATIONAL.
