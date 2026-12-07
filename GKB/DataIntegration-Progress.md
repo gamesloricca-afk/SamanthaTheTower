@@ -1,20 +1,21 @@
 # Data Integration Progress
 
 ## Current state
-- Status: **IN PROGRESS — Domain 01 revalidated and closed with evidence gaps; Domain 02 revalidation closed for the inspected snapshots after a MyTower claim was published and validated; Domain 03 is the first incomplete domain and is next.**
+- Status: **IN PROGRESS — Domains 01–03 revalidated and closed for their inspected snapshots with documented evidence gaps; Domain 04 is the first incomplete domain and is next.**
 - Last checked: 2026-12-07
 - Canonical target: `GKB` branch only
-- Completed domains: **2/20**
-- Current domain: **Battle Conditions (Domain 03)**
-- Current publishing batch: none active; last completed batch d02-mytower-elite (1/100 claims)
-- No canonical claim files were changed in this revalidation; source registry governance was updated.
+- Completed domains: **3/20**
+- Current domain: **Combat Mechanics (Domain 04)**
+- Current publishing batch: none active; last completed batch `d03-official-and-mytower-condition-interactions` (4/100 claims)
+- Seven new Domain 03 canonical claims were published and re-fetched from `GKB`; no existing canonical claim file was overwritten or deleted.
 
 ## Current repository and source heads
 - Repository: `gamesloricca-afk/SamanthaTheTower`
-- `GKB` HEAD at the latest preflight check before this tracker correction: `0ba103b1c114cc348011bc9fea3ee0d3e0866198` (includes the persisted MyTower claim, generalized existing preview adapter/workflow, selected batch key, corrected source comparison notes, and final workflow-condition quoting)
-- `TestAccount` HEAD: `320e79b93b95f12c7891fcbfcb4df678be9aaaeb`
+- `GKB` HEAD immediately before this progress update: `6f862b100faa56808f6ee8a704828ebdf76001b1` (includes all seven persisted Domain 03 revalidation claims and the mixed-source reviewed-evidence workflow).
+- `TestAccount` HEAD: `41396c7106157183c16c2610b6d99261fae6fd51`
 - `TestAccount` advanced from `ec648d4ebbb9f24de01d656df867b4360f0736ff` during this review; the intervening commit changed only `SJI-staging/UO-11-UAP-GOLDEN-OUTPUT-001/`. No GRE, MyTower.App, or SDK snapshot paths in scope changed.
 - TestAccount advanced again from `b80c577620d9ebb587811cecc3c30ec7154a7a20` to `320e79b93b95f12c7891fcbfcb4df678be9aaaeb` during final verification; that commit adds only `SJI-staging/SJI-STATIC-FIELD-CATALOG-FORMULA-001/project-progress.md`. Re-fetched MyTower `Data.md` and `Help.md` at the new head; their blobs remain `9186170e45336f8e9b521aa9f5d7b4f664efbf70` and `59291fd58fd61f66d235c2bc1827f30b200075bf` respectively.
+- TestAccount advanced from `320e79b93b95f12c7891fcbfcb4df678be9aaaeb` to `41396c7106157183c16c2610b6d99261fae6fd51`; that commit changes only `SJI-staging/SJI-STATIC-FIELD-CATALOG-FORMULA-001/VALIDATION-RESULTS.md`. Re-fetched Domain 03 sources at the current head: MyTower `Data.md` blob `9186170e45336f8e9b521aa9f5d7b4f664efbf70`, `Help.md` blob `59291fd58fd61f66d235c2bc1827f30b200075bf`; GRE JSON `b65ff036f8e243814977aa2cff82c60a24a066ec`, Markdown `88ad3e01bd8ebed427b330ce02a87563bcee834b`, and Audit 04 `3b6bbbe560a2f2823f2179cb648b8bb9245570de`. These in-scope blobs are unchanged.
 - `main` HEAD last observed: `4dca3d58284c37ddebd7dd18ed6066112c54c152`; not modified.
 - SDK: `thetowersdk@0.14.1`, release commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`. The exact commit resolves in the upstream repository; TestAccount's package snapshot manifest declares version 0.14.1.
 - GRE Domain 01 source JSON at current TestAccount HEAD: blob `9e254db404a2b4760d6864483b32a7a81a9fa15e`.
@@ -24,9 +25,10 @@
 ## Canonical baseline and structure
 - Canonical domain registry: 20 domains; unchanged.
 - Current canonical source registry: 10 source identities. Added `mytower-app` (fan-made/community; visible linkback requested; license unassessed), `techtreegames-official` (official developer), and `towerstats` (community). Registry blob `bd0713ecb4e8e6bf16e55479ae6e544aae690685`; latest source-governance commit `89f16f792054761bc5442e638169b3dbec359eba`. Manual checks against `source-registry.schema.json` required fields, enums, IDs, aliases, and policy: PASS. GKB PR Regression `47743420419` SUCCESS; GKB Origin and SDK Compatibility `47743420451` SUCCESS.
-- Canonical claim files at current GKB baseline: **5,284** across all domains.
+- Canonical claim files at current GKB baseline: **5,291** across all domains.
 - Game Fundamentals claim files: **2,362**.
 - Enemies claim files: **1,408**.
+- Battle Conditions claim files: **43**.
 - Existing pipeline remains in place: GRE staging/review, SDK staging/review, duplicate guard, controlled previews, canonical publisher, schemas, and validators. No replacement infrastructure was created.
 
 ## Domain 01 — Game Fundamentals
@@ -148,6 +150,7 @@
 | Domain | Extracted / reviewed scope | Staged | Reviewed | Validated | Published | Persisted | Status / gaps |
 |---|---|---:|---:|---:|---:|---:|---|
 | 02 Enemies | Prior GRE/SDK/Fleet/Thorns/escort review plus MyTower Elite Spawns indexed table and Help cross-references | Existing staging plus d02-mytower-elite in the existing follow-up batch file | 1 MyTower claim reviewed as SAME_SUBJECT_REVIEW; 0 exact duplicates | Duplicate guard passed; full GKB validator 49/49 passed; integrity audit 0 errors / 7,448 warnings | 1 new MyTower claim (CLM-D02-MYTOWER-ELITE-001) | Enemies 1,408; total GKB 5,284 | CLOSED FOR THIS REVALIDATION PASS; Elite Spawn source differences, Thorns/cap/escort conflicts, GRE runtime/version limits, and Help cross-domain items remain |
+| 03 Battle Conditions | GRE 48-type structural inventory; 31 SDK claims; official v28.0/v28.3 notes; MyTower Data and Help | Existing followup-batch.json, three Domain 03 batches | 7 APPROVE; 7 NEW_CANDIDATE; 0 duplicates/invalid | Three duplicate guards passed; each full GKB validator 49/49; final integrity 0 errors / 7,453 warnings | 7 created; 0 skipped/rejected | Battle Conditions 43; total GKB 5,291 | CLOSED FOR THIS REVALIDATION PASS; 15 SDK and 2 GRE deferrals, MyTower table discrepancies, version and cross-domain gaps remain |
 
 ### MyTower reviewed-source publication — 2026-12-07 (PERSISTED)
 
@@ -178,21 +181,38 @@
 | Persisted | 1 new canonical claim; total GKB 5,284; Enemies 1,408; commit 8f72be951bcfe88c874a6e5a11a1d3adee977b53 |
 
 ## Domain 03 — Battle Conditions
-- Previously closed in the earlier limited-source pass, but **not yet revalidated with MyTower.App included**. It is downstream of the active Domain 02 revalidation and must be reopened when reached.
-- Prior canonical Battle Conditions claim count: 36.
-- Prior closure report: `GKB/reports/domain-03-battle-conditions-final-closure-2026-12-01.md`; re-open the full source and validation evidence, compare source snapshots and claims against current branch heads, and reconcile any later changes before deciding its current status.
-- Next action after Domain 02: re-read the full Domain 03 closure report, GRE exports/audits/evidence, current canonical claims, SDK v0.14.1 references, source registry, and all relevant MyTower captures. Do not assume the prior report is current.
-- Current canonical Battle Conditions claim count: 36.
-- A prior closure report is present: `GKB/reports/domain-03-battle-conditions-final-closure-2026-12-01.md`. Re-open its full source and validation evidence, compare its source snapshot and claims against current branch heads, and reconcile any later changes before deciding whether Domain 03 can be closed from existing records.
-- Next action: re-read the full Domain 03 closure report, GRE exports/audits/evidence, current canonical claims, SDK v0.14.1 references, source registry, and any MyTower captures. Do not assume the prior report is current without branch/blob checks.
+
+- Status: **CLOSED FOR THIS REVALIDATION PASS** for the inspected GRE, SDK 0.14.1, MyTower.App, and official patch-note snapshots, with open version, completeness, and cross-domain gaps documented. Domain 04 is now the first incomplete domain; no Domain 04 publication work started in this pass.
+- Historical closure report `GKB/reports/domain-03-battle-conditions-final-closure-2026-12-01.md` remains unchanged and historical: it recorded 34 claims at its checkpoint. Two later official claims were already present before this revalidation, so the current pre-revalidation canonical baseline was 36. This revalidation added seven; current Domain 03 count is **43**.
+- Canonical inventory after revalidation: 2 GRE metadata claims, 31 SDK-sourced claims, 3 pre-existing official claims, 2 new official v28.3.0 claims, and 5 new MyTower claims. Status counts: **9 VERIFIED** (only within their cited metadata/release-note scopes) and **34 EXTERNAL-UNVERIFIED**.
+- Source snapshots: GRE source snapshot commit `2050b6d806ae281990d0b06bab1204f63d7e9322`, current TestAccount head `41396c7106157183c16c2610b6d99261fae6fd51`; GRE JSON/Markdown/Audit blobs are listed in Current repository and source heads above. SDK is pinned to `thetowersdk@0.14.1`, commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`. MyTower Data/Help blobs are `9186170e45336f8e9b521aa9f5d7b4f664efbf70` and `59291fd58fd61f66d235c2bc1827f30b200075bf`.
+- GRE review: the export contains 48 type records (34 named/non-generated and 14 generated/helper), 592 fields, 673 methods, and 210 properties in the structural inventory. Two claims remain persisted strictly as metadata declarations: `CLM-D03-BC-001` (Heat/Overheat record fields) and `CLM-D03-BC-002` (Dissonance declarations). They do not establish runtime behavior, current condition catalogues, effects, activation, formulas, stacking, or wave timing. Two GRE candidates remain deferred cross-domain: tournament league/ticket/attempt/leaderboard/prize structure → Domain 16 Economy and Progression; broad 148-field BattleHistoryEntry → domain-by-domain review in Domains 02, 04, 11, 12, and 16.
+- SDK review: 46 raw assertions were reviewed; 31 approved/persisted and 15 remain deferred. All 11 node 000220 tournament-heat assertions were eventually approved as source-scoped SDK claims, but the implementation is labelled v29 while graph provenance says `readAgainstVersion:v28.3.0`; those claims remain `EXTERNAL-UNVERIFIED` with no applicable game version. The SDK `V283_HEAT_BC_INDEX` has 30 named keys; `TOURNAMENT_HEAT_WAVE_TABLE` has 19 wave breakpoints and t11/t14 effectiveness columns; heat ramp is the complement of effectiveness. The MyTower table's 19 columns are heat-level fields, not the SDK's wave-effectiveness rows; they are not directly comparable. SDK campaign tier data is also distinct from Tournament Heat.
+- SDK source discrepancy retained: the pinned code sets guaranteed tournament ELS Reduction cap to 0 for all seven leagues and its executable tests assert 0, while stale test comments still mention 10/20/30/50. The subtract formula is `bcModifier209 × heatLevelField × 0.005`; campaign ELS Reduction uses a 366-wave step. These remain statements about the SDK source, not verified live behavior.
+- The 15 outstanding SDK deferrals remain documented and unpublished: node 000208 numeric heat-index/decode and catalog count/collision metadata; node 000211 tier-catalog aggregate/count metadata; node 000221 assertions 001–003 (version/provenance mismatch, repeated index mapping, or overlap with existing league-cap claims); node 000234 same-subject category count and decoded enum numeric assignment; node 000235 internal `maxTierIndex` lookup boundary; and node 000315 raw origin `game` compatibility plus incomplete display-name-set claims. No decoded numeric enum values or internal implementation limits were promoted.
+- MyTower Tournament Heat source: the indexed page describes 19 columns (Start plus Heat 20–1,000) and its expanded inventory lists 17 conditions, while an earlier summary lists 14. The same page has an internal Enemy Speed Heat 1,000 discrepancy (L95 / 190% versus L99 / 198% faster). Only selected examples are transcribed; the complete 19-column table is not captured. The 17 MyTower rows do not imply that the 30-key SDK index should have identical page coverage. No missing cells were inferred.
+- MyTower Help claims retained as source-specific reports: Tournament Ultimate Weapon Durations minimums (GT 15 s, BH 15 s, CF 5 s, PS 2 s; Death Wave excluded; duration fixed at activation); Armored Enemies prevents Smart Missile, Inner Land Mine, and Poison Swamp hits from critting while armor remains; Dissonance runs disable UW activations, cooldowns, Plus effects, and coin windows. The official v28.3.0 note corroborates only the broad disabled-UW statement, not the extra cooldown/Plus/coin-window details.
+- MyTower's Tournament Heat page also reports that Battle Condition Reduction shortens Ranged Ultimate silence while the Ranged Ultimate reduction lab currently has no effect (reported bug). This remains `EXTERNAL-UNVERIFIED`; lab identity and behavior are routed to Domain 08 Research.
+- Official evidence: existing v28.0.0 Overheat and Dissonance unlock claims remain version-scoped. Two new v28.3.0 official claims are `CLM-D03-OFFICIAL-T22-24-CONDITIONS-001` (Commander's, Overcharge's, and Saboteur's Ultimate conditions added with Tiers 22–24) and `CLM-D03-OFFICIAL-DISSONANT-RUN-UW-DISABLED-001` (official note refers to Dissonant Runs where UWs are disabled). Both are `VERIFIED` only as statements in the official v28.3.0 notes; no later-version behavior is inferred. The v28.3.2 patch-note changelog was also checked and contains no additional Battle Condition statement.
+- New canonical claims persisted:
+  - `CLM-D03-MYTOWER-TOURNAMENT-HEAT-001`, `CLM-D03-MYTOWER-UW-DURATIONS-001`, `CLM-D03-MYTOWER-RANGED-ULTIMATE-LAB-001`, `CLM-D03-MYTOWER-ARMORED-ENEMIES-CRIT-001`, and `CLM-D03-MYTOWER-DISSONANCE-RUN-RESTRICTIONS-001` — all `EXTERNAL-UNVERIFIED`, applicable game version null.
+  - `CLM-D03-OFFICIAL-T22-24-CONDITIONS-001` and `CLM-D03-OFFICIAL-DISSONANT-RUN-UW-DISABLED-001` — `VERIFIED` for v28.3.0 patch-note content only.
+- Reconciliation/publication batches:
+  - `d03-mytower-tournament-heat`: 2 incoming, 2 `NEW_CANDIDATE`, 0 exact duplicates/other matches/invalid; existing count 5,284. Review run `47747348084`; publish run `47747412164`; publisher created 2, skipped 0, rejected 0; integrity 0 errors / 7,450 warnings; full validator 49 passed / 0 failed; publish commit `cbea9f71a1ff2d9f318970dab149e1b1e4e872b9`.
+  - `d03-mytower-ranged-ultimate-lab-note`: 1 incoming, 1 `NEW_CANDIDATE`, 0 exact duplicates/other matches/invalid; existing count 5,286. Review run `47747739328`; publish run `47747800524`; publisher created 1, skipped 0, rejected 0; integrity 0 errors / 7,451 warnings; full validator 49 passed / 0 failed; publish commit `8ed8adaafc877fd86261dbd73df2b4122510c524`.
+  - `d03-official-and-mytower-condition-interactions`: 4 incoming, 4 `NEW_CANDIDATE`, 0 exact duplicates/other matches/invalid; existing count 5,287. Review run `47748118944`; publish run `47748179023`; publisher created 4, skipped 0, rejected 0; integrity 0 errors / 7,453 warnings; full validator 49 passed / 0 failed; publish commit `6f862b100faa56808f6ee8a704828ebdf76001b1`.
+- Across the three batches: **7 extracted, 7 staged in the existing followup batch file, 7 manually reviewed APPROVE, 7 NEW_CANDIDATE, 7 published, 7 re-fetched/persisted**. Canonical counts: total 5,284 → 5,291 (+7); Battle Conditions 36 → 43 (+7). No existing canonical claim was overwritten or deleted.
+- Existing workflow `.github/workflows/gkb-publish-domain03-official-evidence.yml` was generalized in commit `f7cd54f6964382677986e88589f554656aebcb9f` to support mixed official/community reviewed-source batches, review-only preview, duplicate guard, canonical publisher, integrity audit, and the full validator. No new adapter, schema, workflow file, report file, or staging file was created; the existing `followup-batch.json` was extended. Final GKB PR Regression, Origin/SDK Compatibility, GRE Structural Inventory, and Domain 03 publish workflow runs all succeeded.
+- Cross-domain follow-ups retained, not silently imported into other domains: Armored Enemies weapon crit interactions → Domain 04; Ultimate Weapon Durations and Dissonance UW restrictions → Domain 05; Ranged Ultimate reduction lab → Domain 08; GRE tournament progression structure → Domain 16; BattleHistoryEntry → Domains 02/04/11/12/16.
+- Remaining gaps: live runtime behavior and current complete condition catalogue/effects/activation formulas/stacking/wave timing; MyTower's incomplete table and internal discrepancies; SDK v29/v28.3.0 source-version mismatch and 15 deferred assertions; GRE metadata v39 is not a game version; Dissonance decoded numeric assignments and live remote values; later-version changes beyond the inspected official notes. Preserve all existing source conflicts and do not choose a winner without new evidence.
 
 ## Batch log
-- Completed batch d02-mytower-elite is recorded below with source, version/date, duplicate classifications, review decision, actual validator results, publication commit, before/after canonical counts, and remaining gaps.
-- Historical Domain 01 and Domain 02 batches remain distinguished from this MyTower publication.
+- Domain 01 and Domain 02 historical batches remain recorded in their domain sections above.
+- Domain 03 revalidation batches `d03-mytower-tournament-heat`, `d03-mytower-ranged-ultimate-lab-note`, and `d03-official-and-mytower-condition-interactions` are recorded in the Domain 03 section with source versions, reconciliation classes, workflow runs, validator results, publication commits, and canonical before/after counts.
 - For each future batch, record source and commit/version; candidate counts by reconciliation class; review decisions; actual validation results; published IDs; commit SHA; canonical before/after counts; unresolved conflicts and gaps.
 
 ## Planning artifact status
 - `DataIntegration-Plan.md`: present on GKB; unchanged.
-- `DataIntegration-Progress.md`: updated with the successful MyTower Domain 02 batch, verified persistence, validator results, pipeline generalization, and remaining gaps.
-- One new canonical claim file was persisted; no existing canonical claim file was overwritten or deleted.
-- Existing files modified: reviewed-source preview adapter, its existing test, existing reviewed-source follow-up batch JSON, and existing Domain 02 publication workflow. No new adapter, schema, folder, staging file, or report file was created.
+- `DataIntegration-Progress.md`: updated with the Domain 03 source revalidation, seven persisted claims, duplicate-guard classifications, integrity audits, full validator results, branch heads, and remaining gaps.
+- Seven new canonical claim files were persisted; no existing canonical claim file was overwritten or deleted.
+- Existing files modified: the existing reviewed-source follow-up batch JSON and existing Domain 03 publication workflow. No new adapter, schema, workflow file, folder, staging file, or report file was created.
