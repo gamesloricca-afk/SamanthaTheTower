@@ -1,71 +1,125 @@
 # Samantha Player Report
 
 **Account:** [player label]  
-**Source execution:** [SDK_EXECUTED / BLOCKED / FAILED]  
-**Scope:** [account snapshot / run-specific / both]
+**Export date:** [date]  
+**Game version / Data version:** [values]  
+**SDK execution:** [SDK_EXECUTED / BLOCKED_SDK_RUNTIME_UNAVAILABLE / SDK_EXECUTION_FAILED]  
+**Report status:** [REPORT_PARTIAL / REPORT_VALIDATED]
 
 ## 1. Lifetime Resources
-| Resource | Value |
-|---|---:|
-| LTS | [value] |
-| LTC | [value] |
-| LTK | [value] |
-| LTM | [value] |
-| LTBits | [value] |
 
-## 2. Active Configuration
-| Configuration | Active Setting |
+| Resource | Current | Total Earned |
+|---|---:|---:|
+| Coins | [value] | [value] |
+| Gems | [value] | [value] |
+| Stones | [value] | [value] |
+| Medals | [value] | [value] |
+| Cells | [value] | [value] |
+| Cash | [value] | [value] |
+
+## 2. Tourney Preset
+
+[Identify the actual saved Tourney preset(s) and their selected/unlocked/active state.]
+
+### Bots — Tourney
+
+| Bot | Upgrade Levels | Bot+ Level | Stat | SDK Value |
+|---|---|---:|---|---:|
+| [bot] | [levels] | [level] | [stat] | [value] |
+
+[All bot stat rows stay in this one combined table.]
+
+### Guardians — Tourney
+
+| Field | Saved Value |
 |---|---|
-| Global Presets | [value] |
-| Cards | [value] |
-| Workshop | [value] |
-| Bots | [value] |
-| Modules | [value] |
-| Guardian | [value] |
+| Preset / unlocked / slots / skin / chip slots | [values] |
 
-## 3. UW
-| UW | Damage / Bonus | Quantity / Duration / Angle | Cooldown |
-|---|---:|---:|---:|
-| [permanently unlocked UW] | [value] | [value] | [value] |
+## 3. Ultimate Weapons (UW)
 
-## 4. UW+
-[Show only “UW+ : Locked” when none are unlocked; otherwise show supported unlocked details.]
+| Ultimate Weapon | Stat | Level | SDK Value |
+|---|---|---:|---:|
+| [permanently unlocked UW] | [stat] | [level] | [value] |
 
-## 5. Cards
-| Card | Level | Mastery |
-|---|---:|---|
-| [card] | [level] | [❌ / ✅ level] |
+## 4. Ultimate Weapon Plus (UW+)
+
+[If none unlocked, write only: “UW+ : Locked”. Otherwise show supported unlocked details.]
+
+## 5. Cards — Min Range
+
+| Card | Mastery |
+|---|---|
+| [card] | [❌ / ✅ level] |
 
 ## 6. Workshop / Workshop+
-[Use the agreed Workshop and Workshop+ category tables. Do not merge presets.]
 
-## 7. Modules
+### Attack
+
+| Upgrade | Level | Value |
+|---|---:|---:|
+| [upgrade] | [level] | [value] |
+
+### Defense
+
+| Upgrade | Level | Value |
+|---|---:|---:|
+| [upgrade] | [level] | [value] |
+
+### Utility
+
+| Upgrade | Level | Value |
+|---|---:|---:|
+| [upgrade] | [level] | [value] |
+
+### Workshop+
+
+| Category | Upgrade | Level |
+|---|---|---:|
+| [category] | [upgrade] | [level] |
+
+## 7. Modules — Tourney
+
 ### Cannon
-[Primary; Assist/Empty; all substats]
+[Primary; Assist/Empty; module identity; all substats with rarity, value, and lock state.]
+
 ### Armor
-[Primary; Assist/Empty; all substats]
+[Primary; Assist/Empty; module identity; all substats with rarity, value, and lock state.]
+
 ### Generator
-[Primary; Assist/Empty; all substats]
+[Primary; Assist/Empty; module identity; all substats with rarity, value, and lock state.]
+
 ### Core
-[Primary; Assist/Empty; all substats]
+[Primary; Assist/Empty; module identity; all substats with rarity, value, and lock state.]
 
 ## 8. UW Effects Influenced by Core
+
 | UW | Parameter | Base | Core Primary | Core Assist (effective) | Adjusted |
 |---|---|---:|---:|---:|---:|
 | [UW] | [parameter] | [value] | [value] | [value] | [value] |
 
 ## 9. Workshop Effects Influenced by Modules
-### Cannon → Attack
-[contributions]
-### Armor → Defense
-[contributions]
-### Generator → Utility
-[contributions]
 
-## 10. Battle History
-| Date | Tier | Waves | Coins | Cells |
-|---|---:|---:|---:|---:|
-| [latest eligible run] | [value] | [value] | [value] | [value] |
+### Cannon → Attack
+[Base; Primary contribution; effective Assist contribution; combined module contribution.]
+
+### Armor → Defense
+[Base; Primary contribution; effective Assist contribution; combined module contribution.]
+
+### Generator → Utility
+[Base; Primary contribution; effective Assist contribution; combined module contribution.]
+
+## 10. Tournament Results dan Farm Run History
+
+### Tournament Results
+
+[Latest result and recent results, using only available source fields.]
+
+### Farm Run History
+
+| Date | Tier | Wave | Killed By | Coins Earned | Cells Earned |
+|---|---:|---:|---:|---:|---:|
+| [latest eligible non-tournament run] | [value] | [value] | [value] | [value] | [value] |
 
 ## Limitations
-[Material missing fields, unverified mappings, excluded modifiers, or runtime limitations.]
+
+[Only material missing fields, unverified mappings/formulas, excluded modifiers, or runtime limitations. Do not add a raw-JSON-fields table.]
