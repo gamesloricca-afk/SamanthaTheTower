@@ -514,3 +514,16 @@ The repository owner supplied condensed notes attributed to [MyTower Help — To
 The repository owner supplied the glossary text attributed to [MyTower Help — Glossary](https://mytower.app/help/glossary). The transcription in [Help.md](Help.md#glossary--owner-provided-transcription) covers notation conventions and short forms across Ultimate Weapons, Bots/Guardians, Workshop/stats, Cards, Modules, Perks, Enemies/Battle Conditions, Resources, Runs/build styles, site terms, common misnamings and condensed lab-name words.
 
 **Provenance:** USER-PROVIDED / EXTERNAL-UNVERIFIED. The live URL was not independently retrieved in this update. The text is not a direct page capture or independent gameplay verification. Save-dependent costs, rankings and run outcomes must be queried from the player's live save and current game version.
+
+
+## The Dome — Ultimate Weapons Help update
+
+The repository owner supplied an updated transcription attributed to [MyTower Help — Ultimate Weapons](https://mytower.app/help/ultimate-weapons). The updated ten-weapon unlock sequence is 5, 50, 150, 300, 800, 1,250, 1,750, 2,400, 3,000 and 3,650 stones; Plus unlock prices are 500, 625, 750, 975, 1,250, 1,650, 2,200, 2,900, 3,800 and 4,800 stones. Plus unlocks are stated to become available after owning nine weapons.
+
+The newly supplied tenth-weapon details are indexed in [Help.md](Help.md#the-dome-and-300-ultimate-weapons-update--owner-provided-help-transcription):
+- The Dome's always-on Block %, cooldown-driven accumulating Amplification, and the formula for remaining hit damage.
+- Base Block %, Amplification and Cooldown progression; Core substat modifiers; 85% Block % cap; and the The Dome Cooldown perk.
+- Hit-resolution order, health-cost reset conditions and exceptions, Saboteur interaction, Vampire-drain exception, wave-skip activations, switch behavior and Damage Blocked statistic.
+- The Dome+ / Preservation retention of up to eleven activations.
+
+**Provenance:** USER-PROVIDED / EXTERNAL-UNVERIFIED. The live Help URL was not independently retrieved in this update. These are source-attributed Help statements, not direct page capture or independent gameplay verification. Do not promote them to verified game behavior or use SDK/Tower Hub values to fill gaps.
