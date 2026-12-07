@@ -667,3 +667,8 @@ Modules.md now includes Tower Hub's 2026-10-28 sub-module effect rule snapshot: 
 ## Bots mechanics formula and accessibility refresh — 2026-12-07
 
 Bots.md and TheTowerSDK.md now include the pinned SDK's v29.0.0 mechanics fixtures and implementation cross-check: cooldown/duration/uptime formulas, Bot Bot amplification targets, separate Bot+ effect axes, the SDK range/roam model, and save-state distinctions between purchased and selected levels. These are SDK-side formula/reference claims; the SDK tests compare implementation against bundled fixtures and are not independent live-game verification. A fresh direct page-open retry for all five MyTower Bot routes returned access errors. Existing indexed MyTower Standard tables remain captured for Golden and Thunder only; Plus tables remain 0/5. Direct MyTower Bot detail audit remains partial.
+
+
+## Cards reference refresh — 2026-12-07
+
+Cards.md now includes the Cells card's full Cells+ mastery progression (level 0 1.05× through level 9 1.32×), 1,000-stone unlock cost, Tier 4 Wave 40 milestone and +2 to +14 flat Cells values. The pinned SDK 0.14.1 card template matches these values. Tower Hub's newer indexed result says 32 cards, while the opened HTML Cards page (last verified 2026-07-29) still reports 31 cards / 49,600 Gems and omits Cells; preserve both snapshots. The current indexed card result implies 32 × 1,600 = 51,200 Gems at 80 copies/card. Direct MyTower /cards, /cards/cells and /cards/critical-chance page opens returned access errors; MyTower full catalogue/mastery capture remains incomplete.
