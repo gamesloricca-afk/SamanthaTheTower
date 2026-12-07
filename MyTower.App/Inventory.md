@@ -622,7 +622,7 @@ This checkpoint records what is complete on the **reference side** versus what r
 | Modules.md | 52 named modules and 73 substat definitions (72 chart-mirrored + 1 SDK data-only) | Four families and 73 substats | Nine named MyTower modules are Help/path references, not full detail-page captures; Critical Chance and other literal mismatches retained |
 | Paths.md | Generic planner and formula source inspected | Supporting calculators referenced | Internal MyTower formulas and path-family coverage remain partial |
 | Profile.md | No directly matching SDK dataset | No directly matching Tower Hub table | Account/profile display notes; no external numeric table to import |
-| Relics.md | Full 305-template SDK catalogue transcribed | Tower Hub v29.2.1 count 332; event subset 262 | 27-entry version/count gap unresolved; MyTower individual relic pages absent |
+| Relics.md | Full 305-template SDK catalogue transcribed | Tower Hub v29.2.1 count 332; 11 additional named rows 322–332 transcribed separately | 16 nominal count difference remains identity-unresolved; MyTower individual relic pages absent |
 | SDK-Lab-Catalog-0.14.1.md | Full SDK lab tables | Crosswalk to Tower Hub counts | SDK reference appendix complete for its pinned source, not a MyTower capture |
 | TheTowerSDK.md | Pinned source index and code/data provenance | Links to Tower Hub comparisons | SDK source comments/version variants retained; not official game verification |
 | Tools.md | Calculator registry and selected SDK implementations | Tool inventory and selected calculator outputs | MyTower formulas/output edge cases not fully validated |
