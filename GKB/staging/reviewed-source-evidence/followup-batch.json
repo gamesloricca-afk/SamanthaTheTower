@@ -601,7 +601,84 @@
           }
         }
       ]
+    },
+    {
+      "domainNumber": 2,
+      "domainId": "enemies",
+      "key": "d02-mytower-elite",
+      "publishAuthorization": {
+        "format": "SAMANTHA_GKB_EXPLICIT_PUBLISH_AUTHORIZATION",
+        "formatVersion": 1,
+        "repository": "gamesloricca-afk/SamanthaTheTower",
+        "branch": "GKB",
+        "baseCommit": "1841c4a371e328e75d5483036f7017f35245c877",
+        "batchKey": "d02-mytower-elite",
+        "claimCount": 1,
+        "claimIds": [
+          "CLM-D02-MYTOWER-ELITE-001"
+        ],
+        "authorizationNote": "One-time workflow execution gate for this explicitly reviewed batch; the per-record APPROVE decision remains the publication eligibility control."
+      },
+      "records": [
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "MyTower.app — Elite Spawns indexed reference table",
+              "sourceReference": "https://mytower.app/data/elite-spawns",
+              "sourceVersion": "Indexed page transcription inspected 2026-12-05; page release and game version unknown",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-05",
+              "evidence": "TestAccount/MyTower.App/Data.md, inspected 2026-12-05, transcribes the indexed page https://mytower.app/data/elite-spawns. The page is described as a lookup table with separate Single Spawn and Double Spawn percentages, tier-specific cell ranges, and threshold waves for T1–T24. The transcribed selected rows are: 0%/0%: T1–T21 wave 1 and T22–T24 not displayed; 1%/0%: 500,450,405,365,328,295,266,239,215,194,174,157,141,127,114,41,37,33,30,27,24,1,1,1; 4%/0%: 1000,900,810,729,656,590,531,478,430,387,349,314,282,254,229,103,93,83,75,68,61,22,20,18. Selected examples are also recorded for 9%,16%,25%,49% and 100% Single / 1% Double at T1/T10/T17/T24. These values are preserved as an indexed MyTower source transcription, not as direct live-game verification.",
+              "limitations": [
+                "Independent fan-made reference; this is not an official developer source or independent proof of live in-game behavior.",
+                "The source is an indexed page transcription retained in TestAccount/MyTower.App/Data.md; a complete direct HTML capture and the full table were not available in this inspection.",
+                "The source page inspection date is 2026-12-05; its publication date, source release version, and applicable game version are unknown.",
+                "The selected MyTower values differ from TheTowerSDK@0.14.1 in portions of the same Elite Spawn Chance table, including the T22–T24 values on the 4% / 0% row and selected later rows. Preserve the source-specific values side by side; no winner or game version is inferred.",
+                "A dash / not-displayed cell for T22–T24 on the 0% / 0% row is not a numeric zero.",
+                "Do not interpolate missing cells or extrapolate beyond the selected rows and examples recorded in the source capture.",
+                "Credit mytower.app with a visible linkback when its data is used; no blanket reuse license is inferred."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-07",
+            "note": "NEW_CANDIDATE / SAME_SUBJECT_REVIEW — retain MyTower's selected threshold rows as a distinct source-scoped record. The subject overlaps the pinned SDK Elite Spawn Chance claim family; the differing values are preserved without choosing a winning source or inferring a game version.",
+            "canonical": {
+              "claimId": "CLM-D02-MYTOWER-ELITE-001",
+              "domain": "enemies",
+              "subject": "enemy.eliteSpawnChance",
+              "claim": "MyTower.app's indexed Elite Spawns table reports selected threshold-wave rows for Single Spawn / Double Spawn percentages as follows (tiers T1–T24 in order): 0% / 0% = [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,not displayed,not displayed,not displayed]; 1% / 0% = [500,450,405,365,328,295,266,239,215,194,174,157,141,127,114,41,37,33,30,27,24,1,1,1]; 4% / 0% = [1000,900,810,729,656,590,531,478,430,387,349,314,282,254,229,103,93,83,75,68,61,22,20,18]. The same indexed capture lists selected T1/T10/T17/T24 examples: 9% / 0% = [1500,581,185,44]; 16% / 0% = [2000,775,371,89]; 25% / 0% = [3000,1162,556,177]; 49% / 0% = [5000,1937,927,355]; and 100% / 1% = [9000,3099,1482,709]. These are selected source-table entries, not a complete table or an independently verified game mechanic.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "TestAccount/MyTower.App/Data.md, inspected 2026-12-05, transcribes the indexed page https://mytower.app/data/elite-spawns. The page is described as a lookup table with separate Single Spawn and Double Spawn percentages, tier-specific cell ranges, and threshold waves for T1–T24. The transcribed selected rows are: 0%/0%: T1–T21 wave 1 and T22–T24 not displayed; 1%/0%: 500,450,405,365,328,295,266,239,215,194,174,157,141,127,114,41,37,33,30,27,24,1,1,1; 4%/0%: 1000,900,810,729,656,590,531,478,430,387,349,314,282,254,229,103,93,83,75,68,61,22,20,18. Selected examples are also recorded for 9%,16%,25%,49% and 100% Single / 1% Double at T1/T10/T17/T24. These values are preserved as an indexed MyTower source transcription, not as direct live-game verification.",
+              "relatedClaims": [
+                "CLM-D02-SDK-EN-007",
+                "CLM-D02-SDK-EN-008",
+                "CLM-D02-SDK-EN-009",
+                "CLM-D02-SDK-EN-010",
+                "CLM-D02-SDK-EN-011"
+              ],
+              "relationships": [],
+              "limitations": [
+                "Independent fan-made reference; this is not an official developer source or independent proof of live in-game behavior.",
+                "The source is an indexed page transcription retained in TestAccount/MyTower.App/Data.md; a complete direct HTML capture and the full table were not available in this inspection.",
+                "The source page inspection date is 2026-12-05; its publication date, source release version, and applicable game version are unknown.",
+                "The selected MyTower values differ from TheTowerSDK@0.14.1 in portions of the same Elite Spawn Chance table, including the T22–T24 values on the 4% / 0% row and selected later rows. Preserve the source-specific values side by side; no winner or game version is inferred.",
+                "A dash / not-displayed cell for T22–T24 on the 0% / 0% row is not a numeric zero.",
+                "Do not interpolate missing cells or extrapolate beyond the selected rows and examples recorded in the source capture.",
+                "Credit mytower.app with a visible linkback when its data is used; no blanket reuse license is inferred."
+              ]
+            }
+          }
+        }
+      ]
     }
   ],
-  "authorizationRevision": 2
+  "authorizationRevision": 3
 }
