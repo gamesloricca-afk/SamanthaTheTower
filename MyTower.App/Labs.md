@@ -1,7 +1,7 @@
 # MyTower.app — Labs and Masteries
 
 **Original inspection date:** 2026-12-05  
-**Latest structural audit:** 2026-12-07  
+**Latest structural and cross-source audit:** 2026-12-07  
 **Coverage:** Partial MyTower page extraction: 18 complete direct page tables / 134 level rows, plus one partial table (Enemy Health Level Skip, 5/20 rows) and a separate 9-row Berserker Mastery value summary. This is not a complete lab catalogue. See [LabIndex.md](LabIndex.md) for the 230-name first-party discovery list and outstanding page-capture candidates.
 
 ## Current audit status — 2026-12-07
@@ -12,6 +12,7 @@
 - Discovery candidates: **230** in LabIndex.md; the existing audit records **211 candidates without complete page tables**. This count is a page-capture backlog, not proof that the pages are inaccessible or absent.
 - The “Directly surfaced pages” table above was an earlier discovery checkpoint. The five additional complete routes appended during later extraction are Death Wave Cells Bonus, Generator Effect Bans, Light Speed Shots, Swamp Stun, and Shatter Shards.
 - All displayed cost, time, and gem totals remain dependent on the calculator's captured inputs. The tables are not official-game verification and do not establish universal formulas.
+- A pinned SDK level-reference appendix now enumerates all 234 runtime SDK records (6,047 positive level rows). It is a separate external reference and does not increase MyTower direct-page coverage.
 - SDK/Tower Hub comparisons later in this file remain supporting catalogue evidence only; they do not increase the count of MyTower-observed page tables.
 
 ## Lab page structure
@@ -559,12 +560,14 @@ This section compares *catalogue identities and source coverage*. It does not co
 
 ### Source counts are not interchangeable
 
+Tower Hub exposes two different lab surfaces: its calculator states 217 labs (v29), while its Labs wiki index states 230 labs and 6,037 levels. They are recorded separately below; neither count is substituted for the other.
+
 | Source | Source snapshot | Count | What the count means |
 |---|---|---:|---|
 | MyTower Lab EHP path / LabIndex.md | 2026-12-05 | 230 | Unique first-party discovery names (34 Analyzed + 196 Other before deduplication) |
 | TheTowerSDK hand-owned `LAB_CATALOG` | 0.14.1, commit `9a95672578fa064d71ddd54fad2ce5027a310b3a` | 230 | Named level-table definitions with level costs and durations |
 | TheTowerSDK generated research index | Same pinned commit | 260 slots | Save/research index slots; not 260 complete level tables |
-| Tower Hub Lab Calculator | v29 reference captured in TowerHub.md | 217 | Community calculator's listed labs; it explicitly identifies additional community-table data and its own coverage scope |
+| Tower Hub Lab Calculator | v29, rechecked 2026-12-07 | 217 | Calculator surface; all levels for its listed scope |
 | MyTower individual tables captured here | 2026-12-05 | 18 complete + 1 partial | Direct page evidence: 134 complete table rows plus Enemy Health Level Skip 5/20 rows |
 
 The SDK generated research index contains 260 indexed slots, including blank/unresolved identity rows; its slot count must not be described as 260 complete labs. The SDK's runtime level catalogue contains 234 records when the four separately defined Primary Module Bonus labs are included. A comment in `research.ts` still describes the hand catalogue as 231 of 253 labs, which does not match the current 230 + 4 source composition; treat that comment as stale or unresolved, not as a replacement count. Its source comment says the research identity index and hand catalogue are different layers: stable save index/identity versus level cost/time data.
@@ -666,3 +669,76 @@ The SDK source explicitly says this catalogue is hand-owned/front-end data and t
 | MyTower remaining candidates | **211 without complete page tables** |
 
 **Disposition:** the SDK/Tower Hub comparison improves the lab discovery map, but it does not close the MyTower page-capture backlog. Do not mark Labs or LabIndex complete.
+
+## Cross-source reconciliation for every direct MyTower table — 2026-12-07
+
+This comparison covers all 18 complete direct MyTower tables plus the one partial Enemy Health Level Skip table. SDK values below are summed from the pinned level arrays at neutral modifiers. Tower Hub totals are the displayed aggregate values from its all-labs wiki index; they are rounded display values. The Tower Hub Lab Calculator separately reports 217 labs (v29), while the wiki index reports 230 labs / 6,037 levels. Do not merge these two Tower Hub surfaces into one count.
+
+| Lab | MyTower page rows | SDK max | SDK total coins | SDK base time | Tower Hub max | Tower Hub total coins | Tower Hub base time | Reconciliation |
+|---|---:|---:|---:|---|---:|---:|---|---|
+| Ban Perks | 8/8 | 8 | 1.10111611q | 662d 51m | 8 | 1.10q | 662d | rounding |
+| Perk Option Quantity | 2/2 | 2 | 2.20B | 15d 3h 52m | 2 | 2.20B | 15d 3h | rounding |
+| Auto Pick Perks | 1/1 | 1 | 100M | 4d 23h 26m | 1 | 100M | 4d 23h | rounding |
+| Flame Bot - Burn Stack | 5/5 | 5 | 567.07T | 307d 14h 54m | 5 | 567.06T | 308d | small cost display difference; time rounds |
+| Thunder Bot - Linger Time | 20/20 | 20 | 664.83813T | 853d 16h 42m | 20 | 664.85T | 854d | small total-cost difference; time rounds |
+| Spotlight Coin Bonus | 20/20 | 20 | 91.921243243B | 214d 1h 18m | 20 | 92B | 214d | rounded cost/time |
+| Energy Shield Extra Hit | 2/2 | 2 | 890B | 43d 23h 32m | 2 | 890B | 43d 23h | rounding |
+| More Round Stats | 1/1 | 1 | 250K | 11h 59m | 1 | 250K | 12h | rounding |
+| Berserker Mastery (SDK: Berzerker) | 9/9 | 9 | 50q | 562d 12h | 9 | 50q | 563d | display-name spelling variant; rounding |
+| Energy Net Mastery | 9/9 | 9 | 50q | 562d 12h | 9 | 50q | 563d | rounding |
+| Free Upgrades Mastery | 9/9 | 9 | 50q | 562d 12h | 9 | 50q | 563d | rounding |
+| Demon Mode Mastery | 9/9 | 9 | 50q | 562d 12h | 9 | 50q | 563d | rounding |
+| Range Mastery | 9/9 | 9 | 50q | 562d 12h | 9 | 50q | 563d | rounding |
+| Death Wave Cells Bonus | 20/20 | 20 | 6.65379T | 230d 15h 22m | 20 | 6.65T | 234d | research-time discrepancy; retain both |
+| Generator Effect Bans | 3/3 | 3 | 50.505q | 429d 4h | 3 | 50.5q | 392d | research-time discrepancy; retain both |
+| Light Speed Shots | 1/1 | 1 | 3M | 19h 59m | 1 | 3M | 20h | rounding |
+| Swamp Stun | 1/1 | 1 | 700K | 19h 59m | 1 | 700K | 20h | rounding |
+| Shatter Shards | 5/5 | 5 | 2.06356q | 1472d 20h 29m | 5 | 2.06q | 1473d | rounded cost/time |
+| Enemy Health Level Skip | 5/20 | 20 | 745.23B | 130d 7h 14m | 20 | 745.21B | 130d 7h | small coin-total difference; time rounds |
+
+**Interpretation:** The 18 complete MyTower tables remain direct page captures. Their row counts and values are not replaced by this aggregate comparison. For most rows, SDK and Tower Hub total costs agree to the precision shown; the visible cost differences are generally display rounding. Two material base-time disagreements stand out: Death Wave Cells Bonus (SDK 230d 15h vs Tower Hub 234d) and Generator Effect Bans (SDK 429d 4h vs Tower Hub 392d). These are preserved as unresolved source differences, not silently reconciled. Tower Hub and SDK base times are not MyTower account-adjusted durations.
+
+## Enemy Health Level Skip — completed external reference, MyTower capture still partial
+
+MyTower's direct page extract still contains only levels 1–5. The following completes the **external SDK reference** through level 20; it does not claim MyTower directly displayed levels 6–20. SDK base costs and durations are shown for all levels. The first five per-level costs align with the partial MyTower extract.
+
+| Level | SDK base coins | SDK cumulative coins | SDK base duration | MyTower direct row |
+|---:|---:|---:|---|---|
+| 1 | 900M | 900M | 16:39:00 | Yes |
+| 2 | 1.01B | 1.91B | 25:01:00 | Yes |
+| 3 | 1.16B | 3.07B | 33:30:00 | Yes |
+| 4 | 1.43B | 4.5B | 42:19:00 | Yes |
+| 5 | 1.94B | 6.44B | 51:38:00 | Yes |
+| 6 | 2.8B | 9.24B | 61:41:00 | No — SDK only |
+| 7 | 4.15B | 13.39B | 72:40:00 | No — SDK only |
+| 8 | 6.14B | 19.53B | 84:50:00 | No — SDK only |
+| 9 | 8.94B | 28.47B | 98:25:00 | No — SDK only |
+| 10 | 12.73B | 41.2B | 113:39:00 | No — SDK only |
+| 11 | 17.71B | 58.91B | 130:49:00 | No — SDK only |
+| 12 | 24.07B | 82.98B | 150:08:00 | No — SDK only |
+| 13 | 32.03B | 115.01B | 171:53:00 | No — SDK only |
+| 14 | 41.81B | 156.82B | 196:21:00 | No — SDK only |
+| 15 | 53.64B | 210.46B | 223:46:00 | No — SDK only |
+| 16 | 67.76B | 278.22B | 254:27:00 | No — SDK only |
+| 17 | 84.42B | 362.64B | 288:40:00 | No — SDK only |
+| 18 | 103.88B | 466.52B | 326:41:00 | No — SDK only |
+| 19 | 126.42B | 592.94B | 368:48:00 | No — SDK only |
+| 20 | 152.29B | 745.23B | 415:19:00 | No — SDK only |
+
+SDK total to max: **745.23B coins** and **130d 7h 14m** base time. Tower Hub's wiki aggregate reports **745.21B** and **130d 7h**. The coin difference is consistent with the displayed rounding precision; the direct MyTower snapshot remains 5/20 rows.
+
+## Updated catalogue scope and source accounting — 2026-12-07
+
+| Source surface | Count | Meaning |
+|---|---:|---|
+| MyTower Lab EHP / LabIndex.md | 230 | Unique first-party discovery names; not 230 opened detail pages |
+| TheTowerSDK literal `catalog.data.ts` | 230 records / 5,959 stored level entries | Stored entries include 32 level-0 Mastery baseline rows; excluding those, 5,927 positive levels |
+| TheTowerSDK runtime catalogue | 234 records / 6,047 positive levels | Adds four separate Primary Module Bonus records (30 levels each) |
+| Tower Hub Lab Calculator | 217 labs | Calculator surface, values labelled v29; advertises every level for those 217 |
+| Tower Hub Labs wiki | 230 labs / 6,037 levels | Separate wiki index; aggregate base-time and coin totals before lab-speed/relic/discount modifiers |
+| MyTower direct detail tables in this file | 18 complete + 1 partial | 134 complete rows plus 5/20 Enemy Health Level Skip rows |
+
+The SDK runtime positive-level count exceeds the Tower Hub wiki count by 10, despite having four more runtime records; these are not proven to be the same identity set. The raw MyTower↔SDK name diff (220 common, 10 MyTower-only, 14 SDK-only) remains a naming/identity reconciliation task, not a count of missing mechanics. See the complete pinned SDK level data in [SDK-Lab-Catalog-0.14.1.md](SDK-Lab-Catalog-0.14.1.md).
+
+**Sources:** [TheTowerSDK package and lab catalog at pinned commit](https://github.com/TmRxJD/TheTowerSDK/tree/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/labs), [Tower Hub all-labs wiki](https://www.tower-hub.com/wiki/lab), [Tower Hub lab calculator](https://www.tower-hub.com/tools/lab-calculator). Tower Hub is an unofficial community reference; its aggregate values are rounded. The SDK catalogue is hand-owned software data, not an official game API.
+
