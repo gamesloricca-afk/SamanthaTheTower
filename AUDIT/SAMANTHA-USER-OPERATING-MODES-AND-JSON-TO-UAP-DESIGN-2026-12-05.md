@@ -228,3 +228,33 @@ The backend technical design dated 2026-12-04 is retained as a historical propos
 **DESIGN APPROVED / UAP OUTPUT CONTRACT RECORDED / IMPLEMENTATION AND END-TO-END ACCEPTANCE NOT VERIFIED.**
 
 Samantha remains **NOT OPERATIONAL** until all applicable MasterPrompt operational acceptance criteria are met with reproducible evidence.
+
+
+## 9. Owner-approved UAP delivery refinement — 2026-12-07
+
+This addendum records the later Owner clarification and supersedes conflicting presentation details in this design, subject to the current MasterPrompt.
+
+### 9.1 Chat is the primary UAP surface
+
+- Always display `Unified-Account-Profile.md` directly in ChatGPT as copy-friendly Markdown. The name identifies the format; do not create a default Markdown download/document.
+- Always include all 16 UAP sections in the fixed order. If data is absent, empty, uninspected, unsupported, unavailable, or partial, keep the section and state that condition explicitly. Never fabricate content.
+- Existing raw/display, mapping, field-state, provenance, coverage, numeric, privacy, and derived-value rules remain in force.
+
+### 9.2 Structured JSON is an opt-in follow-up
+
+- Only after the chat UAP has been shown, offer to create `UAP-Structured-Data.json` for the user to save and reuse.
+- Create the file only after the user explicitly agrees. If declined, no JSON file is created.
+- Make the JSON easy for ChatGPT to read: descriptive stable keys, predictable nesting, readable formatting, explicit section representation, and field-level source/status/provenance metadata.
+- JSON and chat UAP must represent the same interpreted profile. The JSON is a reusable representation, not a second interpretation.
+
+### 9.3 Reuse and persistence limits
+
+- Prefer the saved/re-uploaded structured JSON or copied UAP text in later conversations; do not routinely ask for the original player JSON again.
+- If no UAP representation is available, request the UAP/profile material first. Request the original JSON only for a new export or source-level re-reading/revalidation.
+- ChatGPT conversation context is not guaranteed persistent storage. Do not claim automatic cross-session retention or synchronization. No third environment is introduced.
+
+### 9.4 Scope boundary
+
+This 16-section UAP requirement does not silently redefine the separately documented SJI Player Report v1.1.0 ten-section standard. Reconcile their relationship before implementation merges the deliverables.
+
+**Status:** design decision recorded; implementation and end-to-end acceptance not verified.
