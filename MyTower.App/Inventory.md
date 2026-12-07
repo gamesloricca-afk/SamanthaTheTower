@@ -748,3 +748,8 @@ Scope: all 21 files listed in `MyTower.App/` on `TestAccount`. This is a file-le
 - A file is **MyTower-complete** only when the corresponding MyTower page/table or an explicit MyTower source export has been captured at the required granularity. External references do not satisfy this condition.
 - A missing Tower Hub row is not silently filled from SDK and vice versa. If one source does not expose the full table, record the exact exposed range and leave the remainder pending.
 - Continue file-by-file, preserving earlier snapshots. Update this register after each batch; do not mark the whole folder complete while any row-level or source-identity gap remains.
+
+
+## Enemy / tier cross-source refresh — 2026-12-07
+
+[Data.md](Data.md) and [TowerHub.md](TowerHub.md) now include the current Tower Hub indexed Enemies and Tiers references alongside the pinned SDK 0.14.1 enemy/tier source review. The current Tower Hub Enemies page is last verified 2026-11-01 and states Tier 16–24 wave tables are v29.1.2 defaults, server-overridable, with only Tier 18 checked against real runs. Its Tiers page states 24 tiers and static farming Battle Conditions from Tier 14; only part of its tables were exposed in the current text extract. The SDK declares Tier 1–24 data and separate enemy spawn/stat mechanics. MyTower's 17 directly indexed Tournament Heat condition rows and incomplete Data route/table captures remain unchanged; no missing MyTower values were inferred.
