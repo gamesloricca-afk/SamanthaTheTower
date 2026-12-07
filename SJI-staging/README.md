@@ -82,6 +82,10 @@ Recommendations must be conditional on the account's actual unlocks, saved prese
 7. Keep player account data in the active conversation context only; do not commit it to GitHub, fixtures, CI logs, artifacts, or GKB.
 8. Do not claim permanent or cross-session storage.
 
+## Standard player report
+
+Use [SJI-PLAYER-REPORT-STANDARD-001](SJI-PLAYER-REPORT-STANDARD-001/README.md) as the default format for player-account reports. Its ten-section specification, full template, SDK mapping procedure, calculation rules, and validation checklist are normative. Deliver all ten sections in one completed response. The Bots-Tourney values must appear in one combined table. Do not add a Raw JSON fields table or unsolicited explanatory raw-field footnotes.
+
 ## Existing staging assets
 
 | Asset | Current role |
@@ -103,13 +107,9 @@ Recommendations must be conditional on the account's actual unlocks, saved prese
 
 ## Current readiness
 
-**Current-session Data Analyst → Node.js → TowerSDK execution is verified; automatic upload trigger and future-session availability are not guaranteed. Game-version knowledge is not a prerequisite for analysis.**
+**Current-session Data Analyst → Node.js → TowerSDK execution is verified for the documented upload; automatic upload trigger and future-session availability are not guaranteed. Game-version knowledge is not a prerequisite for analysis.**
 
 The current session successfully ran the existing TowerSDK 0.14.1 browser bundle through Node.js 22.16.0 against the uploaded JSON. This is direct current-session execution evidence, not an automatic upload hook or a guarantee for future sessions. See [the operational design](SJI-STAGING-002/SJI-CHATGPT-NATIVE-OPERATIONAL-DESIGN.md), [upload runtime probe](SJI-CHATGPT-UPLOAD-RUNTIME-001/README.md), and [SDK extraction record](SJI-SDK-UPLOADED-JSON-EXTRACTION-001/README.md).
-
-## Standard player report
-
-Use [SJI-PLAYER-REPORT-STANDARD-001](SJI-PLAYER-REPORT-STANDARD-001/README.md) as the default format for player-account reports. Its 10-section order, SDK field-mapping rules, module calculation rules, template, and validation checklist are normative for this report format. A short request to create a Samantha report is sufficient; do not ask the player to repeat these requirements.
 
 ## Project records
 
