@@ -578,7 +578,7 @@ The Owner has declared the remaining 211 P1–P3 MyTower route checks complete a
 
 ## Enemy Types and Enemy Effects Help transcription — 2026-12-08
 
-[Help.md](Help.md#enemy-types-and-enemy-effects--owner-provided-help-transcription) now contains the full owner-provided transcription attributed to https://mytower.app/help/enemies.md: enemy multipliers, per-enemy effect interactions and Ultimate-condition exceptions, and the quick immunity matrix. [Data.md](Data.md#enemy-types-and-effects--help-reference-copy) links to that reference.
+[Help.md](Help.md#enemy-types-and-enemy-effects--owner-provided-help-transcription) now contains the full owner-provided transcription attributed to https://mytower.app/help/enemies.md: enemy multipliers, per-enemy effect interactions and Ultimate-condition exceptions, and the quick immunity matrix. [Data.md](Data.md#enemy-types-and-enemy-effects--help-reference-copy) links to that reference.
 
 **Provenance:** the text was supplied by the repository owner; the live URL was not independently readable in this pass. It is labelled USER-PROVIDED / EXTERNAL-UNVERIFIED, not a direct MyTower capture or verified game behavior. The /help/enemies-and-waves route remains a separate route with its prior access status. No new file was created and no canonical GKB publication is implied.
 
