@@ -1,27 +1,28 @@
 # Data Integration Progress
 
 ## Current state
-- Status: **IN PROGRESS — Domains 01–02 reconciled and closed for their reviewed ingestion passes; Domain 03 is next.**
+- Status: **IN PROGRESS — Domain 01 revalidated across GRE, MyTower.App, TheTowerSDK, and current GKB; Domain 02 is now active for the same full revalidation.**
 - Last checked: 2026-12-07
 - Canonical target: `GKB` branch only
-- Completed domains: **2/20**
-- Current domain: **Battle Conditions (Domain 03)**
+- Completed domains: **1/20**
+- Current domain: **Enemies (Domain 02)**
 - Current publishing batch: 0/100 claims
 - No canonical claim files were written by this progress-update session.
 
 ## Current repository and source heads
 - Repository: `gamesloricca-afk/SamanthaTheTower`
-- `GKB` HEAD immediately before this update: `c9cadded1ac2cb98f38f6b4bf225391026f2a76c`
-- `TestAccount` HEAD: `48d2899bae08d61e9ad138c7fa3da29e3db6e166`
+- `GKB` HEAD immediately before this update: `5a174e9865ba873d3d7accb6b8b86a4d81af8e28`
+- `TestAccount` HEAD: `b80c577620d9ebb587811cecc3c30ec7154a7a20`
 - `TestAccount` advanced from `ec648d4ebbb9f24de01d656df867b4360f0736ff` during this review; the intervening commit changed only `SJI-staging/UO-11-UAP-GOLDEN-OUTPUT-001/`. No GRE, MyTower.App, or SDK snapshot paths in scope changed.
 - `main` HEAD last observed: `4dca3d58284c37ddebd7dd18ed6066112c54c152`; not modified.
 - SDK: `thetowersdk@0.14.1`, release commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`. The exact commit resolves in the upstream repository; TestAccount's package snapshot manifest declares version 0.14.1.
 - GRE Domain 01 source JSON at current TestAccount HEAD: blob `9e254db404a2b4760d6864483b32a7a81a9fa15e`.
 - GRE Domain 02 source JSON at current TestAccount HEAD: blob `4e2419bbb156bac83e343ffdc9a5a7dcff3ae4b0`; companion Markdown `73674dd08de172fc4da63a6524d4a2ffb3bc2610`; audit blobs `b0c4c9217832857f491d215f19b4eae3cb3e7ab0` and `b35dae9dd655508a6c0395fc7fedc0c7025d5b4c`. These match the D02 staged snapshot.
-- MyTower.App `README.md` blob: `cfbcbd24daa126da0bd9bec39b659943bb518f30`; `Data.md` blob: `9186170e45336f8e9b521aa9f5d7b4f664efbf70`.
+- MyTower.App `README.md` blob: `cfbcbd24daa126da0bd9bec39b659943bb518f30`; `Data.md` blob: `9186170e45336f8e9b521aa9f5d7b4f664efbf70`; `Workshop.md` blob: `86814b6af179e9cf8fcd27573078cd960372d962`; `Help.md` blob: `59291fd58fd61f66d235c2bc1827f30b200075bf`; `Inventory.md` blob: `dfbbfaaa09243dacfdf211de10133baea9bce48b`; `Paths.md` blob: `8199ef87817f6cce1b04895b2b74c17775fad21d`; `TheTowerSDK.md` blob: `2fbe9e0c197fb7f8acaead7d773bf2a8cc6e29a0`. These were inspected for D01 cross-domain relevance; remaining domain-specific MyTower documents are to be inspected when their domains become active.
 
 ## Canonical baseline and structure
 - Canonical domain registry: 20 domains; unchanged.
+- Current canonical source registry: 8 source identities; MyTower.app was added as `mytower-app` after source-governance review (fan-made/community source; visible linkback required; license remains unassessed). Registry blob `8fa0edb6a4f27d22ffd7add80c77f9e57eb2bcb4`; source-registry update commit `61693038e963c53d15368161e0bae44b88beb7b1`.
 - Canonical claim files at current GKB baseline: **5,283** across all domains.
 - Game Fundamentals claim files: **2,362**.
 - Enemies claim files: **1,407**.
@@ -44,7 +45,35 @@
 - GRE Domain 01 inventory: 53 metadata type records (16 named/non-generated, 37 compiler-generated/helper); 49 decoded constant candidates remain unverified. Metadata format v39 is not a game release version.
 - MyTower.App is an independent fan-made reference and is absent from the canonical source registry. No Domain 01-specific MyTower capture was imported.
 - Remaining gaps: live-game validation of SDK assertions; applicable game release for GRE metadata; independent validation of decoded constants; unresolved Thorns conflict and cross-domain/deferred assertions.
-- Outcome: **CLOSED for the reviewed ingestion pass**. No claims from Domain 01 were newly persisted by this progress-update session.
+- Outcome before this revalidation: **CLOSED for the reviewed GRE/SDK ingestion pass**. The following four-source revalidation supersedes the limited source-coverage statement but does not alter the prior claim dispositions.
+
+### Four-source revalidation — 2026-12-07
+
+- Reopened Domain 01 because MyTower.App had not been systematically compared in the previous pass. Re-read the complete integration plan and progress tracker, checked current `GKB`, `TestAccount`, and `main` heads, and rechecked the canonical domain/source registries, claim schema, duplicate guard, publisher, source normalizer, provenance-amendment implementation, and existing D01 review workflows.
+- Current source refs: `GKB` started at `8146283792e919f4879cf691552bb1c75f4a5cbf`; current head after audit reports is `5a174e9865ba873d3d7accb6b8b86a4d81af8e28`. `TestAccount` remains `b80c577620d9ebb587811cecc3c30ec7154a7a20`; no in-scope GRE or MyTower files changed during this pass. `main` remains `4dca3d58284c37ddebd7dd18ed6066112c54c152` and was not modified.
+- MyTower source identity was verified from its own README and page footer: independent fan-made reference, not affiliated with The Tower/Tech Tree Games, and requests a visible credit/linkback. Added the `mytower-app` source record to the existing source registry; no license permission was inferred (`license: null`). No schema or adapter was created.
+- MyTower D01-relevant material inspected: `Workshop.md`, `Help.md`, `Data.md`, `Paths.md`, `Inventory.md`, `README.md`, and `TheTowerSDK.md`. The Attack Speed indexed sample records level 0 = 1.00, levels 1–6 = 1.05–1.30, and page maximum 99 levels. This is a historical indexed MyTower snapshot; a direct page-open retry on 2026-12-07 was inaccessible. The captured excerpt does **not** show the level-99 value 5.95. It therefore corroborates the opening progression and level cap, not a direct MyTower observation of the terminal value. This subject is Workshop (Domain 06) and is routed to that domain's later cross-source reconciliation rather than duplicated into D01.
+- Other MyTower observations relevant to prior D01 assertions were insufficient: Thorns page shows level 0–5 values 0–5 and a 99-level maximum, but not the boss penalty or a global 99% cap; Defense % route, Orbs, Shockwave and Wall numeric pages were inaccessible or not captured; Path/Help references to game speed do not establish a 6.25x global maximum or the SDK per-speed lookup. No MyTower fact was inferred from route existence or UI inputs.
+- `loricca.json` was inspected only as a user-provided account export/schema reference. Account-specific progression, balances, build, and profile values were excluded from universal GKB knowledge.
+- GRE Domain 01 source remains the pinned TestAccount snapshot: JSON blob `9e254db404a2b4760d6864483b32a7a81a9fa15e`, companion Markdown `6bae1d60da7ea169744f1a5cf643cf5b4c2e2528`, audit `a44ff90614a559b50ed00864737e4fdfa76f1b91`, binary identity SHA-256 `8266355fab717d91b51482122b66551afc62502b0f62fd8527930962cbefe81c`, metadata format v39 (not a game version). Inventory: 53 types (16 named, 37 generated/helper), 1,210 fields, 810 methods, 136 properties; 49 decoded constants remain candidates. Metadata declarations and decoded candidates do not establish runtime behavior.
+- SDK rechecked at `thetowersdk@0.14.1`, exact commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`; package manifest blob `6956cab352e6af0b08932f753f83273186faa50a`; D01 knowledge graph source `src/knowledge/compartments/tower.ts`, blob `66598336173bf5d7c912b7f464fe93dd70ff0994`; Workshop table `src/data/workshop/table.json`, blob `9ff130308dcbfa9eb2655bea02278aa8ccf63d52`. SDK remains supporting software evidence, not live-game verification.
+- GRE candidate reconciliation: the two reviewed GRE enum-declaration candidates are already represented by `CLM-D01-GF-001` and `CLM-D01-GF-002`; exact duplicate/no republish. Their VERIFIED scope remains declaration presence in the inspected metadata only; enum numeric assignments remain unverified candidates.
+- SDK atomic duplicate workflow `47742504404` completed SUCCESS. Fresh read-only comparison: 42 incoming assertions, 5,283 existing canonical/staging records; 12 `NEW_CANDIDATE`, 30 `SAME_SUBJECT_REVIEW`, 0 `EXACT_DUPLICATE`, 0 `VERSION_VARIANT`, 0 `POTENTIAL_TEXT_MATCH`, 0 invalid. All 99 reported match references were `INCOMING_BATCH`; the 30 same-subject results are not canonical duplicates. Canonical writes 0; automatic approvals 0.
+- SDK node-summary duplicate workflow `47742565909` completed SUCCESS. Fresh read-only comparison: 10 incoming summaries, 5,283 existing records; 10 `NEW_CANDIDATE`, all other classifications 0; invalid 0; canonical writes 0; automatic approvals 0. These are node summaries, not ten additional atomic claims. Existing manual dispositions remain in force: approve/defer split 20/22 for atomic assertions; cross-domain, conflict, and insufficient-evidence items remain deferred.
+- Workflow validation: GKB PR Regression `47742565881` SUCCESS; GKB Origin and SDK Compatibility `47742565945` SUCCESS; GRE Structural Metadata Inventory `47742565876` SUCCESS; D01 atomic duplicate review `47742504404` SUCCESS; D01 node duplicate review `47742565909` SUCCESS.
+- Canonical inventory before/after: 5,283 total claims; Domain 01 remains 2,362. New canonical claims 0; modified canonical claim files 0; net claim growth 0. Source registry increased from 7 to 8 source identities. The five changed files between GKB start and audit report head were source registry, two D01 staging candidate metadata files, and two D01 duplicate-review reports; no claim files changed.
+- D01 disposition: **REVALIDATED AND CLOSED FOR THIS PASS WITH DOCUMENTED EVIDENCE GAPS**. No new D01 claims were eligible. The MyTower Attack Speed observation is queued for Domain 06 Workshop review; it is not imported as a second copy of the existing D01 SDK claims. No generic existing pipeline supports a D01 provenance amendment, and the existing provenance-amendment adapter is explicitly Domain 03-only; therefore no bypass/manual claim edit was made.
+
+| Revalidation stage | Count / outcome |
+|---|---|
+| Extracted | 42 SDK atomic assertions; 10 SDK node summaries; 2 GRE enum candidates; MyTower D01-relevant indexed observations reviewed |
+| Staged | Existing D01 SDK/GRE staging retained; revalidation context metadata added to the two existing SDK candidate files |
+| Reviewed | Existing 42 atomic decisions retained (20 APPROVE, 22 DEFER); 10 node-summary dispositions retained; GRE 2 mapped to existing canonical IDs; MyTower evidence routed by domain |
+| Validated | Atomic and node duplicate workflows SUCCESS; GKB PR Regression SUCCESS; Origin/SDK Compatibility SUCCESS; GRE Structural Inventory SUCCESS |
+| Published | 0 claims |
+| Persisted | 0 new claims; MyTower source registry identity persisted; refreshed duplicate reports persisted |
+
+- Remaining D01 gaps: no live-game validation for SDK-only claims; Thorns 30% vs 60% source conflict remains routed to Combat Mechanics; Game Speed per-speed modifier lookup remains insufficiently evidenced; decoded GRE constants remain unverified; source version/game release mapping remains unknown; MyTower direct pages for relevant Workshop items remain inaccessible. Reopen if new readable MyTower capture, official clarification, controlled version-matched test, or new pinned SDK/GRE snapshot supplies evidence.
 
 | Domain | Extracted | Staged | Reviewed | Validated | Published | Persisted | Status / gaps |
 |---|---:|---:|---:|---:|---:|---:|---|
@@ -93,7 +122,10 @@
 | 02 Enemies | 7 GRE candidates; 19 potential-text and 5 same-subject SDK groups; 7 Fleet + 4 Thorns + 2 escort source claims | Existing GRE/SDK and reviewed-source batches | All seven GRE candidates reconciled; legacy groups reviewed; 13 external source claims explicitly approved | Integrity audits: 0 errors, 7,436 / 7,438 warnings; historical structural/regression/origin checks as noted | 1 GRE follow-up + 7 Fleet + 4 Thorns + 2 escort claims across historical batches | Current Enemies count 1,407 | CLOSED; Thorns/cap/escort-range conflicts, GRE runtime/version limits, and source governance gaps remain |
 
 ## Domain 03 — Battle Conditions
-- Active domain; next in the required sequence.
+- Previously closed in the earlier limited-source pass, but **not yet revalidated with MyTower.App included**. It is downstream of the active Domain 02 revalidation and must be reopened when reached.
+- Prior canonical Battle Conditions claim count: 36.
+- Prior closure report: `GKB/reports/domain-03-battle-conditions-final-closure-2026-12-01.md`; re-open the full source and validation evidence, compare source snapshots and claims against current branch heads, and reconcile any later changes before deciding its current status.
+- Next action after Domain 02: re-read the full Domain 03 closure report, GRE exports/audits/evidence, current canonical claims, SDK v0.14.1 references, source registry, and all relevant MyTower captures. Do not assume the prior report is current.
 - Current canonical Battle Conditions claim count: 36.
 - A prior closure report is present: `GKB/reports/domain-03-battle-conditions-final-closure-2026-12-01.md`. Re-open its full source and validation evidence, compare its source snapshot and claims against current branch heads, and reconcile any later changes before deciding whether Domain 03 can be closed from existing records.
 - Next action: re-read the full Domain 03 closure report, GRE exports/audits/evidence, current canonical claims, SDK v0.14.1 references, source registry, and any MyTower captures. Do not assume the prior report is current without branch/blob checks.
@@ -105,5 +137,6 @@
 
 ## Planning artifact status
 - `DataIntegration-Plan.md`: present on GKB; unchanged.
-- `DataIntegration-Progress.md`: updated to reflect actual Domain 01 and Domain 02 reviewed/persisted records and current Domain 03 starting point.
+- `DataIntegration-Progress.md`: updated with the four-source Domain 01 revalidation and the Domain 02 restart point.
+- No canonical claim files were modified in this revalidation checkpoint.
 - No other files were created or modified by this progress update.
