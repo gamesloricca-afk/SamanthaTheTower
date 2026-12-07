@@ -285,3 +285,44 @@ The following 10 numeric datapoints are stated separately by the same Help page;
 10. Galaxy Compressor cooldown reduction values by rarity: **10 / 13 / 17 / 20 seconds**.
 
 **Counting note:** this appendix contains 100 structured numeric field entries by its explicit convention: 45 unlock-economy cells + 45 weapon-mechanics cells + 10 global operational entries. A range or grouped value remains one source field when MyTower presents it as one combined field. Repeated values across different tracks remain separate observations when the source assigns them to different fields. These are transcribed statements, not inferred upgrade costs or formulas.
+
+
+## External UW upgrade catalogue cross-reference — SDK 0.14.1 and Tower Hub — 2026-12-07
+
+This section fills the **reference-side** gap for the seven Ultimate Weapons whose individual MyTower upgrade tables have not been captured. It does not turn Tower Hub or SDK values into MyTower observations. The existing Chrono Field and Poison Swamp tables above remain MyTower-origin snapshots and must be compared separately.
+
+**SDK provenance:** TheTowerSDK `thetowersdk@0.14.1`, commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`, source `src/data/ultimate-weapons/stones.data.ts`. The file contains level-by-level value and stone-cost ladders for the nine UWs and their UW+ abilities. The rows below summarize the ordinary three stone-upgrade tracks; UW+ is separate.
+
+| Ultimate Weapon | Track 1: max | Track 2: max | Track 3: max | SDK ordinary-upgrade stones | Tower Hub stated total | Tower Hub page |
+|---|---|---|---|---:|---:|---|
+| Black Hole | Size 70m (20 levels) | Duration 38s (23) | Cooldown 50s (15) | 9,723 | 9,723 | [Black Hole](https://www.tower-hub.com/wiki/uw/black-hole) |
+| Chain Lightning | Damage x7,961 (31) | Quantity 5 (4) | Chance 27.5% (15) | 18,375 | 18,375 | [Chain Lightning](https://www.tower-hub.com/wiki/uw/chain-lightning) |
+| Chrono Field | Duration 40s (35) | Slow 75% (11) | Cooldown 60s (12) | 9,946 | 9,946 | [Chrono Field](https://www.tower-hub.com/wiki/uw/chrono-field) |
+| Death Wave | Damage x9,119 (30) | Effect Wave Quantity 5 (4) | Cooldown 50s (25) | 29,391 | 29,391 | [Death Wave](https://www.tower-hub.com/wiki/uw/death-wave) |
+| Golden Tower | Multiplier x21 (20) | Duration 53s (38) | Cooldown 100s (20) | 27,186 | 27,186 | [Golden Tower](https://www.tower-hub.com/wiki/uw/golden-tower) |
+| Inner Land Mines | Damage x9,219 (35) | Quantity 6 (3) | Cooldown 50s (15) | 23,042 | 23,032 | [Inner Land Mines](https://www.tower-hub.com/wiki/uw/inner-land-mines) |
+| Poison Swamp | Damage x9,219 (35) | Duration 100s (14) | Cooldown 50s (15) | 34,226 | 34,226 | [Poison Swamp](https://www.tower-hub.com/wiki/uw/poison-swamp) |
+| Smart Missiles | Damage x9,219 (35) | Quantity 20 (15) | Cooldown 20s (16) | 39,177 | 39,177 | [Smart Missiles](https://www.tower-hub.com/wiki/uw/smart-missiles) |
+| Spotlight | Bonus x50 (30) | Angle 90° (60) | Quantity 4 (3) | 53,486 | 53,486 | [Spotlight](https://www.tower-hub.com/wiki/uw/spotlight) |
+
+**Open numeric discrepancy — Inner Land Mines:** summing the pinned SDK's three ordinary stat ladders gives 23,042 stones (20,817 Damage + 425 Quantity + 1,800 Cooldown). Tower Hub's v29.0.5 page and FAQ state 23,032 (20,807 + 425 + 1,800). The difference is 10 stones in the Damage-track total. Keep both source totals; do not edit one to match the other without locating the exact differing level row. All other ordinary-upgrade totals in this table agree at the aggregate level.
+
+### UW+ reference totals — separate unlock and upgrade tracks
+
+The SDK's UW+ per-level ladders are separate from the ordinary three tracks above. The UW+ unlock cost depends on the order in which the player's UW+ abilities are unlocked: 500, 625, 750, 975, 1,250, 1,650, 2,200, 2,900, and 3,800 stones for slots 1–9. These unlock costs are not included in the per-level upgrade totals below.
+
+| UW+ ability | Max level | SDK per-level upgrade total | Tower Hub reference |
+|---|---:|---:|---|
+| Smite (Chain Lightning) | 11 | 12,650 | [Chain Lightning](https://www.tower-hub.com/wiki/uw/chain-lightning) |
+| Cover Fire (Smart Missiles) | 11 | 12,650 | [Smart Missiles](https://www.tower-hub.com/wiki/uw/smart-missiles) |
+| Death Creep (Poison Swamp) | 14 | 23,800 | [Poison Swamp](https://www.tower-hub.com/wiki/uw/poison-swamp) |
+| Kill Wall (Death Wave) | 14 | 19,050 | [Death Wave](https://www.tower-hub.com/wiki/uw/death-wave) |
+| Chrono Loop (Chrono Field) | 13 | 16,350 | [Chrono Field](https://www.tower-hub.com/wiki/uw/chrono-field) |
+| Consume (Black Hole) | 14 | 19,050 | [Black Hole](https://www.tower-hub.com/wiki/uw/black-hole) |
+| Charged Mines (Inner Land Mines) | 14 | 18,570 | [Inner Land Mines](https://www.tower-hub.com/wiki/uw/inner-land-mines) |
+| Golden Combo (Golden Tower) | 14 | 20,070 | [Golden Tower](https://www.tower-hub.com/wiki/uw/golden-tower) |
+| Light Range (Spotlight) | 19 | 37,050 | [Spotlight](https://www.tower-hub.com/wiki/uw/spotlight) |
+
+**Coverage result:** the external reference catalogue now accounts for all nine ordinary UW stat tracks and all nine UW+ abilities. This does **not** close the MyTower-only page gap: only Chrono Field and Poison Swamp have direct MyTower indexed table captures in this file, and both are partial snapshots rather than a guarantee that every displayed level/column was retrieved. For the remaining seven weapons, their individual MyTower numeric tables and Plus tabs remain unextracted.
+
+**Tower Hub version boundary:** the individual pages linked above are mostly marked last verified 2026-11-01; some UW+ tables state v29.0.5 and the combined UW overview has a newer v29.1.2 UW+ summary. Keep the page-level verification date with each reused table. Tower Hub is an unofficial community source; SDK declarations are software reference data, not independent proof of in-game behavior.
