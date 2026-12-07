@@ -1102,3 +1102,15 @@ Owner authorization received for README alignment across all seven branches and 
 - **Presentation contract:** ten-section report; Bots-Tourney single combined table; no unsolicited Raw JSON fields table/footnote; complete one-response delivery.
 - **Still open:** field-path/catalog/formula reconciliation and full ten-section golden-output acceptance. Documentation verification is not functional report validation.
 - **Scope:** existing TestAccount and AUDIT documents only. No new branch/folder, no SJI owner-branch change, no executable code/runtime/SDK/schema/CI work, and no player data publication.
+
+
+## 2026-12-07 — SJI attachment handoff: live test deferred
+
+- [x] Completed static reconciliation of historical upload/runtime evidence, SDK extraction record, operational design, report standard, mapping procedure, calculation rules, and checklist.
+- [x] Created and re-fetched the eight static acceptance artifacts under TestAccount/SJI-staging/SJI-ATTACHMENT-HANDOFF-ACCEPTANCE-001/.
+- [x] Updated backlog with Owner decision to defer live attachment testing.
+- [ ] Reconcile exact report field paths, catalog entries, and formulas against pinned TowerSDK source.
+- [ ] Complete synthetic golden-output validation for the full ten-section report.
+- [deferred] Fresh live attachment execution, UAP handoff, and live ten-section report acceptance — skipped by Project Owner decision; not a passing test.
+- Historical TowerSDK execution remains session-specific to 2026-12-06. UO-11 synthetic UAP presentation PASS remains separate from live report acceptance.
+- Samantha remains NOT OPERATIONAL.
