@@ -837,3 +837,18 @@ Sources at the pinned SDK commit:
 - [Bot geometry model](https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/bots/geometry.ts)
 - [Bot save reader](https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/save/bots/read.ts)
 - [Tower Hub Bots overview](https://www.tower-hub.com/wiki/bot) · [Golden](https://www.tower-hub.com/wiki/bot/golden-bot) · [Amplify](https://www.tower-hub.com/wiki/bot/amplify-bot) · [Thunder](https://www.tower-hub.com/wiki/bot/thunder-bot) · [Bot Bot](https://www.tower-hub.com/wiki/bot/bot-bot)
+
+
+## MyTower Bot direct-route retry — 2026-12-07
+
+A new direct page-open attempt was made for all five MyTower Bot URLs. The current page reader returned an access error for every route; this does not prove the routes are missing or inaccessible in a normal browser session. Previously indexed MyTower content for Golden Bot and Thunder Bot remains valid as indexed table evidence, but this retry did not provide a fresh live page session or new Plus values.
+
+| MyTower route | Direct page-open result | Existing indexed table evidence | Plus numeric rows |
+|---|---|---|---|
+| Golden Bot | Access error | Standard table remains captured | NOT EXTRACTED |
+| Thunder Bot | Access error | Standard table remains captured | NOT EXTRACTED |
+| Flame Bot | Access error | No Standard detail table captured | NOT EXTRACTED |
+| Amplify Bot | Access error | No Standard detail table captured | NOT EXTRACTED |
+| Bot Bot | Access error | No Standard detail table captured | NOT EXTRACTED |
+
+**Capture status remains:** MyTower Standard numeric tables 2/5 (Golden, Thunder); Plus numeric tables 0/5. SDK/Tower Hub data do not fill those MyTower-only gaps.
