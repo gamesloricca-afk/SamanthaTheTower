@@ -693,3 +693,8 @@ Seven previously uncaptured individual UW routes were retried. Black Hole, Chain
 ## Ultimate Weapons Plus and unlock-route retry — 2026-12-07
 
 Direct retries of /uws/Chrono%20Field?tab=plus, /uws/Poison%20Swamp?tab=plus, and /uws/unlocks were inaccessible to the current reader. No new values were extracted. Earlier indexed ordinary-upgrade snapshots for Chrono Field and Poison Swamp remain recorded; their Plus tables are still unextracted. The Help article's positional Plus-unlock prices remain Help-sourced and must not be treated as a fresh capture of the dedicated unlock page.
+
+
+## Ultimate Weapons reference fallback populated — 2026-12-07
+
+The MyTower direct-page access gap was supplemented rather than left empty. UltimateWeapons.md now includes all 27 ordinary upgrade tracks and all 9 UW+ tracks, with per-level values and stone costs transcribed from TheTowerSDK 0.14.1, commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`, source `src/data/ultimate-weapons/stones.data.ts`. Tower Hub v29.0.5 indexed snapshots were cross-checked: ordinary aggregates agree for eight weapons; UW+ aggregates agree for all nine; ILM ordinary aggregate differs by 10 stones (SDK 23,042; Tower Hub 23,032). Earlier July 2026 Tower Hub HTML snapshots remain separately preserved. These are supporting reference tables, not MyTower captures or official game verification.
