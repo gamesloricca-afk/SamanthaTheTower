@@ -1379,3 +1379,11 @@ Owner authorization received for README alignment across all seven branches and 
 - TestAccount documentation references: `SJI-staging/SJI-PLAYER-REPORT-STANDARD-001/` and `SJI-staging/README.md`.
 - SDK extraction, catalog resolution, Samantha interpretation, and derived calculations remain distinct evidence layers. Documentation does not establish full report validation or automatic upload integration.
 - No code/runtime/SDK/schema/CI implementation, new branch/folder, or player-data publication.
+
+
+## 2026-12-07 — SJI report standard v1.1.0 post-write verification
+
+- Re-fetched and verified the updated SJI task documentation and SJI staging README on TestAccount, plus the AUDIT backlog/checkpoint/progress/changelog updates.
+- Confirmed the report specification/template contain the ten agreed sections and the single combined Bots-Tourney table; task checklist and entry-point docs contain the no-Raw-JSON-table rule and full-report completion rule.
+- TestAccount task-folder records now mark documentation re-fetch verification complete.
+- Remaining: exact SDK field/formula reconciliation and ten-section golden-output validation. No executable implementation or player-data publication was performed.
