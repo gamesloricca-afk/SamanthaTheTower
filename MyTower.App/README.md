@@ -377,6 +377,7 @@ The SDK/Tower Hub reference comparison has been expanded across the MyTower.App 
 - [Relics.md](Relics.md): all 305 pinned SDK relic templates are transcribed; Tower Hub's current indexed 332 count remains a 27-entry unresolved version gap.
 - [UltimateWeapons.md](UltimateWeapons.md): all nine ordinary UW upgrade tracks and all nine UW+ ladders have reference-side caps, aggregate costs and Tower Hub links; Inner Land Mines retains a 10-stone aggregate discrepancy.
 - [Vault.md](Vault.md): the legacy SDK API tree is separated from the versioned generated v29.0.0 three-tree reference; the generated reference and Tower Hub v29.0.1 agree on 116 nodes, 1,368 levels and 72,987 total Keys, while SDK verification remains explicitly false.
+- [Data.md](Data.md): added the pinned SDK's 30-key Battle Condition index, tournament heat-effectiveness table, ELS Reduction alias/cap logic and an internal SDK comment inconsistency; the MyTower heat table remains separately sourced.
 - [Inventory.md](Inventory.md): refreshed file-by-file audit matrix distinguishes reference-side coverage from direct MyTower capture gaps.
 
 These additions complete several **reference-side catalogues**, not the MyTower page capture itself. No SDK/Tower Hub values have been relabelled as MyTower observations. See each domain file for source version, retrieval date and unresolved discrepancies.
