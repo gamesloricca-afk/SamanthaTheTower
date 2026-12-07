@@ -758,3 +758,47 @@ The remaining 211 MyTower Lab EHP candidates are now mapped one-by-one to the pi
 - Recommended page-capture order: P1 34 Analyzed, P2 52 Module/Enemy/Battle Condition candidates, P3 125 remaining candidates.
 
 This crosswalk does not increase the count of direct MyTower page captures. External SDK/Tower Hub rows remain separately sourced. The MyTower page-capture backlog is still open.
+
+
+## Version-aware review of material lab-time discrepancies — 2026-12-07
+
+This follow-up checks the two base-time differences already identified in the 2026-12-07 aggregate reconciliation. It adds later, explicitly versioned reference evidence; it does not rewrite the pinned `thetowersdk@0.14.1` catalogue or retroactively change the 2026-12-05 MyTower page snapshots.
+
+### Death Wave Cells Bonus — 0.14.1 vs MyTower and later v29.2.0 reference
+
+The 20-level MyTower indexed table above records the full value/coin/gem rows. Its displayed remaining-to-max time is 233 days 12 hours 4 minutes 33 seconds. The indexed first-level row is 3 days 5 hours 46 minutes 39 seconds (77:46:39).
+
+The pinned SDK 0.14.1 appendix records a different base-time ladder: level 1 is 77:05:46, level 2 is 91:15:07, and its summed base time is 230d 15h 22m. A later generated TheTowerSDK wiki page explicitly labels its data as game v29.2.0 and gives level 1 as 77:46:40, level 2 as 87:06:40, and level 20 as 669:52:54. Its level-1 time agrees with the MyTower indexed row to one second; the pinned 0.14.1 level-1 time is 40m53s shorter. The later v29.2.0 wiki and MyTower page are therefore a close match for that first row, but this does not establish the entire 20-row MyTower time ladder from the page snippet alone.
+
+| Source | Version / snapshot | Level 1 | Level 2 | Total / scope |
+|---|---|---:|---:|---|
+| MyTower direct indexed page | 2026-12-05 capture | 77:46:39 | Page table time column not retained in the five-field transcription | Remaining-to-max summary 233d 12h 4m 33s |
+| TheTowerSDK pinned catalogue | 0.14.1, commit `9a95672578fa064d71ddd54fad2ce5027a310b3a` | 77:05:46 | 91:15:07 | 230d 15h 22m base-time sum |
+| Generated TheTowerSDK wiki | Game v29.2.0 | 77:46:40 | 87:06:40 | Later-version rows; not the pinned 0.14.1 package |
+| Tower Hub Labs wiki | Retrieved 2026-12-07 | Aggregate only | Aggregate only | 234d displayed total |
+
+**Disposition:** retain the 0.14.1 time values as the historical pinned package dataset and the later v29.2.0 / Tower Hub values as separate later-version evidence. The direct MyTower first row supports the later value, but the exact full MyTower time ladder remains untranscribed in this document. Coin costs are a separate comparison and are not affected by this time discrepancy.
+
+### Generator Effect Bans — isolated level-2 time conflict
+
+The pinned SDK 0.14.1 catalogue lists three base durations: level 1 = 1,500 hours (62d 12h), level 2 = 3,900 hours (162d 12h), and level 3 = 4,900 hours (204d 4h). Their sum is 429d 4h.
+
+Tower Hub's Module Labs table lists level 1 = 62d 12h, level 2 = 125d, and level 3 = 204d 4h; the separate Tower Hub all-labs index reports 392d total. The endpoints (levels 1 and 3) agree, while level 2 differs by 37d 12h. This localizes the previously reported aggregate conflict to the level-2 duration rather than a general conversion or rounding difference.
+
+| Level | SDK 0.14.1 base duration | Tower Hub Module Labs | Difference |
+|---:|---:|---:|---:|
+| 1 | 62d 12h | 62d 12h | 0 |
+| 2 | 162d 12h | 125d | SDK +37d 12h |
+| 3 | 204d 4h | 204d 4h | 0 |
+| **Total** | **429d 4h** | **391d 16h** (index displays 392d) | **SDK +37d 12h** |
+
+**Disposition:** preserve the 0.14.1 SDK level-2 duration and the Tower Hub value as a source conflict. No source in this review proves which duration is the in-game value. The MyTower direct table exists in the 18-table set, but its page transcription above does not retain the time column needed to resolve this per-level conflict.
+
+### Source references and version boundaries
+
+- Pinned package: [TheTowerSDK 0.14.1 source commit](https://github.com/TmRxJD/TheTowerSDK/tree/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/labs).
+- Later generated SDK wiki: [Death Wave Cells Bonus, game v29.2.0](https://github-wiki-see.page/m/BeardedUnicorn/TheTowerSDK/wiki/Lab-Death-Wave-Cells-Bonus). This is not a replacement for the pinned 0.14.1 source.
+- Tower Hub: [Labs wiki aggregate](https://www.tower-hub.com/wiki/lab) and [Module Labs detail](https://www.tower-hub.com/wiki/module/module-labs). Tower Hub is an unofficial community reference; the aggregate index rounds durations to whole days.
+- MyTower: [Death Wave Cells Bonus direct page](https://mytower.app/labs/Death%20Wave%20Cells%20Bonus). Its indexed snapshot remains first-party page evidence, but only the fields transcribed in the table above are retained here.
+
+**Audit effect:** this adds version/level localization for two known timing conflicts. It does not add a direct MyTower table, change the 18 complete + 1 partial count, reduce the 211-candidate backlog, or certify any SDK/Tower Hub value as official game truth.
