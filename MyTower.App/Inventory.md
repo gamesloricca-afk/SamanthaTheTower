@@ -698,3 +698,17 @@ Direct retries of /uws/Chrono%20Field?tab=plus, /uws/Poison%20Swamp?tab=plus, an
 ## Ultimate Weapons reference fallback populated — 2026-12-07
 
 The MyTower direct-page access gap was supplemented rather than left empty. UltimateWeapons.md now includes all 27 ordinary upgrade tracks and all 9 UW+ tracks, with per-level values and stone costs transcribed from TheTowerSDK 0.14.1, commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`, source `src/data/ultimate-weapons/stones.data.ts`. Tower Hub indexed snapshots dated 2026-11-01 were cross-checked (v29.0.5 retained only where explicitly stated): ordinary aggregates agree for eight weapons; UW+ aggregates agree for all nine; ILM ordinary aggregate differs by 10 stones (SDK 23,042; Tower Hub 23,032). Earlier July 2026 Tower Hub HTML snapshots remain separately preserved. These are supporting reference tables, not MyTower captures or official game verification.
+
+
+## Farm Tracker and Tools cross-source pass — 2026-12-07
+
+Two app-facing files received a source comparison against the pinned SDK and the current Tower Hub tools directory:
+
+| File | New comparison added | Result / remaining gap |
+|---|---|---|
+| [Farm.md](Farm.md) | SDK BattleHistory reader, battle-report field mapping, derived per-hour metrics and run-history demo; Tower Hub Run Tracker workflow and privacy description | SDK fills the reference-side save-history schema. MyTower's complete metric schema, aggregation, tags, archive/share behavior and storage remain unknown. |
+| [Tools.md](Tools.md) | Tower Hub tool directory mapped to MyTower tools; SDK calculator registry scope clarified | Tool/function overlap identified, but no calculator implementation is assumed equivalent. MyTower formula/output gaps remain open. |
+
+The SDK's RunTrackerDemo contains illustrative sample rows, not actual game run data. The SDK's separate game-stat coins/hour helper averages the three best eligible runs; this is not the same as the demo's aggregate coins divided by aggregate duration. Tower Hub explicitly separates Farming, Tournament and Dissonant runs. These differences are recorded rather than normalized into a single shared model.
+
+Sources and pinned commit details are recorded in the two domain files. No player-specific run data were copied into the repository.
