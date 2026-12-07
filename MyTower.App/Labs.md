@@ -993,3 +993,87 @@ Source: [Tower Hub Death Wave](https://www.tower-hub.com/wiki/uw/death-wave), pa
 - For Health, Wall Health, Wall Fortification, Protector Health, Protector Damage Reduction, Chain Thunder, Chrono Field Reduction %, Chrono Field Range, Death Wave Health and Death Wave Coin Bonus, only the first 10 of the stated maximum rows are transcribed. The remaining levels are already present in the complete pinned SDK appendix, but remain absent from the Tower Hub page extracts retained here.
 - Chrono Field Damage Reduction is a one-level table and is fully represented in the Tower Hub snapshot.
 - This is a selected P1 supplement, not a full re-scrape of every Tower Hub page or a replacement for the 211-row MyTower capture backlog. Do not relabel any table above as MyTower data.
+
+
+## Additional Tower Hub P1 fallback tables — Defense, Echo and Recovery — 2026-12-07
+
+This continuation adds four more P1 candidates. These remain Tower Hub external references. Search-index snapshots and opened HTML snapshots are kept distinct where their verification labels differ.
+
+### Defense Absolute — Tower Hub rows 1–10 of 100
+
+Source: [Tower Hub Defense Absolute](https://www.tower-hub.com/wiki/workshop/defense-absolute), opened HTML last verified 2026-07-29.
+
+| Level | Time | Coins | Value |
+|---:|---|---:|---:|
+| 1 | 0d 0h 0m | 30 | 1.03 |
+| 2 | 0d 0h 6m | 71 | 1.06 |
+| 3 | 0d 0h 16m | 178 | 1.09 |
+| 4 | 0d 0h 31m | 398 | 1.12 |
+| 5 | 0d 0h 52m | 772 | 1.15 |
+| 6 | 0d 1h 20m | 1,340 | 1.18 |
+| 7 | 0d 1h 56m | 2,120 | 1.21 |
+| 8 | 0d 2h 39m | 3,170 | 1.24 |
+| 9 | 0d 3h 31m | 4,510 | 1.27 |
+| 10 | 0d 4h 32m | 6,170 | 1.30 |
+
+### Defense % — Tower Hub rows 1–10 of 50
+
+Source: [Tower Hub Defense Percent](https://www.tower-hub.com/wiki/workshop/defense-percent). The current search-index extract labels the page last verified 2026-11-01; the opened HTML snapshot reports 2026-07-29. The first 10 rows below are identical in both retrieved representations.
+
+| Level | Time | Coins | Value |
+|---:|---|---:|---:|
+| 1 | 0d 0h 59m | 5,000 | 0.20 |
+| 2 | 0d 1h 51m | 7,500 | 0.40 |
+| 3 | 0d 2h 51m | 24,000 | 0.60 |
+| 4 | 0d 4h 13m | 90,500 | 0.80 |
+| 5 | 0d 6h 13m | 267,000 | 1.00 |
+| 6 | 0d 9h 6m | 637,500 | 1.20 |
+| 7 | 0d 13h 11m | 1,310,000 | 1.40 |
+| 8 | 0d 18h 47m | 2,420,000 | 1.60 |
+| 9 | 1d 2h 14m | 4,110,000 | 1.80 |
+| 10 | 1d 11h 54m | 6,580,000 | 2.00 |
+
+Tower Hub describes this lab as additive to Workshop Defense % and gives a 50-level cap. Its 98% total Defense % cap is a separate mechanic boundary, not the lab's own cap.
+
+### Dissonant Echo — Defense — Tower Hub rows 1–10 of 20
+
+Source: [Tower Hub Echo Lab](https://www.tower-hub.com/wiki/lab/echo-lab). The current search-index extract labels the page last verified 2026-11-19; the opened HTML snapshot reports 2026-07-29. The visible level progression is consistent between the retrieved snapshots.
+
+| Level | Time | Coins | Value |
+|---:|---|---:|---:|
+| 1 | 20d 20h | 1.00q | 1.0% |
+| 2 | 41d 16h | 2.25q | 1.5% |
+| 3 | 62d 12h | 5.06q | 2.0% |
+| 4 | 83d 8h | 11.39q | 2.5% |
+| 5 | 104d 4h | 25.63q | 3.0% |
+| 6 | 125d 0h | 57.67q | 3.5% |
+| 7 | 145d 20h | 129.75q | 4.0% |
+| 8 | 166d 16h | 291.93q | 4.5% |
+| 9 | 187d 12h | 656.84q | 5.0% |
+| 10 | 208d 8h | 1.48Q | 5.5% |
+
+Tower Hub says the four Dissonant Echo labs share this progression and use level-0 Lab Speed, no Labs Coin Discount and no cost-reducing relics for the displayed reference. The lab's level 1 value is 1.0% in this table; the page separately describes the unresearched starting echo as 0.5%.
+
+### Recovery Package Max — Tower Hub rows 1–10 of 20
+
+Source: [Tower Hub Recovery Packages](https://www.tower-hub.com/wiki/workshop/recovery-packages), search-index extract last verified 2026-11-01. The page body could not be reopened in this pass; the following is explicitly a search-indexed text capture, not a live page read.
+
+| Level | Time | Coins | Value |
+|---:|---|---:|---:|
+| 1 | 2d 7h 33m | 20.00B | 1.00% |
+| 2 | 2d 15h 54m | 25.00B | 2.00% |
+| 3 | 3d 0h 27m | 30.07B | 3.00% |
+| 4 | 3d 9h 34m | 35.33B | 4.00% |
+| 5 | 3d 19h 45m | 40.97B | 5.00% |
+| 6 | 4d 7h 36m | 47.26B | 6.00% |
+| 7 | 4d 21h 52m | 54.53B | 7.00% |
+| 8 | 5d 15h 20m | 63.13B | 8.00% |
+| 9 | 6d 12h 53m | 73.51B | 9.00% |
+| 10 | 7d 15h 32m | 86.14B | 10.00% |
+
+### Reconciliation update
+
+- The selected Tower Hub fallback set now covers **15 MyTower backlog candidates**: 14 multi-level candidates with the first 10 rows transcribed, plus the complete one-level Chrono Field Damage Reduction table.
+- The first-10 coin costs and effect values for Defense Absolute, Defense %, Dissonant Echo - Defense and Recovery Package Max agree with the pinned SDK 0.14.1 rows at the precision shown. Duration values are Tower Hub display snapshots; do not force exact equality where the SDK retains seconds or the Tower Hub page rounds to minutes/hours.
+- Recovery Package Max is based on a search-indexed extract because its page body could not be reopened; this provenance is weaker than the opened HTML tables above and must remain labelled accordingly.
+- No MyTower page was newly captured. The MyTower direct-table count remains 18 complete + 1 partial, and 211 candidates remain without complete MyTower detail tables.
