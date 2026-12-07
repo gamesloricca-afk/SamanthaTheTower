@@ -778,3 +778,8 @@ Scope: all 21 files listed in `MyTower.App/` on `TestAccount`. This is a file-le
 ## Vault reference table completion — SDK v29.0.0 — 2026-12-07
 
 [Vault.md](Vault.md) now includes all **116 SDK generated v29.0.0 nodes** and all **1,368 per-level Key-cost rows**, parsed directly from the pinned SDK literal arrays: 47 Power, 33 Harmony and 36 Enemy nodes. Each row records category, node/enemy stat, Vault ID, dependency where supplied, level count, exact Keys-per-level sequence and node total; group unlock costs are tabulated separately. This completes the SDK-side cost table, not MyTower direct page coverage or all effect magnitudes. The SDK source explicitly remains `VAULT_V29_VERIFIED = false`; the Tower Hub Glossary's 73,022 / 67-Harmony discrepancy remains separate and unresolved.
+
+
+## Vault source revision audit — 2026-12-07
+
+The Vault comparison now records that the current Tower Hub indexed page (v29.0.1, last verified 2026-10-28) describes 116 nodes across three trees, while the opened HTML capture for the same URL is an older 2026-07-29 two-tree page with one visible Harmony table. The older HTML is preserved as historical pre-rework evidence, not merged into the current v29 reference. Vault.md also now contains all 116 SDK-generated v29.0.0 node-cost rows (1,368 level costs) and separately preserves the Tower Hub Glossary 73,022-Key / 67-Harmony conflict.
