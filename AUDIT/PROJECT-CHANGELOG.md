@@ -852,3 +852,10 @@ Owner authorization received for README alignment across all seven branches and 
 - Added schema-level current balance field identities, Tournament selector existence, named Cards preset parser, IDS Workshop+ reader, module effect resolver chain, and Tournament current-league/history schema candidates to SJI staging records.
 - Retained OPEN status for report integration, global/Guardian preset consumer, account-specific Min Range/WS+ selection, complete module gameplay formula mapping, and Tournament rank/latest result parsing.
 - Ten-section synthetic assembly remains blocked; no player data/live test/runtime change.
+
+
+## 2026-12-07 — SJI mapping status consolidation
+- Updated SJI staging progress/checkpoint/changelog/validation records to reconcile earlier OPEN descriptions with later schema/IDS/catalog evidence.
+- Clarified that current balances, Workshop+ parsing, and Core effect target identity have schema/parser/catalog-level evidence; report integration and complete consumer/formula contracts remain open.
+- Full synthetic ten-section report assembly remains NOT RUN; only synthetic case registry structure is 6/6 PASS.
+- Live test remains deferred by Owner. No player data or runtime implementation changed; Samantha remains NOT OPERATIONAL.
