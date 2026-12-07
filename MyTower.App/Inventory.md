@@ -753,3 +753,8 @@ Scope: all 21 files listed in `MyTower.App/` on `TestAccount`. This is a file-le
 ## Enemy / tier cross-source refresh — 2026-12-07
 
 [Data.md](Data.md) and [TowerHub.md](TowerHub.md) now include the current Tower Hub indexed Enemies and Tiers references alongside the pinned SDK 0.14.1 enemy/tier source review. The current Tower Hub Enemies page is last verified 2026-11-01 and states Tier 16–24 wave tables are v29.1.2 defaults, server-overridable, with only Tier 18 checked against real runs. Its Tiers page states 24 tiers and static farming Battle Conditions from Tier 14; only part of its tables were exposed in the current text extract. The SDK declares Tier 1–24 data and separate enemy spawn/stat mechanics. MyTower's 17 directly indexed Tournament Heat condition rows and incomplete Data route/table captures remain unchanged; no missing MyTower values were inferred.
+
+
+## UW Help mechanics cross-source pass — 2026-12-07
+
+[Help.md](Help.md) now compares MyTower's UW timer and damage-model wording with Tower Hub's current UW overview and SDK 0.14.1's Effective Paths critical multiplier implementation. Tower Hub and SDK explicitly include Critical Chance in the super-critical factor; MyTower Help's phrase “same form applies to super crits” does not specify whether that conditional factor is implicit. It is recorded as AMBIGUOUS / POTENTIAL_CONFLICT, not resolved. SDK tests validate against Effective Paths sheet fixtures, not independent game captures.
