@@ -368,3 +368,15 @@ Workshop.md was updated in the main numeric summary and crosswalk tables to show
 - Reference tables remain clearly separated from MyTower observations. The SDK's newer cost-array/effective-paths layer and older progression-definition/test layer remain a documented source-layer discrepancy; dated Tower Hub snapshots remain version variants.
 
 This update changes the documentation/access ledger only. It does not assert that MyTower routes are absent, does not fill inaccessible MyTower values from external sources, and does not publish claims to canonical GKB.
+
+
+## Cross-source completion checkpoint — 2026-12-07
+
+The SDK/Tower Hub reference comparison has been expanded across the MyTower.App files:
+- [Modules.md](Modules.md): all 73 pinned SDK substat definitions are now represented (72 chart-mirrored + one SDK data-only entry), with source anomalies and known Tower Hub differences retained.
+- [Relics.md](Relics.md): all 305 pinned SDK relic templates are transcribed; Tower Hub's current indexed 332 count remains a 27-entry unresolved version gap.
+- [UltimateWeapons.md](UltimateWeapons.md): all nine ordinary UW upgrade tracks and all nine UW+ ladders have reference-side caps, aggregate costs and Tower Hub links; Inner Land Mines retains a 10-stone aggregate discrepancy.
+- [Vault.md](Vault.md): the legacy SDK API tree is separated from the versioned generated v29.0.0 three-tree reference; the generated reference and Tower Hub v29.0.1 agree on 116 nodes, 1,368 levels and 72,987 total Keys, while SDK verification remains explicitly false.
+- [Inventory.md](Inventory.md): refreshed file-by-file audit matrix distinguishes reference-side coverage from direct MyTower capture gaps.
+
+These additions complete several **reference-side catalogues**, not the MyTower page capture itself. No SDK/Tower Hub values have been relabelled as MyTower observations. See each domain file for source version, retrieval date and unresolved discrepancies.
