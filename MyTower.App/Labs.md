@@ -554,7 +554,7 @@ MyTower's individual lab tables include input-dependent outputs (lab speed, reli
 **Status:** PARTIAL — 5/20 rows visible. This does not count as a complete lab table.
 
 
-## Cross-source catalogue audit — MyTower, Tower Hub and TheTowerSDK 0.14.1 — 2026-12-06
+## Cross-source catalogue audit — MyTower, Tower Hub and TheTowerSDK 0.14.1 — 2026-12-07
 
 This section compares *catalogue identities and source coverage*. It does not convert SDK/Tower Hub rows into MyTower page observations.
 
@@ -659,12 +659,15 @@ The SDK source explicitly says this catalogue is hand-owned/front-end data and t
 
 | Dimension | Result |
 |---|---|
-| SDK runtime level-table catalogue | **234/234 enumerated (230 literal + 4 Primary Module Bonus)** |
+| SDK runtime level-table catalogue | **234/234 enumerated (230 literal + 4 Primary Module Bonus; 6,043 positive levels)** |
+| SDK full level-reference appendix | **6,043/6,043 positive level rows** |
+| MyTower↔SDK per-level coin comparison | **139 rows; 130 exact, 9 Spotlight Coin Bonus rounded-display differences** |
 | SDK catalogue category distribution | **15 categories enumerated** |
 | MyTower discovery names | **230/230 retained in LabIndex.md** |
 | Normalized name intersection | **220/230 MyTower names** |
 | Name differences requiring identity resolution | **10 MyTower-only; 14 SDK-only** |
 | Tower Hub Lab Calculator | **217 reference count; separate scope** |
+| Tower Hub Labs wiki | **230 labs / 6,037 levels; separate index scope** |
 | MyTower complete page tables | **18** |
 | MyTower partial page tables | **1 (Enemy Health Level Skip 5/20)** |
 | MyTower remaining candidates | **211 without complete page tables** |
