@@ -45,6 +45,10 @@ jobs:
         working-directory: SJI-staging/SJI-STAGING-002
         run: npm test
 
+      - name: Validate pinned TowerSDK raw UAP and 16-section chat UAP contract
+        working-directory: SJI-staging/SJI-SDK-UPLOADED-JSON-EXTRACTION-001
+        run: node test-uap-structure.mjs
+
       - name: Set up Python 3.12 for synthetic Module Effects validation
         uses: actions/setup-python@v6
         with:
