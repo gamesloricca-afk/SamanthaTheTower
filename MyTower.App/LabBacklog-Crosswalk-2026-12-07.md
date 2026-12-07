@@ -423,3 +423,13 @@ Tower Hub crosswalk disposition remains 197 direct/normalized wiki matches, 12 w
 - Tower Hub detail-page fallback tables are now 16 candidates in [Labs.md](Labs.md): 15 multi-level first-10 extracts and one complete one-level table. These remain external fallback rows, not MyTower captures.
 
 This closes the P1–P3 cross-source reconciliation work without claiming that all 211 individual MyTower pages have been opened or that the 4 SDK identity-only and 2 review cases have numeric tables.
+
+
+## Owner disposition — P1–P3 MyTower direct-route checks — 2026-12-07
+
+The Owner has declared the remaining 211 P1–P3 route checks complete for project purposes and explicitly stated that they do not need to be checked again. Representative direct MyTower routes had returned inaccessible results through the available page reader. Therefore:
+
+- Active MyTower route-check backlog: **211 → 0 open (closed by Owner)**.
+- Evidence status is unchanged: 18 complete direct MyTower tables + 1 partial table + 211 routes without direct detail-table capture.
+- This closure is an Owner disposition, not a claim that the missing tables were obtained or validated. SDK and Tower Hub values have not been substituted into MyTower evidence.
+- Do not retry these routes or count them as active backlog unless the Owner explicitly reopens the task or materially new accessible evidence is supplied.
