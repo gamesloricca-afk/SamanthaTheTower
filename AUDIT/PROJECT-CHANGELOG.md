@@ -845,3 +845,10 @@ Owner authorization received for README alignment across all seven branches and 
 - Verified Cards positional preset contract, Workshop base/enhancement preset structure, thirteen target-specific Core→UW formula behaviors, Workshop value unit/refusal rules, and battle-history normalization boundary.
 - Kept current balances, semantic presets, Workshop+, full effect crosswalks, and Tournament Results source explicitly OPEN.
 - Full synthetic report assembly remains blocked; live test deferred; no player data or runtime changes.
+
+
+
+## 2026-12-07 — SJI deeper consumer/catalog trace
+- Added schema-level current balance field identities, Tournament selector existence, named Cards preset parser, IDS Workshop+ reader, module effect resolver chain, and Tournament current-league/history schema candidates to SJI staging records.
+- Retained OPEN status for report integration, global/Guardian preset consumer, account-specific Min Range/WS+ selection, complete module gameplay formula mapping, and Tournament rank/latest result parsing.
+- Ten-section synthetic assembly remains blocked; no player data/live test/runtime change.
