@@ -879,8 +879,219 @@
           }
         }
       ]
+    },
+    {
+      "domainNumber": 3,
+      "domainId": "battle-conditions",
+      "key": "d03-official-and-mytower-condition-interactions",
+      "publishAuthorization": {
+        "format": "SAMANTHA_GKB_EXPLICIT_PUBLISH_AUTHORIZATION",
+        "formatVersion": 1,
+        "repository": "gamesloricca-afk/SamanthaTheTower",
+        "branch": "GKB",
+        "baseCommit": "f7cd54f6964382677986e88589f554656aebcb9f",
+        "batchKey": "d03-official-and-mytower-condition-interactions",
+        "claimCount": 4,
+        "claimIds": [
+          "CLM-D03-OFFICIAL-T22-24-CONDITIONS-001",
+          "CLM-D03-OFFICIAL-DISSONANT-RUN-UW-DISABLED-001",
+          "CLM-D03-MYTOWER-ARMORED-ENEMIES-CRIT-001",
+          "CLM-D03-MYTOWER-DISSONANCE-RUN-RESTRICTIONS-001"
+        ],
+        "authorizationNote": "One-time owner-directed Domain 03 mixed-source publication gate. Official release-note claims remain VERIFIED only for v28.3.0 patch-note content; MyTower claims remain EXTERNAL-UNVERIFIED. Publication is conditional on read-only duplicate guard, canonical publisher, integrity audit, and full validator."
+      },
+      "records": [
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "OFFICIAL",
+              "sourceName": "Tech Tree Games — v28.3.0 Patch Notes",
+              "sourceReference": "https://techtreegames.zendesk.com/hc/en-us/articles/52371296843931-v28-3-0-Patch-Notes-2026-06-29",
+              "sourceVersion": "v28.3.0",
+              "publicationDate": "2026-06-30",
+              "retrievedAt": "2026-12-07",
+              "evidence": "Tech Tree Games official v28.3.0 patch notes, section 'Tier 22 - 24', published 2026-06-30, https://techtreegames.zendesk.com/hc/en-us/articles/52371296843931-v28-3-0-Patch-Notes-2026-06-29. The notes state that Tiers 22-24 add three Battle Conditions with Fleets in mind: Commander's Ultimate (on pulse in Tower Range, Commander lowers Tower Attack and Health by 1 for the remainder of the run); Overcharge's Ultimate (returning Projectile scaling increases by +{LEVEL / 200}); and Saboteur's Ultimate (chance to attack through the Wall is {LEVEL / 2}%).",
+              "limitations": [
+                "VERIFIED applies to the wording of the official v28.3.0 patch notes and that historical release scope; it does not establish that later versions retained the same behavior.",
+                "Do not infer formulas, stacking, additional triggers, or runtime details beyond the patch-note wording.",
+                "The Overcharge and Saboteur formulas are preserved exactly as printed, including their brace-delimited LEVEL expressions."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-07",
+            "note": "NEW_CANDIDATE — this is a direct official release-note statement not represented in the current canonical Domain 03 claims. Keep the historical v28.3.0 scope and preserve the formula text exactly.",
+            "canonical": {
+              "claimId": "CLM-D03-OFFICIAL-T22-24-CONDITIONS-001",
+              "domain": "battle-conditions",
+              "subject": "battleCondition.tier22to24.fleet-focused-additions.official-v28.3.0",
+              "claim": "Tech Tree Games' v28.3.0 patch notes state that Tiers 22-24 add three Fleet-focused Battle Conditions: Commander's Ultimate, which on a pulse in Tower Range lowers Tower Attack and Health by 1 for the remainder of the run; Overcharge's Ultimate, which increases Overcharge returning-Projectile scaling by +{LEVEL / 200}; and Saboteur's Ultimate, which gives a Saboteur a {LEVEL / 2}% chance to attack through the Wall.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "VERIFIED",
+              "applicableGameVersion": "v28.3.0",
+              "evidence": "Tech Tree Games official v28.3.0 patch notes, section 'Tier 22 - 24', published 2026-06-30, https://techtreegames.zendesk.com/hc/en-us/articles/52371296843931-v28-3-0-Patch-Notes-2026-06-29. The notes state that Tiers 22-24 add three Battle Conditions with Fleets in mind: Commander's Ultimate (on pulse in Tower Range, Commander lowers Tower Attack and Health by 1 for the remainder of the run); Overcharge's Ultimate (returning Projectile scaling increases by +{LEVEL / 200}); and Saboteur's Ultimate (chance to attack through the Wall is {LEVEL / 2}%).",
+              "relatedClaims": [],
+              "relationships": [],
+              "limitations": [
+                "VERIFIED applies to the wording of the official v28.3.0 patch notes and that historical release scope; it does not establish that later versions retained the same behavior.",
+                "Do not infer formulas, stacking, additional triggers, or runtime details beyond the patch-note wording.",
+                "The Overcharge and Saboteur formulas are preserved exactly as printed, including their brace-delimited LEVEL expressions."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "OFFICIAL",
+              "sourceName": "Tech Tree Games — v28.3.0 Patch Notes",
+              "sourceReference": "https://techtreegames.zendesk.com/hc/en-us/articles/52371296843931-v28-3-0-Patch-Notes-2026-06-29",
+              "sourceVersion": "v28.3.0",
+              "publicationDate": "2026-06-30",
+              "retrievedAt": "2026-12-07",
+              "evidence": "Tech Tree Games official v28.3.0 patch notes, section 'Bugfixes', https://techtreegames.zendesk.com/hc/en-us/articles/52371296843931-v28-3-0-Patch-Notes-2026-06-29. The notes describe a visual issue where players could click Ultimate Weapon descriptions during Dissonant Runs 'where UWs are disabled'.",
+              "limitations": [
+                "VERIFIED applies to the official v28.3.0 patch-note statement and that historical release scope only.",
+                "The patch note supports the broad disabled-UW statement; it does not establish cooldown, Plus-effect, or coin-window behavior, nor does it establish later-version behavior."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-07",
+            "note": "NEW_CANDIDATE — direct official v28.3.0 wording establishes that Ultimate Weapons are disabled during Dissonant Runs; do not infer the additional restrictions described by community sources.",
+            "canonical": {
+              "claimId": "CLM-D03-OFFICIAL-DISSONANT-RUN-UW-DISABLED-001",
+              "domain": "battle-conditions",
+              "subject": "dissonance.run.ultimateWeaponsDisabled.official-v28.3.0",
+              "claim": "Tech Tree Games' v28.3.0 patch notes refer to Dissonant Runs as runs in which Ultimate Weapons are disabled, in the context of a fix for clicking on Ultimate Weapon descriptions during those runs.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "VERIFIED",
+              "applicableGameVersion": "v28.3.0",
+              "evidence": "Tech Tree Games official v28.3.0 patch notes, section 'Bugfixes', https://techtreegames.zendesk.com/hc/en-us/articles/52371296843931-v28-3-0-Patch-Notes-2026-06-29. The notes describe a visual issue where players could click Ultimate Weapon descriptions during Dissonant Runs 'where UWs are disabled'.",
+              "relatedClaims": [],
+              "relationships": [],
+              "limitations": [
+                "VERIFIED applies to the official v28.3.0 patch-note statement and that historical release scope only.",
+                "The patch note supports the broad disabled-UW statement; it does not establish cooldown, Plus-effect, or coin-window behavior, nor does it establish later-version behavior."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "MyTower.app — Ultimate Weapons Help",
+              "sourceReference": "https://mytower.app/help/ultimate-weapons",
+              "sourceVersion": "Indexed Help article inspected 2026-12-05; applicable game version unknown",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-05",
+              "evidence": "TestAccount/MyTower.App/Help.md, blob 59291fd58fd61f66d235c2bc1827f30b200075bf, indexed article https://mytower.app/help/ultimate-weapons, inspected 2026-12-05. The article's Additional interactions section states that Smart Missile, Inner Land Mine, and Poison Swamp hits cannot crit an enemy that still has armor from Armored Enemies.",
+              "limitations": [
+                "Independent fan-made reference; not developer-official and not independent proof of live in-game behavior.",
+                "The Help article is represented by indexed text in TestAccount/MyTower.App/Help.md; direct rendered HTML was inaccessible to the available reader.",
+                "The source inspection date is 2026-12-05; page publication date and applicable game version are unknown.",
+                "Preserve the source's exact scope: the listed hit types, Dissonance-run effects, and condition context only. Do not generalize to every weapon or every run mode.",
+                "Official v28.3.0 patch notes independently corroborate only that Ultimate Weapons are disabled during Dissonant Runs; they do not establish the additional cooldown, Plus-effect, or coin-window restrictions reported by MyTower.",
+                "Cross-domain leads: hit/crit behavior should be reviewed in Domain 04 Combat Mechanics; Ultimate Weapon interaction details should be cross-referenced in Domain 05.",
+                "Credit mytower.app with a visible linkback when its data is used; no blanket reuse license is inferred."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-07",
+            "note": "NEW_CANDIDATE / CROSS_DOMAIN_REVIEW — retain this as a Battle Condition effect report from MyTower. Route the weapon hit/critical interaction to Domain 04 Combat Mechanics; do not generalize beyond the three named hit types.",
+            "canonical": {
+              "claimId": "CLM-D03-MYTOWER-ARMORED-ENEMIES-CRIT-001",
+              "domain": "battle-conditions",
+              "subject": "battleCondition.armoredEnemies.weaponCritInteraction.myTower-help-2026-12-05",
+              "claim": "MyTower Help states that Smart Missile, Inner Land Mine, and Poison Swamp hits cannot critically hit an enemy that still has armor from the Armored Enemies Battle Condition.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "TestAccount/MyTower.App/Help.md, blob 59291fd58fd61f66d235c2bc1827f30b200075bf, indexed article https://mytower.app/help/ultimate-weapons, inspected 2026-12-05. The article's Additional interactions section states that Smart Missile, Inner Land Mine, and Poison Swamp hits cannot crit an enemy that still has armor from Armored Enemies.",
+              "relatedClaims": [],
+              "relationships": [],
+              "limitations": [
+                "Independent fan-made reference; not developer-official and not independent proof of live in-game behavior.",
+                "The Help article is represented by indexed text in TestAccount/MyTower.App/Help.md; direct rendered HTML was inaccessible to the available reader.",
+                "The source inspection date is 2026-12-05; page publication date and applicable game version are unknown.",
+                "Preserve the source's exact scope: the listed hit types, Dissonance-run effects, and condition context only. Do not generalize to every weapon or every run mode.",
+                "Official v28.3.0 patch notes independently corroborate only that Ultimate Weapons are disabled during Dissonant Runs; they do not establish the additional cooldown, Plus-effect, or coin-window restrictions reported by MyTower.",
+                "Cross-domain leads: hit/crit behavior should be reviewed in Domain 04 Combat Mechanics; Ultimate Weapon interaction details should be cross-referenced in Domain 05.",
+                "Credit mytower.app with a visible linkback when its data is used; no blanket reuse license is inferred."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "MyTower.app — Ultimate Weapons Help",
+              "sourceReference": "https://mytower.app/help/ultimate-weapons",
+              "sourceVersion": "Indexed Help article inspected 2026-12-05; applicable game version unknown",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-05",
+              "evidence": "TestAccount/MyTower.App/Help.md, blob 59291fd58fd61f66d235c2bc1827f30b200075bf, indexed article https://mytower.app/help/ultimate-weapons, inspected 2026-12-05. The article states that Ultimate Weapon Dissonance runs disable UW activations, cooldowns, Plus effects, and coin windows.",
+              "limitations": [
+                "Independent fan-made reference; not developer-official and not independent proof of live in-game behavior.",
+                "The Help article is represented by indexed text in TestAccount/MyTower.App/Help.md; direct rendered HTML was inaccessible to the available reader.",
+                "The source inspection date is 2026-12-05; page publication date and applicable game version are unknown.",
+                "Preserve the source's exact scope: the listed hit types, Dissonance-run effects, and condition context only. Do not generalize to every weapon or every run mode.",
+                "Official v28.3.0 patch notes independently corroborate only that Ultimate Weapons are disabled during Dissonant Runs; they do not establish the additional cooldown, Plus-effect, or coin-window restrictions reported by MyTower.",
+                "Cross-domain leads: hit/crit behavior should be reviewed in Domain 04 Combat Mechanics; Ultimate Weapon interaction details should be cross-referenced in Domain 05.",
+                "Credit mytower.app with a visible linkback when its data is used; no blanket reuse license is inferred."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-07",
+            "note": "SAME_SUBJECT_REVIEW against the official v28.3.0 Dissonant-Run disabled-UW statement. The official source supports only the broad disabled-UW portion; preserve MyTower's additional cooldown, Plus-effect, and coin-window details as community evidence, not verified facts.",
+            "canonical": {
+              "claimId": "CLM-D03-MYTOWER-DISSONANCE-RUN-RESTRICTIONS-001",
+              "domain": "battle-conditions",
+              "subject": "dissonance.run.ultimateWeaponRestrictions.myTower-help-2026-12-05",
+              "claim": "MyTower Help reports that Ultimate Weapon Dissonance runs disable Ultimate Weapon activations, cooldowns, Plus effects, and coin windows.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "TestAccount/MyTower.App/Help.md, blob 59291fd58fd61f66d235c2bc1827f30b200075bf, indexed article https://mytower.app/help/ultimate-weapons, inspected 2026-12-05. The article states that Ultimate Weapon Dissonance runs disable UW activations, cooldowns, Plus effects, and coin windows.",
+              "relatedClaims": [
+                "CLM-D03-OFFICIAL-DISSONANT-RUN-UW-DISABLED-001"
+              ],
+              "relationships": [],
+              "limitations": [
+                "Independent fan-made reference; not developer-official and not independent proof of live in-game behavior.",
+                "The Help article is represented by indexed text in TestAccount/MyTower.App/Help.md; direct rendered HTML was inaccessible to the available reader.",
+                "The source inspection date is 2026-12-05; page publication date and applicable game version are unknown.",
+                "Preserve the source's exact scope: the listed hit types, Dissonance-run effects, and condition context only. Do not generalize to every weapon or every run mode.",
+                "Official v28.3.0 patch notes independently corroborate only that Ultimate Weapons are disabled during Dissonant Runs; they do not establish the additional cooldown, Plus-effect, or coin-window restrictions reported by MyTower.",
+                "Cross-domain leads: hit/crit behavior should be reviewed in Domain 04 Combat Mechanics; Ultimate Weapon interaction details should be cross-referenced in Domain 05.",
+                "Credit mytower.app with a visible linkback when its data is used; no blanket reuse license is inferred."
+              ]
+            }
+          }
+        }
+      ]
     }
   ],
-  "authorizationRevision": 10,
-  "activePublishBatchKey": "d03-mytower-ranged-ultimate-lab-note"
+  "authorizationRevision": 11,
+  "activePublishBatchKey": "d03-official-and-mytower-condition-interactions"
 }
