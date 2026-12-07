@@ -377,3 +377,27 @@ It does not validate every MyTower EHP value, ranking or not-ranked state. MyTow
 5. Keep MyTower's not-ranked/locked/not-analyzed states distinct from zero gain.
 
 **Disposition:** the SDK cross-check confirms a similar greedy planner architecture but not identical implementation. MyTower's Path page snapshots remain the primary evidence for MyTower behavior; SDK formula code is a separate, version-pinned comparison source.
+
+
+## Tower Hub planner comparison — 2026-12-07
+
+Tower Hub's current Resources page describes **Tower Advisor** as a personalized tool that uses a player's stats to provide Ultimate Weapon and lab advice with ROI-ranked upgrade paths, alongside a Run Tracker. Its Tools directory separately lists community tools including **Effective Paths**, described as evaluating the current build and suggesting next upgrades. These are two distinct entries: Tower Hub's own Advisor and a community Effective Paths tool linked by Tower Hub. Do not treat them as one implementation.
+
+### Planner comparison
+
+| Dimension | MyTower Paths | TheTowerSDK 0.14.1 Effective Paths | Tower Hub Tower Advisor / community Effective Paths listing |
+|---|---|---|---|
+| Inputs | MyTower pages expose build state, scenario controls and selected upgrades; exact options vary by path | Typed inputs and source data for damage, lab, UW and economy calculations | Tower Advisor uses player stats; the directory does not expose its full input schema |
+| Ranking | MyTower Lab Damage Path documents one-step greedy gain/cost selection and repeat | SDK ports named Effective Paths formulas and path calculations; source comments preserve sheet grouping/assumptions | Tower Advisor says ROI-ranked; community Effective Paths says it evaluates current build and suggests next upgrades |
+| Scope | Labs, Stones, Bots, Modules, Workshop and other paths identified across MyTower route inventory | Formula/planner support across multiple domains, but not proof of MyTower's implementation | Public summary confirms UW/lab advice for Advisor; full scope of the community tool is not exposed in the directory text |
+| Output detail | MyTower pages show ranked steps, skipped candidates and reasons where inspected | SDK functions expose numeric calculation contracts; not a UI page capture | No complete result schema, ranking formula or stopping rule exposed in current Tower Hub directory/Resources text |
+| Equivalence | MyTower-specific behavior | Similar planner/formula family, not identical implementation evidence | Related product/function only; no formula equivalence established |
+
+### Reconciliation
+
+- The SDK cross-check already documented in this file supports a similar greedy planner architecture for the inspected MyTower Lab Damage Path, but it does not establish identical ranking behavior for every MyTower path.
+- Tower Hub's Tower Advisor confirms another account-personalized ROI path adviser exists. Its public directory summary is not enough to reproduce its formula or ranking details.
+- Tower Hub's community Effective Paths link is a separate third-party tool listing; it should not be merged with Tower Advisor or the pinned SDK package.
+- The exact MyTower route catalogue remains incomplete. Bot Paths and Module Paths are still discovery leads with no verified route slugs/configurations in the current capture.
+
+Sources: [Tower Hub Resources](https://www.tower-hub.com/resources) · [Tower Hub Tools](https://www.tower-hub.com/tools) · [SDK Effective Paths source directory](https://github.com/TmRxJD/TheTowerSDK/tree/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/effective-paths).
