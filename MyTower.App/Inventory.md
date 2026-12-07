@@ -727,6 +727,7 @@ Scope: all 21 files listed in `MyTower.App/` on `TestAccount`. This is a file-le
 | `Help.md` | Ultimate Weapons article deeply captured; other Help articles not copied | One related SDK formula/source reference; not a substitute for article text | No Help article-equivalent source captured | Enumerate and inspect every accessible Help article; keep inaccessible article content unknown |
 | `Inventory.md` | Route and feature inventory | Cross-source catalogues linked | Cross-source catalogues linked | Keep updating from each completed file batch; do not treat route leads as inspected pages |
 | `LabBacklog-Crosswalk-2026-12-07.md` | 18 complete + 1 partial; 211 detail candidates | 234 runtime records and SDK exceptions crosswalked | 230-lab wiki / 217-lab calculator scopes recorded | 211 candidate detail pages still not captured; identity aliases require review |
+| `Priority-Roadmap.md` | P1–P3 priority definitions and completed 211-candidate cross-source reconciliation | P0 and P4–P9 intentionally undefined; MyTower direct-page capture remains separate |
 | `LabIndex.md` | 230 MyTower discovery names | SDK name/category mapping | Tower Hub category references | 10 MyTower-only and 14 SDK-only normalized names remain to identity-resolve; no candidate auto-promoted to a captured table |
 | `Labs.md` | 18 complete tables + 1 partial | 234 runtime records; pinned catalogue and timing conflicts reviewed | 230 wiki labs / 217 calculator labs; timing cross-check | 211 detail candidates remain; two time discrepancies preserved, not resolved |
 | `Modules.md` | Standalone MyTower module detail pages not captured | 52 named records; 72 chart entries + 1 Core data-only exception | Four families total 73; text capture exposes only first 10 rows per family | Remaining Tower Hub row values and full MyTower module pages need capture; Critical Chance rarity mismatch remains |
@@ -880,3 +881,14 @@ Scope rechecked: all 23 files in `MyTower.App`: 21 Markdown files and two SDK Wo
 ## Labs P1 mastery-effect reference — Health Mastery — 2026-12-07
 
 [Labs.md](Labs.md) now records Tower Hub's complete Health Mastery effect progression (levels 0–9) and its activation condition. The pinned SDK 0.14.1 independently identifies the 9-level `health_mastery` record. The shared Mastery Lab coin/time schedule remains in [Cards.md](Cards.md); no duplicated cost schedule or MyTower route capture is claimed. MyTower direct-table coverage remains 18 complete + one partial, and the 211-candidate capture backlog remains open.
+
+
+## P1–P3 priority processing — 2026-12-07
+
+- Added [Priority-Roadmap.md](Priority-Roadmap.md) as the central status and priority ledger for P1 (34), P2 (52) and P3 (125).
+- Completed cross-source identity reconciliation for all 211 candidates against the pinned TheTowerSDK 0.14.1 catalogue and Tower Hub's separate 230-lab wiki / 217-lab v29 calculator inventories.
+- Disposition: 205 candidates have SDK per-level arrays; four remain SDK identity-only; two remain explicit subject/name review cases. All six exceptions remain visible and unresolved; no level arrays or semantic joins were fabricated.
+- Added Tower Hub's first 10 Vampire Enemy Attack rows to Labs.md and cross-checked the displayed costs/durations against SDK 0.14.1. The remaining 20 Tower Hub rows were not exposed.
+- Tower Hub detail-page fallback coverage is now 16 lab candidates (15 multi-level first-10 tables plus one complete one-level table). Health Mastery effect values are a separate effect reference.
+- Backlog de-duplication: P1–P3 cross-source reconciliation backlog is 0/211. The separate MyTower direct-page capture backlog remains 211 uninspected routes, alongside 18 complete and one partial direct MyTower table. External reference work is not subtracted from direct capture.
+- No canonical GKB or main branch changes were made. These are TestAccount source notes only.
