@@ -750,3 +750,90 @@ SDK constants `BOT_PLUS_MAX_LEVEL_V29` are `[20, 20, 25, 9, 20]` in order Flame,
 | Bot+ source reference | SDK and Tower Hub only; not a substitute for MyTower page capture |
 
 The Bot data model and source constants are now revalidated, but the direct MyTower capture backlog is still open.
+
+
+## SDK mechanics implementation cross-check — pinned 0.14.1 / game fixture v29.0.0 — 2026-12-07
+
+The pinned SDK source was reopened beyond the bot stat catalog. The implementation and its versioned facts fixture expose several additional model rules. These are **SDK implementation claims and regression-test targets**, not independent proof that the live game behaves identically. The tests compare implementation to the SDK's own `facts/v29.0.0` fixtures; passing or existing tests do not turn the fixture into an independent game capture.
+
+### Cooldown, duration and uptime model
+
+| Bot family | SDK model | Caps / caveat |
+|---|---|---|
+| Flame cooldown | `max(5, max(30, 75 − 3 × purchasedLevel) − cooldownLabLevel)` seconds | Base stat bottoms at 30s; cooldown lab has a 5s floor; Flame duration is fixed at 3s and has no Duration stat/lab |
+| Thunder cooldown | `max(50, 120 − 3 × purchasedLevel − cooldownLabLevel)` seconds | Cooldown stat level 0–15; cooldown lab 0–25 |
+| Golden / Amplify / Bot Bot cooldown | `max(50, 120 − 3 × purchasedLevel − cooldownLabLevel)` seconds | Same standard cooldown floor and lab cap |
+| Thunder duration | `min(15, 5 + 0.5 × purchasedLevel)` seconds | 0–20; no Duration lab in the SDK fixture |
+| Golden / Amplify / Bot Bot duration | `20 + 0.5 × purchasedLevel + 0.5 × durationLabLevel` seconds | Purchased duration 0–30; Duration lab 0–20 |
+| Flame uptime | `3 / cooldownSeconds` | Uses fixed 3s duration |
+| Other Bot uptime | `durationSeconds / cooldownSeconds` | Uses the corresponding duration and cooldown values |
+
+These are SDK formula helpers in `src/mechanics/bots/compute.ts` and `src/mechanics/bots/amplification.ts`, cross-checked against the catalog by `tests/mechanics/bots-match-the-catalog.test.ts`. They are not MyTower's Estimated coverage calculation.
+
+### Bot Bot base amplification model
+
+The SDK's v29.0.0 fixture states that the base Bot Bot Bonus affects only three other base-Bot effects while an enemy is inside Bot Bot range:
+
+- Amplify Bot damage bonus
+- Golden Bot coin bonus
+- Thunder Bot linger
+
+It explicitly excludes Flame Bot damage reduction. The model is:
+
+`instantaneous effect = base effect × (inside active Bot Bot range ? Bot Bot Bonus : 1)`
+
+For an averaged estimate, the fixture expresses:
+
+`expected effect = base effect × (1 + (Bot Bot Bonus − 1) × P)`
+
+where `P` is the probability/fraction of enemy-instants inside Bot Bot's active radius. The SDK implementation estimates `P` from temporal overlap and a spatial term; it is not simply the bot's own uptime or its raw displayed range. Bot Bot's **Maximum Power** Bot+ is a different effect and must not be folded into this base Bonus calculation.
+
+### Bot+ is not one shared multiplier on each Bot's base stat
+
+The SDK maps Bot+ abilities to separate effect axes based on their descriptions:
+
+| Bot | Bot+ | SDK effect axis / description | Not equivalent to |
+|---|---|---|---|
+| Flame | Wildfire | Extra damage amplification on enemies hit by Flame Bot | Flame's base Damage Reduction |
+| Thunder | Titan Shock | Permanent enemy attack-speed decrease, scaled by enemy mass digit count in the fixture description | Thunder's base Linger slow |
+| Golden | Bonus Cells | More Cells from Elites killed in Golden Bot range | Golden's base coin multiplier |
+| Amplify | Echoing Shot | Tower Bullets count as multiple bullets; UW projectiles receive one-third of that boost | A flat multiplier on all damage sources |
+| Bot Bot | Maximum Power | Boosts other Bots' Bot+ abilities | Bot Bot's base Bonus on the three effects above |
+
+This is why the Bot+ unlock and medal tracks stay separate from the four base stat tracks. The SDK's planner additionally uses player-set weights for off-axis effects (e.g. cells versus coins, survivability versus damage); those weights are modelling choices, not game constants.
+
+### SDK range and coverage model — keep separate from MyTower Estimated coverage
+
+The SDK facts fixture describes the following model:
+
+- Tower factor interpolates from 0.7 to 1.3 as internal tower max-distance moves from 3 to 12 world units (30m to 120m display scale).
+- Bot effect radius: `(rangeStat / 10) × towerFactor × 0.5` world units.
+- Bot roaming-disc radius: `1.3 × sqrt(towerMaxDistanceWorldUnits)`.
+- Instantaneous spatial share of that roam disc: `clamp01((botWorldRadius / botRoamRadius)²)`.
+
+The SDK source explicitly cautions that this last spatial share is **not** the probability that an enemy is in range: enemies are not uniformly distributed over the roam disc, and the Bot Bot must also be active. The full application fraction has temporal and spatial components. Do not substitute this SDK estimate for MyTower's displayed Estimated coverage; MyTower's coverage algorithm remains undisclosed in the captured pages.
+
+The SDK fixture also identifies external range inputs: Singularity Harness adds to the five Range slots; Vault Bot Range is additive; the Vault cooldown-slider unlock permits selected cooldown levels and is not itself a stat multiplier. These remain SDK-side model inputs, not MyTower table observations.
+
+### Source/test coverage and limitations
+
+| SDK source | What it establishes | What it does not establish |
+|---|---|---|
+| `facts/v29.0.0/bots.json` | Five-bot grouping, 20 stat slots, stat names/caps/curves, Bot+ levels/cost formulas, Synchronicity unlock/slot costs, separate purchased and selected levels | Independent proof of live-game behavior beyond the SDK's versioned fixture provenance |
+| `facts/v29.0.0/bot-formulas.json` | Benefit-slot mapping, cooldown/duration lab operations, uptime, Bot Bot amplification targets, range/roam model, Bot+ descriptions and external terms | MyTower's private/internal calculation implementation |
+| `tests/data/bots-reference-values.test.ts` | SDK catalog curves and medal ladders are checked against the versioned fixture | Independent external validation; it is a regression test against bundled facts |
+| `tests/mechanics/bot-formulas-match-the-game.test.ts` | SDK formula helpers are checked against the bundled formula fixture, including lab-slot mapping, uptime, Bot Bot amplification and geometry | A fresh APK/game capture performed in this documentation pass |
+| `src/save/bots/read.ts` | Save reader distinguishes purchased `levels` from `selectedLevels`, remaps save order to display order, reads per-bot cooldown-selected lab keys, and supports three presets | The user's save values as universal bot constants |
+
+### Tower Hub page snapshot date discrepancy
+
+The opened Tower Hub HTML pages for Golden, Amplify, Thunder and Bot Bot currently show **Last verified 2026-07-29**. An earlier indexed capture recorded a later date for several Bot pages (2026-11-01). Preserve these as separate page/index snapshots; the opened HTML date does not overwrite the prior indexed capture. The opened Bot Bot page still has the internally conflicting 30-level / +0.5 Bonus narrative and 25m / 18-level Range, while its visible rows and overview totals align with the pinned SDK's 19-level / +0.05 Bonus and 20-level / 20m-base Range. No winner is selected for the older page conflict.
+
+Sources at the pinned SDK commit:
+- [Bot catalog](https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/bots/data.ts)
+- [Bot mechanics fixture](https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/facts/v29.0.0/bot-formulas.json)
+- [Bot stat fixture](https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/facts/v29.0.0/bots.json)
+- [Bot range model](https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/bots/effective-range.ts)
+- [Bot geometry model](https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/bots/geometry.ts)
+- [Bot save reader](https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/save/bots/read.ts)
+- [Tower Hub Bots overview](https://www.tower-hub.com/wiki/bot) · [Golden](https://www.tower-hub.com/wiki/bot/golden-bot) · [Amplify](https://www.tower-hub.com/wiki/bot/amplify-bot) · [Thunder](https://www.tower-hub.com/wiki/bot/thunder-bot) · [Bot Bot](https://www.tower-hub.com/wiki/bot/bot-bot)
