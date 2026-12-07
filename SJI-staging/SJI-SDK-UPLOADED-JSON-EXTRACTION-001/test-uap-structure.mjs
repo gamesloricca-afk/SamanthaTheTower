@@ -36,23 +36,24 @@ const sectionMarkdown = UAP_PRESENTATION_SECTIONS
   .map((section, index) => `## ${index + 1}. ${section}\n\nSection status: NOT_INSPECTED`)
 .join("\n\n");
 const sectionResult = validateUapMarkdownSections(sectionMarkdown);
-assert.equal(sectionResult.valid, true, sectionResult.errors.join("\\n"));
+assert.equal(sectionResult.valid, true, sectionResult.errors.join("\n"));
 assert.equal(sectionResult.sectionHeadings.length, 16);
 
-const missingSection = sectionMarkdown.replace("## 9. Bots\\n\\nSection status: NOT_INSPECTED\\n\\n", "");
+const missingSection = sectionMarkdown.replace("## 9. Bots\n\nSection status: NOT_INSPECTED\n\n", "");
 assert.equal(validateUapMarkdownSections(missingSection).valid, false, "Missing UAP section must fail");
 
 const duplicatedSection = sectionMarkdown.replace(
-  "## 9. Bots\\n\\nSection status: NOT_INSPECTED",
-  "## 9. Bots\\n\\nSection status: NOT_INSPECTED\\n\\n## 9. Bots\\n\\nDuplicate",
+  "## 9. Bots\n\nSection status: NOT_INSPECTED",
+  "## 9. Bots\n\nSection status: NOT_INSPECTED\n\n## 9. Bots\n\nDuplicate",
 );
 assert.equal(validateUapMarkdownSections(duplicatedSection).valid, false, "Duplicate UAP section must fail");
 
 const reorderedSection = sectionMarkdown.replace(
-  "## 8. Guardians & Chips\\n\\nSection status: NOT_INSPECTED\\n\\n## 9. Bots\\n\\nSection status: NOT_INSPECTED",
-  "## 9. Bots\\n\\nSection status: NOT_INSPECTED\\n\\n## 8. Guardians & Chips\\n\\nSection status: NOT_INSPECTED",
+  "## 8. Guardians & Chips\n\nSection status: NOT_INSPECTED\n\n## 9. Bots\n\nSection status: NOT_INSPECTED",
+  "## 9. Bots\n\nSection status: NOT_INSPECTED\n\n## 8. Guardians & Chips\n\nSection status: NOT_INSPECTED",
 );
 assert.equal(validateUapMarkdownSections(reorderedSection).valid, false, "Out-of-order UAP sections must fail");
+
 
 const result = validateUap0141(uap);
 assert.equal(result.valid, true, result.errors.join("\n"));
