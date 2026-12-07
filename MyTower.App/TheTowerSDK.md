@@ -272,7 +272,7 @@ The pinned SDK 0.14.1 contains two distinct Vault source layers; earlier notes t
 
 - **Legacy API tree:** `src/data/vault/tree.ts` describes Power and Harmony only: 46 Power nodes / 112 cost entries / 4,560 Keys and 48 Harmony nodes / 48 cost entries / 745 Keys. Combined legacy API representation: 94 nodes, 160 cost entries, 5,305 literal Keys. No Enemy tree is present in this API layer.
 - **Versioned v29.0.0 reference:** `src/data/generated/vault-v29.generated.ts` separately defines Power (47 nodes / 223 levels / 11,405 Keys), Harmony (33 / 65 / 1,305), and Enemy (36 / 1,080 / 59,832). Combined: 116 nodes, 1,368 levels, 72,542 node-level Keys plus 445 group-unlock Keys = 72,987.
-- **Verification boundary:** this generated file explicitly sets `VAULT_V29_VERIFIED = false`; its provenance says 80/80 nodes were cross-confirmed against MyTower.app, while in-game spot-checks remain pending. Do not present it as verified game behavior.
+- **Verification boundary:** this generated file explicitly sets `VAULT_V29_VERIFIED = false`; its provenance says 80/80 nodes were cross-confirmed against MyTower.app. That count equals Power + Harmony (47 + 33), not the full 116-node dataset, so the 36-node Enemy tree is outside that stated 80-node cross-check. In-game spot-checks remain pending. Do not present it as verified game behavior.
 
 The generated v29.0.0 structure and aggregate costs match Tower Hub's v29.0.1 headline counts and totals. This is structural/aggregate corroboration, not two independent in-game verifications. The separate legacy API tree is not the right dataset for comparing the current v29 tree structure.
 
