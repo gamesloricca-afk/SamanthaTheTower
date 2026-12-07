@@ -443,3 +443,8 @@ Sources:
 - [SDK tier data — pinned 0.14.1](https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/tiers/data.ts)
 - [SDK enemy stat model — pinned 0.14.1](https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/enemies/stats-simplified.ts)
 - [SDK elite spawn model — pinned 0.14.1](https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/enemies/elite-spawn-chance.ts)
+
+
+## Vault glossary aggregate conflict — 2026-12-07
+
+The current Tower Hub Glossary search result states **73,022 Keys** and **67 Harmony levels**, while Tower Hub's dedicated Vault wiki and Vault Planner state **72,987 Keys**; the dedicated wiki lists Harmony at **65 levels**. The dedicated wiki gives 72,542 node-level Keys plus 445 group-unlock Keys. Preserve the glossary statement as a separate conflicting source extract; no missing 35-Key rows or two Harmony levels are inferred. See [Vault.md](Vault.md#tower-hub-internal-vault-total-discrepancy--2026-12-07) for the source comparison and the SDK generated tree's unverified flag.
