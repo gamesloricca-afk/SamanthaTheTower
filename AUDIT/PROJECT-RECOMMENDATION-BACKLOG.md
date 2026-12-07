@@ -765,3 +765,41 @@ This section is the current status overlay. Earlier entries are retained as hist
 
 
 - **Post-write verification update (2026-12-07):** All updated report-standard documents on TestAccount and the four related AUDIT tracking documents were re-fetched. Presentation contract and single combined Bots-Tourney table verified. Documentation closeout is complete; field/formula reconciliation and ten-section golden-output acceptance remain open.
+
+## 2026-12-07 — SJI attachment handoff and live-test decision (current status overlay)
+
+This addendum supersedes any earlier REC-SJI-REPORT-001 next-step wording that treats a fresh live attachment run as the required next gate. Historical entries above are retained as contemporaneous records.
+
+### REC-SJI-ATTACHMENT-HANDOFF-001 — Static handoff reconciliation; live test deferred
+
+- **Category:** SJI attachment ingestion / acceptance evidence
+- **Priority:** P3
+- **Status:** COMPLETED — static evidence reconciliation and task documentation verified. LIVE ATTACHMENT ACCEPTANCE DEFERRED BY PROJECT OWNER; not passed.
+- **Origin:** Project Owner authorization for the task and subsequent instruction on 2026-12-07 to skip live testing.
+- **Evidence:** TestAccount/SJI-staging/SJI-ATTACHMENT-HANDOFF-ACCEPTANCE-001/ contains the acceptance matrix, source/report reconciliation, test plan, validation results, and project records. All eight task files were re-fetched successfully. Historical TowerSDK 0.14.1 execution is evidenced for the documented 2026-12-06 Loricca session only. No current-turn attachment was available; fresh SDK execution, fresh UAP handoff, and full ten-section live report were not run.
+- **Recommendation:** Retain the static acceptance matrix as the current record. Do not reopen live attachment testing unless the Project Owner reverses the deferral decision. Continue source-bound static mapping/formula work and synthetic report tests.
+- **Affected owner:** SJI; AUDIT tracking.
+- **Dependencies:** None for static reconciliation. Reopening live acceptance requires a new Owner decision and an available attachment/runtime.
+- **Next action:** No live test scheduled. Continue non-live field/catalog/formula reconciliation under REC-SJI-REPORT-001.
+- **Approval boundary:** Static reconciliation only. No implementation changes, player-data publication, or operational declaration. Live testing explicitly deferred on 2026-12-07.
+
+### REC-SJI-REPORT-001 — superseding current status
+
+- **Status:** IN_PROGRESS — report presentation standard and UO-11 synthetic UAP golden-output validation complete (12/12 cases; 10/10 static consistency checks). Static attachment-handoff reconciliation complete. Exact field/catalog/formula reconciliation and synthetic ten-section report validation remain open. Fresh live attachment execution and live ten-section report acceptance are DEFERRED BY OWNER, not passed.
+- **Evidence:** SJI-PLAYER-REPORT-STANDARD-001 v1.1.0 defines the ten-section report. UO-11 is synthetic presentation evidence only. SJI-ATTACHMENT-HANDOFF-ACCEPTANCE-001 records historical TowerSDK 0.14.1 execution for the 2026-12-06 session and confirms no fresh current-turn SDK/report execution occurred.
+- **Next action:** Reconcile field paths/catalog/formulas against pinned TowerSDK source and complete synthetic report-level validation for all ten sections. Live testing is not a required next gate unless the Owner reverses the deferral.
+- **Boundary:** Do not label historical execution as current-turn SDK execution; do not label live attachment acceptance or Samantha operational readiness as PASS.
+
+### SJI current disposition
+
+| Workstream | Current status | Next gate |
+|---|---|---|
+| Report presentation standard | DOCUMENTED / VERIFIED | Use ten-section standard |
+| UAP presentation contract | UO-11 SYNTHETIC PASS (12/12; 10/10 static checks) | No live conformance claim |
+| Attachment handoff | STATIC RECONCILIATION COMPLETE | Live test deferred by Owner |
+| SDK execution | HISTORICAL SESSION VERIFIED ONLY | No fresh execution planned |
+| Field/catalog/formula mapping | OPEN | Static source-bound reconciliation |
+| Ten-section report acceptance | SYNTHETIC REPORT TEST OPEN; LIVE ACCEPTANCE DEFERRED | Complete synthetic report validation |
+| Samantha operational status | NOT OPERATIONAL | No operational claim permitted |
+
+Live-test deferral is a scheduling/scope decision, not a successful test result.
