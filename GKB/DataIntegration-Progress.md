@@ -1,71 +1,109 @@
 # Data Integration Progress
 
 ## Current state
-- Status: **IN PROGRESS — Domain 01 reconciled and closed from existing reviewed records; Domain 02 is next.**
+- Status: **IN PROGRESS — Domains 01–02 reconciled and closed for their reviewed ingestion passes; Domain 03 is next.**
 - Last checked: 2026-12-07
 - Canonical target: `GKB` branch only
-- Completed domains: **1/20**
-- Current domain: **Enemies (Domain 02)**
+- Completed domains: **2/20**
+- Current domain: **Battle Conditions (Domain 03)**
 - Current publishing batch: 0/100 claims
-- No canonical claims were written by this progress-update session.
+- No canonical claim files were written by this progress-update session.
 
 ## Current repository and source heads
 - Repository: `gamesloricca-afk/SamanthaTheTower`
-- `GKB` HEAD: `6a8a1bbd753f333cc570912736b3f294d73f3f5b`
-- `TestAccount` HEAD: `ec648d4ebbb9f24de01d656df867b4360f0736ff`
-- `main` HEAD observed: `4dca3d58284c37ddebd7dd18ed6066112c54c152`; not modified.
-- SDK: `thetowersdk@0.14.1`, release commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`. The exact commit resolves in the upstream repository; the TestAccount package snapshot manifest also declares version 0.14.1.
-- GRE Domain 01 source JSON at current TestAccount HEAD has blob SHA `9e254db404a2b4760d6864483b32a7a81a9fa15e`, matching the reviewed snapshot.
-- MyTower.App README at current TestAccount HEAD has blob SHA `cfbcbd24daa126da0bd9bec39b659943bb518f30`.
+- `GKB` HEAD immediately before this update: `c9cadded1ac2cb98f38f6b4bf225391026f2a76c`
+- `TestAccount` HEAD: `48d2899bae08d61e9ad138c7fa3da29e3db6e166`
+- `TestAccount` advanced from `ec648d4ebbb9f24de01d656df867b4360f0736ff` during this review; the intervening commit changed only `SJI-staging/UO-11-UAP-GOLDEN-OUTPUT-001/`. No GRE, MyTower.App, or SDK snapshot paths in scope changed.
+- `main` HEAD last observed: `4dca3d58284c37ddebd7dd18ed6066112c54c152`; not modified.
+- SDK: `thetowersdk@0.14.1`, release commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`. The exact commit resolves in the upstream repository; TestAccount's package snapshot manifest declares version 0.14.1.
+- GRE Domain 01 source JSON at current TestAccount HEAD: blob `9e254db404a2b4760d6864483b32a7a81a9fa15e`.
+- GRE Domain 02 source JSON at current TestAccount HEAD: blob `4e2419bbb156bac83e343ffdc9a5a7dcff3ae4b0`; companion Markdown `73674dd08de172fc4da63a6524d4a2ffb3bc2610`; audit blobs `b0c4c9217832857f491d215f19b4eae3cb3e7ab0` and `b35dae9dd655508a6c0395fc7fedc0c7025d5b4c`. These match the D02 staged snapshot.
+- MyTower.App `README.md` blob: `cfbcbd24daa126da0bd9bec39b659943bb518f30`; `Data.md` blob: `9186170e45336f8e9b521aa9f5d7b4f664efbf70`.
 
 ## Canonical baseline and structure
 - Canonical domain registry: 20 domains; unchanged.
-- Canonical claim files at current GKB HEAD: **5,283** across all domains.
-- Game Fundamentals claim files at current GKB HEAD: **2,362**.
-- The earlier planning baseline statement that the integration task had not yet imported claims remains true for this task; it did not mean the canonical repository had zero existing claims.
+- Canonical claim files at current GKB baseline: **5,283** across all domains.
+- Game Fundamentals claim files: **2,362**.
+- Enemies claim files: **1,407**.
 - Existing pipeline remains in place: GRE staging/review, SDK staging/review, duplicate guard, controlled previews, canonical publisher, schemas, and validators. No replacement infrastructure was created.
 
 ## Domain 01 — Game Fundamentals
 
 ### Reconciliation and prior reviewed publication
-- Domain 01 was already processed by existing GKB workflows before this integration tracker was created. The canonical review record `GKB/staging/sdk-domain-01-review/2026-12-01.md` documents the review, publication, validation, and closure with evidence gaps.
-- SDK source: `thetowersdk@0.14.1`, commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`; SDK graph generated for 2026-10-15. SDK statements remain `EXTERNAL-UNVERIFIED` unless independently established.
-- Atomic SDK batch: 42 assertions. The historical read-only duplicate report recorded 12 `NEW_CANDIDATE` and 30 `SAME_SUBJECT_REVIEW`; the 30 same-subject matches were within the incoming batch, not canonical duplicates. Manual review approved 20 and deferred 22.
-- Complete SDK node summaries: 10; all manually reviewed. They were not ten additional atomic claims. Cross-domain items, duplicate/corroborating assertions, terminology issues, implementation gaps, and the unresolved Thorns 30% vs 60% conflict were retained/deferred rather than silently merged or promoted.
-- Controlled SDK publish workflow run: `46571213567`. Of 20 approved assertions, 4 canonical files were created, 16 were skipped because their canonical claim IDs already existed, and 0 were rejected. The workflow reports full canonical validation **47 passed, 0 failed** and checked all 20 approved IDs for persistence.
+- Domain 01 was already processed by existing GKB workflows before this integration tracker was created. `GKB/staging/sdk-domain-01-review/2026-12-01.md` documents review, publication, validation, and closure with evidence gaps.
+- SDK source: `thetowersdk@0.14.1`, commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`; graph generated for 2026-10-15. SDK statements remain `EXTERNAL-UNVERIFIED` unless independently established.
+- Atomic SDK batch: 42 assertions. Historical read-only duplicate report: 12 `NEW_CANDIDATE`, 30 `SAME_SUBJECT_REVIEW`; the 30 same-subject matches were within the incoming batch, not canonical duplicates. Manual review approved 20 and deferred 22.
+- Ten complete SDK node summaries were also manually reviewed; they were not ten additional atomic claims. Cross-domain items, duplicate/corroborating assertions, terminology issues, implementation gaps, and the unresolved Thorns 30% vs 60% conflict were retained/deferred.
+- Controlled SDK publish workflow run: `46571213567`. Of 20 approved assertions, 4 canonical files were created, 16 skipped because their canonical IDs already existed, and 0 rejected. The workflow reports full canonical validation **47 passed, 0 failed** and checked all 20 approved IDs for persistence.
 - Publication commit: `009a328d94828433ee18660b4ac028065ab22237`.
-- Persisted new claim IDs: `CLM-D01-SDK-GF-017` through `CLM-D01-SDK-GF-020`.
-- Approved but already-existing IDs skipped: `CLM-D01-SDK-GF-001` through `CLM-D01-SDK-GF-016`.
-- Historical count change in that publication report: Game Fundamentals 2,358 → 2,362 (+4); all canonical claims 4,646 → 4,650 (+4).
-- Subsequent GKB comparison from publication commit `009a328...` to current HEAD `6a8a1bb...` spans 405 commits and reports **zero changes** under `GKB/domains/game-fundamentals/claims/`. Current Domain 01 claim count remains 2,362.
-- Historical duplicate-review workflows: atomic run `46384007035`, node-summary run `46384312698`; both recorded read-only checks, zero automatic approvals, zero canonical writes, and successful duplicate-guard tests.
-- GRE Domain 01 has two reviewed candidates (`CLM-D01-GF-001`, `CLM-D01-GF-002`). Both IDs and claim contents already exist in canonical GKB with the matching GRE metadata provenance. Reconciliation: **EXACT_DUPLICATE** for both; no further publication is appropriate.
-- No separate new publishing batch was executed in this session.
+- New persisted IDs: `CLM-D01-SDK-GF-017` through `CLM-D01-SDK-GF-020`; approved but already-existing IDs skipped: `CLM-D01-SDK-GF-001` through `CLM-D01-SDK-GF-016`.
+- Historical count change: Game Fundamentals 2,358 → 2,362 (+4); all canonical claims 4,646 → 4,650 (+4).
+- Compare from publication commit `009a328...` to current GKB HEAD before this update found zero changes under `GKB/domains/game-fundamentals/claims/`. Current Domain 01 count remains 2,362.
+- Historical duplicate-review workflow runs: atomic `46384007035`, node summary `46384312698`; both recorded read-only checks, zero automatic approvals, zero canonical writes, and successful duplicate-guard tests.
+- GRE Domain 01 candidates `CLM-D01-GF-001` and `CLM-D01-GF-002` already exist in canonical GKB with matching claim content and GRE metadata provenance: `EXACT_DUPLICATE`; no republish.
+- GRE Domain 01 inventory: 53 metadata type records (16 named/non-generated, 37 compiler-generated/helper); 49 decoded constant candidates remain unverified. Metadata format v39 is not a game release version.
+- MyTower.App is an independent fan-made reference and is absent from the canonical source registry. No Domain 01-specific MyTower capture was imported.
+- Remaining gaps: live-game validation of SDK assertions; applicable game release for GRE metadata; independent validation of decoded constants; unresolved Thorns conflict and cross-domain/deferred assertions.
+- Outcome: **CLOSED for the reviewed ingestion pass**. No claims from Domain 01 were newly persisted by this progress-update session.
 
-### Domain 01 source coverage and gaps
-- GRE Domain 01: 53 metadata type records (16 named/non-generated and 37 compiler-generated/helper records); structural inventory is complete. The metadata identifies no game release version. The audit lists 49 decoded constant candidates; these remain candidates and are not promoted to runtime facts.
-- GRE declarations support claims about the inspected metadata artifact only. Field/method names and signatures do not establish runtime behavior.
-- MyTower.App is an independent fan-made reference. Its current README documents route/reference coverage, but it is not listed in the canonical source registry. Do not import MyTower claims until source governance is handled. No Domain 01-specific MyTower capture was established in this pass.
-- Remaining Domain 01 gaps: live-game validation of SDK reference assertions; identification of the GRE binary's applicable game release; independent validation of decoded numeric constants; resolution/routing of the Thorns 30% vs 60% conflict and other deferred/cross-domain assertions.
-- Domain outcome: **CLOSED** based on the existing reviewed publication record, passing validator result, persistence report, and unchanged current Domain 01 claim files. No new claims are counted as persisted by this session.
-
-### Domain 01 ledger
 | Domain | Extracted | Staged | Reviewed | Validated | Published | Persisted | Status / gaps |
 |---|---:|---:|---:|---:|---:|---:|---|
-| 01 Game Fundamentals | 42 atomic SDK assertions + 2 GRE candidates (10 node summaries are supplemental) | 44 primary candidates | 42 SDK decisions + 2 GRE approvals | 20 approved SDK assertions; historical full validator 47 passed / 0 failed | 4 created; 16 existing IDs skipped | 4 historical net-new claims | CLOSED; live behavior, game-version, decoded constants, source conflict, and cross-domain gaps remain |
+| 01 Game Fundamentals | 42 atomic SDK assertions + 2 GRE candidates (10 node summaries supplemental) | 44 primary candidates | 42 SDK decisions + 2 GRE approvals | 20 approved SDK assertions; historical full validator 47 passed / 0 failed | 4 created; 16 existing IDs skipped | 4 historical net-new claims | CLOSED; live behavior, game-version, decoded constants, source conflict, cross-domain gaps remain |
 
 ## Domain 02 — Enemies
-- Active domain; not yet reconciled in this session.
-- Current GKB contains 1,407 Enemies claim files, so all source candidates must be reconciled against a substantial existing canonical set.
-- TestAccount contains GRE Domain 02 exports, audit records, evidence claims/conflicts, and existing GKB staging/review artifacts. Re-read their current contents and compare their source commit/blob identities before deciding whether any historical staging is still valid.
-- Next action: inspect current GRE Domain 02 evidence, source registry, existing canonical Enemies claims, review decisions, conflicts, prior publication records, and the matching TestAccount/MyTower/SDK evidence. Reconcile before staging or publishing. Do not assume previously staged candidates are still new.
+
+### Source inspection and identity
+- The current TestAccount GRE export and both audit files have the same blob SHAs as the pinned GKB staging snapshot `TestAccount-8991fb9b`; the source snapshot commit is `8991fb9bcfbe309b4d41ec17b021886cec825e58`.
+- GRE metadata format v39; source binary identity SHA-256 recorded as `8266355fab717d91b51482122b66551afc62502b0f62fd8527930962cbefe81c`. It is not mapped to a public game release.
+- Structural inventory: 31 type records (21 named/non-generated, 10 compiler-generated/helper), 387 fields, 244 methods, 37 properties. Type-reference resolution: 0/387 field types, 243/244 method return types, 113/131 method parameter types.
+- GRE inventory records 103 `DECODED_CANDIDATE` fields. These are not promoted to runtime facts. Method/field declarations do not establish runtime behavior.
+- SDK source pinned to `thetowersdk@0.14.1`, commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`; no other SDK version was mixed into the review.
+- MyTower.App `Data.md` includes an indexed Elite Spawns table with selected tier/wave threshold rows. The README distinguishes indexed reference captures from current direct MyTower page access. MyTower is absent from `GKB/sources/source-registry.json`; no MyTower values were imported. Its fan-made status and requested linkback/attribution need source-governance review before future use.
+- The current source registry also does not list Towerstats or Tech Tree Games as separate source identities, although historical D02 canonical claims cite them. This is recorded as a governance gap; no source registry changes were made in this pass.
+
+### Reconciliation
+- GRE's seven-record candidate envelope: five `EXACT_DUPLICATE` mappings to `CLM-D02-EN-001` through `CLM-D02-EN-005`; DamageReductionResult fields are `SAME_SUBJECT_REVIEW` against Combat Mechanics claim `CLM-D04-DR-006`; the status/crowd-control record was previously published as `CLM-D02-EN-006`. No extra declaration claim was justified.
+- The prior GRE follow-up publisher report records 1 created, 5 skipped, 0 rejected.
+- Legacy SDK reconciliation reviewed 19 `POTENTIAL_TEXT_MATCH` groups and five `SAME_SUBJECT_REVIEW` groups. Four detailed same-subject groups were re-opened against exact SDK source paths/blobs. Distinct helper/formula scopes were preserved; no automatic merge or deletion.
+- Fleet source packet `GKB/reports/domain-02-fleet-publish-report-2026-12-02.json`: 7 created, 0 skipped, 0 rejected (`CLM-D02-FLEET-001` through `CLM-D02-FLEET-007`).
+- Fleet Thorns source packet `GKB/reports/domain-02-fleet-thorns-publish-report-2026-12-03.json`: 4 created, 0 skipped, 0 rejected (`CLM-D02-FAN-001`, `CLM-D02-REDDIT-001`, `CLM-D02-TOWERHUB-001`, `CLM-D02-DEV-001)). The three fan/community claims remain `CONFLICTING` in the open Thorns source conflict. The official claim is `VERIFIED` only as a statement in the V28.3 patch notes; 15% effectiveness is not converted to 85% resistance.
+- Tower Hub escort follow-up `GKB/reports/reviewed-source-followup-d02-fleet-escort-publish.json`: 2 created, 0 skipped, 0 rejected (`CLM-D02-TOWERHUB-ESCORT-001`, `CLM-D02-TOWERHUB-ESCORT-002)); both remain `EXTERNAL-UNVERIFIED`.
+- The 10–14 escort range in `CLM-D02-TOWERHUB-ESCORT-001` is from Tower Hub's page last verified 2026-07-29. Earlier `CLM-D02-FLEET-007` records Tower Hub's 10–15 range with no page date. Preserve both as a same-subject/source discrepancy; do not select a value. Towerstats separately reports 10–14.
+- Compare from the 2026-12-02 D02 closure baseline `507d81c...` to current GKB HEAD before this update found exactly six subsequent D02 claim additions: the four Thorns claims and two escort claims. No D02 claim files were modified in that comparison.
+- Current canonical Enemies claim count: **1,407**.
+
+### Validation and persistence
+- Existing D02 closure report `GKB/reports/domain-02-enemies-final-closure-2026-12-02.md` documents the initial ingestion-pass closure at 1,401 Enemies claims, with open conflicts and runtime gaps.
+- The later Fleet source and Fleet Thorns workflows use the existing reviewed-source normalizer, canonical publisher, canonical-record/search checks, duplicate guard, and canonical integrity audit.
+- Persisted integrity reports for the Thorns and escort follow-up batches show `PASSED_WITH_WARNINGS`, **0 errors**, and respectively 7,436 and 7,438 warnings. These are integrity-audit results, not a claim that every warning is a defect or that the full GKB validator was rerun in this session.
+- The earlier D02 closure report records GKB Regression, GKB Origin, and GRE Structural Inventory checks passed on its preceding report commit. The closure report itself noted its own CI result was pending at that time.
+- Current D02 claim files are present on GKB. Historical batch net growth after the 1,394-claim checkpoint: +7 Fleet source claims; the later thorns and escort follow-ups add +6; the earlier GRE follow-up adds 1 relative to its pre-follow-up checkpoint. Current domain count is 1,407.
+- No D02 canonical files were written by this progress-update session.
+
+### Conflicts and remaining evidence gaps
+- Fleet Thorns conflict `CNF-D02-EN-001-THORNS-RESISTANCE` remains OPEN: SDK/Tower Hub report 85%; Fandom/Reddit report 90%; official V28.3 patch notes state 15% effectiveness and remaining-health calculation, not a resistance percentage. The SDK calculator's 0.85 implementation and nearby 15%-effectiveness wording remain internally inconsistent; no winner is selected.
+- Fleet main-unit population cap remains unresolved: SDK/Towerstats/Fandom say Fleet units consume normal slots; Tower Hub reports the opposite. Official V28.3 evidence confirms a separate escort/support cap but does not establish Fleet main-unit slot accounting or numeric escort cap.
+- Escort range statements remain source-specific: Towerstats 10–14; Tower Hub 10–15 in an undated claim and 10–14 in its 2026-07-29 claim. Preserve the discrepancy.
+- GRE metadata v39 is not a game version; the 103 decoded constants, spawn curves, remote-config values, and native method behavior remain unverified.
+- Source-governance gaps: Towerstats and Tech Tree Games are not separately listed in the current source registry; MyTower.App is also absent. Do not import further claims from these sources until their governance/attribution is reviewed.
+- Outcome: **CLOSED for the inspected snapshots and reviewed ingestion pass, with the above conflicts and evidence/governance gaps retained.** Reopen if a new GRE snapshot, new pinned SDK, developer clarification, or controlled version-matched player test adds material evidence.
+
+| Domain | Extracted / reviewed scope | Staged | Reviewed | Validated | Published | Persisted | Status / gaps |
+|---|---|---:|---:|---:|---:|---:|---|
+| 02 Enemies | 7 GRE candidates; 19 potential-text and 5 same-subject SDK groups; 7 Fleet + 4 Thorns + 2 escort source claims | Existing GRE/SDK and reviewed-source batches | All seven GRE candidates reconciled; legacy groups reviewed; 13 external source claims explicitly approved | Integrity audits: 0 errors, 7,436 / 7,438 warnings; historical structural/regression/origin checks as noted | 1 GRE follow-up + 7 Fleet + 4 Thorns + 2 escort claims across historical batches | Current Enemies count 1,407 | CLOSED; Thorns/cap/escort-range conflicts, GRE runtime/version limits, and source governance gaps remain |
+
+## Domain 03 — Battle Conditions
+- Active domain; next in the required sequence.
+- Current canonical Battle Conditions claim count: 36.
+- A prior closure report is present: `GKB/reports/domain-03-battle-conditions-final-closure-2026-12-01.md`. Re-open its full source and validation evidence, compare its source snapshot and claims against current branch heads, and reconcile any later changes before deciding whether Domain 03 can be closed from existing records.
+- Next action: re-read the full Domain 03 closure report, GRE exports/audits/evidence, current canonical claims, SDK v0.14.1 references, source registry, and any MyTower captures. Do not assume the prior report is current without branch/blob checks.
 
 ## Batch log
-- No publishing batch was executed by this integration-update session.
-- Historical Domain 01 batch/workflow details are recorded above. Historical publication is distinguished from work performed in this session.
-- For each new batch, record source and commit/version; candidate counts by reconciliation class; review decisions; validation commands and actual results; published claim IDs; commit SHA; canonical before/after counts; unresolved conflicts and gaps.
+- No publishing batch was executed by this progress-update session.
+- Historical Domain 01 and Domain 02 batches are recorded above and distinguished from work performed in this session.
+- For each new batch, record source and commit/version; candidate counts by reconciliation class; review decisions; actual validation results; published IDs; commit SHA; canonical before/after counts; unresolved conflicts and gaps.
 
 ## Planning artifact status
 - `DataIntegration-Plan.md`: present on GKB; unchanged.
-- `DataIntegration-Progress.md`: updated to reflect the actual existing Domain 01 workflow/persistence evidence and current Domain 02 starting point.
+- `DataIntegration-Progress.md`: updated to reflect actual Domain 01 and Domain 02 reviewed/persisted records and current Domain 03 starting point.
 - No other files were created or modified by this progress update.
