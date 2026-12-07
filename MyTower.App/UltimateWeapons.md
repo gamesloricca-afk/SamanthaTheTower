@@ -347,3 +347,24 @@ Sources:
 - [Tower Hub opened ILM HTML snapshot](https://www.tower-hub.com/wiki/uw/inner-land-mines)
 - [Tower Hub indexed v29.0.5 ILM snapshot](https://www.tower-hub.com/wiki/uw/inner-land-mines)
 - [Pinned SDK ILM stone ladders](https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/ultimate-weapons/stones.data.ts)
+
+
+## MyTower individual UW direct-route retry — 2026-12-07
+
+A fresh direct-page retry was made for the seven individual UW routes not represented by numeric MyTower table captures. This is a retrieval/access audit only; it does not imply that any route is absent from the site.
+
+| UW route | Direct page result in this pass | Numeric table extracted |
+|---|---|---:|
+| Black Hole | Not accessible to the current reader | No |
+| Chain Lightning | Not accessible to the current reader | No |
+| Death Wave | Page shell indexed; zero readable lines | No |
+| Golden Tower | Page shell indexed; zero readable lines | No |
+| Inner Land Mines | Not accessible to the current reader | No |
+| Smart Missiles | Not accessible to the current reader | No |
+| Spotlight | Not accessible to the current reader | No |
+
+The same retrieval pass re-opened the Help article, which remains readable and reiterates that each UW has three ordinary upgrade tracks and a separate Plus table. The Help page does not supply the per-level stone-cost rows needed to replace the individual table captures. The current indexed evidence therefore still supports only the existing Chrono Field and Poison Swamp snapshots; it does not support filling the seven missing weapon tables from Help prose or from SDK/Tower Hub aggregates.
+
+**Result:** seven routes attempted; five inaccessible and two page-shell-only; zero new numeric table rows. Existing direct table coverage remains 2/9 UWs, with all nine UW+ numeric tables unextracted. Keep the SDK 0.14.1 and Tower Hub cross-reference as separately labelled reference evidence. Do not infer missing MyTower values.
+
+Source links: https://mytower.app/uws/Black%20Hole ; https://mytower.app/uws/Chain%20Lightning ; https://mytower.app/uws/Death%20Wave ; https://mytower.app/uws/Golden%20Tower ; https://mytower.app/uws/Inner%20Land%20Mines ; https://mytower.app/uws/Smart%20Missiles ; https://mytower.app/uws/Spotlight ; https://mytower.app/help/ultimate-weapons
