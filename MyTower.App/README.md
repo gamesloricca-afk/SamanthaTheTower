@@ -476,3 +476,8 @@ Modules.md now records that Tower Hub and SDK 0.14.1 apply Core UW Damage [x] su
 ## Vault source conflict — 2026-12-07
 
 Vault.md now records a Tower Hub internal aggregate discrepancy: the dedicated Vault wiki/Planner and SDK generated tree show 72,987 Keys / 65 Harmony levels, while Tower Hub's Glossary states 73,022 Keys / 67 Harmony levels. SDK generated Vault data remains explicitly unverified in-game; the 35-Key difference is unresolved and no values are inferred.
+
+
+## Vault node-cost appendix completion — 2026-12-07
+
+Vault.md now contains all 116 SDK-generated v29.0.0 node entries and all 1,368 per-level Key-cost rows, with group unlock costs and dependencies. This completes the pinned SDK cost-reference table, not the MyTower direct page capture or every per-level effect description. The generated SDK data remains explicitly unverified in-game; Tower Hub's internal 72,987 vs 73,022 total conflict remains documented.
