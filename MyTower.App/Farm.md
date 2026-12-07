@@ -70,3 +70,60 @@ The indexed empty-state example displays Runs (0 of 0) and prompts the user to p
 The direct page excerpt does not reveal the complete run record schema, exact macro metrics, aggregation formulas, archive semantics, or live-run pin behavior. Keep the previously reported module-shards/hour, reroll-shards/hour, tags, and run-sharing items marked as community-announcement leads until their live UI is inspected.
 
 Source: https://mytower.app/farm
+
+
+## Cross-source run-history comparison — TheTowerSDK 0.14.1 and Tower Hub — 2026-12-07
+
+This section compares run-tracking concepts and save-derived fields. It does not treat any example run, personal tracker dashboard, or derived farming rate as a universal game constant.
+
+### TheTowerSDK 0.14.1 — actual save history reader vs illustrative tracker demo
+
+Pinned source identity: `thetowersdk@0.14.1`, release commit `9a95672578fa064d71ddd54fad2ce5027a310b3a` (2026-11-06).
+
+The SDK contains a real save-history reader at `src/save/battle/history.ts`:
+
+- `findBattleHistoryItems` locates the save's BattleHistory collection and reads the collection's live `_size`, not its backing-array capacity. This prevents stale unused slots from being imported as runs.
+- `looksLikeBattleRun` accepts entries with identifying fields such as tier, wave, battle date, tournament flag, killed-by, or coins earned.
+- `listImportableBattleRuns` returns normalized entries from the decoded save.
+- `countImportableBattleRuns` counts only entries passing that predicate.
+- The SDK's save decoder exposes the importable battle-run count alongside the decoded root.
+
+The source also exposes report-field mapping in `src/save/battle/report-fields.ts`. Core run fields used by the SDK include tier, wave, real-time duration, battle date, tournament state, killed-by, coins earned, cells earned and reroll shards earned. Extended report fields include enemy counts and kill causes, enemy hits, free upgrades, coins by source, gems/medals/shards/modules fetched, level skips, and several UW/Bot interaction counters. Some values are read through version-compatible save-key aliases; others are derived. Specifically, coins/hour, cells/hour and reroll-shards/hour are calculated from the matching amount divided by run duration, while coins/kill uses coins divided by total enemies.
+
+**Important distinction:** the SDK's `site/src/lib/demos/RunTrackerDemo.svelte` uses five illustrative sample rows (tier, wave, seconds, coins, timestamp) to demonstrate sorting/filtering, run totals, best wave and aggregate coins/hour. The demo comment explicitly says sample rows stand in for decoded save data. Do not treat those five sample rows as real game records or as the complete save schema.
+
+The SDK also defines `computeCoinsPerHourFromSaveRoot`: it calculates each eligible run's coins/hour, sorts rates descending, then averages the **three best runs** (or fewer if fewer qualify). The SDK source describes this as the game's peak-style stat-panel input, not a sustained weekly farming rate. This differs from the demo's aggregate `total coins / total duration` calculation; those two rates must not be conflated.
+
+### Tower Hub Run Tracker — current public tool description
+
+Tower Hub's current Tools page lists a Run Tracker whose stated workflow is to paste battle reports, keep farming, tournament and dissonant runs separate, and inspect what each upgrade changed. Its homepage separately reports an account-specific dashboard of 743 battle reports, best wave, median wave, best coins/hour and hours in runs. Those figures describe Tower Hub's own tracked account at retrieval time, not a reusable benchmark for another player.
+
+Tower Hub also lists its Run Tracker among tools that work with the user's own account and runs. Its privacy page says the Run Tracker and game-export import operate in the browser and use local storage. These details describe Tower Hub's implementation, not MyTower's storage behavior.
+
+### Three-way comparison
+
+| Dimension | MyTower Farm Tracker | TheTowerSDK 0.14.1 | Tower Hub Run Tracker |
+|---|---|---|---|
+| Run ingestion | Import save; manually paste a Battle Report | Decode save and enumerate normalized BattleHistory entries | Paste Battle Reports; game-export import is also listed among browser-local tools |
+| Run types | Page exposes Tier and Type filters; exact type taxonomy not fully captured | Save field includes tournament state; normalization can label Tournament vs Regular/Farming | Explicitly separates Farming, Tournament and Dissonant runs |
+| Core run values | Coins, cells and progression are mentioned; full live schema not captured | Tier, wave, real-time, battle date, tournament, killed-by, coins, cells, reroll shards | Battle reports and per-run comparisons; complete field list not exposed in current page text |
+| Rate metrics | Community announcement mentions mod shards/hour and reroll shards/hour; current page schema not fully captured | Derives coins/hour, cells/hour, reroll-shards/hour and coins/kill from run fields | Homepage displays best coins/hour; exact calculation not exposed in the tool listing |
+| Aggregation | Cross-run macro tracking advertised; formulas not inspected | Demo computes aggregate totals; separate game-stat helper averages the three best coins/hour runs | Upgrade-change comparison advertised; internal aggregation not exposed |
+| Persistence/privacy | Not established by the captured MyTower page | SDK parses supplied save data; no MyTower storage behavior implied | Tower Hub privacy page says tracker/export data stay in browser local storage |
+
+### Reconciliation and missing-data disposition
+
+1. The SDK provides a concrete save-history data contract and a reader, so it fills the **reference-side schema description** missing from the earlier Farm note.
+2. Tower Hub independently confirms the practical tracker workflow and explicit Farming/Tournament/Dissonant segmentation, but does not expose a complete field-by-field schema in the current tool-directory text.
+3. MyTower's own direct page capture still does not expose the full record schema, all aggregation formulas, tags, archive behavior, share payload, or storage model. Those fields remain **UNKNOWN**; SDK/Tower Hub behavior must not be copied into the MyTower column.
+4. The five SDK demo rows are illustrative fixtures only and are deliberately not transcribed as data.
+5. No account-specific run values or private save data are added to this repository.
+
+Sources:
+- [SDK battle history reader](https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/save/battle/history.ts)
+- [SDK battle-report field mapping](https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/save/battle/report-fields.ts)
+- [SDK run-history demo](https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/site/src/lib/demos/RunTrackerDemo.svelte)
+- [Tower Hub Tools directory](https://www.tower-hub.com/tools)
+- [Tower Hub homepage / Run Tracker overview](https://www.tower-hub.com/)
+- [Tower Hub privacy page](https://www.tower-hub.com/privacy)
+- [MyTower Farm Tracker](https://mytower.app/farm)
