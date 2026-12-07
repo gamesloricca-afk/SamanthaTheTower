@@ -2,6 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { createRequire } from "node:module";
 import { readFile } from "node:fs/promises";
+import { createHash } from "node:crypto";
 import { fileURLToPath } from "node:url";
 import { runPlayerSaveValidation } from "./sji-validation-runner.mjs";
 
@@ -41,6 +42,31 @@ test("four existing player saves satisfy the current structural contract", async
 test("manifest cross-reference checks execute on existing player saves", async () => {
   const results = await runPlayerSaveValidation();
   for (const result of results) assert.ok(result.crossReferencesChecked > 0, result.fixture);
+});
+
+test("registry fingerprint matches the exact manifest snapshot consumed by the parser", async () => {
+  const manifestText = await readFile(new URL("../schemas/uap-schema-snapshot.json", import.meta.url), "utf8");
+  const registryText = await readFile(new URL("../schemas/version-registry.json", import.meta.url), "utf8");
+  const manifestBlobSha = createHash("sha1")
+    .update(`blob ${Buffer.byteLength(manifestText)}\\0`)
+    .update(manifestText)
+    .digest("hex");
+  const registry = JSON.parse(registryText);
+  assert.equal(registry.schemas.length, 1);
+  assert.equal(registry.schemas[0].manifestBlobSha, manifestBlobSha);
+});
+
+test("Loricca 1301/35 export remains unsupported without a validated registry entry", async () => {
+  const fixturePath = fileURLToPath(new URL("../../fixtures/player-saves/loricca.json", import.meta.url));
+  const payload = JSON.parse(await readFile(fixturePath, "utf8"));
+  payload.ExportVersion = 1;
+  payload.VersionNumber = 1301;
+  payload.DataVersion = 35;
+  const result = parseAccountJson(JSON.stringify(payload));
+  assert.equal(result.status, STATUS.UNSUPPORTED_VERSION);
+  assert.equal(result.schema.supportLevel, "NONE");
+  assert.equal(Object.keys(result.uap.provenance).length, 0);
+  assert.equal(JSON.parse(result.rawSource).VersionNumber, 1301);
 });
 
 test("manual observations remain user-reported", () => {
