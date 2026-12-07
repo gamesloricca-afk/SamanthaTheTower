@@ -1,17 +1,17 @@
 # Data Integration Progress
 
 ## Current state
-- Status: **IN PROGRESS — Domain 01 revalidated and closed with evidence gaps; Domain 02 is reopened and remains active because MyTower.App adds source data that conflicts with the pinned SDK table and requires a controlled reviewed-source pass.**
+- Status: **IN PROGRESS — Domain 01 revalidated and closed with evidence gaps; Domain 02 revalidation closed for the inspected snapshots after a MyTower claim was published and validated; Domain 03 is the first incomplete domain and is next.**
 - Last checked: 2026-12-07
 - Canonical target: `GKB` branch only
-- Completed domains: **1/20**
-- Current domain: **Enemies (Domain 02)**
-- Current publishing batch: 0/100 claims
+- Completed domains: **2/20**
+- Current domain: **Battle Conditions (Domain 03)**
+- Current publishing batch: none active; last completed batch d02-mytower-elite (1/100 claims)
 - No canonical claim files were changed in this revalidation; source registry governance was updated.
 
 ## Current repository and source heads
 - Repository: `gamesloricca-afk/SamanthaTheTower`
-- `GKB` HEAD immediately before this update: `89f16f792054761bc5442e638169b3dbec359eba`
+- `GKB` HEAD immediately before this progress update: `ecf3f6a711cc97b6afc51936cf3ceb6fa4bc91e4` (includes the persisted MyTower claim, generalized existing preview adapter/workflow, and selected batch key)
 - `TestAccount` HEAD: `b80c577620d9ebb587811cecc3c30ec7154a7a20`
 - `TestAccount` advanced from `ec648d4ebbb9f24de01d656df867b4360f0736ff` during this review; the intervening commit changed only `SJI-staging/UO-11-UAP-GOLDEN-OUTPUT-001/`. No GRE, MyTower.App, or SDK snapshot paths in scope changed.
 - `main` HEAD last observed: `4dca3d58284c37ddebd7dd18ed6066112c54c152`; not modified.
@@ -23,9 +23,9 @@
 ## Canonical baseline and structure
 - Canonical domain registry: 20 domains; unchanged.
 - Current canonical source registry: 10 source identities. Added `mytower-app` (fan-made/community; visible linkback requested; license unassessed), `techtreegames-official` (official developer), and `towerstats` (community). Registry blob `bd0713ecb4e8e6bf16e55479ae6e544aae690685`; latest source-governance commit `89f16f792054761bc5442e638169b3dbec359eba`. Manual checks against `source-registry.schema.json` required fields, enums, IDs, aliases, and policy: PASS. GKB PR Regression `47743420419` SUCCESS; GKB Origin and SDK Compatibility `47743420451` SUCCESS.
-- Canonical claim files at current GKB baseline: **5,283** across all domains.
+- Canonical claim files at current GKB baseline: **5,284** across all domains.
 - Game Fundamentals claim files: **2,362**.
-- Enemies claim files: **1,407**.
+- Enemies claim files: **1,408**.
 - Existing pipeline remains in place: GRE staging/review, SDK staging/review, duplicate guard, controlled previews, canonical publisher, schemas, and validators. No replacement infrastructure was created.
 
 ## Domain 01 — Game Fundamentals
@@ -130,9 +130,9 @@
 - MyTower does not provide a direct enemy health/damage-by-tier table in the inspected Data page; the Enemy Stats example in `TowerHub.md` is Tower Hub evidence, not MyTower evidence. No numeric enemy stats were inferred from MyTower route existence.
 - Existing D02 canonical reconciliation remains intact: seven GRE candidates previously reconciled (five exact duplicates, one same-subject Combat Mechanics item, one already-published crowd-control item); legacy SDK 19 potential-text and five same-subject groups previously reviewed; current source-specific Fleet/Thorns/escort claims and their conflicts remain unchanged. The MyTower table does not resolve Fleet Thorns, Fleet normal-cap accounting, or escort range.
 - Source governance: source registry now has 10 identities, including MyTower.app, official Tech Tree Games, and Towerstats. Registry schema manual checks PASS; GKB PR Regression `47743420419` SUCCESS and GKB Origin/SDK Compatibility `47743420451` SUCCESS. No license or reuse permission was inferred for community sources.
-- **Publication blocker:** the existing reviewed-source normalizer and canonical publisher are reusable, but the only Domain 02 reviewed-source publish workflow is hard-coded to the seven-record Fleet source batch and fixed claim IDs. It cannot safely publish a new MyTower batch. No workflow, adapter, or schema was modified; no direct canonical claim write bypassed the publisher. The conflicting Elite Spawn table candidate and MyTower Help cross-references remain un-published pending a valid existing-pipeline route and source-specific duplicate preview.
+- **Publication blocker at the pre-batch checkpoint:** the existing reviewed-source normalizer and canonical publisher were reusable, but the Domain 02 preview/workflow path was Fleet-specific. The follow-up below records the owner-approved generalization of the existing preview adapter/workflow and the successful MyTower publication. No new adapter or schema was created.
 - Canonical result during this revalidation: Enemies remains 1,407; total GKB remains 5,283; new/modified claim files 0. Source registry governance records were updated separately. No publishing batch was executed for MyTower.
-- **Domain 02 status: ACTIVE — revalidation not yet closed.** Next action: establish a safe execution path through the existing generic reviewed-source normalizer, duplicate guard, preview, canonical publisher, and validators for MyTower evidence without modifying the hard-coded Fleet workflow; then finish source-specific review and record the outcome. Do not advance to Domain 03 until this is resolved or explicitly deferred with an auditable decision.
+- **Domain 02 status at the pre-publication checkpoint: ACTIVE — revalidation not yet closed.** The pre-publication next action was to establish a safe existing-pipeline route for MyTower evidence. That blocker is resolved in the reviewed batch record below; Domain 02 is now closed for this inspected-source revalidation pass with the remaining conflicts and cross-domain gaps retained.
 
 | Revalidation stage | Count / outcome |
 |---|---|
@@ -146,7 +146,32 @@
 
 | Domain | Extracted / reviewed scope | Staged | Reviewed | Validated | Published | Persisted | Status / gaps |
 |---|---|---:|---:|---:|---:|---:|---|
-| 02 Enemies | 7 GRE candidates; 19 potential-text and 5 same-subject SDK groups; 7 Fleet + 4 Thorns + 2 escort source claims | Existing GRE/SDK and reviewed-source batches | All seven GRE candidates reconciled; legacy groups reviewed; 13 external source claims explicitly approved | Integrity audits: 0 errors, 7,436 / 7,438 warnings; historical structural/regression/origin checks as noted | 1 GRE follow-up + 7 Fleet + 4 Thorns + 2 escort claims across historical batches | Current Enemies count 1,407 | CLOSED; Thorns/cap/escort-range conflicts, GRE runtime/version limits, and source governance gaps remain |
+| 02 Enemies | Prior GRE/SDK/Fleet/Thorns/escort review plus MyTower Elite Spawns indexed table and Help cross-references | Existing staging plus d02-mytower-elite in the existing follow-up batch file | 1 MyTower claim reviewed as SAME_SUBJECT_REVIEW; 0 exact duplicates | Duplicate guard passed; full GKB validator 49/49 passed; integrity audit 0 errors / 7,448 warnings | 1 new MyTower claim (CLM-D02-MYTOWER-ELITE-001) | Enemies 1,408; total GKB 5,284 | CLOSED FOR THIS REVALIDATION PASS; Elite Spawn source differences, Thorns/cap/escort conflicts, GRE runtime/version limits, and Help cross-domain items remain |
+
+### MyTower reviewed-source publication — 2026-12-07 (PERSISTED)
+
+- Owner approval was received to generalize the existing Domain 02 publication workflow without creating a new adapter. The existing GKB/adapter/reviewed-external-source-batch-preview.mjs was extended to accept the existing SAMANTHA_GKB_REVIEWED_SOURCE_FOLLOWUP_BATCH envelope with a selected batch key, validate its explicit GKB authorization, domain, 1–100 record count, and unique claim IDs, then rebuild claims through the existing reviewed-source-claim-normalizer.mjs. The existing GKB/tests/reviewed-source-claim-normalizer.test.mjs was extended for the generalized path.
+- The existing .github/workflows/gkb-publish-domain02-fleet-sources.yml was generalized to support both the historical seven-record Fleet batch and selected reviewed-source follow-up batches. The Fleet path remains supported. The workflow uses the existing duplicate guard, canonical publisher, integrity audit, and complete validator runner. No new adapter, schema, folder, staging file, or report file was created.
+- The existing GKB/staging/reviewed-source-evidence/followup-batch.json was extended with batch key d02-mytower-elite and an active batch selector. The batch contains one source envelope and one explicit APPROVE decision; the source's fan-made status, page URL, inspection date, unknown game version, and limitations are retained.
+- MyTower source: MyTower.App/Data.md, blob 9186170e45336f8e9b521aa9f5d7b4f664efbf70; source page https://mytower.app/data/elite-spawns; indexed table transcription inspected 2026-12-05. The source is COMMUNITY, not official. The page publication date, release version, and applicable game version are unknown. The claim remains EXTERNAL-UNVERIFIED.
+- SDK comparison source remains thetowersdk@0.14.1, commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; relevant SDK chart table blob 2e09125ba4063a39953f170cb8bada70ca2d4398. The MyTower claim is source-scoped and does not choose a winner or infer game behavior.
+- Reconciliation: 1 incoming candidate; duplicate guard found SAME_SUBJECT_REVIEW: 1, EXACT_DUPLICATE: 0, VERSION_VARIANT: 0, POTENTIAL_TEXT_MATCH: 0, NEW_CANDIDATE: 0, invalid/unsupported: 0. The read-only guard compared 1 candidate against 5,283 existing canonical/staging records using 13 indexed candidate comparisons (naive comparison count 5,283); automatic approvals and canonical writes were both 0. Manual review retained the distinct MyTower table transcription alongside the SDK claim family.
+- Source-specific differences preserved in CLM-D02-MYTOWER-ELITE-001: MyTower reports T22/T23/T24 = 1/1/1 on the 1% Single / 0% Double row while the SDK array has three undefined cells; at 4% Single / 0% Double, MyTower reports 22/20/18 while SDK reports 55/49/44; at 9%, MyTower reports 55/49/44 while SDK reports 109/98/89; at 16%, MyTower reports 109/98/89 while SDK reports 164/148/133. The selected T1/T10/T17/T24 examples for 25%, 49%, and 100% Single / 1% Double align in the inspected capture. MyTower also exposes a 100% Single / 0% Double row absent from the SDK's 20-row array. Additional indexed anomalies noted in the prior reconciliation (64% and 81% row T4) remain unimported because they are outside the selected rows preserved in this claim. No missing cell was interpolated.
+- Canonical claim created: CLM-D02-MYTOWER-ELITE-001, domain enemies, subject enemy.eliteSpawnChance, status EXTERNAL-UNVERIFIED, applicable game version null. It retains the MyTower page reference, inspection date, source limitations, and related SDK IDs CLM-D02-SDK-EN-007 through CLM-D02-SDK-EN-011. No SDK claim was overwritten, deleted, or promoted.
+- Workflow execution attempts: 47744633960 failed before any job steps were created; 47744867240 failed preview JSON parsing because the generated file ended with a literal backslash-n; 47744949408 failed because the integrity check requested search limit 1,500 while the existing search API supports at most 1,000. Neither failed attempt committed or persisted a canonical claim. The newline writer and search limit were corrected before the successful run.
+- Successful workflow run: 47745043070 — SUCCESS. Targeted reviewed-source normalizer, duplicate-guard, and publisher tests passed. Preview validation passed. Duplicate guard passed with the classification above. Canonical publisher report: created 1, skipped 0, rejected 0, exact semantic duplicates rejected 0. Canonical integrity audit: PASSED_WITH_WARNINGS, 0 errors, 7,448 warnings. Complete npm run validate:gkb: 49 passed, 0 failed on Node v20.20.2.
+- Persistence: canonical file re-fetched from branch GKB, blob 5ff3ea1e22d5820164c45ca64366fb1a82718723. Publication commit: 8f72be951bcfe88c874a6e5a11a1d3adee977b53. Canonical counts before/after: total 5,283 → 5,284 (+1); Enemies 1,407 → 1,408 (+1). The later workflow-preservation and active-batch-selector commits do not alter canonical claims.
+- MyTower Help cross-reference reviewed from MyTower.App/Help.md, blob 59291fd58fd61f66d235c2bc1827f30b200075bf, indexed Ultimate Weapons article rechecked 2026-12-05. Enemy interactions include Saboteur downgrade/disable/restore behavior; half Chrono Field slow for Saboteurs, Commanders, and Overcharge; half Inner Mine Stun duration for Fleet leaders; Black Hole capture exclusions and Ranged shooting behavior; Protector exceptions; Boss/Fleet-leader Swamp Stun behavior; Swamp Rend additional-enemy progression and its Ray wording qualification; and Death Wave Cells Bonus for tagged elite kills. These are weapon-specific Help statements and are routed to Domain 05 for source-specific UW review; Battle Condition/armor-specific statements are routed to Domain 03/04. The other Help article catalogue remains unenumerated or inaccessible; no contents were inferred for inaccessible pages.
+- Domain 02 closure: CLOSED FOR THIS FOUR-SOURCE REVALIDATION PASS, WITH OPEN CONFLICTS AND DOCUMENTED CROSS-DOMAIN GAPS. Existing Fleet Thorns conflict, Fleet main-unit normal-cap accounting, escort-range discrepancy, GRE decoded/runtime semantics, Elite Spawn MyTower-vs-SDK source differences, incomplete MyTower full-table capture, and Help cross-domain items remain unresolved. No winner is selected. Domain 03 is now the first incomplete domain and must be revalidated from its full closure report and current source snapshots.
+
+| Stage | Count / outcome |
+|---|---|
+| Extracted | 1 MyTower Elite Spawns source candidate; selected rows/examples only |
+| Staged | 1 record in existing followup-batch.json, batch d02-mytower-elite |
+| Reviewed | 1 APPROVE; duplicate classification SAME_SUBJECT_REVIEW: 1; exact duplicates 0 |
+| Validated | Preview passed; duplicate guard passed; integrity 0 errors / 7,448 warnings; full validator 49 passed / 0 failed |
+| Published | 1 created; 0 skipped; 0 rejected |
+| Persisted | 1 new canonical claim; total GKB 5,284; Enemies 1,408; commit 8f72be951bcfe88c874a6e5a11a1d3adee977b53 |
 
 ## Domain 03 — Battle Conditions
 - Previously closed in the earlier limited-source pass, but **not yet revalidated with MyTower.App included**. It is downstream of the active Domain 02 revalidation and must be reopened when reached.
@@ -158,12 +183,12 @@
 - Next action: re-read the full Domain 03 closure report, GRE exports/audits/evidence, current canonical claims, SDK v0.14.1 references, source registry, and any MyTower captures. Do not assume the prior report is current without branch/blob checks.
 
 ## Batch log
-- No publishing batch was executed by this progress-update session.
-- Historical Domain 01 and Domain 02 batches are recorded above and distinguished from work performed in this session.
-- For each new batch, record source and commit/version; candidate counts by reconciliation class; review decisions; actual validation results; published IDs; commit SHA; canonical before/after counts; unresolved conflicts and gaps.
+- Completed batch d02-mytower-elite is recorded below with source, version/date, duplicate classifications, review decision, actual validator results, publication commit, before/after canonical counts, and remaining gaps.
+- Historical Domain 01 and Domain 02 batches remain distinguished from this MyTower publication.
+- For each future batch, record source and commit/version; candidate counts by reconciliation class; review decisions; actual validation results; published IDs; commit SHA; canonical before/after counts; unresolved conflicts and gaps.
 
 ## Planning artifact status
 - `DataIntegration-Plan.md`: present on GKB; unchanged.
-- `DataIntegration-Progress.md`: updated with the four-source Domain 01 revalidation and the active Domain 02 MyTower/SDK comparison, conflicts, governance updates, and publication blocker.
-- No canonical claim files were modified in this revalidation checkpoint.
-- No other files were created or modified by this progress update.
+- `DataIntegration-Progress.md`: updated with the successful MyTower Domain 02 batch, verified persistence, validator results, pipeline generalization, and remaining gaps.
+- One new canonical claim file was persisted; no existing canonical claim file was overwritten or deleted.
+- Existing files modified: reviewed-source preview adapter, its existing test, existing reviewed-source follow-up batch JSON, and existing Domain 02 publication workflow. No new adapter, schema, folder, staging file, or report file was created.
