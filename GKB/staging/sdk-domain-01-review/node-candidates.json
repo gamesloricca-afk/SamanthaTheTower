@@ -1348,5 +1348,16 @@
         "No applicable game version inferred from SDK graph generation date or readAgainstVersion."
       ]
     }
-  ]
+  ],
+  "revalidationContext": {
+    "requestedAt": "2026-12-07",
+    "reason": "Re-open Domain 01 node-summary duplicate comparison against the current canonical corpus as part of the full four-source audit.",
+    "sourceScope": [
+      "GRE/TestAccount",
+      "MyTower.App/TestAccount",
+      "TheTowerSDK@0.14.1",
+      "GKB/GKB"
+    ],
+    "note": "Original ten SDK node summaries and source provenance remain unchanged; this requests a fresh read-only comparison only."
+  }
 }
