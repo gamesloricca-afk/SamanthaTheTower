@@ -748,3 +748,13 @@ The SDK runtime positive-level count exceeds the Tower Hub wiki count by 6, desp
 
 **Sources:** [TheTowerSDK package and lab catalog at pinned commit](https://github.com/TmRxJD/TheTowerSDK/tree/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/labs), [Tower Hub all-labs wiki](https://www.tower-hub.com/wiki/lab), [Tower Hub lab calculator](https://www.tower-hub.com/tools/lab-calculator). Tower Hub is an unofficial community reference; its aggregate values are rounded. The SDK catalogue is hand-owned software data, not an official game API.
 
+## LabIndex backlog crosswalk — 2026-12-07
+
+The remaining 211 MyTower Lab EHP candidates are now mapped one-by-one to the pinned SDK identity/catalogue and Tower Hub wiki index. The mapping is stored in [LabBacklog-Crosswalk-2026-12-07.md](LabBacklog-Crosswalk-2026-12-07.md) and linked from [LabIndex.md](LabIndex.md).
+
+- 34 candidates are in MyTower's Analyzed list; 177 are in Other.
+- SDK provides per-level arrays for 205 candidates (including four Primary Module Bonus records from a separate SDK source file); four additional records have identity/cap data only; two need explicit label/subject review; no candidate is unmatched to SDK identity data.
+- Tower Hub wiki crosswalk: 197 direct/normalized name matches, 12 wiki-only rows outside the 217-lab calculator scope, one Presets/Card Presets label variant, and one Overcharge Enemy Attack/Damage subject review.
+- Recommended page-capture order: P1 34 Analyzed, P2 52 Module/Enemy/Battle Condition candidates, P3 125 remaining candidates.
+
+This crosswalk does not increase the count of direct MyTower page captures. External SDK/Tower Hub rows remain separately sourced. The MyTower page-capture backlog is still open.
