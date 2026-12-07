@@ -557,3 +557,8 @@ The current full file-by-file status is recorded in [Inventory.md](Inventory.md)
 ## Module substat discrepancy QA — 2026-12-07
 
 [Modules.md](Modules.md) now compares the exact Tower Hub-visible first 10 rows in each family against the pinned SDK 0.14.1 raw literals. In addition to the previously recorded Critical Chance mismatch, it records the Cannon Critical Factor Epic value difference, Common Multishot Chance availability/value difference, Legendary Golden Tower cooldown difference, the raw SDK Chrono Field Duration literal (`43s` vs Tower Hub `+4s`), and the unresolved Damage / Meter unit/scale comparison. The remaining 33 Tower Hub rows remain unobserved; no SDK values are copied into Tower Hub columns and no source is selected as authoritative.
+
+
+## Workshop reference-artifact integrity recheck — 2026-12-07
+
+[Workshop.md](Workshop.md) records a fresh JSON parse of both pinned SDK Workshop artifacts on `TestAccount`: the base catalogue parses as 48 table objects / 31,155 level-keyed records, and the Enhancement cost file parses as 18 arrays / 8,360 prices. This confirms file structure and documented counts only; it is not a gameplay validator or a MyTower parity result.
