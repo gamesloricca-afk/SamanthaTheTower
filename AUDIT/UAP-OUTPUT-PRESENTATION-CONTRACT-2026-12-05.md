@@ -87,7 +87,7 @@ The source branch and commit must be captured for the actual reading event. Do n
 
 ## 4. UAP report structure
 
-The report should use the following order where applicable, but include only sections supported by the actual data and reading coverage:
+Every UAP must always render all 16 sections in the following fixed order, regardless of available data or reader coverage:
 
 1. **Account Overview** — export metadata and concise account summary.
 2. **Progression & Economy** — tier/wave/progression and currencies.
@@ -108,8 +108,9 @@ The report should use the following order where applicable, but include only sec
 
 Rules:
 
-- Omit a section only when the report explains that the domain was not present in the input, was not read, or is outside reader coverage. Do not silently imply that omitted means zero or absent.
-- Do not create placeholder sections populated with guessed defaults.
+- Never omit a section. When a section has no usable content, retain its heading and state the actual section-level condition (for example: empty in source, not present in source, not inspected, unsupported by the reader, unavailable, or partial).
+- Section-level coverage state is separate from field-level status. Preserve ZERO, MISSING, EMPTY, UNKNOWN, UNSUPPORTED, CONFLICTED, and NOT_INSPECTED as distinct field states.
+- Do not create placeholder sections populated with guessed defaults or fabricated values.
 - Group related records into tables when this improves comparison; preserve individual record identity.
 - Keep concise summaries separate from detailed field tables.
 - The report may be shorter or longer depending on actual source coverage. This list is an ordering convention, not a completeness claim.
@@ -256,7 +257,7 @@ A UAP output conforms to this contract only when the applicable criteria below a
 6. Indonesian numeric locale is applied only to numeric formatting, not by mutating raw values or source-formatted strings.
 7. Units, suffixes, percentages, timestamps, and durations are not inferred or silently converted.
 8. Zero, missing, empty, unknown, unsupported, conflicted, and not-inspected states remain distinct.
-9. Report sections reflect actual inspected coverage; omitted sections are not treated as proof of absence.
+9. All 16 UAP sections always appear in the fixed order; each section accurately reports its content/coverage state, and no absent, unsupported, or uninspected state is converted into a guessed value.
 10. Coverage counts and reader method are evidence-based; no SDK execution claim is made without actual execution against that file.
 11. Derived values disclose formulas, input references, units, and assumptions.
 12. UAP data remains SJI/player-owned and is not published to canonical GKB.
@@ -276,3 +277,38 @@ Passing documentation review alone does not prove that the current parser, adapt
 **CONTRACT APPROVED / AUDIT DOCUMENTATION UPDATE ONLY / IMPLEMENTATION AND UAP OUTPUT CONFORMANCE NOT YET VERIFIED.**
 
 Samantha remains **NOT OPERATIONAL** until applicable end-to-end acceptance criteria are demonstrated within the approved ChatGPT + GitHub architecture.
+
+
+## 13. Chat-first delivery and optional structured export — Owner decision (2026-12-07)
+
+### 13.1 Primary UAP presentation
+
+- `Unified-Account-Profile.md` names the Markdown presentation format; it is not a default downloadable file.
+- Display the complete UAP directly in the ChatGPT conversation in copy-friendly Markdown.
+- All 16 sections defined in section 4 are mandatory in every UAP output. Keep a section visible even when it has no content; show an explicit truthful section-level state rather than omitting it.
+- Keep section-level coverage separate from field-level states. Never infer zero from missing, empty, unsupported, uninspected, or unavailable content.
+
+### 13.2 Optional UAP-Structured-Data.json
+
+- After the chat UAP is displayed, ask whether the user wants a `UAP-Structured-Data.json` file for saving and future reuse.
+- Create the file only after an affirmative user response. If declined, do not create it and do not treat the absence of the optional file as UAP failure.
+- The JSON must be readable by ChatGPT: descriptive stable keys, predictable nesting, readable indentation, explicit 16-section structure, and no opaque/minified-only payload.
+- Preserve raw values/types, display labels/values, section and field states, mapping/validation status, reader method, source/provenance references, and derived formula/input metadata where applicable.
+- The JSON and chat UAP must be two representations of the same interpretation, not independently generated profiles.
+- The user is responsible for saving and re-supplying the file when needed. Do not claim guaranteed cross-session persistence or automatic synchronization.
+
+### 13.3 Reuse and original JSON requests
+
+- Prefer a user-saved/re-uploaded UAP structured JSON or copied UAP text for later account-context conversations.
+- If neither is available, ask for the UAP/profile material first. Ask for original player JSON only for a new export or when source-level re-reading/revalidation is necessary.
+- Do not introduce a server, external database, object store, or third runtime for persistence.
+
+### 13.4 Relationship to the separate SJI Player Report
+
+This 16-section contract applies to the Unified Account Profile. It does not silently replace or redefine the separately documented SJI Player Report v1.1.0 ten-section standard. The relationship between those deliverables remains an explicit reconciliation item before implementation treats them as identical.
+
+### 13.5 Supersession and status
+
+This section supersedes the previous rule permitting UAP sections to be omitted. Existing mapping, provenance, raw/display, numeric, privacy, and fail-safe requirements remain active.
+
+**Status:** owner-directed presentation decision documented; implementation and end-to-end conformance remain unverified.
