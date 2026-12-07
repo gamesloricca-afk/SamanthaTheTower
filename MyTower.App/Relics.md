@@ -107,7 +107,7 @@ Do not present Tower Hub or SDK catalogue values as if MyTower itself exposed th
 | Tower Hub current total catalogue count | 332 recorded (v29.2.1) |
 | Tower Hub event catalogue | 50 events / 262 event relics (v29.1.2) |
 | SDK pinned individual relic templates | 305 recorded (0.14.1) |
-| SDK vs Tower Hub count | 27-entry gap; unresolved version mismatch |
+| SDK vs Tower Hub count | 16 order rows now name-matched to SDK; 11 Tower Hub-only rows identified; full 305:332 join still pending |
 | SDK aggregate Lab Speed totals | Internal inconsistency explicitly identified |
 | MyTower individual relic detail pages | Not captured |
 | Full MyTower relic catalogue and stacking table | Incomplete |
@@ -429,13 +429,37 @@ SDK source-type counts: Standard 195; Tournament 9; Milestone 24; Anniversary 6;
 | 1-Rare-187 | Magma River | Cash | 2% | Rare | Earn 350 medals during the Volcano event | Standard | Earn 350 medals during the Volcano event |
 | 1-Rare-188 | New Island | Free Attack Upgrade | 2% | Epic | Earn 700 medals during the Volcano event | Standard | Earn 700 medals during the Volcano event |
 
-**Version boundary:** this is a complete transcription of the SDK 0.14.1 template array only. Tower Hub's later indexed Relics page reports 332 total relics at v29.2.1, 27 more than this pinned SDK snapshot. The 11 currently exposed Tower Hub rows 322–332 that are absent by name from the SDK catalogue are now captured in the separate Tower Hub-only table below; the remaining nominal difference of 16 is not yet identity-resolved and must not be treated as 16 confirmed additional records. The SDK aggregate bonus tables also retain the internal Lab Speed conflict documented above; do not calculate a definitive maximum from the aggregate totals without resolving it.
+**Version boundary:** this is a complete transcription of the SDK 0.14.1 template array only. Tower Hub's later indexed Relics page reports 332 total relics at v29.2.1, 27 more than this pinned SDK snapshot. The 16 Tower Hub rows 306–321 are now matched by name, effect and acquisition context to SDK records; the 11 rows 322–332 are captured separately as absent by name from the SDK catalogue. The arithmetic difference of 27 is therefore split into 16 identified SDK overlaps and 11 named Tower Hub-only rows. A full exhaustive join of all 305 SDK records against all 332 Tower Hub rows is still pending. The SDK aggregate bonus tables also retain the internal Lab Speed conflict documented above; do not calculate a definitive maximum from the aggregate totals without resolving it.
 
 Source: [SDK relic data.ts](https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/relics/data.ts) · [Tower Hub Relics](https://www.tower-hub.com/wiki/system/relics).
 
-## Tower Hub v29.2.1 relic rows absent from the pinned SDK catalogue — 2026-12-07
+## Tower Hub v29.2.1 relic rows 306–332 — SDK overlap and Tower Hub-only additions — 2026-12-07
 
-The Tower Hub Relics search-index result, labelled **Last verified 2026-11-27**, reports 332 relics for v29.2.1. Its exposed rows 322–332 are absent by name from the pinned SDK 0.14.1 template transcription above. These are added here as a **separate Tower Hub-only reference table**. The row number is Tower Hub's displayed `Nr. Order`; it is not an SDK template ID.
+The Tower Hub Relics search-index result, labelled **Last verified 2026-11-27**, reports 332 relics for v29.2.1. The current result exposes rows 306–332. Rows 306–321 match existing pinned SDK 0.14.1 records by name, effect and unlock context; rows 322–332 are absent by name from the SDK template array and are retained as Tower Hub-only additions. The row number is Tower Hub's displayed `Nr. Order`; it is not an SDK template ID.
+
+
+### Tower Hub rows 306–321 matched to pinned SDK templates
+
+| Tower Hub order | Relic | Rarity | Tower Hub effect | SDK template ID | SDK value / acquisition |
+|---:|---|---|---|---|---|
+| 306 | Mythic Badge | Legendary | Health +10% | `3-Legendary-18` | Health 10%; Mythic Tournament win |
+| 307 | Mythic Tower | Legendary | Damage +10% | `3-Legendary-19` | Damage 10%; top 4 in Mythic Tournament |
+| 308 | Magic Elixir | Rare | Recovery Amount +2% | `1-Rare-v29-307` | Recovery Amount 2%; Season 11 Guild Store |
+| 309 | Elder Staff | Epic | Cash Bonus +5% | `2-Epic-v29-308` | Cash 5%; Season 11 Guild Store |
+| 310 | Automated Pen | Rare | Free Defense Upgrade +1% | `1-Rare-v29-309` | Free Defense Upgrade 1%; Steampunk, 350 medals |
+| 311 | Gear Heart | Epic | Damage / Meter +5% | `2-Epic-v29-310` | Damage / Meter 5%; Steampunk, 700 medals |
+| 312 | Gadget Glasses | Rare | Health +2% | `1-Rare-v29-311` | Health 2%; Steampunk Premium, 550 medals |
+| 313 | Fantasy Zeppelin | Epic | Crit Factor +5% | `2-Epic-v29-312` | Crit Factor 5%; Steampunk Premium, 1,100 medals |
+| 314 | Scary Forest | Rare | Recovery Amount +2% | `1-Rare-v29-313` | Recovery Amount 2%; Dark Strands, 350 medals |
+| 315 | Spiral Ghosts | Epic | Free Attack Upgrade +2% | `2-Epic-v29-314` | Free Attack Upgrade 2%; Dark Strands, 700 medals |
+| 316 | Spectral Lines | Rare | Thorns +1% | `1-Rare-v29-315` | Thorns 1%; Dark Strands Premium, 550 medals |
+| 317 | Ritual Lines | Epic | Damage +5% | `2-Epic-v29-316` | Damage 5%; Dark Strands Premium, 1,100 medals |
+| 318 | Alien Tools | Rare | Health Regen +2% | `1-Rare-v29-317` | Health Regen 2%; Abduction, 350 medals |
+| 319 | Massive Abduction | Epic | Cash Bonus +5% | `2-Epic-v29-318` | Cash 5%; Abduction, 700 medals |
+| 320 | Genetic Modification | Rare | Defense % +1% | `1-Rare-v29-319` | Defense % 1%; Abduction Premium, 550 medals |
+| 321 | Alien Encounter | Epic | Bot Range +2m | `2-Epic-v29-320` | Bot Range 2m; Abduction Premium, 1,100 medals |
+
+These 16 records were already present in the pinned SDK template table; the new work here is the explicit join to Tower Hub's current displayed order and unlock/effect descriptions. Their presence does not explain or erase the separate 11-row Tower Hub-only set 322–332.
 
 | Tower Hub order | Relic | Rarity | Effect | Unlock requirement |
 |---:|---|---|---|---|
@@ -451,7 +475,7 @@ The Tower Hub Relics search-index result, labelled **Last verified 2026-11-27**,
 | 331 | Weather Talisman | Epic | Increase attack speed by 2% | Event Premium: Earn 1100 medals during the Rainfall event |
 | 332 | Turkey | Epic | Increase free attack upgrade by 2% | Earned during Black Friday 2026 |
 
-**Reconciliation:** 11 named Tower Hub rows are now transcribed separately; the headline count difference remains 332 − 305 = 27. The remaining nominal difference of 16 is **not** yet an identity-resolved list: this arithmetic does not prove that every one of the 305 SDK templates has a one-to-one match in Tower Hub. Do not call the remaining 16 confirmed new relics until the full Tower Hub table has been captured and joined by name/effect/unlock context.
+**Reconciliation:** Tower Hub orders 306–321 now match 16 SDK records by name/effect/unlock context. Orders 322–332 are 11 named Tower Hub-only rows absent by name from the pinned SDK array. Thus the headline count difference 332 − 305 = 27 is no longer an unidentified arithmetic residual; it is currently represented by 16 explicit overlaps plus 11 Tower Hub-only names. A complete one-to-one join across all 305 SDK rows and all 332 Tower Hub rows has not yet been completed, so do not claim the 16 matches prove every other SDK record is present.
 
 **Version conflict retained:** the older opened Tower Hub HTML snapshot reports 288 rows and a 2026-07-29 verification date; the later search-index result reports 332 rows at v29.2.1 and a 2026-11-27 verification date. These are separate source snapshots, not a correction to the historical 288-row transcription.
 
@@ -476,6 +500,6 @@ A fresh indexed read of the current Tower Hub Relics page confirms the page's **
 
 **Interpretation:** these are source-to-source aggregate differences, not evidence that MyTower displays these totals, nor proof that the SDK's individual relic templates are wrong. The SDK's aggregate arrays are explicitly manually transcribed and carry an internal warning that aggregate totals and template sums can disagree; the literal arrays in the pinned commit are dated 2026-08-20. Tower Hub labels its current aggregate table v29.2.1 and last verified 2026-11-27. Keep the source versions attached to every value.
 
-The current Tower Hub search extract exposes only part of its aggregate table. No values for unexposed rows are inferred here. The 332-vs-305 count difference also remains an unresolved identity join: the eleven rows 322–332 are individually captured, but the nominal residual sixteen is not a confirmed list of sixteen relics.
+The current Tower Hub search extract exposes only part of its aggregate table. No values for unexposed rows are inferred here. The 332-vs-305 count difference is now partly identity-resolved: 16 rows (306–321) are explicitly matched to SDK entries and 11 rows (322–332) are named Tower Hub-only additions. The full 305:332 one-to-one join is still incomplete.
 
 Sources: [Tower Hub Relics — v29.2.1](https://www.tower-hub.com/wiki/system/relics) · [TheTowerSDK pinned relic data.ts — 0.14.1](https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/relics/data.ts).
