@@ -1,7 +1,18 @@
 # MyTower.app — Labs and Masteries
 
-**Inspection date:** 2026-12-05  
-**Coverage:** MyTower-only partial extraction: 18 direct page tables / 134 level rows, plus a separate 9-row Berserker Mastery value summary. See [LabIndex.md](LabIndex.md) for first-party discovery candidates; full page-by-page coverage is not yet verified.
+**Original inspection date:** 2026-12-05  
+**Latest structural audit:** 2026-12-07  
+**Coverage:** Partial MyTower page extraction: 18 complete direct page tables / 134 level rows, plus one partial table (Enemy Health Level Skip, 5/20 rows) and a separate 9-row Berserker Mastery value summary. This is not a complete lab catalogue. See [LabIndex.md](LabIndex.md) for the 230-name first-party discovery list and outstanding page-capture candidates.
+
+## Current audit status — 2026-12-07
+
+- Complete MyTower page tables: **18**, covering **134 level rows**.
+- Partial MyTower page table: **Enemy Health Level Skip, 5/20 rows**.
+- Additional summary view: **Berserker Mastery, 9 value rows**; not counted as a separate page table.
+- Discovery candidates: **230** in LabIndex.md; the existing audit records **211 candidates without complete page tables**. This count is a page-capture backlog, not proof that the pages are inaccessible or absent.
+- The “Directly surfaced pages” table above was an earlier discovery checkpoint. The five additional complete routes appended during later extraction are Death Wave Cells Bonus, Generator Effect Bans, Light Speed Shots, Swamp Stun, and Shatter Shards.
+- All displayed cost, time, and gem totals remain dependent on the calculator's captured inputs. The tables are not official-game verification and do not establish universal formulas.
+- SDK/Tower Hub comparisons later in this file remain supporting catalogue evidence only; they do not increase the count of MyTower-observed page tables.
 
 ## Lab page structure
 
@@ -37,6 +48,11 @@ The displayed cost/time/gem totals depend on the current page inputs. A static s
 | /labs/Swamp%20Rend%20-%20Additional%20Enemies | Lab | Indexed route identified |
 | /labs/Demon%20Mode%20Mastery | Mastery | 9 |
 | /labs/Range%20Mastery | Mastery | 9 |
+| /labs/Death%20Wave%20Cells%20Bonus | Lab | 20 |
+| /labs/Generator%20Effect%20Bans | Lab | 3 |
+| /labs/Light%20Speed%20Shots | Lab | 1 |
+| /labs/Swamp%20Stun | Lab | 1 |
+| /labs/Shatter%20Shards | Lab | 5 |
 
 ## Selected numeric snapshots
 
@@ -512,9 +528,9 @@ Source: https://mytower.app/labs/Thunder%20Bot%20-%20Linger%20Time
 
 ## MyTower-only coverage status
 
-This file now contains only MyTower page-derived tables and MyTower Help notes.
+The numeric page tables and Help-derived mechanics notes in this file are MyTower-sourced. The later cross-source audit section is explicitly a separate comparison layer using the pinned TheTowerSDK 0.14.1 catalogue and Tower Hub reference; those sources are not being represented as MyTower page observations.
 
-**Direct MyTower page tables retained:** 18 lab/mastery tables, 134 level rows (plus the 9-row Berserker Mastery value summary, which is a separate summary table). This is a verified partial set, not the full MyTower lab catalogue.
+**Direct MyTower page tables retained:** 18 complete lab/mastery tables, 134 level rows, plus one partial table (Enemy Health Level Skip: 5/20 rows). The separate 9-row Berserker Mastery value summary is a duplicate summary view, not an additional page table. This is a verified partial set, not the full MyTower lab catalogue.
 
 **Discovery index:** see [LabIndex.md](LabIndex.md). Its names are transcribed from MyTower's own Lab EHP path page, which shows analyzed labs and other labs. That path is useful as a first-party discovery inventory, but it is not itself a complete page-by-page level-table export. Every candidate still needs its individual MyTower lab page opened and its rendered table captured.
 
