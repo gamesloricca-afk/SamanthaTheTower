@@ -501,3 +501,8 @@ The Tower Hub fallback reference set now covers 15 MyTower backlog candidates: 1
 ## Labs MyTower route-search retry — 2026-12-07
 
 A site-restricted search retry for 10 P1 names surfaced only the Lab EHP discovery page, not individual detail tables. Account-derived states were excluded from the repository. The direct MyTower table count remains 18 complete + 1 partial; the 211-candidate backlog is unchanged.
+
+
+## Labs SDK identity-only exceptions — 2026-12-07
+
+The four SDK identity-only candidates are now named explicitly in Labs.md and the crosswalk: Overcharge Exponent Reducer, Commander Radius, Saboteur Attack Speed and Global Presets. The SDK research index has identity/cap data but no per-level cost/time arrays for them. Presets/Card Presets and Overcharge Enemy Attack/Damage remain separate identity/subject review cases; no values or equivalences were inferred.
