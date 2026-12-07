@@ -44,3 +44,21 @@ Samantha: **NOT OPERATIONAL**.
 - [ ] Only after all blocking mappings close, run full synthetic ten-section report assembly.
 
 **Progress status:** source boundary closure improved; mapping set still **BLOCKED/PARTIAL**. No report assembly executed.
+
+
+## 2026-12-07 — Consumer/catalog tracing
+- [x] Located schema-level current balances: `coins`, `cash`, `gems`, `stones`, `cells`, `keys`, `medals`, `tokens`; module reroll currency and four module shard balances are separate fields.
+- [x] Located `tournamentPreset:int`; full global preset consumer mapping and Guardian selector remain open.
+- [x] Verified IDS Cards Presets parser returns named preset and ordered card slots; Min Range resolution requires account IDS rows.
+- [x] Verified IDS Workshop+ (`WS+`) reader and named preset extraction; not a save-root WS+ reader.
+- [x] Verified module effect ID → effect row → clusterIndex → category/label/rarity resolver.
+- [x] Verified Tournament schema candidates `leagueID`, `highestLeague`, `lastAttempt`, `tournamentRecords`; rank/latest-result inner contract remains open.
+- [ ] Trace SJI report integration for current balances.
+- [ ] Trace `tournamentPreset` into global preset and domain loadout consumers; locate Guardian selector.
+- [ ] Obtain/inspect authorized account IDS rows for Min Range and Workshop+ preset resolution.
+- [ ] Complete Core effect→consumer→formula coverage for all supported Core clusters.
+- [ ] Complete non-Core module effect→Workshop gameplay consumer mapping.
+- [ ] Locate typed Tournament Records reader for rank/latest result.
+- [ ] Only after mapping gates close, run synthetic ten-section report assembly.
+
+**Status:** source catalog coverage advanced; account-dependent and consumer-formula blockers remain. No live/player data used; no report assembly executed.
