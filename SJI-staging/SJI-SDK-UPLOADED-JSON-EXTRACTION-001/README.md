@@ -16,7 +16,7 @@ The current Data Analyst Python runtime exposed Node.js, allowing the existing p
 - Workshop, Modules, Cards, Labs, Perks, Relics, and Battle History all returned without exception.
 - SDK metadata: `UNVERIFIED_GAME_VERSION`. Retain this label as provenance only; it is not a gate. The project does not require knowing the player's game version and accepts the SDK output as the best available result unless a specific limitation notice is issued.
 
-The successful execution used the bundle public readSjiBrowserExport(Blob) API. The returned UAP object was retained in the active Data Analyst execution context. At the time of the initial runtime record, only aggregate metadata was recorded; the later one-time, separately authorized UAP test artifact is documented in the publication section below. The original source save JSON was not committed.
+The successful execution used the bundle public readSjiBrowserExport(Blob) API. The returned raw SDK extraction object was retained in the active Data Analyst execution context. At the time of the initial runtime record, only aggregate metadata was recorded; the later one-time, separately authorized UAP test artifact is documented in the publication section below. The original source save JSON was not committed.
 
 ## Repeatable runner
 
@@ -31,7 +31,7 @@ Package mode:
     npm install --ignore-scripts --no-audit --no-fund
     node run-sdk-extraction.mjs /absolute/path/tool_export.json
 
-An optional final argument writes the UAP JSON locally. Treat it as private player data by default; never upload it to GitHub, CI, fixtures, or project artifacts unless the Project Owner gives explicit, artifact-specific written authorization. The Loricca UAP publication documented below is a one-time exception only.
+An optional final argument writes the raw SDK extraction envelope locally. Treat it as private player data by default; never upload it to GitHub, CI, fixtures, or project artifacts unless the Project Owner gives explicit, artifact-specific written authorization. The Loricca UAP publication documented below is a one-time exception only.
 
 ## Raw SDK extraction contract
 
@@ -41,7 +41,7 @@ The final human-readable Unified Account Profile is a separate 16-section presen
 
 ## Data Analyst invocation
 
-When the uploaded bundle ZIP and player JSON are available in Data Analyst, extract only sji-towersdk-browser.mjs to a temporary directory, invoke Node.js with the existing runner in --bundle mode (or call readSjiBrowserExport(new Blob([bytes])) directly), retain the returned object in the active analysis session, and pass it to Samantha's analysis. Do not print the full UAP unless required.
+When the uploaded bundle ZIP and player JSON are available in Data Analyst, extract only sji-towersdk-browser.mjs to a temporary directory, invoke Node.js with the existing runner in --bundle mode (or call readSjiBrowserExport(new Blob([bytes])) directly), retain the returned object in the active analysis session, and pass it to Samantha's analysis. Do not print the full raw SDK extraction unless required.
 
 Temporary files and Python variables do not persist automatically into a new session. The bundle and uploaded JSON must be available to that session.
 
