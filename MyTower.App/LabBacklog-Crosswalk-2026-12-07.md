@@ -364,7 +364,7 @@ The selected P1 fallback pass found individual Tower Hub tables for the followin
 
 The captured first-10 coin costs and effect values agree with the pinned SDK 0.14.1 rows at displayed precision. Tower Hub duration values are rounded to the minute on several pages, while the SDK stores seconds. Do not treat those rounded durations as exact equality. Tower Hub page verification labels in the opened snapshots range from 2026-07-29 to 2026-08-02.
 
-This supplement does not reduce the MyTower backlog: the 211 candidates still require direct MyTower page tables or explicit account/export evidence. The full row-level tables are in [Labs.md](Labs.md#tower-hub-detail-page-fallback--priority-p1-sample-tables--2026-12-07).
+This supplement does not reduce the MyTower backlog: the 211 candidates still require direct MyTower page tables or explicit account/export evidence. The full row-level tables are in [Labs.md](Labs.md#tower-hub-detail-page-fallback--selected-backlog-sample-tables--2026-12-07).
 
 
 ### Additional Tower Hub P1 page rows — 2026-12-07
