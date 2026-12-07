@@ -1086,3 +1086,23 @@ A fresh site-restricted search pass retried 10 P1 names: Health Mastery, Standar
 The Lab EHP search result includes save-derived current levels, unlock states and other account-specific context. Those personal values were intentionally not copied into this repository. The page's lab-name inventory is already represented by LabIndex.md; this retry adds no new MyTower numeric rows.
 
 **Disposition:** no direct MyTower table count changes. The result is a search/index access limitation, not proof that the individual routes are absent. Continue using the pinned SDK and Tower Hub only as separately labelled external fallbacks for missing detail tables.
+
+
+## Exact SDK identity-only candidates — 2026-12-07
+
+The 211-row crosswalk's four SDK identity-only records have now been checked against the actual row-level disposition in [LabBacklog-Crosswalk-2026-12-07.md](LabBacklog-Crosswalk-2026-12-07.md):
+
+| MyTower discovery label | SDK research identity | SDK research-index cap | Per-level cost/time array |
+|---|---|---:|---|
+| Overcharge Exponent Reducer | `overcharge_exponent_reducer` | 30 | Not present in `LAB_CATALOG` |
+| Commander Radius | `commander_radius` | 30 | Not present in `LAB_CATALOG` |
+| Saboteur Attack Speed | `saboteur_attack_speed` | 30 | Not present in `LAB_CATALOG` |
+| Global Presets | `global_presets` | 1 | Not present in `LAB_CATALOG` |
+
+These are not zero-cost or zero-duration labs. The research index supplies identity and a cap, but the hand-owned level catalogue has no corresponding per-level cost/time rows. Do not fabricate rows from neighbouring labs or from a matching cap.
+
+The two remaining review cases are distinct:
+- **Presets** (MyTower discovery label) vs **Card Presets** (SDK/Tower Hub calculator/wiki label): name/identity review; keep **Global Presets** as a separate record.
+- **Overcharge Enemy Attack** (MyTower discovery label) vs **Overcharge Enemy Damage** (SDK/Tower Hub label): subject review; do not equate attack and damage without an authoritative identity/effect join.
+
+Accounting remains: 205 of 211 candidates have SDK per-level arrays (including four Primary Module Bonus arrays from a separate SDK file); four are research-index identity-only; two remain name/subject review. This is the exact 211-candidate partition and not a MyTower direct-page completion count.
