@@ -773,3 +773,8 @@ Scope: all 21 files listed in `MyTower.App/` on `TestAccount`. This is a file-le
 ## Vault aggregate source conflict — 2026-12-07
 
 [Vault.md](Vault.md) and [TowerHub.md](TowerHub.md) now preserve a newly found Tower Hub internal discrepancy: the dedicated Vault wiki / Vault Planner state 72,987 Keys and 65 Harmony levels, while the current Glossary extract states 73,022 Keys and 67 Harmony levels. The SDK generated v29 tree agrees with 72,987 / 65 but is explicitly marked unverified in-game. The 35-Key / two-level difference remains unresolved; it is not filled by arithmetic inference. MyTower direct node coverage remains four examples.
+
+
+## Vault reference table completion — SDK v29.0.0 — 2026-12-07
+
+[Vault.md](Vault.md) now includes all **116 SDK generated v29.0.0 nodes** and all **1,368 per-level Key-cost rows**, parsed directly from the pinned SDK literal arrays: 47 Power, 33 Harmony and 36 Enemy nodes. Each row records category, node/enemy stat, Vault ID, dependency where supplied, level count, exact Keys-per-level sequence and node total; group unlock costs are tabulated separately. This completes the SDK-side cost table, not MyTower direct page coverage or all effect magnitudes. The SDK source explicitly remains `VAULT_V29_VERIFIED = false`; the Tower Hub Glossary's 73,022 / 67-Harmony discrepancy remains separate and unresolved.
