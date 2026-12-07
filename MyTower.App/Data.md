@@ -386,3 +386,92 @@ The source-separated supplements now hold the external enemy datasets:
 - [TheTowerSDK.md](TheTowerSDK.md) captures the SDK 0.14.1 source-derived boss cadence, Fleet spawn rows, Fleet reward rows and enemy-type summaries at commit 9a95672578fa064d71ddd54fad2ce5027a310b3a.
 
 These references extend the MyTower Battle Conditions and Elite Spawns snapshots; they do not replace them. Compare tier, wave, league, level skips, labs, Vault, battle conditions and game version before treating differing enemy values as a conflict. Tower Hub calculator values, SDK source declarations and MyTower page snapshots must retain their own provenance.
+
+
+## SDK Battle Condition reference cross-check — pinned 0.14.1 — 2026-12-07
+
+The pinned SDK contains a generated v28.3 Battle Condition index and separate tournament-heat calculation code. These are reference/index and formula layers, not a replacement for the MyTower Tournament Heat table above.
+
+**SDK provenance:** `src/data/generated/heat-bc-index.generated.ts`, `src/data/battle-conditions/names.ts`, `src/mechanics/battle-conditions/tournament-heat-bc.ts`, commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`.
+
+### Generated heat-condition index — 30 entries
+
+| SDK condition key | Index | MyTower display name / closest label |
+|---|---:|---|
+| orbResistance | 0 | Orb Resistance |
+| deathRayResistance | 1 | Death Ray Resistance |
+| thornsResistance | 2 | Thorns Resistance |
+| knockbackResistance | 3 | Knockback Resistance |
+| enemySpeed | 4 | Enemy Speed |
+| armoredEnemies | 5 | Armored Enemies |
+| enemyAttackSpeed | 6 | Enemy Attack Speed |
+| moreEnemies | 7 | More Enemies |
+| plasmaCannonResistance | 8 | Plasma Cannon Resistance |
+| energyShieldsDown | 12 | Energy Shields Down |
+| deathDefyDown | 13 | Death Defy Down |
+| protectorUltimate | 14 | Protector's Ultimate |
+| tankUltimate | 15 | Tank's Ultimate |
+| ultimateWeaponDurations | 17 | Ultimate Weapon Durations |
+| bossUltimate | 18 | Boss's Ultimate |
+| basicUltimate | 19 | Basic's Ultimate |
+| fastUltimate | 20 | Fast's Ultimate |
+| rangedUltimate | 21 | Ranged Ultimate |
+| elsReduction | 22 | ELS Reduction / Skip Reduction - Subtract alias |
+| rayUltimate | 23 | Ray's Ultimate |
+| scatterUltimate | 24 | Scatter's Ultimate |
+| vampireUltimate | 25 | Vampire's Ultimate |
+| massEnforcement | 26 | Mass Enforcement |
+| skipDecay | 27 | Skip Decay |
+| elsReductionMultiply | 28 | Skip Reduction - Multiply |
+| damageDecay | 29 | Damage Decay |
+| healthDecay | 30 | Health Decay |
+| saboteurUltimate | 33 | Saboteur's Ultimate |
+| commanderUltimate | 34 | Commander's Ultimate |
+| overchargeUltimate | 35 | Overcharge's Ultimate |
+
+This index has 30 named keys; it is not a count of condition rows shown on every MyTower page. The MyTower Tournament Heat snapshot lists 17 condition rows. Differences in coverage should be reconciled by condition index/name and page context, not by assuming the MyTower table is expected to show all 30 generated index entries.
+
+### SDK tournament-heat model excerpt
+
+The pinned SDK's `TOURNAMENT_HEAT_WAVE_TABLE` stores wave breakpoints and resistance-effectiveness percentages in two source columns:
+
+| Wave | t11 effectiveness | t14 effectiveness |
+|---:|---:|---:|
+| 0 | 95% | 95% |
+| 20 | 90% | 90% |
+| 40 | 80% | 80% |
+| 60 | 75% | 75% |
+| 80 | 70% | 70% |
+| 100 | 65% | 65% |
+| 150 | 60% | 60% |
+| 200 | 58% | 58% |
+| 250 | 56% | 56% |
+| 300 | 54% | 54% |
+| 350 | 52% | 50% |
+| 400 | 50% | 45% |
+| 450 | 48% | 40% |
+| 500 | 46% | 35% |
+| 600 | 44% | 30% |
+| 700 | 40% | 25% |
+| 800 | 35% | 20% |
+| 900 | 30% | 15% |
+| 1,000 | 20% | 5% |
+
+The SDK test notes clarify that this table is **effectiveness**, while heat ramp is its complement; the two should not be read as the same quantity. The columns are selected by tournament league profile, not directly by the tier number implied by their names.
+
+### ELS Reduction alias and cap discrepancy inside SDK
+
+The SDK name resolver maps `ELS Reduction`, `Enemy Level Skip Reduction` and `Enemy Level Skip Reduction - Subtract` to `Skip Reduction - Subtract`. `Energy Shields Down` is a separate condition and must not be treated as an alias.
+
+The SDK's current `GUARANTEED_ELS_REDUCTION_MAX` constant sets the tournament cap to **0 for every league**. Its source comments say the older 10/20/30/50 values were invented/misassigned and must not be restored. However, the test file `tests/mechanics/tournament-heat-claims.test.ts` retains stale explanatory comments referring to 10/20/30/50, while its actual assertions expect 0 for every league. Preserve this as an SDK source-comment inconsistency; the executable constant and assertions in the pinned commit agree on zero.
+
+The SDK formula for ELS Reduction subtract is `bcModifier209 × heatLevelField × 0.005`; it is not a percentage of stored ELS chance. Do not compare it directly with the MyTower page's displayed condition value without aligning the condition level, reduction lab modifier and tournament context.
+
+### Cross-source disposition
+
+- MyTower Tournament Heat: 17 directly indexed condition rows and selected heat checkpoints; the complete 19-column heat table remains represented only by the page's captured structure and selected examples in this file.
+- SDK: 30 generated heat-condition index keys, name aliases, tournament heat profile logic and a 19-row wave-effectiveness table.
+- Tower Hub: its Enemy Stats calculator is a separate enemy-stat reference; it does not replace the MyTower Tournament Heat level table.
+- No missing MyTower Tournament Heat cell has been filled from SDK or Tower Hub. The SDK index and formula tables above remain separately labelled reference data.
+
+Source links: [SDK generated heat BC index](https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/generated/heat-bc-index.generated.ts) · [SDK tournament heat model](https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/battle-conditions/tournament-heat-bc.ts) · [SDK BC name aliases](https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/battle-conditions/names.ts).
