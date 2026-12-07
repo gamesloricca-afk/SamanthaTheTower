@@ -471,3 +471,8 @@ Paths.md now separates MyTower's own greedy Lab Damage Path from the SDK Effecti
 ## Modules formula check — 2026-12-07
 
 Modules.md now records that Tower Hub and SDK 0.14.1 apply Core UW Damage [x] substats additively to the weapon's own damage multiplier (`base + substat`), not as a multiplier of that stat. This is distinct from the Core module main-effect multiplier; the remaining Tower Hub Core rows and MyTower module pages are still incomplete.
+
+
+## Vault source conflict — 2026-12-07
+
+Vault.md now records a Tower Hub internal aggregate discrepancy: the dedicated Vault wiki/Planner and SDK generated tree show 72,987 Keys / 65 Harmony levels, while Tower Hub's Glossary states 73,022 Keys / 67 Harmony levels. SDK generated Vault data remains explicitly unverified in-game; the 35-Key difference is unresolved and no values are inferred.
