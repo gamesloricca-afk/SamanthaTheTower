@@ -42,7 +42,7 @@ SDK and Tower Hub are supporting external references, not automatic proof of cur
 
 ### P1 detail-page fallback enrichment
 
-[Labs.md](Labs.md) contains 16 Tower Hub detail-page fallback candidates: 15 multi-level tables with the first 10 visible rows and one complete one-level table. The P1 set includes Health, Wall Health, Wall Fortification, Protector Health, Protector Damage Reduction, Chain Thunder, Chrono Field Damage Reduction, Chrono Field Reduction %, Chrono Field Range, Death Wave Health, Death Wave Coin Bonus, Defense Absolute, Defense %, Dissonant Echo - Defense, Recovery Package Max, Health Mastery effect values, and the newly added Vampire Enemy Attack first 10 rows. Health Mastery effect progression is documented separately and is not counted among the 16 cost/time fallback candidates.
+[Labs.md](Labs.md) contains 16 Tower Hub detail-page fallback candidates: 15 multi-level tables with the first 10 visible rows and one complete one-level table. The P1 set includes Health, Wall Health, Wall Fortification, Protector Health, Protector Damage Reduction, Chain Thunder, Chrono Field Damage Reduction, Chrono Field Reduction %, Chrono Field Range, Death Wave Health, Death Wave Coin Bonus, Defense Absolute, Defense %, Dissonant Echo - Defense, Recovery Package Max, and the newly added Vampire Enemy Attack first 10 rows. Health Mastery effect progression is documented separately and is not counted among the 16 cost/time fallback candidates.
 
 ## Backlog — no double counting
 
