@@ -50,7 +50,7 @@ function main(){
   }
   const input=JSON.parse(fs.readFileSync(inputPath,'utf8'));
   const preview=buildReviewedExternalSourceBatchPreview(input,{batchKey});
-  fs.writeFileSync(outputPath,JSON.stringify(preview,null,2)+'\\n',{flag:'wx'});
+  fs.writeFileSync(outputPath,JSON.stringify(preview,null,2)+String.fromCharCode(10),{flag:'wx'});
   console.log(JSON.stringify({status:'PREVIEW_READY',approved:preview.sourceApprovedCount,sourceBatchKey:preview.sourceBatchKey??null,claimIds:preview.claims.map(claim=>claim.claimId)}));
 }
 if(process.argv[1]&&new URL('file://'+process.argv[1]).href===import.meta.url)main();
