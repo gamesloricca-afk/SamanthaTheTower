@@ -228,3 +228,45 @@ Therefore, do not silently reuse the Intro Sprint copy figures as the universal 
 | Card-copy discrepancy | **Open: Intro Sprint snapshot conflicts with 80-copy reference** |
 
 **Disposition:** the reference-side Card catalogue is complete for this pinned source comparison. The MyTower-only Cards audit remains partial. No unobserved MyTower page data have been filled from SDK or Tower Hub.
+
+
+## Cells card and newer Tower Hub card-index snapshot — 2026-12-07
+
+The current Tower Hub indexed Cards result describes **32 cards**, including the Rare **Cells** card. Its dedicated Cells result states that the card unlocks at Tier 4, Wave 40; gives a flat +2 to +14 Cells per Elite kill across card levels 1–7 (after all other multipliers); and lists Cells+ mastery at 1,000 stones. The Cells mastery values are 1.05× at mastery level 0, then 1.08×, 1.11×, 1.14×, 1.17×, 1.20×, 1.23×, 1.26×, 1.29× and 1.32× at level 9.
+
+| Cells+ mastery level | Value |
+|---:|---:|
+| 0 (unlock) | 1.05× |
+| 1 | 1.08× |
+| 2 | 1.11× |
+| 3 | 1.14× |
+| 4 | 1.17× |
+| 5 | 1.20× |
+| 6 | 1.23× |
+| 7 | 1.26× |
+| 8 | 1.29× |
+| 9 | 1.32× |
+
+The pinned SDK 0.14.1 `src/data/cards/data.ts` matches the Cells rarity, base card values, mastery name and all ten mastery values. The SDK source comment says the +2 to +14 flat Cells card effect applies **after all other multipliers**, and warns not to add it before multipliers. The mastery values are indexed 0–9: unlocking the mastery grants level 0, while the nine Mastery Lab levels advance levels 1–9. This agrees with the SDK's `CardTemplate` type and its tests.
+
+### Preserve the Tower Hub Cards page snapshots separately
+
+| Snapshot | Headline / visible state | What it means |
+|---|---|---|
+| Current indexed result, retrieved 2026-12-07 | 32 cards; includes Cells; 32-card masteries catalogue | Newer indexed card catalogue snapshot used for the reference cross-check |
+| Opened Tower Hub Cards HTML | Last verified 2026-07-29; text says 31 cards / 49,600 Gems to max; milestone list omits Cells | Older HTML page snapshot; do not silently replace it or treat it as the current 32-card catalogue |
+| Opened Tower Hub Card Masteries HTML | Last verified 2026-07-29; mastery overview says 31 rows | Older HTML mastery snapshot; the search-index result from 2026-11-01 says 32 masteries |
+
+At 80 copies / 1,600 Gems per card, 31 cards imply 49,600 Gems and 32 cards imply 51,200 Gems. These are arithmetic consequences of the corresponding catalogue counts, not competing card prices. The older 31-card HTML page and newer 32-card indexed result are separate source snapshots. The older page also omits Cells from its milestone-locked card list, whereas the current indexed Cells result places it at Tier 4, Wave 40. Preserve this source delta until the live Tower Hub page is refreshed consistently.
+
+### MyTower capture boundary
+
+A new direct-page-open attempt for `/cards`, `/cards/cells` and `/cards/critical-chance` returned access errors. This does not prove the routes are missing or inaccessible in an ordinary browser. The Cells card and mastery rows above are SDK/Tower Hub reference data only; they do not fill a missing MyTower direct detail capture. The existing six MyTower sample pages and the Intro Sprint / Wave Accelerator copy-progression discrepancy remain as documented above.
+
+Sources:
+- [Tower Hub Cards — current indexed result](https://www.tower-hub.com/wiki/card)
+- [Tower Hub Cells card — current indexed result](https://www.tower-hub.com/wiki/card/cards-cells)
+- [Tower Hub Cards HTML snapshot](https://www.tower-hub.com/wiki/card/cards)
+- [Tower Hub Card Masteries HTML snapshot](https://www.tower-hub.com/wiki/card/card-masteries)
+- [SDK card templates — pinned 0.14.1](https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/cards/data.ts)
+- [SDK card template types](https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/cards/types.ts)
