@@ -541,9 +541,9 @@ These are root-level selected research fields, not per-preset Bot upgrade levels
 | Thunder Bot | `ThunderBotLevelCooldownSelected` | 0 |
 | Golden Bot | `GoldenBotLevelCooldownSelected` | 5 |
 | Amplify Bot | `AmplifyBotLevelCooldownSelected` | 25 |
-| Bot Bot | `BotBotLevelCooldownSelected` | Key absent from this export |
+| Bot Bot | `BotBotLevelCooldownSelected` | Present in raw export; numeric value intentionally not copied |
 
-**Do not convert the missing Bot Bot cooldown key into level 0.** The save export does not provide that field, so its state is NOT PRESENT / INSUFFICIENT EVIDENCE in this snapshot.
+**Correction from raw-file reinspection (2026-12-07):** the original note that `BotBotLevelCooldownSelected` was absent was incorrect; the attached raw JSON does contain the field. Its numeric value is intentionally not copied into this repository because Profile.md's privacy boundary says not to copy personal account data into Samantha repository files. Treat the earlier absence statement as superseded.
 
 ### Save-data interpretation cautions
 
