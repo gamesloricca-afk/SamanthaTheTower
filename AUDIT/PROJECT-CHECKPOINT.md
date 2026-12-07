@@ -1408,3 +1408,10 @@ Owner authorization received for README alignment across all seven branches and 
 - Added ten synthetic report-section cases with expected safe behavior. They are authored expectations, not runtime test results.
 - Open items: current balance mapping, Tourney/Guardian preset resolution, Min Range preset contents, Workshop+, complete Core→UW and module→Workshop formula maps, tournament results.
 - No live test, player JSON, runtime/parser/SDK/schema implementation, or player-data publication. Samantha remains NOT OPERATIONAL.
+
+
+## 2026-12-07 — SJI synthetic case registry structural validation
+
+- Executed six static assertions against the ten synthetic report case registry; 6/6 PASS.
+- Assertions cover count, uniqueness, ordering, table shape, expected behavior text, and negative guardrails.
+- This does not execute the SDK or full report assembly; live testing remains deferred, not passed.
