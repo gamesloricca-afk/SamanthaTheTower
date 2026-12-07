@@ -1427,3 +1427,13 @@ Verified: Cards preset positional assignment contract; Workshop base/enhancement
 Still open: current Lifetime balances, Tournament/Guardian preset selector, Min Range semantic preset, Workshop+, complete Core effect-ID target crosswalk, complete module→Workshop effect crosswalk, Tournament rank/league/latest result source.
 
 Full synthetic ten-section report assembly is blocked pending those source mappings. No live test; owner deferral remains. No player data or runtime implementation changed. Samantha remains NOT OPERATIONAL.
+
+
+
+## 2026-12-07 — SJI deeper consumer/catalog trace
+
+New schema/catalog coverage: current balances; Tournament selector existence; named Cards preset parsing; IDS Workshop+ extraction; module effect-ID→cluster→label/category/rarity resolution; Tournament current-league fields.
+
+Still open: balance report integration; Tournament global/domain preset consumer and Guardian selector; account-specific Min Range/WS+ preset selection; full Core effect→formula consumers; non-Core module→Workshop contribution formulas; Tournament Records rank/latest-result reader.
+
+No player data, live test, or report assembly used. Samantha remains NOT OPERATIONAL.
