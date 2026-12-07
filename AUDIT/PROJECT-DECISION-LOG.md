@@ -584,3 +584,14 @@ The Project Owner explicitly authorized alignment of README documentation across
 - **Architecture:** retain ChatGPT + GitHub only. No server/backend/API/database/third runtime proposal is introduced.
 - **Validation boundary:** repository metadata, branch refs, document content, and compare results were inspected. No code tests or CI were executed in this task.
 - **Disposition:** documentation refresh authorized and executed within AUDIT only. Operational status remains NOT OPERATIONAL.
+
+
+## 2026-12-07 — Owner authorization: SJI-PARSER-TEST-COVERAGE-001
+
+- **Decision:** APPROVED by the Project Owner's “Oke, lakukan” in response to the stated scope for changes on TestAccount SJI staging, including parser/manifest/schema/tests, plus AUDIT reporting.
+- **Authorized scope:** bounded corrections to existing `TestAccount/SJI-staging/` parser/manifest/schema/test assets and corresponding project audit records on `AUDIT`.
+- **Executed:** legacy regression expectations aligned with Player-Declared Authority; test coverage added for correction history and unsupported 1/1301/35; registry manifest fingerprint corrected to the parser-consumed snapshot; legacy test suite included in the existing CI command; integration tests added for manifest fingerprint and fail-closed version handling.
+- **Explicit exclusions preserved:** no unverified 1301/35 support claim; no player JSON/fixture changes; no live attachment test (previous Owner deferral remains); no SJI owner-branch, GKB, SDE, SOP, parser runtime source, workflow YAML, canonical data, merge, PR, publishing, or deployment changes.
+- **Validation boundary:** TestAccount compare confirms exactly four paths and five commits. New CI run for final HEAD has not been observed; do not mark the new suite PASS until an actual run completes.
+- **Status:** approved changes committed; CI verification pending. Samantha remains NOT OPERATIONAL.
+- **Report:** `AUDIT/SJI-PARSER-TEST-COVERAGE-REPAIR-2026-12-07.md`.
