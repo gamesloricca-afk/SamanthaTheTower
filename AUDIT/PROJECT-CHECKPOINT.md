@@ -1387,3 +1387,14 @@ Owner authorization received for README alignment across all seven branches and 
 - Confirmed the report specification/template contain the ten agreed sections and the single combined Bots-Tourney table; task checklist and entry-point docs contain the no-Raw-JSON-table rule and full-report completion rule.
 - TestAccount task-folder records now mark documentation re-fetch verification complete.
 - Remaining: exact SDK field/formula reconciliation and ten-section golden-output validation. No executable implementation or player-data publication was performed.
+
+
+## 2026-12-07 — SJI attachment handoff: live test deferred by Project Owner
+
+- Project Owner instructed that the live attachment test be skipped. This is recorded as DEFERRED, not PASS.
+- Static task SJI-ATTACHMENT-HANDOFF-ACCEPTANCE-001 is documented under TestAccount/SJI-staging; its eight artifacts were re-fetched and verified.
+- Historical TowerSDK 0.14.1 execution remains verified only for the documented 2026-12-06 Loricca session. No fresh current-turn attachment, SDK execution, UAP handoff, or live ten-section report was tested in the static reconciliation task.
+- UO-11 synthetic presentation validation remains 12/12 cases PASS and 10/10 static consistency checks PASS. This does not prove live SDK/UAP or full report conformance.
+- Current SJI next work: source-bound static field/catalog/formula reconciliation and synthetic ten-section report validation. Live attachment acceptance is not scheduled unless the Owner reverses the deferral.
+- No player data published; no SDK/parser/runtime/schema/CI implementation changed; only existing AUDIT records updated.
+- Samantha remains NOT OPERATIONAL. Live-test deferral does not change operational status.
