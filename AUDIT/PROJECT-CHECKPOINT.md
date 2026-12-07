@@ -1446,3 +1446,14 @@ Newly verified at schema/parser/catalog level: current balance field names and s
 Remaining gates: SJI report balance integration; Tournament global/domain preset consumer and Guardian selector; account-specific Min Range/WS+ resolution; full Core effect→consumer formulas; non-Core module→Workshop contribution formulas; typed Tournament Records rank/latest-result parsing.
 
 Synthetic case registry structural checks remain 6/6 PASS. Full ten-section assembly NOT RUN. Live test deferred by Owner. No player data/runtime changes. Samantha remains NOT OPERATIONAL.
+
+
+## 2026-12-07 — SJI player-value and account-report review
+
+- Recorded the Project Owner's clarified product objective: players need an accurate interpretation of their account and evidence-backed guidance for progression, not merely confirmation that a JSON file is readable.
+- Reviewed the supplied Loricca account-report text as an Account Profile candidate. It covers resources, tier progression, Workshop presets, Labs, Cards, Modules, Ultimate Weapons, Tournament history, and preliminary observations.
+- Identified report-level reconciliation needs: Tier 12 highest wave 10,333 and the tier chart require exact source provenance; Tournament identifiers 312–315 require mapping to record/date/league identity and reconciliation with earlier supplied summaries; UW/UW+ state combinations remain anomalies pending semantic verification.
+- Added REC-SJI-PLAYER-VALUE-001 to the recommendation backlog. Acceptance is framed as three separate layers: Account Reconstruction, Account Analysis, and Strategic Recommendation.
+- Evidence boundary: this is a review of user-supplied report text. The underlying tool_export.json was not re-read in this task, and no fresh TowerSDK/SJI execution, report assembly, or end-to-end test is claimed.
+- Existing SJI gates remain: source-bound mapping gaps and full synthetic ten-section report assembly are open; live attachment acceptance remains deferred by Owner, not PASS. Samantha remains NOT OPERATIONAL.
+- Scope: AUDIT documentation only. No new branch/folder, no SJI/GKB/SDE implementation, no player data publication, and no non-AUDIT change.
