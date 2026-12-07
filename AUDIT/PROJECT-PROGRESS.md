@@ -1194,3 +1194,19 @@ No player data or runtime change. Samantha remains NOT OPERATIONAL.
 - [deferred] Fresh live attachment/report acceptance remains deferred by Project Owner; not PASS.
 
 **Evidence boundary:** only the supplied report text was reviewed in this entry. No source JSON re-read, fresh SDK/SJI execution, full report assembly, or end-to-end test is claimed. Samantha remains NOT OPERATIONAL. AUDIT documentation only; no non-AUDIT implementation or player data changed.
+
+
+## 2026-12-07 — SJI-PARSER-TEST-COVERAGE-001
+
+- [x] Re-read MasterPrompt and verified AUDIT/TestAccount baselines.
+- [x] Reconciled parser behavior with Player-Declared Authority; stale regression expectation identified.
+- [x] Updated legacy regression tests to assert player declaration authority, JSON-value preservation, and correction history.
+- [x] Added explicit unsupported-version coverage for export tuple 1/1301/35.
+- [x] Corrected registry fingerprint to identify the exact manifest snapshot consumed by the parser.
+- [x] Added the omitted legacy regression suite to the existing TestAccount CI test command.
+- [x] Added CI assertions for manifest blob fingerprint and unsupported-version fail-closed behavior.
+- [x] Verified TestAccount compare: five commits ahead, zero behind, exactly four changed paths.
+- [ ] Obtain and inspect CI run for final TestAccount HEAD `dce6b281665ea5b10dd212b0fff3720ea2e7b514`.
+- [ ] Continue unresolved source-bound account reconstruction/report mappings.
+
+**Status:** Changes committed; new combined test suite not yet executed. Prior baseline CI did run the parser integration suite (10/10), but did not run the standalone legacy regression file. No live attachment or report acceptance. Samantha remains NOT OPERATIONAL.
