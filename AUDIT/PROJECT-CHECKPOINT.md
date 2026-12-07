@@ -1368,3 +1368,14 @@ Owner authorization received for README alignment across all seven branches and 
 - Backlog item REC-SJI-REPORT-001 records scope, status, dependencies, and approval boundary.
 - SDK truth: TowerSDK 0.14.1 execution is documented as successful for the specific Loricca upload in the current Data Analyst/Node.js runtime. This is not proof of automatic upload integration, future-session availability, or complete 10-section calculation/report acceptance. Full golden-output validation remains pending.
 - No branch created; no other owner branch modified; no SDK/parser/runtime/schema/CI implementation or new player-data publication.
+
+
+
+## 2026-12-07 — SJI player report standard v1.1.0
+
+- Updated status overlay for REC-SJI-REPORT-001: accepted report presentation and creation workflow documented; field/formula reconciliation and golden-output validation remain open.
+- Confirmed ten-section order and one-response completion rule; Bots-Tourney uses one combined table with bot upgrade levels, Bot+ level, stat, and SDK value.
+- No Raw JSON fields table or unsolicited raw-field explanatory footnote is part of the player-facing format.
+- TestAccount documentation references: `SJI-staging/SJI-PLAYER-REPORT-STANDARD-001/` and `SJI-staging/README.md`.
+- SDK extraction, catalog resolution, Samantha interpretation, and derived calculations remain distinct evidence layers. Documentation does not establish full report validation or automatic upload integration.
+- No code/runtime/SDK/schema/CI implementation, new branch/folder, or player-data publication.
