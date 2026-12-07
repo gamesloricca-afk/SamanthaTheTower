@@ -299,3 +299,46 @@ All 211 entries above remain **discovery candidates**, not captured detail pages
 For each detail page, record the actual route response state (readable table / shell-only / inaccessible / redirected / missing), capture all levels and columns exactly as displayed, then compare with the pinned SDK and the appropriate Tower Hub wiki/calculator surface. Do not fill MyTower columns from external sources.
 
 **Source links:** [MyTower Lab EHP](https://mytower.app/paths/lab-ehp) · [Tower Hub Labs wiki](https://www.tower-hub.com/wiki/lab) · [Tower Hub Lab Calculator](https://www.tower-hub.com/tools/lab-calculator) · [TheTowerSDK 0.14.1 pinned lab source](https://github.com/TmRxJD/TheTowerSDK/tree/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/labs).
+
+## Follow-up capture attempt and Tower Hub category verification — 2026-12-07
+
+### MyTower individual-route access attempt
+
+The current browser reader was used to attempt these first-priority MyTower detail routes:
+
+| MyTower route | Attempt result in this environment | Interpretation |
+|---|---|---|
+| Health | URL could not be opened by reader | No page content obtained; not proof the MyTower page itself is unavailable |
+| Health Mastery | URL could not be opened by reader | No page content obtained; not proof the MyTower page itself is unavailable |
+| Standard Perks Bonus | URL could not be opened by reader | No page content obtained; not proof the MyTower page itself is unavailable |
+| Death Wave Health | URL could not be opened by reader | No page content obtained; not proof the MyTower page itself is unavailable |
+| Assist Module Bonus - Armor | URL could not be opened by reader | No page content obtained; not proof the MyTower page itself is unavailable |
+| Primary Module Bonus - Armor | URL could not be opened by reader | No page content obtained; not proof the MyTower page itself is unavailable |
+| Recovery Package Max | URL could not be opened by reader | No page content obtained; not proof the MyTower page itself is unavailable |
+
+These are **reader-access failures**, not verified route-level 404s, missing labs, or locked pages. No new direct MyTower rows were extracted, and no SDK/Tower Hub rows were copied into the MyTower evidence tables. P1 remains 34 candidates; the direct MyTower completion count remains 18 complete + 1 partial.
+
+### Tower Hub category pages checked
+
+The following category indexes were readable in this pass. Tower Hub labels each of these category datasets **Last verified 2026-07-29**. These are max-level/category inventories, not complete per-level tables.
+
+| Tower Hub category | Backlog relevance | Visible inventory / notes |
+|---|---|---|
+| Attack Research | Attack candidates | Damage 100; Attack Speed 99; Critical Factor 99; Range 80; Damage/Meter 99; Super Crit Chance 50; Super Crit Mult 40; Max Rend Armor Multiplier 30; Light Speed Shots 1 |
+| Defense Research | Defense candidates | Health 100; Health Regen 100; Defense Absolute 100; Defense % 50; Orb Speed 20; Land Mine Damage 20; Land Mine Decay 35; Shockwave Size 20; Orb Boss Hit 10; Wall Health 50; Wall Rebuild 20; Wall Regen 30; Wall Thorn 20; Wall Invincibility 10; Wall Fortification 60; Garlic Thorns 10 |
+| Enemy Research | Enemy candidates | 22 visible entries include Common Enemy Health/Attack, Fast, Tank, Ranged, Boss, Protector, Vampire, Ray and Scatter families; Protector Damage Reduction 20, others generally 30 |
+| Main Research | Main candidates | Game Speed 7; Starting Cash and discounts 99; Labs Speed 99; Buy Multiplier 4; More Round Stats 1; Target Priority 2; Card Presets 1; Workshop Respec 1; Reroll Daily Missions 1; Workshop Enhancement 1; Enhancement Coin Discount 100 |
+| Card Research | Card candidates | Second Wind Blast 4; Double Death Ray 30; Extra Orb Adjuster 1; Extra Extra Orbs 2; Energy Shield Extra Hit 2; Super Tower Bonus 30; Recharge labs 7; Card Mastery 9 per card |
+| Ultimate Weapon Research | UW candidates | Missiles Despawn Time 20; Missiles Explosion 1; Missiles Radius 20; Chrono Field Duration 30; CF Damage Reduction 1; CF Reduction 30; Swamp Radius 30; Swamp Stun 1; Swamp Stun Chance/Time 30; GT Bonus 25; GT Duration 20; Chain Lightning Shock 1; Shock Chance 30; Shock Multiplier 14; Death Wave Health 30; Death Wave Coin Bonus 20; Inner Mine Blast/Rotation 20; CF Range 20 |
+| Utility Research | Utility candidates | Cash Bonus/Wave, Coins/Kill, Coins/Wave and Interest 99; Max Interest 15; Package After Boss 1; Recovery Package Amount/Max/Chance 20; Enemy Attack and Health Level Skip 20 |
+| Perk Labs | Perk candidates | 9 data tables; full page exposes the first 10 rows for 100-level Waves Required and 25-level Standard Perk Bonus, and full tables for several shorter labs; longer tables show an abbreviated preview |
+
+### Cross-source discrepancy to retain
+
+- **Card Presets:** TheTowerSDK identity/cap crosswalk lists catalog cap 5, while Tower Hub Main Research category index lists max level 1. This is a source disagreement requiring version/identity review. Do not overwrite either value or equate MyTower's `Presets` label to `Global Presets`.
+- Tower Hub category indexes are a separate wiki surface from the 217-lab calculator and 230-lab top-level wiki index. Their category inventory counts must not be summed as if independent labs.
+- The category pages cite community/decoded-save cross-checking and disclaim official affiliation. Their verification date is older than this audit date.
+
+### Current disposition
+
+No new MyTower direct page table could be captured in this browser session. External cross-reference work advanced, but direct-capture counts do not change: **18 complete, 1 partial (5/20), 211 candidates without complete detail tables**. Next useful step is to obtain a readable MyTower route/session or a page export from the source environment; until then, maintain the capture backlog and do not promote external level data as MyTower-observed.
