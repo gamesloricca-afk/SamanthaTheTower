@@ -1364,3 +1364,114 @@ Also called **Preservation**. A hit that resets The Dome leaves it at up to the 
 - The article's game-version references (including The Dome's introduction in 30.0 and the 29.1 ready-at-start rule for selected duration weapons) are preserved as MyTower Help statements, not independently verified game-version facts.
 
 **Provenance:** the full text was supplied by the repository owner on 2026-12-08. The live URL was not independently retrieved in this update. Treat all newly transcribed details as **USER-PROVIDED / EXTERNAL-UNVERIFIED**, not as a direct page capture or independent gameplay verification. No SDK/Tower Hub values were substituted, no missing values were inferred, and no canonical GKB claim was created or published.
+
+
+
+## Perks — owner-provided Help transcription — 2026-12-08
+
+The repository owner supplied the article text attributed to [MyTower Help — Perks](https://mytower.app/help/perks). This section preserves the supplied rules for pick timing, offer generation, perk groups, lab effects, auto-pick, bans, first-perk slots, stacking, and selected special perks. The article's values and behavior are source-attributed; they are not independently verified game behavior.
+
+### Pick schedule
+
+Perks require the **Unlock Perks** lab. Without it, no perk button appears. Before perk-related reductions, the step between picks is:
+- Picks 1–20: 200 waves per pick.
+- Picks 21–30: 250 waves per pick.
+- Picks 31–40: 300 waves per pick.
+- Pick 41 onward: 350 waves per pick.
+
+The source gives the corresponding checkpoints as pick 1 at wave 200, pick 20 at wave 4,000, pick 30 at wave 6,500, and pick 40 at wave 9,500.
+
+**Waves Required** lab subtracts a flat number of waves from each pick step before **Perk Wave Requirement** is applied. **Perk Wave Requirement** can be held up to three times and reduces each step by 20% per copy, with **Standard Perks Bonus** raising that to 25% per copy when maxed. The supplied text notes that the game rounds steps down to whole waves and that the displayed 75% result can be slightly over the exact value: with all three perk copies and the lab maxed, picks 1–20 arrive every 24 waves rather than 25.
+
+The full schedule is recalculated from pick 1 whenever a Perk Wave Requirement copy is taken, pulling forward every remaining pick. Example supplied: with Waves Required subtracting 15 and Standard Perks Bonus maxed, the first pick is at wave 185; taking Perk Wave Requirement there makes the second pick due at wave 276 (2 × 138), rather than 370.
+
+A pick arrives on the first played wave at or beyond its due wave. Wave Skip cannot host a pick, so it waits until the next played wave. Intro Sprint lands only on multiples of 10; a pick due within a jump arrives at the next landing, and multiple picks may arrive together. Waves Required helps an Intro Sprint pick only if it moves the due point across a multiple-of-10 landing. Picks are never lost: with auto-pick off, due offers wait; taking one opens the next already-due offer immediately. Turning auto-pick on collects all waiting picks immediately.
+
+The source counts 80 perk copies in total: 60 standard, 10 Ultimate Weapon and 10 trade-off. Bans and ineligible perks reduce the available pool; offers stop when nothing remains to offer.
+
+### Offer generation
+
+Each offer has two options, increased to as many as four by **Perk Option Quantity**. Options are drawn one at a time:
+1. On the first offer, **First Perk Choice** can force the first option. With lab levels 2 and 3 (stated as new in 30.0), it can also set the first option of offers two and three.
+2. Each other option first rolls a 20% chance for an Ultimate Weapon perk. If that fails, or none remain, it rolls a 15% chance for a trade-off perk. Otherwise, or if no trade-off perk remains, it draws a standard perk.
+3. Within the selected group, each eligible perk has equal chance. A perk already displayed in the current offer cannot appear in another option of that offer.
+4. If a standard draw finds no standard perk remaining, the game makes one more pass over empty options and fills them from remaining Ultimate Weapon or trade-off perks. An option can remain empty if none are available.
+
+While all groups have eligible perks, the source gives the effective option distribution as 20% Ultimate Weapon, 12% trade-off and 68% standard. When a group empties, its share flows to the groups below it.
+
+A perk is ineligible if it is banned, already at its copy limit, an Ultimate Weapon perk for a weapon not owned, Unlock Random Ultimate Weapon when all ten weapons are owned, Bounce Shot or Land Mine Damage before their corresponding Workshop upgrades are unlocked, or Defense % when total Defense % from all sources is already at least 98%. A weapon switched off for the run still counts as owned; a weapon granted by Unlock Random Ultimate Weapon counts as owned after it is granted. The 98% Defense % eligibility check includes Workshop, labs, cards, relics and existing perk copies.
+
+Offers are determined by the run seed and number of picks already made. Waiting does not reroll an offer; taking a perk changes the pool available for later offers.
+
+### Perk groups and copy limits
+
+- **Standard perks (15):** most can be taken five times. Bounce Shot and Perk Wave Requirement have a three-copy limit; Orbs has a two-copy limit; Unlock Random Ultimate Weapon and Increase Max Game Speed are once-per-run.
+- **Ultimate Weapon perks (10):** one per weapon and once each: Extra Smart Missiles, Poison Swamp Radius, Death Wave Bonus Wave, Extra Inner Mines, Golden Tower Bonus, Chain Lightning Damage, Chrono Field Duration, Black Hole Duration, Spotlight Damage Bonus and The Dome Cooldown. The source says no lab changes their values.
+- **Trade-off perks (10):** once each, with an upside and downside. Examples include Coins / Max Health (more coins but −70% tower max health) and Cash / Wave (no kill cash), which multiplies cash per wave while kills give no cash.
+
+### Perk labs and settings
+
+The supplied article lists these lab functions:
+- **Unlock Perks:** enables perks.
+- **Waves Required:** reduces waves between picks.
+- **Auto Pick Perks:** unlocks the auto-pick switch.
+- **Auto Pick Ranking:** number of entries read from the top of the priority list, one per level.
+- **Standard Perks Bonus:** raises standard perk values, up to +25%.
+- **Perk Option Quantity:** increases options from two to four.
+- **First Perk Choice:** sets the first option of offer one; levels 2 and 3 add first-option slots for offers two and three.
+- **Ban Perks:** increases the number of ban slots, up to nine; the ninth level is stated as new in 30.0.
+- **Presets:** level 6, stated as new in 30.0, saves first perks, bans and priority list.
+- **Improve Trade-off Perks:** raises trade-off upsides up to +10%; Boss Health / Boss Speed receives half of that improvement. Downsides do not change.
+
+The source says no relic, card, module or Vault node changes offer odds, pick frequency or bans. The Defense % eligibility threshold is the indirect exception because other sources can raise total Defense %. Perk Presets lab and Vault node save settings only; they do not change odds. Per-level values are linked from the Labs pages.
+
+### Auto-pick, priority and bans
+
+With auto-pick enabled, each due pick is taken immediately. Auto-pick considers only the top portion of the priority list, with the number of entries set by Auto Pick Ranking, and chooses the highest-ranked perk within that window that is offered. If none in the window is offered, or ranking is zero, it takes the first option. Perks below the window are not compared. Ranking a perk last does not exclude it: if it is the first option and no perk in the ranking window appears, it can still be taken. Use a ban to guarantee exclusion.
+
+With auto-pick disabled, offers wait for a manual selection. The priority list, ranking window and auto-pick switch are configured on the Perks page.
+
+A banned perk is never offered and cannot be placed by First Perk Choice. Ban Perks allows up to nine bans. Banning also shrinks that perk's group, making remaining perks in that group more likely. The article describes bans as the only guaranteed way to keep a perk out of a run.
+
+### First Perk Choice slots
+
+First Perk Choice sets a standard perk as the first option in the first offer. Since 30.0, its three lab levels provide slots for offer one, offer two and offer three respectively. The perk is offered, not automatically taken; auto-pick still follows the priority list. If nothing in the ranking window appears, auto-pick takes the first option, which may be the forced perk.
+
+Slots are counted by picks made. An empty slot leaves the first option random. The same perk can occupy multiple slots up to its remaining copy limit (at most three copies). A slot is skipped and the option is drawn normally if the perk is banned, already at its copy limit, Unlock Random Ultimate Weapon while all ten weapons are owned, or Defense % when total Defense % is at least 98%.
+
+### Perk value and stacking rules
+
+The source's examples distinguish perks whose values start at ×1 from perks whose values start at zero:
+- Standard Perks Bonus multiplies the whole value, including the starting ×1, for perks such as Damage, Max Health and Coin Bonuses. The first copy therefore contributes more than later copies. The offer display represents the first-copy value.
+- Example: Damage is ×1.15 with one copy and ×1.75 with five before the lab. At +25% Standard Perks Bonus, five copies give ×2.19 (1.75 × 1.25). At +12%, one copy displays ×1.29 (1.15 × 1.12), while two copies give ×1.46 (1.30 × 1.12), not ×1.58.
+- Perks starting from zero (Land Mine Damage, Defense %, Perk Wave Requirement, Increase Max Game Speed and Free Upgrade Chance) scale evenly.
+- Bounce Shot and Orbs add a fixed amount per copy and ignore Standard Perks Bonus.
+- Land Mine Damage starts at zero and adds 3.5 per copy: one copy is ×3.5 and five are ×17.5 before the lab.
+- Defense % adds four percentage points per copy before the lab and stops being offered when total Defense % reaches 98%.
+- Ultimate Weapon perks are fixed and are not changed by labs.
+- Ranged Distance / Ranged Damage has no numeric display: ranged enemies attack from the inner ranged ring, closer to the Tower, and deal triple damage.
+- Perks last until the run ends.
+
+### Increase Max Game Speed
+
+This perk raises max game speed by 1, or by 1.25 with Standard Perks Bonus maxed. Taking it immediately sets game speed to the new maximum, based on the Game Speed lab plus the perk, regardless of the speed previously used. With both labs maxed, the source gives ×6.25 (displayed as ×6.3).
+
+The source distinguishes displayed speed from actual play speed: at a shown speed of 5 or higher, the game plays at 0.8 of the shown value, so ×6.25 plays at 5× real time. With Wave Accelerator maxed, the source gives a 30.14 game-second wave: 7.5 real seconds at ×4 and 6.0 at ×5, so taking the perk one wave earlier saves about 1.5 seconds per wave. During Intro Sprint, an earlier pick helps only if it moves the perk to an earlier landing. The article advises banning this perk to keep a lower speed for the whole run.
+
+### Unlock Random Ultimate Weapon
+
+This perk is offered only while fewer than ten Ultimate Weapons are owned. Taking it grants one unowned weapon at random. The draw depends on run seed, tier and number of picks already made, so passing and taking it later can produce a different weapon. The granted weapon receives fixed upgrade levels on top of level 0, but no labs; its Plus remains locked. Module effects still apply. The Dome is included as a possible grant since 30.0 and is stated to start at 40% Block. After the grant, that weapon's own Ultimate Weapon perk can be offered. A granted Spotlight does not count for target priority.
+
+The source says the grant sets no new timer: the weapon's timer was set at run start to its level-0 cooldown and remained frozen, so its first activation occurs one level-0 cooldown after the grant, then follows its granted cooldown. Under Multiverse Nexus, a granted Death Wave, Golden Tower or Black Hole joins the shared timer.
+
+### Tournaments and testing
+
+Tournaments have no perks: the perk button does not appear and no picks are made. Tournament modifiers are battle conditions instead.
+
+The source describes two testing tools:
+- **Perk Monte-Carlo:** runs many seeded offer sequences from the configured perk settings and labs; reports pick timing, when copies tend to arrive, a sample run, and p90/p99 waves for the 90th/99th percentile among runs that receive a copy.
+- **Simulator:** Random uses seeded game offers and priority/bans; Best Case takes the highest remaining priority perk each pick; Manual holds exactly configured copies; None uses no perks. Manual with/without a perk can compare its value. A scratch build can compare alternate priority lists, ranking windows and bans. During a run, the Perks tab shows held perks; Results > Run Report > Perks lists what was taken.
+
+**Related pages and tools:** https://mytower.app/perks, https://mytower.app/labs, https://mytower.app/help/ultimate-weapons.md, https://mytower.app/help/economy.md, https://mytower.app/help/builds.md, https://mytower.app/help/simulator.md, https://mytower.app/tools/perk-monte-carlo, https://mytower.app/tools/simulator, https://mytower.app/tools/range-visualizer, and https://mytower.app/data/battle-conditions.
+
+**Provenance:** the full text was supplied by the repository owner on 2026-12-08 and is attributed to https://mytower.app/help/perks. The live page was not independently retrieved in this update. Treat this section as **USER-PROVIDED / EXTERNAL-UNVERIFIED**, not a direct MyTower page capture or independent gameplay verification. No SDK/Tower Hub values were substituted, no missing values were inferred, and no canonical GKB claim was created or published.
