@@ -638,3 +638,17 @@ This checkpoint records what is complete on the **reference side** versus what r
 3. Where a full Tower Hub table is hidden behind a page control or only a partial indexed extract is available, record the count and exact visible rows; do not fabricate the unexposed rows.
 4. Do not silently reconcile source conflicts: retain the source literals, their versions, and the affected fields.
 5. Continue direct MyTower capture separately for the remaining Labs, UW, Modules, Relics, Vault, Bots, Cards and Data page gaps.
+
+## Tower Hub follow-up reconciliation — 2026-12-07
+
+A second Tower Hub index/relic check was added after the earlier cross-source checkpoint.
+
+| Area | Newly observed Tower Hub scope | MyTower.App / SDK disposition |
+|---|---|---|
+| Wiki index | 234 reference pages: 10 UW, 48 Workshop, 21 Labs, 5 Bots, 35 Cards, 6 Modules, 14 Enemies, 11 Currencies, 32 Guides, 28 Patch Notes and 24 Game Systems | Directory-link counts only; do not treat them as game-item counts or table counts |
+| Labs | Homepage shows 199 labs tracked; wiki directory has 21 linked category/pages; earlier wiki/calculator snapshots list 230 / 217 lab records | Three different scopes; preserve separately, do not normalize into one count |
+| Cards | Cards directory has 35 linked pages including overview, slots, presets and mastery pages | Not 35 individual card items; existing card catalogue remains separately reconciled |
+| Relics | v29.2.1 search-index result exposes Tower Hub rows 322–332, now transcribed in Relics.md | 11 Tower Hub-only named rows absent from pinned SDK 0.14.1 catalogue; nominal residual count difference 16 remains unjoined |
+| Relics historical snapshot | Opened HTML says 288 rows / last verified 2026-07-29; later index says 332 / last verified 2026-11-27 | Preserve as separate page revisions |
+
+The 11 relic rows are a reference-side addition only. The 16 residual count difference is arithmetic, not proof of 16 specific missing relics. Direct MyTower page-capture gaps remain open and no external values have been inserted into MyTower-observed tables.
