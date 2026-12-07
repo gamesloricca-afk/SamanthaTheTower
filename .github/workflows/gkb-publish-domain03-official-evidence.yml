@@ -12,7 +12,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   publish:
-    if: "${{ github.event.head_commit.message == 'authorize(GKB): publish Domain 03 Overheat and provenance amendments' || github.event.head_commit.message == 'review(GKB): preview Domain 03 MyTower batch' || github.event.head_commit.message == 'authorize(GKB): publish Domain 03 MyTower batch' }}"
+    if: "${{ github.event.head_commit.message == 'authorize(GKB): publish Domain 03 Overheat and provenance amendments' || github.event.head_commit.message == 'review(GKB): preview Domain 03 reviewed source batch' || github.event.head_commit.message == 'authorize(GKB): publish Domain 03 reviewed source batch' }}"
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     steps:
@@ -36,8 +36,8 @@ jobs:
           assert.deepEqual(m.amendments.map(x=>x.claimId).sort(),a.amendmentClaimIds.slice().sort());assert.equal(m.amendments.length,7);
           for(const x of m.amendments){assert.equal(x.patch.sourceType,'OTHER');assert.ok(x.patch.sourceVersion.includes('v29')&&x.patch.sourceVersion.includes('v28.3.0'))}
           NODE
-      - name: Verify selected reviewed-source MyTower batch authorization
-        if: "${{ github.event.head_commit.message == 'review(GKB): preview Domain 03 MyTower batch' || github.event.head_commit.message == 'authorize(GKB): publish Domain 03 MyTower batch' }}"
+      - name: Verify selected reviewed-source Domain 03 reviewed-source batch authorization
+        if: "${{ github.event.head_commit.message == 'review(GKB): preview Domain 03 reviewed source batch' || github.event.head_commit.message == 'authorize(GKB): publish Domain 03 reviewed source batch' }}"
         working-directory: GKB/runtime
         run: |
           node --input-type=module <<'NODE'
@@ -54,9 +54,13 @@ jobs:
           const approved=b.records.filter(x=>x.review.decision==='APPROVE');
           assert.deepEqual([...a.claimIds].sort(),approved.map(x=>x.review.canonical.claimId).sort());
           assert.ok(approved.length>0&&approved.length<=100);
-          assert.ok(approved.every(x=>/^CLM-D03-MYTOWER-[A-Z0-9-]+$/.test(x.review.canonical.claimId)));
-          assert.ok(approved.every(x=>x.review.canonical.domain===b.domainId&&x.review.canonical.verificationStatus==='EXTERNAL-UNVERIFIED'));
-          assert.ok(approved.every(x=>x.envelope.source.sourceType==='COMMUNITY'&&x.envelope.source.sourceName.startsWith('MyTower.app')));
+          assert.ok(approved.every(x=>/^CLM-D03-(MYTOWER|OFFICIAL)-[A-Z0-9-]+$/.test(x.review.canonical.claimId)));
+          assert.ok(approved.every(x=>x.review.canonical.domain===b.domainId));
+          assert.ok(approved.every(x=>{
+            const s=x.envelope.source,c=x.review.canonical;
+            return (s.sourceType==='COMMUNITY'&&s.sourceName.startsWith('MyTower.app')&&c.claimId.startsWith('CLM-D03-MYTOWER-')&&c.verificationStatus==='EXTERNAL-UNVERIFIED')
+              || (s.sourceType==='OFFICIAL'&&s.sourceName.startsWith('Tech Tree Games')&&c.claimId.startsWith('CLM-D03-OFFICIAL-')&&c.verificationStatus==='VERIFIED');
+          }));
           assert.ok(approved.every(x=>x.review.decision==='APPROVE'&&x.review.reviewer==='Samantha GKB ingestion assistant'));
           console.log(JSON.stringify({status:'AUTHORIZED_BATCH_VALID',batchKey:key,approved:a.claimCount,claimIds:a.claimIds,baseCommit:a.baseCommit}));
           NODE
@@ -70,14 +74,14 @@ jobs:
           npm run test:reviewed-source-claim
           npm run test:pre-ingestion-duplicate-guard
           npm run test:canonical-provenance-amendment
-      - name: Build selected MyTower preview through the existing normalizer
-        if: "${{ github.event.head_commit.message == 'review(GKB): preview Domain 03 MyTower batch' || github.event.head_commit.message == 'authorize(GKB): publish Domain 03 MyTower batch' }}"
+      - name: Build selected Domain 03 reviewed-source preview through the existing normalizer
+        if: "${{ github.event.head_commit.message == 'review(GKB): preview Domain 03 reviewed source batch' || github.event.head_commit.message == 'authorize(GKB): publish Domain 03 reviewed source batch' }}"
         working-directory: GKB/runtime
         run: |
           BATCH_KEY=$(node --input-type=module -e "import fs from 'node:fs'; const d=JSON.parse(fs.readFileSync('../staging/reviewed-source-evidence/followup-batch.json','utf8')); process.stdout.write(d.activePublishBatchKey)")
           node ../adapter/reviewed-external-source-batch-preview.mjs ../staging/reviewed-source-evidence/followup-batch.json /tmp/domain-03-mytower-preview.json --key "$BATCH_KEY"
-      - name: Verify MyTower preview identity, domain, and provenance
-        if: "${{ github.event.head_commit.message == 'review(GKB): preview Domain 03 MyTower batch' || github.event.head_commit.message == 'authorize(GKB): publish Domain 03 MyTower batch' }}"
+      - name: Verify reviewed-source preview identity, domain, and provenance
+        if: "${{ github.event.head_commit.message == 'review(GKB): preview Domain 03 reviewed source batch' || github.event.head_commit.message == 'authorize(GKB): publish Domain 03 reviewed source batch' }}"
         working-directory: GKB/runtime
         run: |
           node --input-type=module <<'NODE'
@@ -89,13 +93,19 @@ jobs:
           assert.equal(p.sourceBatchKey,d.activePublishBatchKey);
           assert.equal(p.sourceApprovedCount,b.publishAuthorization.claimCount);
           assert.deepEqual(p.claims.map(x=>x.claimId).sort(),[...b.publishAuthorization.claimIds].sort());
-          assert.ok(p.claims.every(x=>x.domain==='battle-conditions'&&x.verificationStatus==='EXTERNAL-UNVERIFIED'));
-          assert.ok(p.claims.every(x=>x.sourceRecord.sourceEvidenceEnvelope.source.sourceName.startsWith('MyTower.app')));
-          assert.ok(p.claims.every(x=>x.sourceRecord.reviewDecision.decision==='APPROVE'));
+          const byId=new Map(b.records.filter(x=>x.review.decision==='APPROVE').map(x=>[x.review.canonical.claimId,x]));
+          for(const c of p.claims){
+            const r=byId.get(c.claimId); assert.ok(r,'Missing approved source record '+c.claimId);
+            assert.equal(c.domain,'battle-conditions');
+            assert.equal(c.verificationStatus,r.review.canonical.verificationStatus);
+            assert.equal(c.sourceRecord.sourceEvidenceEnvelope.source.sourceType,r.envelope.source.sourceType);
+            assert.equal(c.sourceRecord.sourceEvidenceEnvelope.source.sourceName,r.envelope.source.sourceName);
+            assert.equal(c.sourceRecord.reviewDecision.decision,'APPROVE');
+          }
           console.log(JSON.stringify({status:'PREVIEW_VERIFIED',batchKey:p.sourceBatchKey,claimIds:p.claims.map(x=>x.claimId)}));
           NODE
-      - name: Run read-only pre-ingestion duplicate guard for MyTower
-        if: "${{ github.event.head_commit.message == 'review(GKB): preview Domain 03 MyTower batch' || github.event.head_commit.message == 'authorize(GKB): publish Domain 03 MyTower batch' }}"
+      - name: Run read-only pre-ingestion duplicate guard for reviewed sources
+        if: "${{ github.event.head_commit.message == 'review(GKB): preview Domain 03 reviewed source batch' || github.event.head_commit.message == 'authorize(GKB): publish Domain 03 reviewed source batch' }}"
         working-directory: GKB/runtime
         run: |
           node --input-type=module <<'NODE'
@@ -132,12 +142,12 @@ jobs:
           for(let n=24;n<=30;n++){const x=JSON.parse(fs.readFileSync('../domains/battle-conditions/claims/CLM-D03-SDK-BC-'+String(n).padStart(3,'0')+'.json'));assert.equal(x.verificationStatus,'EXTERNAL-UNVERIFIED');assert.equal(x.provenance[0].sourceType,'OTHER');assert.equal(x.provenance[0].sdkReadAgainstVersion,'v28.3.0')}
           NODE
           npm run validate:gkb
-      - name: Publish reviewed MyTower claims through the canonical publisher
-        if: "${{ github.event.head_commit.message == 'authorize(GKB): publish Domain 03 MyTower batch' }}"
+      - name: Publish reviewed Domain 03 claims through the canonical publisher
+        if: "${{ github.event.head_commit.message == 'authorize(GKB): publish Domain 03 reviewed source batch' }}"
         working-directory: GKB/runtime
         run: npm run publish:canonical -- --publish /tmp/domain-03-mytower-preview.json --report /tmp/domain-03-mytower-publish-report.json
-      - name: Verify MyTower publication, persistence, integrity, and full validation
-        if: "${{ github.event.head_commit.message == 'authorize(GKB): publish Domain 03 MyTower batch' }}"
+      - name: Verify reviewed-source publication, persistence, integrity, and full validation
+        if: "${{ github.event.head_commit.message == 'authorize(GKB): publish Domain 03 reviewed source batch' }}"
         working-directory: GKB/runtime
         run: |
           node --input-type=module <<'NODE'
@@ -154,8 +164,9 @@ jobs:
             const f='../domains/battle-conditions/claims/'+id+'.json';
             assert.ok(fs.existsSync(f),'Missing canonical file '+id);
             const c=JSON.parse(fs.readFileSync(f,'utf8'));
-            assert.equal(c.domain,'battle-conditions'); assert.equal(c.verificationStatus,'EXTERNAL-UNVERIFIED');
-            assert.ok(c.provenance.some(x=>x.sourceName.startsWith('MyTower.app')&&x.sourceReference));
+            const rec=b.records.find(x=>x.review.canonical.claimId===id); assert.ok(rec,'Missing reviewed source record '+id);
+            assert.equal(c.domain,'battle-conditions'); assert.equal(c.verificationStatus,rec.review.canonical.verificationStatus);
+            assert.ok(c.provenance.some(x=>x.sourceName===rec.envelope.source.sourceName&&x.sourceReference===rec.envelope.source.sourceReference&&x.sourceType===rec.envelope.source.sourceType));
           }
           console.log(JSON.stringify({status:'PERSISTED_AND_INTEGRITY_VALIDATED',publisher:r.summary,integrity:a.summary,claimIds:b.publishAuthorization.claimIds}));
           NODE
@@ -170,12 +181,12 @@ jobs:
           git rm GKB/staging/domain-03-publication/authorization.json
           git commit -m "data(GKB): publish Domain 03 Overheat and provenance amendments"
           git push origin HEAD:GKB
-      - name: Commit and push reviewed MyTower canonical claims
-        if: "${{ github.event.head_commit.message == 'authorize(GKB): publish Domain 03 MyTower batch' }}"
+      - name: Commit and push reviewed Domain 03 canonical claims
+        if: "${{ github.event.head_commit.message == 'authorize(GKB): publish Domain 03 reviewed source batch' }}"
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           CLAIM_IDS=$(node --input-type=module -e "import fs from 'node:fs'; const d=JSON.parse(fs.readFileSync('GKB/staging/reviewed-source-evidence/followup-batch.json','utf8')); const b=d.batches.find(x=>x.key===d.activePublishBatchKey); process.stdout.write(b.publishAuthorization.claimIds.join(' '))")
           for id in $CLAIM_IDS; do git add "GKB/domains/battle-conditions/claims/$id.json"; done
-          git commit -m "data(GKB): publish reviewed MyTower Domain 03 claims"
+          git commit -m "data(GKB): publish reviewed Domain 03 source claims"
           git push origin HEAD:GKB
