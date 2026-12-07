@@ -434,3 +434,8 @@ The seven remaining individual UW pages were retried: five were inaccessible to 
 ## Ultimate Weapons — reference fallback populated — 2026-12-07
 
 The inaccessible MyTower individual pages were supplemented with complete per-level ordinary and UW+ upgrade ladders for all nine weapons from pinned TheTowerSDK 0.14.1 (commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`). Tower Hub indexed aggregates dated 2026-11-01 were cross-checked (v29.0.5 only where explicitly stated): eight ordinary UW totals match, all nine UW+ totals match, and ILM ordinary total remains disputed (SDK 23,042 vs Tower Hub 23,032). The full tables and provenance are in [UltimateWeapons.md](UltimateWeapons.md). These fallback values are not presented as MyTower observations or official-game verification.
+
+
+### Labs timing audit addendum — 2026-12-07
+
+The active Labs review has localized two known cross-source timing discrepancies without merging source versions: Death Wave Cells Bonus now has a first-level comparison between MyTower, pinned SDK 0.14.1 and a separate generated v29.2.0 SDK wiki; Generator Effect Bans has a level-2 duration conflict (SDK 0.14.1 is 37d 12h longer than Tower Hub). Details and provenance are in [Labs.md](Labs.md#version-aware-review-of-material-lab-time-discrepancies--2026-12-07). Direct MyTower coverage remains 18 complete + 1 partial; no candidate count is reduced by external references.
