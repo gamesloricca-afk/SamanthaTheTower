@@ -418,3 +418,9 @@ Cards.md now records the Cells card's mastery progression and the source-version
 ## Bot save provenance correction — 2026-12-07
 
 A raw reinspection of the attached save JSON corrected the previous Bot Bot cooldown-selected-field absence note. Bots.md now records the field as present while intentionally omitting its personal numeric value, consistent with the Profile.md privacy boundary.
+
+
+
+## Ultimate Weapons ILM source-version refresh — 2026-12-07
+
+UltimateWeapons.md now distinguishes Tower Hub's older opened 30-level ILM damage table from its later v29.0.5 35-level indexed table and the pinned SDK 0.14.1 35-level ladder. The latter two totals differ by 10 stones on Damage; no source was selected as winner, and the MyTower direct table remains unextracted.
