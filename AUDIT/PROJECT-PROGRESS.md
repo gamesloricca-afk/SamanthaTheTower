@@ -1094,3 +1094,11 @@ Owner authorization received for README alignment across all seven branches and 
 - [ ] Re-fetch and verify every changed TestAccount and AUDIT path.
 - [ ] Reconcile all field paths and formulas with the pinned TowerSDK source.
 - [ ] Establish and pass a ten-section golden-output acceptance test.
+
+
+## 2026-12-07 — SJI report standard v1.1.0 verification closeout
+
+- **Documentation status:** UPDATED AND RE-FETCH VERIFIED for the ten TestAccount paths (nine task-folder documents plus SJI staging README) and four AUDIT tracking paths.
+- **Presentation contract:** ten-section report; Bots-Tourney single combined table; no unsolicited Raw JSON fields table/footnote; complete one-response delivery.
+- **Still open:** field-path/catalog/formula reconciliation and full ten-section golden-output acceptance. Documentation verification is not functional report validation.
+- **Scope:** existing TestAccount and AUDIT documents only. No new branch/folder, no SJI owner-branch change, no executable code/runtime/SDK/schema/CI work, and no player data publication.
