@@ -946,3 +946,14 @@ The Owner declared the remaining 211 route checks complete and not requiring fur
 - Source URL: https://mytower.app/help/ultimate-weapons.
 - The full text was supplied by the repository owner. The live page was not independently retrieved during this update; status is **USER-PROVIDED / EXTERNAL-UNVERIFIED**, not a direct MyTower capture or independent gameplay verification. The stated game-version references remain source claims only.
 - No SDK/Tower Hub values were substituted, no missing weapon values were inferred, no new files were created, and no canonical GKB claims were created or published.
+
+
+
+## Perks Help transcription — owner-provided — 2026-12-08
+
+- Added the supplied Perks article notes to [Help.md](Help.md#perks--owner-provided-help-transcription--2026-12-08), attributed to https://mytower.app/help/perks.
+- Coverage includes pick schedule and due-pick handling; offer draw probabilities, group fallback and eligibility; perk groups/copy limits; perk labs; auto-pick ranking; bans; First Perk Choice; stacking and Standard Perks Bonus examples; special Increase Max Game Speed and Unlock Random Ultimate Weapon behavior; tournament exclusion; and Perk Monte-Carlo / Simulator testing.
+- [Data.md](Data.md#perks--help-reference-update) now indexes this reference.
+- The full text was supplied by the repository owner. The live page was not independently retrieved in this update; status is **USER-PROVIDED / EXTERNAL-UNVERIFIED**, not a direct MyTower capture or independent gameplay verification.
+- Preserve the supplied 80-copy count, schedule thresholds, probability values, copy caps, 98% Defense % cutoff, lab effects and examples as source-attributed statements. Do not infer missing perk values from other sources.
+- No SDK/Tower Hub values were substituted, no game-version applicability was independently inferred, no new files were created, and no canonical GKB claims were created or published.
