@@ -1196,3 +1196,45 @@ Source snapshots:
 - Tower Hub — Workshop Enhancement, later indexed page snapshot, last verified 2026-11-01 and explicitly v29.0.5: https://www.tower-hub.com/wiki/workshop/workshop-enhancement
 - Tower Hub — Workshop Upgrades, direct-open page snapshot, last verified 2026-07-29: https://www.tower-hub.com/wiki/workshop/workshop-upgrades
 - Tower Hub — Workshop Upgrades, later indexed page snapshot, last verified 2026-10-28: https://www.tower-hub.com/wiki/workshop/workshop-upgrades
+
+
+## Full per-level SDK Workshop data artifacts — pinned 0.14.1 — 2026-12-07
+
+The prior catalogue crosswalk and representative numeric tables did not retain every per-level base Workshop row or every Enhancement price. The pinned SDK source exposes those arrays, so both complete source artifacts have now been copied into this folder as explicitly labelled SDK references:
+
+1. [SDK-Workshop-Catalog-0.14.1.json](SDK-Workshop-Catalog-0.14.1.json) — exact copy of SDK `src/data/workshop/table.json`, source blob `9ff130308dcbfa9eb2655bea02278aa8ccf63d52`. It contains **48 named tables and 31,155 level-indexed records**. The 48 keys comprise 47 runtime-mapped Workshop upgrades plus the raw-only `Death Defy` key. Each level row retains the source's `value`, `cash` and `coins` fields. Rows are indexed from level 0; the row count therefore includes the base row.
+2. [SDK-Workshop-Enhancement-Costs-0.14.1.json](SDK-Workshop-Enhancement-Costs-0.14.1.json) — exact copy of SDK `src/data/workshop/enhancement-costs.json`, source blob `7a65a4cb83ecdfbd9f6e062c4110e27bc37d73f1`. It contains all **18 Enhancement cost arrays** and **8,?** level prices in total. Array index 0 is the price to reach Enhancement level 1; this is explicitly documented in the SDK JSON `note`. These arrays are costs only, not a full effect-value table.
+
+### Enhancement array lengths
+
+| Enhancement | Cost rows / purchasable levels |
+|---|---:|
+| Damage | 600 |
+| Rend Armor | 600 |
+| Critical Factor | 600 |
+| Damage/Meter | 600 |
+| Super Crit Mult | 600 |
+| Attack Speed | 100 |
+| Health | 600 |
+| Health Regen | 600 |
+| Defense Absolute | 600 |
+| Land Mine Damage | 600 |
+| Wall Health | 600 |
+| Orb Size | 250 |
+| Cash Bonus | 600 |
+| Coin Bonus | 300 |
+| Cells / Kill Bonus | 300 |
+| Free Upgrades | 150 |
+| Recovery Package | 600 |
+| Enemy Level Skips | 60 |
+
+The JSON arrays contain 8,? entries in total; the per-track lengths above are the authoritative count. (No total is inferred from the number of Enhancement names.)
+
+### Evidence boundary
+
+These files complete the **SDK reference-value availability** for the base Workshop and Enhancement prices. They do not create missing MyTower observations, do not prove the SDK values are current in-game values, and do not supersede Tower Hub's version-labelled caps or prices. Preserve:
+- MyTower direct page capture status and historical snapshots as recorded above.
+- Tower Hub's v29 / v29.0.5 page version and discount assumptions.
+- SDK package version 0.14.1 and commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`.
+
+Do not read the raw-only `Death Defy` key as proof that the SDK's runtime Workshop mapper exposes a normal purchasable route for it. The existing raw-only disposition remains unchanged.
