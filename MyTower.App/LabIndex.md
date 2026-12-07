@@ -335,3 +335,13 @@ See the full 211-row mapping, SDK slugs/categories/caps, Tower Hub name variants
 ## P1 direct-route access follow-up — 2026-12-07
 
 The current browser reader was also unable to open seven P1 individual MyTower URLs (Health, Health Mastery, Standard Perks Bonus, Death Wave Health, Assist Module Bonus - Armor, Primary Module Bonus - Armor, and Recovery Package Max). This records a reader limitation only; it does not establish that the pages are missing, locked, or inaccessible in a normal browser. No new MyTower table rows were captured. Keep all 211 candidate counts and the 18-complete / 1-partial direct-table status unchanged. See the [route attempt log and Tower Hub category cross-check](LabBacklog-Crosswalk-2026-12-07.md#follow-up-capture-attempt-and-tower-hub-category-verification--2026-12-07).
+
+
+## Version-aware discrepancy follow-up — 2026-12-07
+
+See [Labs.md](Labs.md#version-aware-review-of-material-lab-time-discrepancies--2026-12-07) for the level-specific review of two previously known time conflicts:
+
+- **Death Wave Cells Bonus:** pinned SDK 0.14.1 level 1 = 77:05:46; MyTower indexed page = 77:46:39; a separate generated SDK wiki explicitly labelled game v29.2.0 = 77:46:40. Keep these as versioned evidence, not a merged ladder.
+- **Generator Effect Bans:** SDK 0.14.1 and Tower Hub agree at levels 1 and 3; level 2 differs by 37d 12h (SDK 162d 12h vs Tower Hub 125d). The source conflict remains unresolved.
+
+This improves provenance and localizes the discrepancy; it does not change direct MyTower coverage (18 complete, 1 partial) or the 211-candidate detail-page backlog.
