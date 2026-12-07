@@ -403,3 +403,8 @@ The current Tower Hub v29.2.1 indexed Relics page exposes aggregate totals that 
 ## Modules reference update — 2026-12-07
 
 Modules.md now captures additional Tower Hub sub-module rules and explicit hard-cap notes from the page last verified 2026-10-28. This does not close the full Tower Hub row extraction gap (only 10 of each family's 17/17/13/26 rows are exposed in the current text capture) or any direct MyTower module-page capture gap.
+
+
+## Bots mechanics source audit — 2026-12-07
+
+Bots.md and TheTowerSDK.md now record the pinned SDK's formula fixtures and implementation details for cooldown/duration/uptime, Bot Bot amplification, Bot+ effect axes, bot range/roaming and save selected-level handling. The SDK tests are regression checks against bundled v29.0.0 fixtures, not an independent live-game capture. A fresh direct page-open retry failed for all five MyTower Bot routes; existing indexed Standard tables remain available only for Golden and Thunder, with no Plus numeric tables captured. The MyTower-only Bot page audit is still incomplete.
