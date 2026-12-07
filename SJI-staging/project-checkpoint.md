@@ -266,3 +266,17 @@ Run `npm test` from this folder. Record actual pass/fail counts and runtime vers
 - Nine documentation files define the fixed report order, field-mapping procedure, template, calculation rules, validation gate, and project records.
 - SJI staging README now points to the standard as the default player-report format.
 - SDK extraction execution evidence remains specific to the recorded TowerSDK 0.14.1 Loricca upload/session; complete 10-section report regression acceptance remains pending.
+
+## 2026-12-07 — SJI-UAP-16-SECTION-ALIGNMENT-001
+
+- **Task:** Reconcile existing SJI staging documentation and validation with the latest AUDIT decision for the 16-section chat UAP; avoid adding files/folders.
+- **Repository / branch:** `gamesloricca-afk/SamanthaTheTower` / `TestAccount`.
+- **Pre-change HEAD:** `dce6b281665ea5b10dd212b0fff3720ea2e7b514`.
+- **Changed existing files:** `SJI-staging/README.md`; `SJI-staging/SJI-STAGING-002/SJI-CHATGPT-NATIVE-OPERATIONAL-DESIGN.md`; `SJI-staging/SJI-SDK-UPLOADED-JSON-EXTRACTION-001/README.md`; `SJI-staging/SJI-SDK-UPLOADED-JSON-EXTRACTION-001/uap-structure-contract.mjs`; `SJI-staging/SJI-SDK-UPLOADED-JSON-EXTRACTION-001/test-uap-structure.mjs`; `SJI-staging/SJI-PLAYER-REPORT-STANDARD-001/README.md`; `.github/workflows/sji-staging-tests.yml`.
+- **Changes:** distinguished immutable raw TowerSDK extraction from the interpreted UAP; aligned the operating flow to display all 16 UAP sections directly in chat; documented the optional structured JSON offer after the chat UAP and only with player consent; retained the ten-section Player Report as a separate specialized deliverable; added a validator for exact 16-section heading presence/order and positive/negative regression cases; wired the existing SJI CI workflow to run the raw SDK fixture and UAP heading contract test.
+- **Integrity:** original TowerSDK envelope validator remains intact; the new Markdown validator checks section headings only and does not claim semantic, coverage, calculation, mapping, or provenance validation.
+- **Privacy:** no player JSON/UAP artifact or account-specific values changed. Existing one-time Loricca test artifact remains unchanged.
+- **No additions:** no new file, folder, branch, parser, hosted runtime, or database created.
+- **Validation:** GitHub Actions run `47860996186` was pending at the time of this record on commit `7b5bb1c8447c2273b68cc8d90dbc0133aa05a918`; no pass is claimed. No fresh SDK execution, player JSON read, UAP generation, optional JSON generation, or end-to-end test was performed.
+- **Status:** DOCUMENTATION AND HEADING-VALIDATOR IMPLEMENTED; CI PENDING; FULL 16-SECTION UAP SEMANTIC ACCEPTANCE NOT VERIFIED.
+- **Next:** poll CI on the final commit; fix any test failures; then reconcile the final verified status into the AUDIT project records under the separately authorized reporting scope.
