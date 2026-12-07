@@ -1,0 +1,224 @@
+{
+  "fixtureType": "UO-11 presentation-test envelope; synthetic only; not a UAP schema or TowerSDK output",
+  "contract": "AUDIT/UAP-OUTPUT-PRESENTATION-CONTRACT-2026-12-05.md",
+  "locale": "id-ID",
+  "cases": [
+    {
+      "id": "UO11-01",
+      "purpose": "verified mapping keeps source provenance",
+      "fieldPath": "example.metric",
+      "rawValue": 7,
+      "rawType": "number",
+      "displayLabel": "Example Label",
+      "displayValue": "7",
+      "mappingStatus": "VERIFIED",
+      "fieldStatus": "PRESENT",
+      "readerMethod": "SYNTHETIC_FIXTURE",
+      "sourceReference": "synthetic://mapping/example-metric",
+      "expected": "Example Label: 7; mapping VERIFIED; source reference retained"
+    },
+    {
+      "id": "UO11-02",
+      "purpose": "candidate mapping remains visibly provisional",
+      "fieldPath": "example.rarity",
+      "rawValue": 11,
+      "rawType": "number",
+      "displayLabel": "Ancestral 2",
+      "displayValue": "Ancestral 2 (candidate; raw ID 11)",
+      "mappingStatus": "DECODED_CANDIDATE",
+      "fieldStatus": "PRESENT",
+      "readerMethod": "SYNTHETIC_FIXTURE",
+      "sourceReference": "synthetic://candidate/example-rarity",
+      "expected": "Ancestral 2 (candidate; raw ID 11); never upgraded to VERIFIED"
+    },
+    {
+      "id": "UO11-03",
+      "purpose": "unmapped identifier preserves raw identifier",
+      "fieldPath": "example.chipType",
+      "rawValue": 103,
+      "rawType": "number",
+      "displayLabel": null,
+      "displayValue": "Unmapped identifier: 103",
+      "mappingStatus": "UNMAPPED",
+      "fieldStatus": "PRESENT",
+      "readerMethod": "SYNTHETIC_FIXTURE",
+      "sourceReference": "synthetic://unmapped/example-chip",
+      "expected": "Unmapped identifier: 103; no guessed friendly label"
+    },
+    {
+      "id": "UO11-04",
+      "purpose": "numeric locale changes display only",
+      "fieldPath": "example.amount",
+      "rawValue": 1234567.89,
+      "rawType": "number",
+      "displayLabel": "Example Amount",
+      "displayValue": "1.234.567,89",
+      "mappingStatus": "VERIFIED",
+      "fieldStatus": "PRESENT",
+      "readerMethod": "SYNTHETIC_FIXTURE",
+      "sourceReference": "synthetic://numeric/example-amount",
+      "expected": "Display 1.234.567,89; raw numeric value remains 1234567.89"
+    },
+    {
+      "id": "UO11-05",
+      "purpose": "source suffix string is preserved exactly",
+      "fieldPath": "example.gameNotation",
+      "rawValue": "4.78q",
+      "rawType": "string",
+      "displayLabel": "Source Notation",
+      "displayValue": "4.78q",
+      "mappingStatus": "NOT_APPLICABLE",
+      "fieldStatus": "PRESENT",
+      "readerMethod": "SYNTHETIC_FIXTURE",
+      "sourceReference": "synthetic://notation/example",
+      "expected": "4.78q; no conversion or inferred suffix scale"
+    },
+    {
+      "id": "UO11-06",
+      "purpose": "field states remain distinct",
+      "observations": [
+        {
+          "fieldPath": "example.zero",
+          "fieldStatus": "ZERO",
+          "rawValue": 0,
+          "rawType": "number",
+          "displayValue": "0"
+        },
+        {
+          "fieldPath": "example.missing",
+          "fieldStatus": "MISSING",
+          "rawValue": null,
+          "rawType": "ABSENT",
+          "displayValue": "Tidak ditemukan pada sumber"
+        },
+        {
+          "fieldPath": "example.empty",
+          "fieldStatus": "EMPTY",
+          "rawValue": [],
+          "rawType": "array",
+          "displayValue": "Kosong"
+        },
+        {
+          "fieldPath": "example.unknown",
+          "fieldStatus": "UNKNOWN",
+          "rawValue": null,
+          "rawType": "null",
+          "displayValue": "Belum diketahui"
+        },
+        {
+          "fieldPath": "example.unsupported",
+          "fieldStatus": "UNSUPPORTED",
+          "rawValue": "binary",
+          "rawType": "string",
+          "displayValue": "Tidak didukung oleh reader/format"
+        },
+        {
+          "fieldPath": "example.notInspected",
+          "fieldStatus": "NOT_INSPECTED",
+          "rawValue": null,
+          "rawType": "NOT_READ",
+          "displayValue": "Belum diperiksa"
+        }
+      ],
+      "expected": "Six distinct states retain six distinct displays; none is collapsed to zero, dash, blank, or null"
+    },
+    {
+      "id": "UO11-07",
+      "purpose": "conflicting observations are both retained",
+      "fieldPath": "example.relicAggregate",
+      "fieldStatus": "CONFLICTED",
+      "observations": [
+        {
+          "source": "synthetic-source-A",
+          "value": 71,
+          "unit": "%"
+        },
+        {
+          "source": "synthetic-source-B",
+          "value": 79,
+          "unit": "%"
+        }
+      ],
+      "displayValue": "Konflik data: 71% (synthetic-source-A); 79% (synthetic-source-B)",
+      "expected": "Both values and both sources shown; no winner selected"
+    },
+    {
+      "id": "UO11-08",
+      "purpose": "units and conversions are not inferred",
+      "fieldPath": "example.duration",
+      "rawValue": 90,
+      "rawType": "number",
+      "unit": null,
+      "displayValue": "90 (unit unknown)",
+      "mappingStatus": "NOT_APPLICABLE",
+      "fieldStatus": "PRESENT",
+      "expected": "No seconds/minutes label or conversion is added"
+    },
+    {
+      "id": "UO11-09",
+      "purpose": "derived value exposes formula and inputs",
+      "fieldPath": "example.derivedTotal",
+      "rawValue": null,
+      "rawType": "DERIVED",
+      "displayLabel": "Derived Total",
+      "displayValue": "15",
+      "fieldStatus": "PRESENT",
+      "validationStatus": "DERIVED",
+      "semanticStatus": "DERIVED",
+      "mappingStatus": "NOT_APPLICABLE",
+      "transformation": {
+        "formula": "a + b",
+        "inputs": {
+          "example.a": 6,
+          "example.b": 9
+        },
+        "unit": "unitless",
+        "assumptions": [
+          "synthetic arithmetic only"
+        ]
+      },
+      "expected": "15 marked DERIVED with formula a + b, both input paths, unitless, and assumption"
+    },
+    {
+      "id": "UO11-10",
+      "purpose": "coverage distinguishes measured and unmeasured counts",
+      "coverage": {
+        "readerMethod": "SYNTHETIC_FIXTURE",
+        "domainsInspected": [
+          "synthetic-domain"
+        ],
+        "fieldsObserved": 9,
+        "verifiedMappings": 1,
+        "candidateMappings": 1,
+        "unmappedIdentifiers": 1,
+        "unsupportedFields": 1,
+        "notInspectedDomains": [
+          "real-account-domains"
+        ],
+        "unmeasuredCounts": [
+          "full SDK semantic coverage"
+        ]
+      },
+      "expected": "Counts identified as synthetic fixture counts; unmeasured semantic coverage explicitly not measured"
+    },
+    {
+      "id": "UO11-11",
+      "purpose": "synthetic fixture cannot claim SDK execution",
+      "readerMethod": "SYNTHETIC_FIXTURE",
+      "sdkVersion": null,
+      "sdkCommit": null,
+      "expected": "Must not display SDK_EXECUTED or imply TowerSDK was invoked"
+    },
+    {
+      "id": "UO11-12",
+      "purpose": "raw and display values retain separate identity",
+      "fieldPath": "example.booleanFalse",
+      "rawValue": false,
+      "rawType": "boolean",
+      "displayValue": "false",
+      "fieldStatus": "PRESENT",
+      "mappingStatus": "NOT_APPLICABLE",
+      "expected": "false remains boolean false; not treated as missing or empty"
+    }
+  ]
+}
