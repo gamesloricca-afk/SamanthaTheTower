@@ -837,3 +837,34 @@ The 28-row SDK unique-module matrix is now present in [Modules.md](Modules.md). 
 ## Modules Tower Hub visible-row transcription — 2026-12-07
 
 [Modules.md](Modules.md) now transcribes the first 10 Tower Hub substat rows in each of four families (40 rows total). The exact remaining page-body visibility gap is 33 rows: Cannon 7, Armor 7, Generator 3 and Core 16. These are not filled from SDK values; the full SDK tables remain separately available. The Critical Chance rarity discrepancy and unit-representation differences are retained.
+
+
+## Folder-wide comparison ledger — current pass — 2026-12-07
+
+Scope rechecked: all 22 non-Profile files in `MyTower.App` (20 existing Markdown/reference files plus the two new SDK Workshop JSON data artifacts). `Profile.md` remains intentionally excluded because it may contain private save/account information.
+
+| File | What is now available in the folder | Remaining MyTower/source gap |
+|---|---|---|
+| `Bots.md` | Five base Bot tracks, five Bot+ tracks and SDK research/formula references; MyTower Golden/Thunder Standard tables captured | Other direct Bot pages and all direct Plus tables remain incomplete; Bot Bot source conflict retained |
+| `Cards.md` | 32-card SDK L1–L7 and mastery M0–M9 ladders; shared Tower Hub Mastery Lab cost/time table; 6 MyTower samples | Full MyTower card catalogue/mastery route capture not recovered; old Tower Hub 31-card HTML vs newer 32-card index preserved |
+| `Data.md` | 30 SDK condition keys, SDK Tournament Heat model, Tower Hub enemy/tier references | MyTower Tournament Heat still only 17 directly indexed condition rows; full table not captured |
+| `Farm.md` | MyTower tracker concepts, SDK save-history schema and rate formulas, Tower Hub Run Tracker comparison | Exact MyTower live record schema and aggregation formula remain unknown |
+| `Help.md` | Deep extraction of Ultimate Weapons Help and SDK/Tower Hub cross-checks | Other Help articles remain inventoried but not all fully extracted |
+| `Labs.md` | MyTower 18 complete + 1 partial tables; SDK level catalog; 15 Tower Hub candidate fallback tables | 211 candidate detail tables still incomplete on MyTower; four SDK identity-only and two name/subject review cases retained |
+| `LabIndex.md` | MyTower discovery index and candidate checklist | 211 individual detail tables still open |
+| `LabBacklog-Crosswalk-2026-12-07.md` | 211 candidates classified against SDK and Tower Hub | Individual MyTower capture and two semantic/name reviews remain |
+| `Modules.md` | 52 SDK module identities, all 28 unique-effect rarity ladders, 73 SDK substats, 40 visible Tower Hub rows | 33 Tower Hub rows not exposed in retrieved page body (7 Cannon, 7 Armor, 3 Generator, 16 Core); standalone MyTower module detail pages incomplete |
+| `Paths.md` | MyTower Lab Damage/EHP/Stone EHP/ILM+ path notes and SDK/Tower Hub planner comparison | Bot Paths and Module Paths remain unverified |
+| `Relics.md` | 305 SDK templates; 16 Tower Hub orders 306–321 matched to SDK; 11 Tower Hub-only rows 322–332; aggregate comparisons | Full 305:332 one-to-one join and full Tower Hub aggregate table remain incomplete; MyTower detail pages absent |
+| `Tools.md` | MyTower calculator observations, SDK calculator registry and Tower Hub tools directory | Some individual calculator formulas/input/output contracts remain incomplete |
+| `TowerHub.md` | Current 239-page index, separate Tier List Maker counts, dated version snapshots and conflicts | Tower Hub page-level tables are still only transcribed where readable; no source values are inferred for hidden rows |
+| `UltimateWeapons.md` | All 9 SDK ordinary tracks and 9 UW+ tracks; Tower Hub aggregate cross-check | MyTower ordinary tables remain 2/9 partial; Plus tables 0/9; ILM 10-stone source conflict retained |
+| `Vault.md` | SDK cost reference for all 116 nodes / 1,368 levels; Tower Hub key totals and conflict | MyTower direct capture remains 4 node examples; effects not exposed by sources remain missing |
+| `Workshop.md` | 48 SDK base tables / 31,155 indexed rows; 18 Enhancement cost arrays / 8,360 prices; Tower Hub cap/price summaries | Current MyTower direct numeric recheck remains 0/48 base and 0/18 Enhancement; historical partial captures retained |
+| `TheTowerSDK.md` | SDK 0.14.1 source identity, exports, catalogues and mechanics audit | SDK remains supporting evidence, not independent proof of current game behavior |
+| `SDK-Lab-Catalog-0.14.1.md` | Full pinned SDK lab-level reference appendix | SDK rows do not substitute for missing MyTower captures or current Tower Hub versions |
+| `SDK-Workshop-Catalog-0.14.1.json` | Exact SDK base Workshop JSON: 48 tables / 31,155 rows | External SDK data only |
+| `SDK-Workshop-Enhancement-Costs-0.14.1.json` | Exact SDK Enhancement cost JSON: 18 arrays / 8,360 prices | External SDK costs only; not effect-value or MyTower tables |
+| `README.md` and `Inventory.md` | Source identity, audit history, file coverage and remaining gaps | Must continue to be updated as individual gaps are closed |
+
+**Completion rule:** a complete SDK or Tower Hub reference table closes only that source's reference-data gap. It does not close a MyTower observation gap. Every remaining unavailable row stays explicitly unavailable; no source's value is silently copied into another source's column.
