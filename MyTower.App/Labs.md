@@ -1077,3 +1077,12 @@ Source: [Tower Hub Recovery Packages](https://www.tower-hub.com/wiki/workshop/re
 - The first-10 coin costs and effect values for Defense Absolute, Defense %, Dissonant Echo - Defense and Recovery Package Max agree with the pinned SDK 0.14.1 rows at the precision shown. Duration values are Tower Hub display snapshots; do not force exact equality where the SDK retains seconds or the Tower Hub page rounds to minutes/hours.
 - Recovery Package Max is based on a search-indexed extract because its page body could not be reopened; this provenance is weaker than the opened HTML tables above and must remain labelled accordingly.
 - No MyTower page was newly captured. The MyTower direct-table count remains 18 complete + 1 partial, and 211 candidates remain without complete MyTower detail tables.
+
+
+## MyTower individual-route search retry — 2026-12-07
+
+A fresh site-restricted search pass retried 10 P1 names: Health Mastery, Standard Perks Bonus, Assist Module Bonus - Armor, Primary Module Bonus - Armor, Recovery Package Max, Dissonant Echo - Defense, Overcharge Enemy Health, Commander Enemy Health, Saboteur Enemy Health and Enemy Attack Level Skip. The only relevant MyTower result returned was the Lab EHP discovery/index page; it did not expose individual `/labs/{name}` detail tables for those candidates.
+
+The Lab EHP search result includes save-derived current levels, unlock states and other account-specific context. Those personal values were intentionally not copied into this repository. The page's lab-name inventory is already represented by LabIndex.md; this retry adds no new MyTower numeric rows.
+
+**Disposition:** no direct MyTower table count changes. The result is a search/index access limitation, not proof that the individual routes are absent. Continue using the pinned SDK and Tower Hub only as separately labelled external fallbacks for missing detail tables.
