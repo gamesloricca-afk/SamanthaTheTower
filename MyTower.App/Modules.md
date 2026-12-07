@@ -300,3 +300,23 @@ The current indexed Tower Hub page identifies its Sub-Module Effects reference a
 These are Tower Hub reference statements, not direct MyTower page observations. Keep them external-unverified unless independently supported by current in-game evidence. The page's own note says its numbers and mechanics were checked against its own account data and the community wiki; that provenance is not the same as first-party source code or a MyTower capture.
 
 Source: [Tower Hub — Sub-Module Effects](https://www.tower-hub.com/wiki/module/sub-module-effects) (last verified 2026-10-28).
+
+
+## Core UW damage substat application — current Tower Hub + SDK cross-check — 2026-12-07
+
+The current indexed [Tower Hub Sub-Module Effects page](https://www.tower-hub.com/wiki/module/sub-module-effects) adds an explicit interpretation note for Core-module Damage [x] rows (Death Wave, Smart Missiles, Inner Land Mines, Poison Swamp and Chain Lightning): the row is **added to that weapon's own Damage multiplier**, not multiplied by the weapon multiplier. Tower Hub gives the example that an Ancestral +250 on a maxed Chain Lightning (x7,961) adds only about 3%.
+
+The pinned SDK 0.14.1 Effective Paths implementation is consistent with additive application for these weapon damage substats:
+
+- `chainLightningDamage(base, substat, ...)` starts from `(base + substat)` before perk/vault factors.
+- `deathWaveDamage(base, substat, ...)` starts from `(base + substat)` before its Vault multiplier.
+- `smartMissileDamage(base, substat, ...)` starts from `(base + substat)` before its Vault multiplier.
+- `innerLandMineDamage(base, substat, ...)` starts from `(base + substat)` before its Vault multiplier.
+
+This is implemented in `src/mechanics/effective-paths/ultimate-weapons.ts` at commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`. The helper `plain(base, substat)` also expresses the additive pattern for stats such as Chain Lightning chance and Spotlight angle.
+
+**Terminology guard:** this additive Core **substat** is not the same thing as the Core module's main-effect multiplier. Do not replace the weapon's own damage multiplier with a multiplicative `base × substat` interpretation. MyTower Help's general damage chain mentions a Core module factor but does not spell out the Core damage-substat operation; that wording is not sufficient to declare a MyTower-vs-SDK conflict.
+
+**Coverage limit:** the current Tower Hub text extract still exposes only 10 of 26 Core rows. This formula note does not fill the remaining Core table rows, and it does not close the missing MyTower standalone module pages. The full SDK table and the Tower Hub visible-row range remain separately labelled.
+
+Source: [SDK Effective Paths UW stat application](https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/effective-paths/ultimate-weapons.ts) · [Tower Hub Sub-Module Effects](https://www.tower-hub.com/wiki/module/sub-module-effects).
