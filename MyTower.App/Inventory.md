@@ -832,3 +832,8 @@ Both are pinned to SDK 0.14.1 commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`.
 ## Modules unique-effect table QA correction — 2026-12-07
 
 The 28-row SDK unique-module matrix is now present in [Modules.md](Modules.md). The Multiverse Nexus description explicitly lists its rarity offsets (+20s / +10s / +1s / -10s), and Gilded Sniper's raw 0.1/0.2/0.3/0.4 values are rendered as 10%/20%/30%/40% in the effect description. Raw source values remain preserved in their separate numeric column.
+
+
+## Modules Tower Hub visible-row transcription — 2026-12-07
+
+[Modules.md](Modules.md) now transcribes the first 10 Tower Hub substat rows in each of four families (40 rows total). The exact remaining page-body visibility gap is 33 rows: Cannon 7, Armor 7, Generator 3 and Core 16. These are not filled from SDK values; the full SDK tables remain separately available. The Critical Chance rarity discrepancy and unit-representation differences are retained.
