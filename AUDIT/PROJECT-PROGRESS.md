@@ -1225,3 +1225,13 @@ No player data or runtime change. Samantha remains NOT OPERATIONAL.
 - **Excluded:** no SJI/TestAccount or other non-AUDIT branch changes; no parser/schema implementation, fixtures, tests, workflows, player JSON, GKB canonical data, SDE/SOP changes, PR, merge, publishing, deployment, or runtime work.
 - **Validation boundary:** documentation consistency and GitHub content/diff verification only. No player JSON was read; no SDK execution, UAP generation, optional JSON generation, CI, or end-to-end acceptance was performed. Samantha remains NOT OPERATIONAL.
 - **Next:** reconcile the UAP 16-section and separate SJI Player Report 10-section specifications; prepare implementation/acceptance scope only under separate authorization. Keep live attachment acceptance deferred unless the Owner reverses that deferral.
+
+
+### SJI-UAP-CHAT-OUTPUT-001 — post-write verification (2026-12-07T15:37:35.735Z)
+
+- Baseline `AUDIT` HEAD: `1679f821813725823894723acfc854991290685d`; verified final HEAD before this verification note: `4cd3f9f7450ad8d35879f5017495db68d2dcc586`.
+- Git compare: 9 commits ahead, 0 behind; exactly 9 changed files, all under `AUDIT/` and all within approved scope.
+- Re-fetched all nine changed files. Confirmed the fixed 16-section rule, chat-first Markdown presentation, opt-in JSON generation, persistence limitations, and NOT OPERATIONAL / acceptance boundary.
+- Scanned controlling UAP documents; no active UAP rule permitting section omission remains. Ten-section SJI Player Report v1.1.0 remains a distinct unresolved reconciliation item.
+- No CI/runtime/SDK/parser/player-data/UAP generation/end-to-end tests were run. Documentation verification does not prove implementation conformance.
+- **Status:** AUDIT documentation write and post-write content/scope verification complete; implementation and end-to-end acceptance not verified.
