@@ -677,3 +677,9 @@ Cards.md now includes the Cells card's full Cells+ mastery progression (level 0 
 ## Bot save-source correction — 2026-12-07
 
 Reopened the raw attached save JSON after the earlier Bot audit. The prior statement that the Bot Bot cooldown-selected root field was absent is incorrect: the field is present. Bots.md now supersedes that absence claim. Its numeric value is intentionally not copied into the repository, following the Profile.md privacy boundary against adding personal account data to Samantha files.
+
+
+
+## Ultimate Weapons ILM cost-snapshot correction — 2026-12-07
+
+UltimateWeapons.md now preserves three separate Inner Land Mines ordinary-upgrade snapshots: Tower Hub opened HTML (2026-07-29) at 30 Damage levels / 13,522 total stones; Tower Hub indexed v29.0.5 (2026-11-01) at 35 levels / 23,032; and pinned SDK 0.14.1 at 35 levels / 23,042. The SDK vs Tower Hub 10-stone Damage-track difference remains unresolved because the current Tower Hub text extract exposes only 10 of 37 rows. This does not close the MyTower direct ILM table gap.
