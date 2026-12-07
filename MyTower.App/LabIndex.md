@@ -364,3 +364,8 @@ The 211 MyTower page-capture candidates and 18 complete + 1 partial direct-table
 ## MyTower detail-route search retry — 2026-12-07
 
 A site-restricted search retry for 10 P1 candidates surfaced the Lab EHP discovery page but no individual MyTower lab-detail tables. The result included save-derived account states; no personal values were copied. This does not prove the detail routes are absent and does not change the 18-complete / 1-partial direct coverage or 211-candidate backlog.
+
+
+## SDK identity-only exceptions — 2026-12-07
+
+Four of the 211 backlog candidates have SDK research identity/cap data but no per-level cost/time array in the pinned SDK hand catalogue: Overcharge Exponent Reducer (cap 30), Commander Radius (30), Saboteur Attack Speed (30) and Global Presets (1). These are unresolved data gaps, not zero-value or zero-duration rows. See the exact crosswalk rows in [LabBacklog-Crosswalk-2026-12-07.md](LabBacklog-Crosswalk-2026-12-07.md).
