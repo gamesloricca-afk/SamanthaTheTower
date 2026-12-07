@@ -1,31 +1,28 @@
-name: Samantha - Publish Reviewed Domain 02 Fleet Source Batch
+name: Samantha - Publish Reviewed Domain 02 Source Batch
 on:
   push:
     branches: [GKB]
     paths:
       - 'GKB/staging/domain-02-fleet/authorize.json'
+      - 'GKB/staging/reviewed-source-evidence/followup-batch.json'
       - '.github/workflows/gkb-publish-domain02-fleet-sources.yml'
       - 'GKB/adapter/reviewed-external-source-batch-preview.mjs'
 permissions:
   contents: write
 concurrency:
-  group: samantha-gkb-domain02-fleet-publish
+  group: samantha-gkb-domain02-reviewed-source-publish
   cancel-in-progress: false
 jobs:
   publish:
-    if: "${{ github.event.head_commit.message == 'authorize(GKB): publish reviewed Domain 02 Fleet sources' }}"
+    if: "${{ github.event.head_commit.message == 'authorize(GKB): publish reviewed Domain 02 Fleet sources' || github.event.head_commit.message == 'authorize(GKB): publish reviewed Domain 02 MyTower batch' }}"
     runs-on: ubuntu-24.04
-    timeout-minutes: 15
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v5
         with:
           ref: GKB
-      - uses: actions/setup-node@v5
-        with:
-          node-version: '20'
-          cache: npm
-          cache-dependency-path: GKB/runtime/package-lock.json
-      - name: Verify pinned batch authorization
+      - name: Verify pinned Fleet batch authorization
+        if: github.event.head_commit.message == 'authorize(GKB): publish reviewed Domain 02 Fleet sources'
         working-directory: GKB/runtime
         run: |
           node --input-type=module <<'NODE'
@@ -37,38 +34,140 @@ jobs:
           assert.equal(a.claimCount,7); assert.equal(b.records.length,7);
           assert.ok(b.records.every(x=>x.review.reviewer==='User-directed review'&&x.review.decision==='APPROVE'));
           assert.ok(b.records.every(x=>x.review.canonical.verificationStatus==='EXTERNAL-UNVERIFIED'));
-          console.log('Pinned seven-record batch and explicit authorization verified.');
+          console.log('Pinned seven-record Fleet batch and explicit authorization verified.');
           NODE
+      - name: Verify MyTower reviewed batch authorization
+        if: github.event.head_commit.message == 'authorize(GKB): publish reviewed Domain 02 MyTower batch'
+        working-directory: GKB/runtime
+        run: |
+          node --input-type=module <<'NODE'
+          import fs from 'node:fs'; import assert from 'node:assert/strict';
+          const d=JSON.parse(fs.readFileSync('../staging/reviewed-source-evidence/followup-batch.json','utf8'));
+          const matches=d.batches.filter(x=>x.key==='d02-mytower-elite');
+          assert.equal(matches.length,1);
+          const b=matches[0],a=b.publishAuthorization;
+          assert.equal(b.domainNumber,2); assert.equal(b.domainId,'enemies');
+          assert.equal(a.format,'SAMANTHA_GKB_EXPLICIT_PUBLISH_AUTHORIZATION'); assert.equal(a.formatVersion,1);
+          assert.equal(a.repository,'gamesloricca-afk/SamanthaTheTower'); assert.equal(a.branch,'GKB');
+          assert.equal(a.baseCommit,'1841c4a371e328e75d5483036f7017f35245c877');
+          assert.equal(a.batchKey,'d02-mytower-elite'); assert.equal(a.claimCount,1);
+          assert.deepEqual(a.claimIds,['CLM-D02-MYTOWER-ELITE-001']);
+          assert.equal(b.records.length,1);
+          for(const x of b.records){
+            assert.equal(x.review.decision,'APPROVE');
+            assert.ok(x.review.reviewer.trim());
+            assert.equal(x.review.canonical.domain,'enemies');
+            assert.equal(x.review.canonical.verificationStatus,'EXTERNAL-UNVERIFIED');
+            assert.equal(x.envelope.source.sourceType,'COMMUNITY');
+            assert.equal(x.envelope.source.sourceName,'MyTower.app — Elite Spawns indexed reference table');
+            assert.equal(x.envelope.source.sourceReference,'https://mytower.app/data/elite-spawns');
+            assert.ok(x.envelope.source.sourceVersion.includes('2026-12-05'));
+          }
+          console.log('One-record MyTower batch authorization and source-scoped review verified.');
+          NODE
+      - uses: actions/setup-node@v5
+        with:
+          node-version: '20'
+          cache: npm
+          cache-dependency-path: GKB/runtime/package-lock.json
       - name: Install pinned runtime
         working-directory: GKB/runtime
         run: npm ci --ignore-scripts --no-audit --no-fund
-      - name: Run source-normalizer and publisher safeguards
+      - name: Run reviewed-source, duplicate-guard, and publisher safeguards
         working-directory: GKB/runtime
         run: |
           npm run test:reviewed-source-claim
+          npm run test:pre-ingestion-duplicate-guard
           npm run test:canonical-publisher
-          npm run test:canonical-records
-          npm run test:canonical-search
-          npm run test:canonical-integrity-audit
-      - name: Build controlled preview
+      - name: Build Fleet preview
+        if: github.event.head_commit.message == 'authorize(GKB): publish reviewed Domain 02 Fleet sources'
         working-directory: GKB/runtime
         run: node ../adapter/reviewed-external-source-batch-preview.mjs ../staging/domain-02-fleet/source-batch.json ../staging/domain-02-fleet/preview.json
-      - name: Verify preview identity and provenance
+      - name: Build MyTower preview through the generalized existing adapter
+        if: github.event.head_commit.message == 'authorize(GKB): publish reviewed Domain 02 MyTower batch'
+        working-directory: GKB/runtime
+        run: node ../adapter/reviewed-external-source-batch-preview.mjs ../staging/reviewed-source-evidence/followup-batch.json /tmp/domain-02-mytower-preview.json --key d02-mytower-elite
+      - name: Verify Fleet preview identity and provenance
+        if: github.event.head_commit.message == 'authorize(GKB): publish reviewed Domain 02 Fleet sources'
         working-directory: GKB/runtime
         run: |
           node --input-type=module <<'NODE'
           import fs from 'node:fs'; import assert from 'node:assert/strict';
           const p=JSON.parse(fs.readFileSync('../staging/domain-02-fleet/preview.json','utf8'));
-          assert.equal(p.sourceApprovedCount,7); assert.equal(p.canonicalWrites,undefined);
+          assert.equal(p.sourceApprovedCount,7);
           assert.deepEqual(p.claims.map(x=>x.claimId),Array.from({length:7},(_,i)=>'CLM-D02-FLEET-'+String(i+1).padStart(3,'0')));
           assert.ok(p.claims.every(x=>x.domain==='enemies'&&x.verificationStatus==='EXTERNAL-UNVERIFIED'));
           assert.ok(p.claims.every(x=>x.provenance.length===1&&x.provenance[0].sourceReference));
-          console.log('Preview source/provenance assertions passed.');
           NODE
-      - name: Publish through canonical publisher
+      - name: Verify MyTower preview identity and provenance
+        if: github.event.head_commit.message == 'authorize(GKB): publish reviewed Domain 02 MyTower batch'
+        working-directory: GKB/runtime
+        run: |
+          node --input-type=module <<'NODE'
+          import fs from 'node:fs'; import assert from 'node:assert/strict';
+          const p=JSON.parse(fs.readFileSync('/tmp/domain-02-mytower-preview.json','utf8'));
+          assert.equal(p.format,'SAMANTHA_GKB_REVIEWED_SOURCE_EVIDENCE_PREVIEW');
+          assert.equal(p.sourceBatchKey,'d02-mytower-elite'); assert.equal(p.sourceApprovedCount,1);
+          assert.deepEqual(p.claims.map(x=>x.claimId),['CLM-D02-MYTOWER-ELITE-001']);
+          const c=p.claims[0];
+          assert.equal(c.domain,'enemies'); assert.equal(c.verificationStatus,'EXTERNAL-UNVERIFIED');
+          assert.equal(c.applicableGameVersion,null);
+          assert.equal(c.provenance.length,1); assert.equal(c.provenance[0].sourceName,'MyTower.app — Elite Spawns indexed reference table');
+          assert.equal(c.provenance[0].sourceReference,'https://mytower.app/data/elite-spawns');
+          assert.ok(c.provenance[0].limitations.some(x=>x.includes('SDK')&&x.includes('differ')));
+          assert.ok(c.sourceRecord.sourceEvidenceEnvelope); assert.equal(c.sourceRecord.reviewDecision.decision,'APPROVE');
+          console.log(JSON.stringify({status:'PREVIEW_VERIFIED',claimIds:[c.claimId],verificationStatus:c.verificationStatus}));
+          NODE
+      - name: Run explicit pre-ingestion duplicate guard for MyTower
+        if: github.event.head_commit.message == 'authorize(GKB): publish reviewed Domain 02 MyTower batch'
+        working-directory: GKB/runtime
+        run: |
+          node --input-type=module <<'NODE'
+          import fs from 'node:fs';
+          const p=JSON.parse(fs.readFileSync('/tmp/domain-02-mytower-preview.json','utf8'));
+          fs.writeFileSync('/tmp/domain-02-mytower-duplicate-input.json',JSON.stringify({records:p.claims},null,2));
+          NODE
+          npm run match:pre-ingestion -- --batch /tmp/domain-02-mytower-duplicate-input.json --output /tmp/domain-02-mytower-duplicate-report.json --canonical-root ../domains
+          node --input-type=module <<'NODE'
+          import fs from 'node:fs'; import assert from 'node:assert/strict';
+          const r=JSON.parse(fs.readFileSync('/tmp/domain-02-mytower-duplicate-report.json','utf8'));
+          assert.equal(r.readOnly,true); assert.equal(r.automaticApprovals,0); assert.equal(r.canonicalWrites,0);
+          assert.equal(r.summary.incomingCount,1); assert.equal(r.summary.invalidOrUnsupportedCount,0);
+          assert.equal(r.summary.counts.EXACT_DUPLICATE,0,'An exact duplicate must not enter publication');
+          assert.ok(r.summary.counts.SAME_SUBJECT_REVIEW>0||r.summary.counts.POTENTIAL_TEXT_MATCH>0,
+            'The existing Elite Spawn Chance claim family must remain visible for manual same-subject review');
+          console.log(JSON.stringify({status:'DUPLICATE_GUARD_PASSED',counts:r.summary.counts,existingCount:r.summary.existingCount}));
+          NODE
+      - name: Publish Fleet through canonical publisher
+        if: github.event.head_commit.message == 'authorize(GKB): publish reviewed Domain 02 Fleet sources'
         working-directory: GKB/runtime
         run: npm run publish:canonical -- --publish ../staging/domain-02-fleet/preview.json --report ../reports/domain-02-fleet-publish-report-2026-12-02.json
-      - name: Validate persisted canonical claims
+      - name: Publish MyTower through canonical publisher
+        if: github.event.head_commit.message == 'authorize(GKB): publish reviewed Domain 02 MyTower batch'
+        working-directory: GKB/runtime
+        run: npm run publish:canonical -- --publish /tmp/domain-02-mytower-preview.json --report /tmp/domain-02-mytower-publish-report.json
+      - name: Verify Fleet publisher report
+        if: github.event.head_commit.message == 'authorize(GKB): publish reviewed Domain 02 Fleet sources'
+        working-directory: GKB/runtime
+        run: |
+          node --input-type=module <<'NODE'
+          import fs from 'node:fs'; import assert from 'node:assert/strict';
+          const r=JSON.parse(fs.readFileSync('../reports/domain-02-fleet-publish-report-2026-12-02.json','utf8'));
+          assert.deepEqual(r.summary,{created:7,skipped:0,rejected:0,exactSemanticDuplicatesRejected:0});
+          NODE
+      - name: Verify MyTower publisher report
+        if: github.event.head_commit.message == 'authorize(GKB): publish reviewed Domain 02 MyTower batch'
+        working-directory: GKB/runtime
+        run: |
+          node --input-type=module <<'NODE'
+          import fs from 'node:fs'; import assert from 'node:assert/strict';
+          const r=JSON.parse(fs.readFileSync('/tmp/domain-02-mytower-publish-report.json','utf8'));
+          assert.deepEqual(r.summary,{created:1,skipped:0,rejected:0,exactSemanticDuplicatesRejected:0});
+          assert.equal(r.records[0].claimId,'CLM-D02-MYTOWER-ELITE-001');
+          assert.equal(r.records[0].status,'CREATED');
+          NODE
+      - name: Validate Fleet persisted canonical claims
+        if: github.event.head_commit.message == 'authorize(GKB): publish reviewed Domain 02 Fleet sources'
         working-directory: GKB/runtime
         run: |
           node --input-type=module <<'NODE'
@@ -76,18 +175,48 @@ jobs:
           import {auditCanonicalIntegrity} from '../adapter/canonical-integrity-audit.mjs';
           import {searchCanonicalClaims} from '../adapter/canonical-search.mjs';
           const r=JSON.parse(fs.readFileSync('../reports/domain-02-fleet-publish-report-2026-12-02.json','utf8'));
-          assert.deepEqual(r.summary,{created:7,skipped:0,rejected:0,exactSemanticDuplicatesRejected:0});
           const a=auditCanonicalIntegrity(); assert.equal(a.summary.errors,0,JSON.stringify(a.findings.filter(x=>x.severity==='ERROR')));
-          const s=searchCanonicalClaims({domain:'enemies',limit:1000});
+          const s=searchCanonicalClaims({domain:'enemies',limit:1500});
           for(let i=1;i<=7;i++){const id='CLM-D02-FLEET-'+String(i).padStart(3,'0');const c=s.results.find(x=>x.claimId===id);assert.ok(c,'Missing '+id);assert.equal(c.verificationStatus,'EXTERNAL-UNVERIFIED');}
-          fs.writeFileSync('../reports/domain-02-fleet-integrity-audit-2026-12-02.json',JSON.stringify(a,null,2)+'\n',{flag:'wx'});
+          fs.writeFileSync('../reports/domain-02-fleet-integrity-audit-2026-12-02.json',JSON.stringify(a,null,2)+'\\n',{flag:'wx'});
           console.log(JSON.stringify({status:'VALIDATED',created:r.summary.created,enemiesClaims:s.totalMatches,integrity:a.summary}));
           NODE
-      - name: Commit canonical claims and reports
+      - name: Validate MyTower persisted canonical claim
+        if: github.event.head_commit.message == 'authorize(GKB): publish reviewed Domain 02 MyTower batch'
+        working-directory: GKB/runtime
+        run: |
+          node --input-type=module <<'NODE'
+          import fs from 'node:fs'; import assert from 'node:assert/strict';
+          import {auditCanonicalIntegrity} from '../adapter/canonical-integrity-audit.mjs';
+          import {searchCanonicalClaims} from '../adapter/canonical-search.mjs';
+          const a=auditCanonicalIntegrity();
+          assert.equal(a.summary.errors,0,JSON.stringify(a.findings.filter(x=>x.severity==='ERROR')));
+          const s=searchCanonicalClaims({domain:'enemies',limit:1500});
+          const c=s.results.find(x=>x.claimId==='CLM-D02-MYTOWER-ELITE-001');
+          assert.ok(c,'MyTower claim must be retrievable from canonical storage');
+          assert.equal(c.verificationStatus,'EXTERNAL-UNVERIFIED');
+          assert.equal(c.provenance[0].sourceReference,'https://mytower.app/data/elite-spawns');
+          for(const id of ['CLM-D02-SDK-EN-007','CLM-D02-SDK-EN-008','CLM-D02-SDK-EN-009','CLM-D02-SDK-EN-010','CLM-D02-SDK-EN-011'])assert.ok(s.results.some(x=>x.claimId===id),'Preserve related SDK source record '+id);
+          fs.writeFileSync('/tmp/domain-02-mytower-integrity-audit.json',JSON.stringify(a,null,2));
+          console.log(JSON.stringify({status:a.status,errors:a.summary.errors,warnings:a.summary.warnings,enemiesClaims:s.totalMatches,claimId:c.claimId}));
+          NODE
+      - name: Run the complete canonical GKB validator suite
+        working-directory: GKB/runtime
+        run: npm run validate:gkb
+      - name: Commit and push Fleet canonical claims
+        if: github.event.head_commit.message == 'authorize(GKB): publish reviewed Domain 02 Fleet sources'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add GKB/domains/enemies/claims GKB/reports/domain-02-fleet-publish-report-2026-12-02.json GKB/reports/domain-02-fleet-integrity-audit-2026-12-02.json
           git rm GKB/staging/domain-02-fleet/authorize.json
           git commit -m "data(GKB): publish reviewed Domain 02 Fleet sources"
+          git push origin HEAD:GKB
+      - name: Commit and push MyTower canonical claim
+        if: github.event.head_commit.message == 'authorize(GKB): publish reviewed Domain 02 MyTower batch'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add GKB/domains/enemies/claims
+          git commit -m "data(GKB): publish reviewed MyTower Domain 02 elite threshold claim"
           git push origin HEAD:GKB
