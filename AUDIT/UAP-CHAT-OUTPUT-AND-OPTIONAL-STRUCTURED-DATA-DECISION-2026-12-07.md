@@ -107,3 +107,18 @@ The existing raw/display, mapping, numeric, provenance, coverage, privacy, and f
 **DESIGN DECISION RECORDED / AUDIT DOCUMENTATION UPDATE ONLY / IMPLEMENTATION AND END-TO-END ACCEPTANCE NOT VERIFIED.**
 
 Samantha remains **NOT OPERATIONAL** until all applicable MasterPrompt acceptance criteria are demonstrated with reproducible evidence.
+
+
+## Post-write verification — SJI-UAP-CHAT-OUTPUT-001
+
+- **Verification date:** 2026-12-07.
+- **Branch:** `AUDIT`.
+- **Baseline HEAD:** `1679f821813725823894723acfc854991290685d`.
+- **Verified final HEAD:** `4cd3f9f7450ad8d35879f5017495db68d2dcc586`.
+- **Git comparison:** 9 commits ahead, 0 behind; 9 changed files; no additional files outside the documented AUDIT scope.
+- **Changed files:** `AUDIT/MasterPrompt.md`; `AUDIT/UAP-OUTPUT-PRESENTATION-CONTRACT-2026-12-05.md`; `AUDIT/SAMANTHA-USER-OPERATING-MODES-AND-JSON-TO-UAP-DESIGN-2026-12-05.md`; `AUDIT/PROJECT-CHECKPOINT.md`; `AUDIT/PROJECT-PROGRESS.md`; `AUDIT/PROJECT-DECISION-LOG.md`; `AUDIT/PROJECT-CHANGELOG.md`; `AUDIT/PROJECT-RECOMMENDATION-BACKLOG.md`; `AUDIT/UAP-CHAT-OUTPUT-AND-OPTIONAL-STRUCTURED-DATA-DECISION-2026-12-07.md`.
+- **Content checks:** all nine files re-fetched from `AUDIT`; the five project-tracking/report files contain task `SJI-UAP-CHAT-OUTPUT-001`; the MasterPrompt, UAP contract, design addendum, and decision report contain the fixed 16-section rule, optional `UAP-Structured-Data.json` behavior, and implementation/acceptance boundary.
+- **Conflict scan:** checked the four controlling UAP documents for the prior section-omission wording. No active rule permitting omission of UAP sections was found. The separate ten-section SJI Player Report v1.1.0 is explicitly retained as a distinct specification pending reconciliation.
+- **Scope validation:** compare result lists only the nine AUDIT paths above. No non-AUDIT branch or implementation file was changed by this task.
+- **Tests:** no CI, runtime, SDK, parser, fixture, player JSON, UAP generation, or end-to-end test was run. Documentation checks are not implementation acceptance.
+- **Status:** AUDIT DOCUMENTATION WRITE AND POST-WRITE CONTENT/SCOPE VERIFICATION COMPLETE. IMPLEMENTATION AND END-TO-END ACCEPTANCE NOT VERIFIED. Samantha remains NOT OPERATIONAL.
