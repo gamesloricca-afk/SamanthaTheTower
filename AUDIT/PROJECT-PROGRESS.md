@@ -1114,3 +1114,15 @@ Owner authorization received for README alignment across all seven branches and 
 - [deferred] Fresh live attachment execution, UAP handoff, and live ten-section report acceptance — skipped by Project Owner decision; not a passing test.
 - Historical TowerSDK execution remains session-specific to 2026-12-06. UO-11 synthetic UAP presentation PASS remains separate from live report acceptance.
 - Samantha remains NOT OPERATIONAL.
+
+
+## 2026-12-07 — SJI static field/catalog/formula reconciliation closeout
+
+- [x] Inspected pinned TowerSDK source and existing report specification/mapping/calculation documents.
+- [x] Created source-bound field/catalog register and formula reconciliation.
+- [x] Documented ten synthetic report-section cases and expected safe behavior.
+- [x] Recorded explicit unresolved mappings: current balances; preset selection; Min Range; Workshop+; full Core→UW and module→Workshop target maps; tournament result history.
+- [ ] Close unresolved source mappings.
+- [ ] Execute synthetic ten-section report assembly validation (cases are currently documented, not executed).
+- [deferred] Fresh live attachment/SDK/report acceptance remains deferred by Project Owner; not PASS.
+- No player data or runtime implementation changed. Samantha remains NOT OPERATIONAL.
