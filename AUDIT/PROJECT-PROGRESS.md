@@ -1126,3 +1126,10 @@ Owner authorization received for README alignment across all seven branches and 
 - [ ] Execute synthetic ten-section report assembly validation (cases are currently documented, not executed).
 - [deferred] Fresh live attachment/SDK/report acceptance remains deferred by Project Owner; not PASS.
 - No player data or runtime implementation changed. Samantha remains NOT OPERATIONAL.
+
+
+## 2026-12-07 — SJI synthetic case registry validation
+
+- [x] Ten synthetic section cases pass 6/6 static structural assertions.
+- [ ] Full synthetic ten-section report assembly remains open.
+- [deferred] Live attachment and report acceptance remain deferred by Project Owner.
