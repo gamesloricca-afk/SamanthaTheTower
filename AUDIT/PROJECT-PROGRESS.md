@@ -1148,3 +1148,20 @@ Owner authorization received for README alignment across all seven branches and 
 - [ ] Run full synthetic ten-section report assembly only after mapping blockers close.
 
 Status: mapping review advanced but still BLOCKED/PARTIAL; no report assembly or live test executed.
+
+
+
+## 2026-12-07 — SJI deeper source trace
+- [x] Located schema-level current balance fields and separate module currency/shard fields.
+- [x] Located Tournament preset selector field; consumer mapping remains open.
+- [x] Verified IDS named Cards preset and Workshop+ parsers.
+- [x] Verified module effect-ID resolver to cluster/category/label/rarity.
+- [x] Located Tournament current-league/history candidate schema fields.
+- [ ] Verify SJI report balance extraction.
+- [ ] Resolve global preset consumers and Guardian selector.
+- [ ] Resolve Min Range/WS+ from authorized account IDS data.
+- [ ] Complete Core and non-Core module gameplay formula crosswalks.
+- [ ] Locate typed Tournament Records result reader.
+- [ ] Run synthetic ten-section assembly only after blockers close.
+
+Status remains BLOCKED/PARTIAL; no player/live data or report assembly.
