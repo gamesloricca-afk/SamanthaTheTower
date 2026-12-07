@@ -672,3 +672,8 @@ Bots.md and TheTowerSDK.md now include the pinned SDK's v29.0.0 mechanics fixtur
 ## Cards reference refresh — 2026-12-07
 
 Cards.md now includes the Cells card's full Cells+ mastery progression (level 0 1.05× through level 9 1.32×), 1,000-stone unlock cost, Tier 4 Wave 40 milestone and +2 to +14 flat Cells values. The pinned SDK 0.14.1 card template matches these values. Tower Hub's newer indexed result says 32 cards, while the opened HTML Cards page (last verified 2026-07-29) still reports 31 cards / 49,600 Gems and omits Cells; preserve both snapshots. The current indexed card result implies 32 × 1,600 = 51,200 Gems at 80 copies/card. Direct MyTower /cards, /cards/cells and /cards/critical-chance page opens returned access errors; MyTower full catalogue/mastery capture remains incomplete.
+
+
+## Bot save-source correction — 2026-12-07
+
+Reopened the raw attached save JSON after the earlier Bot audit. The prior statement that the Bot Bot cooldown-selected root field was absent is incorrect: the field is present. Bots.md now supersedes that absence claim. Its numeric value is intentionally not copied into the repository, following the Profile.md privacy boundary against adding personal account data to Samantha files.
