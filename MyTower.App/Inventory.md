@@ -688,3 +688,8 @@ UltimateWeapons.md now preserves three separate Inner Land Mines ordinary-upgrad
 ## Ultimate Weapons direct-route retry — 2026-12-07
 
 Seven previously uncaptured individual UW routes were retried. Black Hole, Chain Lightning, Inner Land Mines, Smart Missiles, and Spotlight were not accessible to the current page reader; Death Wave and Golden Tower returned page shells with zero readable lines. No numeric table was extracted. These results describe retrieval access only and do not establish that the routes are missing. Current direct numeric table coverage in UltimateWeapons.md remains Chrono Field and Poison Swamp only; all UW+ per-level tables remain unextracted. The readable Help article supplies mechanics and unlock prose but not the missing per-level cost rows.
+
+
+## Ultimate Weapons Plus and unlock-route retry — 2026-12-07
+
+Direct retries of /uws/Chrono%20Field?tab=plus, /uws/Poison%20Swamp?tab=plus, and /uws/unlocks were inaccessible to the current reader. No new values were extracted. Earlier indexed ordinary-upgrade snapshots for Chrono Field and Poison Swamp remain recorded; their Plus tables are still unextracted. The Help article's positional Plus-unlock prices remain Help-sourced and must not be treated as a fresh capture of the dedicated unlock page.
