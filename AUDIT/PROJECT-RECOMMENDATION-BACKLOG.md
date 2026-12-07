@@ -847,3 +847,17 @@ Static reinspection has verified additional source boundaries and formulas, but 
 **Gate:** Full synthetic ten-section report assembly remains BLOCKED until the source mappings above are resolved. Existing 6/6 assertions cover only synthetic-case registry structure, not report assembly. Live testing remains deferred by Owner; no player data or runtime changes. Samantha remains NOT OPERATIONAL.
 
 Evidence files: `FIELD-CATALOG-RECONCILIATION.md`, `FORMULA-RECONCILIATION.md`, `VALIDATION-RESULTS.md`, and task checkpoint/progress/changelog in the related TestAccount folder.
+
+
+
+## 2026-12-07 — SJI deeper consumer/catalog findings
+
+The follow-up source trace in `TestAccount/SJI-staging/SJI-STATIC-FIELD-CATALOG-FORMULA-001/` found:
+- Current save schema balance fields: `coins`, `cash`, `gems`, `stones`, `cells`, `keys`, `medals`, `tokens`; module reroll currency and four module shard balances remain distinct. Report-extractor integration still OPEN.
+- `tournamentPreset:int` exists; full global/domain preset consumer mapping and a Guardian selector remain OPEN.
+- IDS Cards Presets reader exposes named presets and ordered card slots; Min Range is resolvable only with actual account IDS rows.
+- IDS Workshop+ reader `readIdsEnhancements` and WS+ preset-name extraction are verified; this is IDS parsing, not proof of a save-root WS+ reader.
+- Module effect ID → effect row → clusterIndex → label/category/rarity resolver is verified. Core catalog targets are identified, but complete effect→consumer→final formula coverage remains PARTIAL. Non-Core module→Workshop contribution remains OPEN.
+- Tournament schema declares `leagueID`, `highestLeague`, `lastAttempt`, and `tournamentRecords`; rank/latest-result parsing remains OPEN.
+
+**Gate remains BLOCKED:** no synthetic ten-section report assembly until remaining consumer and account-dependent mappings close. No player IDS/save, live test, or runtime implementation used. Samantha remains NOT OPERATIONAL.
