@@ -875,3 +875,8 @@ Scope rechecked: all 23 files in `MyTower.App`: 21 Markdown files and two SDK Wo
 - `Farm.md`: added Tower Hub's disclosed account-upload field inventory from its Privacy page, explicitly separated from the Run Tracker's internal row schema and from MyTower's unknown schema.
 - `Modules.md`: rechecked the 40 Tower Hub-visible substat rows against the pinned SDK 0.14.1 raw source. Additional mismatches are recorded for Cannon Critical Factor (Epic), Common Multishot Chance availability/value and Golden Tower Cooldown (Legendary); the SDK Chrono Field Duration literal `43s` remains preserved against Tower Hub `+4s`. Damage / Meter remains a unit/scale question. The 33 Tower Hub rows not exposed by the current page capture remain unobserved.
 - No external value has been substituted into a MyTower column, and no unresolved source conflict has been silently resolved.
+
+
+## Labs P1 mastery-effect reference — Health Mastery — 2026-12-07
+
+[Labs.md](Labs.md) now records Tower Hub's complete Health Mastery effect progression (levels 0–9) and its activation condition. The pinned SDK 0.14.1 independently identifies the 9-level `health_mastery` record. The shared Mastery Lab coin/time schedule remains in [Cards.md](Cards.md); no duplicated cost schedule or MyTower route capture is claimed. MyTower direct-table coverage remains 18 complete + one partial, and the 211-candidate capture backlog remains open.
