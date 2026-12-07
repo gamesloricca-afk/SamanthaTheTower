@@ -821,3 +821,12 @@ Owner authorization received for README alignment across all seven branches and 
 - Preserved the distinction between historical TowerSDK 0.14.1 execution (2026-12-06 session), UO-11 synthetic UAP presentation validation, fresh live SDK execution, and ten-section report acceptance.
 - Remaining SJI work: static source-bound field/catalog/formula reconciliation and synthetic ten-section report validation. Samantha remains NOT OPERATIONAL.
 - AUDIT documentation only. No non-AUDIT branch, implementation, SDK/parser/runtime/schema/CI, player data, PR, or merge changed.
+
+
+## 2026-12-07 — SJI static field/catalog/formula reconciliation
+
+- Added `SJI-STATIC-FIELD-CATALOG-FORMULA-001` under TestAccount/SJI-staging with source-bound field/catalog and formula registers, ten synthetic report cases, validation results, and project tracking files.
+- Distinguished raw save keys, typed SDK extract properties, catalog lookup rules, and derived values.
+- Verified selected SDK rules while preserving unresolved account/preset/formula mappings as OPEN.
+- Synthetic cases were documented but not executed; no live test or player JSON was used.
+- Updated backlog/checkpoint/progress. Samantha remains NOT OPERATIONAL.
