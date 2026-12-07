@@ -307,3 +307,15 @@ Card Presets/Presets, Card Mastery and the enemy-defense lab labels need stable-
 **Important:** Tower Hub's Lab Calculator count is 217, MyTower's discovery index has 230 names, and the SDK runtime catalogue has 234 records. Their inclusion rules differ. The three counts must remain source-labelled.
 
 **Capture status unchanged:** 18 complete MyTower tables, 1 partial table (Enemy Health Level Skip 5/20), and 211 candidate names without a complete direct table.
+
+## SDK and Tower Hub crosswalk — 2026-12-07
+
+The 211 names without direct MyTower detail-table coverage have now been reconciled against the pinned TheTowerSDK 0.14.1 identity/catalogue data and Tower Hub's 230-lab wiki index / 217-lab calculator surfaces. This is a name-and-coverage crosswalk, **not** a claim that 211 MyTower pages were opened or captured.
+
+- 211 candidates: 34 Analyzed + 177 Other.
+- SDK: 205 have per-level arrays (including four Primary Module Bonus tables from the separate SDK file); four have identity/cap only; two need name/subject review; zero unmatched.
+- Tower Hub: 197 direct/normalized wiki-name matches, 12 wiki-only rows, one label variant (Presets/Card Presets), and one subject review (Overcharge Enemy Attack vs Overcharge Enemy Damage).
+- Capture order: P1 = 34 Analyzed; P2 = 52 module/enemy/Battle Condition candidates; P3 = 125 remaining candidates.
+- One SDK cap discrepancy is recorded: Swamp Rend - Additional Enemies has catalogue levels through 9 while the generated research index declares max 11.
+
+See the full 211-row mapping, SDK slugs/categories/caps, Tower Hub name variants and capture priority in [LabBacklog-Crosswalk-2026-12-07.md](LabBacklog-Crosswalk-2026-12-07.md).
