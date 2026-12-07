@@ -432,3 +432,27 @@ SDK source-type counts: Standard 195; Tournament 9; Milestone 24; Anniversary 6;
 **Version boundary:** this is a complete transcription of the SDK 0.14.1 template array only. Tower Hub's current indexed Relics page reports 332 total relics at v29.2.1, 27 more than this pinned SDK snapshot. Without the full 332-row Tower Hub list and an identity-level join, the 27 records cannot be named or safely backfilled. The SDK aggregate bonus tables also retain the internal Lab Speed conflict documented above; do not calculate a definitive maximum from the aggregate totals without resolving it.
 
 Source: [SDK relic data.ts](https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/relics/data.ts) · [Tower Hub Relics](https://www.tower-hub.com/wiki/system/relics).
+
+## Tower Hub v29.2.1 relic rows absent from the pinned SDK catalogue — 2026-12-07
+
+The Tower Hub Relics search-index result, labelled **Last verified 2026-11-27**, reports 332 relics for v29.2.1. Its exposed rows 322–332 are absent by name from the pinned SDK 0.14.1 template transcription above. These are added here as a **separate Tower Hub-only reference table**. The row number is Tower Hub's displayed `Nr. Order`; it is not an SDK template ID.
+
+| Tower Hub order | Relic | Rarity | Effect | Unlock requirement |
+|---:|---|---|---|---|
+| 322 | Hex Flower | Rare | Increase cash bonus by 2% | Event: Earn 350 medals during the Fractals event |
+| 323 | Chained Hex | Epic | Increase damage / meter by 5% | Event: Earn 700 medals during the Fractals event |
+| 324 | Elite Fractal | Rare | Increase ultimate damage by 2% | Event Premium: Earn 550 medals during the Fractals event |
+| 325 | Fractal Core | Epic | Increase orb speed by 5% | Event Premium: Earn 1100 medals during the Fractals event |
+| 326 | Cave Map | Rare | Increase health regen by 2% | Purchased from the Season 12 Guild Store |
+| 327 | Treasure Guardian | Epic | Increase critical chance by 2% | Purchased from the Season 12 Guild Store |
+| 328 | Rain Gauge | Rare | Increase free attack upgrade by 1% | Event: Earn 350 medals during the Rainfall event |
+| 329 | Thunder Strike | Epic | Increase thorns by 2% | Event: Earn 700 medals during the Rainfall event |
+| 330 | Changing Winds | Rare | Increase knockback force by 2% | Event Premium: Earn 550 medals during the Rainfall event |
+| 331 | Weather Talisman | Epic | Increase attack speed by 2% | Event Premium: Earn 1100 medals during the Rainfall event |
+| 332 | Turkey | Epic | Increase free attack upgrade by 2% | Earned during Black Friday 2026 |
+
+**Reconciliation:** 11 named Tower Hub rows are now transcribed separately; the headline count difference remains 332 − 305 = 27. The remaining nominal difference of 16 is **not** yet an identity-resolved list: this arithmetic does not prove that every one of the 305 SDK templates has a one-to-one match in Tower Hub. Do not call the remaining 16 confirmed new relics until the full Tower Hub table has been captured and joined by name/effect/unlock context.
+
+**Version conflict retained:** the older opened Tower Hub HTML snapshot reports 288 rows and a 2026-07-29 verification date; the later search-index result reports 332 rows at v29.2.1 and a 2026-11-27 verification date. These are separate source snapshots, not a correction to the historical 288-row transcription.
+
+Source: [Tower Hub Relics — current indexed v29.2.1 result](https://www.tower-hub.com/wiki/system/relics) · [pinned SDK relic data.ts](https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/relics/data.ts).
