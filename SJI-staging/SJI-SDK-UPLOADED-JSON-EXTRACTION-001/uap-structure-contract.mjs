@@ -23,6 +23,88 @@ const EXTRACTOR_KEYS = {
   battleHistory: null, // SDK returns this domain as an array, not an object.
 };
 
+export const UAP_PRESENTATION_SECTIONS = Object.freeze([
+  "Account Overview",
+  "Progression & Economy",
+  "Workshop & Enhancements",
+  "Research & Labs",
+  "Ultimate Weapons",
+  "Cards & Masteries",
+  "Modules & Equipment",
+  "Guardians & Chips",
+  "Bots",
+  "Perks",
+  "Relics",
+  "Milestones & Unlocks",
+  "Tournament & Battle Records",
+  "Data Quality & Coverage",
+  "Unmapped / Candidate Identifiers",
+  "Provenance & Reader Metadata",
+]);
+
+/**
+ * Validate the mandatory heading skeleton of a chat-rendered UAP Markdown.
+ * This checks section presence/order only; it does not validate account values,
+ * semantic mappings, coverage truthfulness, calculations, or provenance content.
+ */
+export function validateUapMarkdownSections(markdown) {
+  const errors = [];
+  if (typeof markdown !== "string") {
+    return { valid: false, errors: ["UAP Markdown must be a string"], sectionHeadings: [] };
+  }
+
+  const positions = [];
+  for (let index = 0; index < UAP_PRESENTATION_SECTIONS.length; index += 1) {
+    const section = UAP_PRESENTATION_SECTIONS[index];
+    const escaped = section.replace(/[.*+?^${}()|[\\]\\\\]/g, "\\\\const isRecord = (value) =>
+");
+    const pattern = new RegExp(`^##\\\\s+${index + 1}\\\\.\\\\s+${escaped}\\\\s*/**
+ * SJI UAP structural contract for the pinned TowerSDK 0.14.1 output shape.
+ *
+ * This describes the UAP envelope and the seven extractor result boundaries
+ * observed from the official SDK. It deliberately does not impose fixed
+ * player-specific collection lengths, game-version compatibility, or
+ * semantic interpretations on sdkRoot values.
+ *
+ * Nulls, empty arrays, numeric values, and nested objects are valid raw data.
+ */
+
+const EXPECTED_ENVELOPE_KEYS = [
+  "sdk", "source", "compatibilityStatus", "sourceAuthority", "sdkRoot", "extracts",
+];
+
+const EXTRACTOR_KEYS = {
+  workshop: ["meta", "active", "presets", "workshopStatCount", "enhancementStatCount", "warnings"],
+  modules: ["shards", "equipped", "inventory", "warnings"],
+  cards: ["slotsUnlocked", "cardsBoughtTotal", "currentPreset", "presetNames", "cards", "equippedCards", "presetSlots", "warnings"],
+  labs: ["labsUnlocked", "researchesComplete", "totalCoinsSpentOnResearch", "speedUpSpeed", "speedUpRemainingSeconds", "activeQueue", "hasActiveQueueData", "researches", "researchedCount", "maxedCount", "namedResearchCount", "hiddenUnnamedCount", "favoriteLabs", "hasFavoriteLabs", "warnings"],
+  perks: ["bannedIndices", "firstPerkIndex", "firstTradeOffPerkIndex", "autoPickPerk", "autoPickOrder"],
+  relics: ["relics", "profileRelicIndices", "unlockedCount", "warnings"],
+  battleHistory: null, // SDK returns this domain as an array, not an object.
+};
+
+, "gm");
+    const matches = [...markdown.matchAll(pattern)];
+    if (matches.length !== 1) {
+      errors.push(`Section ${index + 1} (${section}) must appear exactly once; found ${matches.length}`);
+    }
+    if (matches[0]) positions.push({ index, position: matches[0].index });
+  }
+
+  for (let index = 1; index < positions.length; index += 1) {
+    if (positions[index].position <= positions[index - 1].position) {
+      errors.push("The 16 UAP sections are not in the required order");
+      break;
+    }
+  }
+
+  return {
+    valid: errors.length === 0,
+    errors,
+    sectionHeadings: UAP_PRESENTATION_SECTIONS,
+  };
+}
+
 const isRecord = (value) =>
   value !== null && typeof value === "object" && !Array.isArray(value);
 
