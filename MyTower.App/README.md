@@ -486,3 +486,8 @@ Vault.md now contains all 116 SDK-generated v29.0.0 node entries and all 1,368 p
 ## Vault revision and reference table update — 2026-12-07
 
 Vault.md now includes all 116 SDK v29.0.0 nodes / 1,368 level-cost entries, the Tower Hub Glossary aggregate conflict, and a version boundary between the current three-tree indexed Vault page and the older two-tree HTML snapshot (last verified 2026-07-29). MyTower direct page capture remains four node examples; reference-side completion does not imply MyTower page completeness.
+
+
+## Labs P1 fallback tables — 2026-12-07
+
+[Labs.md](Labs.md) now records Tower Hub first-10-level tables for 10 multi-level P1 candidates plus the complete one-level Chrono Field Damage Reduction table. The first-10 coin costs and effect values agree with pinned TheTowerSDK 0.14.1 at displayed precision; Tower Hub durations are often minute-rounded. These additions improve external reference coverage but do not change MyTower's 18 complete + 1 partial direct tables or the 211-candidate MyTower capture backlog. Source verification dates and table caps are preserved in Labs.md and the LabBacklog crosswalk.
