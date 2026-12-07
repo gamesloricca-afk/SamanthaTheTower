@@ -861,3 +861,13 @@ The follow-up source trace in `TestAccount/SJI-staging/SJI-STATIC-FIELD-CATALOG-
 - Tournament schema declares `leagueID`, `highestLeague`, `lastAttempt`, and `tournamentRecords`; rank/latest-result parsing remains OPEN.
 
 **Gate remains BLOCKED:** no synthetic ten-section report assembly until remaining consumer and account-dependent mappings close. No player IDS/save, live test, or runtime implementation used. Samantha remains NOT OPERATIONAL.
+
+
+### REC-SJI-STATIC-FIELD-CATALOG-FORMULA-001 — latest consolidated status (2026-12-07)
+
+- **Status:** IN PROGRESS — static source mapping advanced; remaining consumer/account-dependent mappings block full synthetic ten-section assembly.
+- **Newly verified since prior closure review:** player-data schema current-balance fields (coins, cash, gems, stones, cells, keys, medals, tokens); separate module reroll/shard balances; existence of tournamentPreset:int; IDS named Cards preset parser; IDS Workshop+ (WS+) parser and preset-name extraction; module effect ID→catalog row→clusterIndex→label/category/rarity; Tournament schema candidates leagueID, highestLeague, lastAttempt, tournamentRecords.
+- **Remaining:** verify balance fields in SJI report extractor; trace Tournament selector to global/domain consumers and determine Guardian selector; resolve Min Range/WS+ account preset content from authorized IDS rows; complete Core effect→consumer→formula coverage; complete non-Core module→Workshop contribution formulas; locate typed Tournament Records rank/latest-result reader.
+- **Validation boundary:** ten synthetic case registry structural assertions 6/6 PASS only. Full synthetic ten-section report assembly NOT RUN. Live attachment/report acceptance DEFERRED BY OWNER, not PASS.
+- **Evidence:** TestAccount/SJI-staging/SJI-STATIC-FIELD-CATALOG-FORMULA-001/ reconciliation registers and project tracking docs.
+- **Guardrails:** no player data used/published; no runtime/parser/SDK implementation changed; Samantha remains NOT OPERATIONAL.
