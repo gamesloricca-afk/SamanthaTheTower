@@ -1,6 +1,6 @@
 # SJI-SDK-UPLOADED-JSON-EXTRACTION-001
 
-**Status:** TowerSDK 0.14.1 executed successfully in the current ChatGPT Data Analyst runtime; SDK metadata is retained as provenance and game-version knowledge is not required.
+**Status:** TowerSDK 0.14.1 raw extraction executed successfully in the documented current ChatGPT Data Analyst session; this artifact is a raw extraction test case, not the final 16-section interpreted UAP.
 **Branch:** TestAccount
 **Input:** Loricca-3dec2026.JSON
 
@@ -33,9 +33,11 @@ Package mode:
 
 An optional final argument writes the UAP JSON locally. Treat it as private player data by default; never upload it to GitHub, CI, fixtures, or project artifacts unless the Project Owner gives explicit, artifact-specific written authorization. The Loricca UAP publication documented below is a one-time exception only.
 
-## UAP contract
+## Raw SDK extraction contract
 
-The UAP envelope contains sdk, source, compatibilityStatus, sourceAuthority, sdkRoot, and extracts. Seven extractor return values are preserved as returned. Do not rename, translate, flatten, replace nulls, or invent missing values. The envelope metadata is provenance; sdkRoot and extracts contain the SDK result data. Use catalogs/lookups shipped by the same SDK (for example, the Perk catalog) as a separate interpretation/display layer; never rewrite raw UAP indices or values.
+The raw extraction envelope contains sdk, source, compatibilityStatus, sourceAuthority, sdkRoot, and extracts. Seven extractor return values are preserved as returned. Do not rename, translate, flatten, replace nulls, or invent missing values. The envelope metadata is provenance; sdkRoot and extracts contain raw SDK result data. Use catalogs/lookups shipped by the same SDK (for example, the Perk catalog) as a separate interpretation/display layer; never rewrite raw extraction indices or values.
+
+The final human-readable Unified Account Profile is a separate 16-section presentation shown directly in ChatGPT, governed by `AUDIT/UAP-OUTPUT-PRESENTATION-CONTRACT-2026-12-05.md` and the 2026-12-07 UAP chat-output decision. This folder validates the raw SDK envelope; it does not claim to generate or semantically validate the 16-section profile.
 
 ## Data Analyst invocation
 
@@ -45,7 +47,7 @@ Temporary files and Python variables do not persist automatically into a new ses
 
 ## Interpretation coverage and preset handling
 
-The seven extractor results are not the entire account. Interpret additional root domains when present, including Ultimate Weapons and UW+, Vault/Power/Harmony Nodes, Guardian, Bots, Global Presets, Tournament, Events, Milestones, targeting, and round statistics. Use matching catalogs/lookups in the pinned SDK bundle to resolve names and effects. Preserve raw UAP values; translated names and formatted effects belong only in the separate interpretation layer.
+The seven extractor results are not the entire account. Interpret additional root domains when present, including Ultimate Weapons and UW+, Vault/Power/Harmony Nodes, Guardian, Bots, Global Presets, Tournament, Events, Milestones, targeting, and round statistics. Route supported observations into the corresponding 16-section chat UAP; keep unsupported or uninspected domains explicit rather than omitting their sections. Use matching catalogs/lookups in the pinned SDK bundle to resolve names and effects. Preserve raw UAP values; translated names and formatted effects belong only in the separate interpretation layer.
 
 For each account, inspect every saved preset separately for **Cards, Workshop/Workshop+, Bots, Modules, and Guardian**. Distinguish saved, unlocked/usable, and currently selected/active states. Workshop/Workshop+ values must be compared per preset; never generalize one preset's zero or populated values to the whole account. Inspect Bot unlock/active state and upgrade values without inventing unmapped numeric labels. Inspect Module Primary and Assist slots, including effects, rarity, locks, and empties. Inspect Guardian preset availability, chip slots/levels, and skin without treating saved as unlocked.
 
