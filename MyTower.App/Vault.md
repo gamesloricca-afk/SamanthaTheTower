@@ -326,3 +326,19 @@ The pinned SDK file `src/data/generated/vault-v29.generated.ts` was parsed direc
 **Scope note:** SDK generated source includes cost arrays and identifiers, not a universal per-level effect description for every node. Tower Hub's dedicated Vault page exposes selected effect rows and aggregate counts, while its Vault Planner exposes a current plan interface; hidden rows remain source-limited in the retrieved text. The MyTower direct page capture is still four node examples. This appendix does not fill the MyTower page gap, nor does the 72,987 aggregate agreement override the separate Tower Hub Glossary conflict (73,022 / 67 Harmony levels).
 
 Source: [TheTowerSDK 0.14.1 generated v29 Vault reference](https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/generated/vault-v29.generated.ts).
+
+
+## Tower Hub page-rendering snapshot caveat — 2026-12-07
+
+The current indexed Tower Hub Vault result and the opened HTML page for the same URL do **not** expose the same revision:
+
+| Capture | Page's own verification / retrieval | Structure shown | Scope |
+|---|---|---|---|
+| Current indexed result | Last verified 2026-10-28; retrieved 2026-12-07 | Three trees: Power 47 nodes / 223 levels; Harmony 33 / 65; Enemy 36 / 1,080; 116 nodes; 72,987 Keys | v29.0.1; 16 data tables; detailed node/cost snippets |
+| Opened HTML snapshot | Last verified 2026-07-29; opened 2026-12-07 | Two trees: Power and Harmony; no Enemy tree; one Harmony description table showing 18 rows | Pre-rework page snapshot; old tiered Power-node description and Harmony-only table |
+
+The opened HTML explicitly describes the older two-tree Vault and legacy tiered Power upgrades. It is not evidence against the later three-tree v29.0.1 indexed reference; it is a preserved historical page state. Conversely, the current search-index extract does not make the old HTML capture disappear. Use the v29.0.1 current index for current three-tree structure, and retain the July HTML only for historical context.
+
+The current indexed page's 16 data tables and the opened HTML's single visible table are retrieval/version differences, not an arithmetic contradiction. Full per-level effect rows remain partly hidden in the current search extract. The SDK v29 cost appendix added above fills the SDK cost-reference table, not Tower Hub's hidden effect cells.
+
+Sources: [Tower Hub current Vault index](https://www.tower-hub.com/wiki/system/the-vault) · [Tower Hub older opened HTML snapshot](https://www.tower-hub.com/wiki/system/the-vault) · [Tower Hub Vault Planner](https://www.tower-hub.com/tools/vault-planner).
