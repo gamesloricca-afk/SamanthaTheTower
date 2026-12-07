@@ -4,6 +4,10 @@
 **Version:** 1.1.0  
 **Branch:** TestAccount · **Owner:** SJI
 
+## Relationship to Unified Account Profile
+
+This ten-section player report is a **separate, specialized analysis deliverable**. It is not the 16-section Unified Account Profile (UAP), does not replace it, and is not the default format for UAP generation. The primary UAP is displayed directly in chat with all 16 mandatory sections. Use this ten-section report only when the player explicitly asks for the detailed player report. Keep the two deliverables distinct; do not silently merge their section orders or acceptance criteria.
+
 ## Purpose
 Standardize the agreed ten-section Samantha player report so a short request such as “Buat laporan Samantha” is sufficient. Do not ask the player to repeat the section order, table structure, or display rules. Produce the complete report; do not stop after one section to describe planned work.
 
