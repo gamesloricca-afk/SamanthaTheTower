@@ -803,3 +803,22 @@ This addendum supersedes any earlier REC-SJI-REPORT-001 next-step wording that t
 | Samantha operational status | NOT OPERATIONAL | No operational claim permitted |
 
 Live-test deferral is a scheduling/scope decision, not a successful test result.
+
+### REC-SJI-STATIC-FIELD-CATALOG-FORMULA-001 — static source reconciliation
+
+- **Status:** STATIC PASS COMPLETED WITH OPEN ITEMS. Source-bound reconciliation and ten synthetic section cases documented under `TestAccount/SJI-staging/SJI-STATIC-FIELD-CATALOG-FORMULA-001/`.
+- **Verified:** lifetime earned-counter raw keys and legacy fallbacks; bot save keys/stat permutation and bot-specific catalog rule; UW raw keys/three-stat slot stride/chart-index semantics; card/workshop/module raw key families and typed shapes; module category order and positional effect/lock handling; battle-history normalization; Assist substat efficiency equation/caps; representative parameter-specific UW formulas; Workshop unit/mapping caveats.
+- **Open:** six current-balance mappings; Tourney/Guardian preset resolution; Min Range card preset contents; Workshop+ mapping; complete Core→UW and module→Workshop target formula maps; tournament rank/league/result mapping.
+- **Synthetic validation:** ten section cases authored with expected behavior; not runtime-executed and not evidence of live report acceptance.
+- **Next:** close remaining mappings using exact pinned source paths and catalog contracts; then validate report assembly with synthetic fixtures. Live test remains deferred unless Owner reverses decision.
+- **Boundary:** no player data, runtime/parser/SDK changes, or operational claim. Samantha remains NOT OPERATIONAL.
+
+| SJI workstream | Current status | Evidence / next gate |
+|---|---|---|
+| Report presentation standard | DOCUMENTED / VERIFIED | Ten-section standard |
+| UAP presentation | UO-11 SYNTHETIC PASS | 12/12 synthetic cases; 10/10 static checks |
+| Attachment handoff | STATIC RECONCILIATION COMPLETE | Live test deferred by Owner |
+| Field/catalog/formula reconciliation | STATIC PASS WITH OPEN ITEMS | SJI-STATIC-FIELD-CATALOG-FORMULA-001; close unresolved mappings |
+| Ten-section synthetic report cases | 10 CASES DOCUMENTED, NOT EXECUTED | Execute synthetic assembly only if within current scope |
+| Live report acceptance | DEFERRED BY OWNER, NOT PASS | No live test scheduled |
+| Samantha operational status | NOT OPERATIONAL | No operational claim permitted |
