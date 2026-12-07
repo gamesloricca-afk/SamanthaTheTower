@@ -1149,3 +1149,17 @@ The pinned SDK 0.14.1 catalogue identifies `Health Mastery` (`health_mastery`) a
 **Pinned SDK comparison:** thetowerSDK 0.14.1, commit 9a95672578fa064d71ddd54fad2ce5027a310b3a, record vampire_enemy_attack. The first 10 base durations and costs match Tower Hub at the displayed precision; SDK values are raw decimal fractions (-0.004 to -0.040), corresponding to Tower Hub's -0.40% to -4.00%. SDK absolute coin costs are preserved in [SDK-Lab-Catalog-0.14.1.md](SDK-Lab-Catalog-0.14.1.md).
 
 **Limits:** This is an external Tower Hub/SDK cross-check, not a direct MyTower page capture or independent in-game verification. The 20 unexposed Tower Hub rows remain untranscribed.
+
+
+## Direct MyTower route access retry — P1/P3 sample — 2026-12-07
+
+Four exact individual routes were retried through the current page reader to test whether the priority backlog can advance from external references to direct MyTower captures:
+
+| Priority | Route | Result |
+|---|---|---|
+| P1 | https://mytower.app/labs/Standard%20Perks%20Bonus | Not accessible through the page reader |
+| P1 | https://mytower.app/labs/Assist%20Module%20Bonus%20-%20Armor | Not accessible through the page reader |
+| P1 | https://mytower.app/labs/Basic%20Enemy%20Attack | Not accessible through the page reader |
+| P3 | https://mytower.app/labs/Damage | Not accessible through the page reader |
+
+These failures do not establish that the routes are absent. They do establish that this pass could not inspect their individual page tables. Do not substitute SDK or Tower Hub rows into MyTower columns. **P1–P3 direct-page capture is therefore still open; only cross-source reference reconciliation is complete.**
