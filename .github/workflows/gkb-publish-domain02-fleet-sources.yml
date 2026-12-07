@@ -122,7 +122,7 @@ jobs:
           import {searchCanonicalClaims} from '../adapter/canonical-search.mjs';
           const a=auditCanonicalIntegrity();
           assert.equal(a.summary.errors,0,JSON.stringify(a.findings.filter(x=>x.severity==='ERROR')));
-          const s=searchCanonicalClaims({domain:'enemies',limit:1500});
+          const s=searchCanonicalClaims({domain:'enemies',limit:1000});
           const c=s.results.find(x=>x.claimId==='CLM-D02-MYTOWER-ELITE-001');
           assert.ok(c,'MyTower claim must be retrievable from canonical storage');
           assert.equal(c.verificationStatus,'EXTERNAL-UNVERIFIED');
