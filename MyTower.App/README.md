@@ -601,3 +601,11 @@ The Owner has declared the remaining 211 P1–P3 MyTower route checks complete a
 [Help.md](Help.md#the-dome-and-300-ultimate-weapons-update--owner-provided-help-transcription) now records the repository-owner-supplied updated Ultimate Weapons article. Existing detailed notes for the nine earlier weapon families were reconciled rather than duplicated; the update adds The Dome / Preservation mechanics, hit-block formula, stat ranges and caps, Core substats, reset exceptions, Saboteur behavior, wave-skip and switch rules, and the tenth ordinary/Plus unlock prices. [Data.md](Data.md#the-dome--ultimate-weapons-help-update) indexes the addition.
 
 **Provenance:** USER-PROVIDED / EXTERNAL-UNVERIFIED. The live page was not independently retrieved in this update. The stated 30.0 introduction and other version references remain claims made by the supplied source, not independently verified game behavior. No SDK/Tower Hub values were substituted and no canonical GKB publication is implied.
+
+
+
+## Perks Help update — 2026-12-08
+
+[Help.md](Help.md#perks--owner-provided-help-transcription--2026-12-08) now records the owner-provided Perks article notes: pick timing, offer generation, perk groups and eligibility, labs, auto-pick, priority and bans, First Perk Choice, stacking, special perks, tournaments and testing tools. [Data.md](Data.md#perks--help-reference-update) indexes the reference.
+
+**Provenance:** USER-PROVIDED / EXTERNAL-UNVERIFIED. The live Help page was not independently retrieved in this update. No external values were substituted, no new files were created, and no canonical GKB publication is implied.
