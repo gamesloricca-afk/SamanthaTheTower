@@ -822,3 +822,8 @@ Live-test deferral is a scheduling/scope decision, not a successful test result.
 | Ten-section synthetic report cases | 10 CASES DOCUMENTED, NOT EXECUTED | Execute synthetic assembly only if within current scope |
 | Live report acceptance | DEFERRED BY OWNER, NOT PASS | No live test scheduled |
 | Samantha operational status | NOT OPERATIONAL | No operational claim permitted |
+
+
+### Validation clarification — synthetic report case registry
+
+The ten synthetic section cases now pass **6/6 static structural assertions** (exact count, unique/ordered IDs, table structure, non-empty expected behavior, and negative guardrails). This validates the case registry only. The cases themselves and full ten-section report assembly were not executed; live acceptance remains deferred by Owner, not passed.
