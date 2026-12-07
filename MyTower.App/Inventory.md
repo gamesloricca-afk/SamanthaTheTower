@@ -803,3 +803,12 @@ A fresh site-restricted search for 10 P1 lab names returned the Lab EHP discover
 ## Labs SDK identity-only gap clarification — 2026-12-07
 
 The four candidates without SDK `LAB_CATALOG` per-level cost/time arrays are Overcharge Exponent Reducer, Commander Radius, Saboteur Attack Speed and Global Presets. The generated research index provides identity/cap only. Two additional candidates require separate review: Presets vs Card Presets (identity) and Overcharge Enemy Attack vs Overcharge Enemy Damage (subject). No values are inferred; the 205-array / 4-identity-only / 2-review partition is now explicit in Labs.md and the crosswalk.
+
+
+## Complete Workshop SDK arrays persisted — 2026-12-07
+
+Two exact source copies now supplement the incomplete MyTower direct numeric tables:
+- [SDK-Workshop-Catalog-0.14.1.json](SDK-Workshop-Catalog-0.14.1.json): 48 raw tables / 31,155 indexed rows (47 runtime-mapped keys plus raw-only Death Defy); each row preserves value, cash and coin fields.
+- [SDK-Workshop-Enhancement-Costs-0.14.1.json](SDK-Workshop-Enhancement-Costs-0.14.1.json): all 18 Enhancement price arrays / 8,360 level costs. Array index 0 is the price to reach level 1.
+
+Both are pinned to SDK 0.14.1 commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`. They fill the SDK reference-data gap only; they do not alter the MyTower direct capture counts or convert SDK values into MyTower observations.
