@@ -587,7 +587,7 @@ The Workshop MyTower page-capture limitation no longer blocks work on other doma
 
 | Domain | MyTower evidence | External reference cross-check | Remaining gap |
 |---|---|---|---|
-| Labs / Masteries | 18 complete page tables (134 rows) + Enemy Health Level Skip partial 5/20; 230 discovery names | SDK runtime catalog 234 records (230 literal + 4 Primary Module Bonus); Tower Hub Lab Calculator 217 | 211 candidates still lack complete MyTower page tables; 10 MyTower-only and 14 SDK-only normalized names need identity reconciliation |
+| Labs / Masteries | 18 complete page tables (134 rows) + Enemy Health Level Skip partial 5/20; 230 discovery names | SDK runtime catalog 234 records (230 literal + 4 Primary Module Bonus); Tower Hub Lab Calculator 217 | 211 routes lack direct MyTower page tables (Owner-closed; no further check required); cross-source identity reconciliation is complete |
 | Bots | Golden and Thunder Standard complete; other 3 Standard pages inaccessible; Plus numeric tables 0/5 | Tower Hub and SDK five-Bot / Bot+ catalog cross-checked | Direct MyTower Standard/Plus detail tables remain incomplete |
 | Vault | Four direct node examples | SDK generated v29.0.0 and Tower Hub v29.0.1 both: 3 trees / 116 nodes / 1,368 levels / 72,542 node Keys + 445 group Keys = 72,987; SDK legacy API tree remains a separate 2-tree model | Full MyTower node index absent; generated SDK reference remains VAULT_V29_VERIFIED=false |
 | Paths | Lab Damage, Lab EHP, Stone EHP and ILM+ indexed page observations | SDK generic greedy planner and separate eDamage/eHP models inspected | MyTower internal formulas and all path families are not independently validated |
@@ -851,7 +851,7 @@ Scope rechecked: all 23 files in `MyTower.App`: 21 Markdown files and two SDK Wo
 | `Data.md` | 30 SDK condition keys, SDK Tournament Heat model, Tower Hub enemy/tier references | MyTower Tournament Heat still only 17 directly indexed condition rows; full table not captured |
 | `Farm.md` | MyTower tracker concepts; SDK BattleHistory schema/rates; Tower Hub Run Tracker ingestion/type separation; separate Tower Hub privacy upload-field disclosure | Exact MyTower live record schema, aggregation, tags, archive/share behavior and persistence remain unknown; Tower Hub privacy payload is not the Run Tracker row schema |
 | `Help.md` | Deep extraction of Ultimate Weapons Help and SDK/Tower Hub cross-checks | Other Help articles remain inventoried but not all fully extracted |
-| `Labs.md` | MyTower 18 complete + 1 partial tables; SDK level catalog; 15 Tower Hub candidate fallback tables | 211 candidate detail tables still incomplete on MyTower; four SDK identity-only and two name/subject review cases retained |
+| `Labs.md` | MyTower 18 complete + 1 partial tables; SDK level catalog; 15 Tower Hub candidate fallback tables | 211 routes have no direct MyTower table capture (Owner-closed; 0 active checks); four SDK identity-only and two name/subject review cases retained |
 | `LabIndex.md` | MyTower discovery index and candidate checklist | 211 individual detail tables still open |
 | `LabBacklog-Crosswalk-2026-12-07.md` | 211 candidates classified against SDK and Tower Hub | Individual MyTower capture and two semantic/name reviews remain |
 | `Modules.md` | 52 SDK module identities, all 28 unique-effect rarity ladders, 73 SDK substats, 40 visible Tower Hub rows, raw-literal discrepancy QA | 33 Tower Hub rows not exposed (7 Cannon, 7 Armor, 3 Generator, 16 Core); standalone MyTower module pages incomplete; Critical Chance, Critical Factor, Multishot Chance, Golden Tower Cooldown and Chrono Field Duration source differences retained; Damage / Meter units unresolved |
@@ -880,7 +880,7 @@ Scope rechecked: all 23 files in `MyTower.App`: 21 Markdown files and two SDK Wo
 
 ## Labs P1 mastery-effect reference — Health Mastery — 2026-12-07
 
-[Labs.md](Labs.md) now records Tower Hub's complete Health Mastery effect progression (levels 0–9) and its activation condition. The pinned SDK 0.14.1 independently identifies the 9-level `health_mastery` record. The shared Mastery Lab coin/time schedule remains in [Cards.md](Cards.md); no duplicated cost schedule or MyTower route capture is claimed. MyTower direct-table coverage remains 18 complete + one partial, and the 211-candidate capture backlog remains open.
+[Labs.md](Labs.md) now records Tower Hub's complete Health Mastery effect progression (levels 0–9) and its activation condition. The pinned SDK 0.14.1 independently identifies the 9-level `health_mastery` record. The shared Mastery Lab coin/time schedule remains in [Cards.md](Cards.md); no duplicated cost schedule or MyTower route capture is claimed. MyTower direct-table coverage remains 18 complete + one partial; the 211 routes without direct capture were subsequently closed by Owner disposition (0 active checks).
 
 
 ## P1–P3 priority processing — 2026-12-07
@@ -890,13 +890,13 @@ Scope rechecked: all 23 files in `MyTower.App`: 21 Markdown files and two SDK Wo
 - Disposition: 205 candidates have SDK per-level arrays; four remain SDK identity-only; two remain explicit subject/name review cases. All six exceptions remain visible and unresolved; no level arrays or semantic joins were fabricated.
 - Added Tower Hub's first 10 Vampire Enemy Attack rows to Labs.md and cross-checked the displayed costs/durations against SDK 0.14.1. The remaining 20 Tower Hub rows were not exposed.
 - Tower Hub detail-page fallback coverage is now 16 lab candidates (15 multi-level first-10 tables plus one complete one-level table). Health Mastery effect values are a separate effect reference.
-- Backlog de-duplication: P1–P3 cross-source reconciliation backlog is 0/211. The separate MyTower direct-page capture backlog remains 211 uninspected routes, alongside 18 complete and one partial direct MyTower table. External reference work is not subtracted from direct capture.
+- Backlog de-duplication at the time of this entry: P1–P3 cross-source reconciliation was 0/211; the separate direct-page evidence gap was 211 routes. The Owner later closed those checks without requiring further inspection; see the Owner disposition entry below. Evidence remains 18 complete + one partial direct MyTower table.
 - No canonical GKB or main branch changes were made. These are TestAccount source notes only.
 
 
 ## P1–P3 direct capture blocker — 2026-12-07
 
-A direct-route retry for four representative candidate pages (P1 Standard Perks Bonus, P1 Assist Module Bonus - Armor, P1 Basic Enemy Attack, P3 Damage) returned inaccessible page-reader results. This does not prove the routes are absent, but no direct MyTower table values could be captured from them. The 211-route MyTower capture backlog remains open; do not reduce it using SDK/Tower Hub reference rows. P1–P3 cross-source reconciliation is complete, but P1–P3 page-capture execution is blocked pending readable MyTower pages or user-provided captures.
+A direct-route retry for four representative candidate pages (P1 Standard Perks Bonus, P1 Assist Module Bonus - Armor, P1 Basic Enemy Attack, P3 Damage) returned inaccessible page-reader results. This does not prove the routes are absent, and no direct MyTower table values were captured. At the time of this entry the route checks were blocked; the Owner subsequently declared them complete for project purposes and instructed that no further checks are required. The Owner disposition below supersedes this historical blocker status.
 
 
 ## Owner disposition — P1–P3 MyTower route-check backlog — 2026-12-07
