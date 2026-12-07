@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "test": "node --test sji-integration-tests.mjs",
+    "test": "node --test sji-integration-tests.mjs ../tests/sji.test.js",
     "validate:players": "node sji-validation-runner.mjs"
   },
   "engines": {
