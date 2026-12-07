@@ -827,3 +827,23 @@ Live-test deferral is a scheduling/scope decision, not a successful test result.
 ### Validation clarification — synthetic report case registry
 
 The ten synthetic section cases now pass **6/6 static structural assertions** (exact count, unique/ordered IDs, table structure, non-empty expected behavior, and negative guardrails). This validates the case registry only. The cases themselves and full ten-section report assembly were not executed; live acceptance remains deferred by Owner, not passed.
+
+
+
+## 2026-12-07 — SJI mapping closure review update
+
+**Related task:** `TestAccount/SJI-staging/SJI-STATIC-FIELD-CATALOG-FORMULA-001/`  
+**Pinned SDK:** TowerSDK 0.14.1 / `9a95672578fa064d71ddd54fad2ce5027a310b3a`.
+
+Static reinspection has verified additional source boundaries and formulas, but does not close all mapping blockers:
+
+- Lifetime reader exposes cumulative earned counters; current balance mapping is not present in that reader. Current-balance source remains OPEN.
+- Cards reader resolves preset slots by `presetIndex`, `slotIndex`, and `slotPresetCardAssignedBool`; no Min Range semantic preset index is defined. Account semantic resolution remains OPEN.
+- Workshop reader verifies five base/enhancement preset snapshots via `currentWorkshopPreset` and `workshopPresetName`; Tournament/Guardian semantic selector and Workshop+ reader remain OPEN.
+- Thirteen target-specific Core→UW formula behaviors are now documented. Complete Core effect-ID→target crosswalk remains OPEN.
+- Workshop per-stat scales, diverging stats, and absent stat are verified. Complete module effect-ID→Workshop target crosswalk remains OPEN.
+- Battle-history canonical normalization is verified; Tournament rank/league/latest result source remains OPEN.
+
+**Gate:** Full synthetic ten-section report assembly remains BLOCKED until the source mappings above are resolved. Existing 6/6 assertions cover only synthetic-case registry structure, not report assembly. Live testing remains deferred by Owner; no player data or runtime changes. Samantha remains NOT OPERATIONAL.
+
+Evidence files: `FIELD-CATALOG-RECONCILIATION.md`, `FORMULA-RECONCILIATION.md`, `VALIDATION-RESULTS.md`, and task checkpoint/progress/changelog in the related TestAccount folder.
