@@ -657,3 +657,8 @@ The 11 relic rows are a reference-side addition only. The 16 residual count diff
 ## Tower Hub relic aggregate refresh — 2026-12-07
 
 Relics.md now records the visible Tower Hub v29.2.1 aggregate totals alongside the pinned SDK 0.14.1 literal aggregate values. The page shows 79% Lab Speed, 12m Bot Range, 144% Damage, 52% Ultimate Damage, 20% Attack Speed, 18% Critical Chance, 120% Critical Factor, 98% Damage / Meter and 6% Super Critical Chance in the current indexed extract. The SDK literal aggregate table differs on several rows; these are preserved as source/version deltas, not MyTower observations or verified game totals. The complete Tower Hub aggregate table is not exposed in the current text extract. The identity-level relic join remains incomplete.
+
+
+## Module sub-stat rules refresh — 2026-12-07
+
+Modules.md now includes Tower Hub's 2026-10-28 sub-module effect rule snapshot: rarity ceiling tied to parent module rarity, assist substat bonuses do not break hard caps, and the stated caps for Defense (98%), Chrono Field speed reduction (90%), Wall rebuild (150s), Shockwave Frequency (7s), and Inner Land Mine cooldown (37s). The page's four family counts remain 17/17/13/26 (73 total); the current text capture still exposes only the first 10 rows in each family. These are Tower Hub statements, not MyTower direct observations.
