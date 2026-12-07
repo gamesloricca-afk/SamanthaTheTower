@@ -33,7 +33,7 @@ This does not prove every interpretation/calculation in the ten-section report w
 - [x] Owner-confirmed report structure documented.
 - [x] One-table Bots-Tourney layout documented.
 - [x] No-raw-fields-table presentation rule documented.
-- [ ] Re-fetch all updated files and verify content.
+- [x] Re-fetch all updated files and verify content.
 - [ ] Reconcile exact field paths and formulas against pinned TowerSDK source.
 - [ ] Establish golden-output report regression test.
 - [ ] Validate all ten sections against a fresh SDK execution.
