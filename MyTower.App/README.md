@@ -457,7 +457,7 @@ The active Labs review has localized two known cross-source timing discrepancies
 
 ## Folder-wide source audit register — 2026-12-07
 
-A first-pass coverage register now accounts for all 23 files in this folder (21 Markdown files and two SDK JSON reference artifacts). The 23 non-Profile files are in scope; `Profile.md` is excluded from content inspection under the personal-data privacy boundary. It distinguishes reference-side coverage (SDK/Tower Hub) from MyTower page capture, records known source conflicts, and lists per-file remaining work in [Inventory.md](Inventory.md#folder-wide-source-comparison-register--first-pass-2026-12-07). `Profile.md` is excluded from content inspection under the repository's personal-data privacy boundary. This is an inventory checkpoint, not a declaration that every row-level comparison is complete.
+A first-pass coverage register now accounts for all 24 files in this folder (22 Markdown files and two SDK JSON reference artifacts). The 23 non-Profile files are in scope; `Profile.md` is excluded from content inspection under the personal-data privacy boundary. It distinguishes reference-side coverage (SDK/Tower Hub) from MyTower page capture, records known source conflicts, and lists per-file remaining work in [Inventory.md](Inventory.md#folder-wide-source-comparison-register--first-pass-2026-12-07). `Profile.md` is excluded from content inspection under the repository's personal-data privacy boundary. This is an inventory checkpoint, not a declaration that every row-level comparison is complete.
 
 
 ## Enemy and tier source refresh — 2026-12-07
