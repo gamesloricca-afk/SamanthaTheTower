@@ -295,3 +295,40 @@ The SDK's `src/calculators/registry.ts` declares a selective calculator metadata
 - [SDK generic path planner](https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/effective-paths/planner.ts)
 - [SDK calculator registry](https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/calculators/registry.ts)
 - [SDK calculator runner](https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/calculators/run.ts)
+
+
+## Additional SDK catalogues revalidated — modules, relics, cards and Ultimate Weapons — 2026-12-07
+
+All references below use the pinned TheTowerSDK 0.14.1 commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`. These are software-maintained reference datasets, not official developer confirmation or direct MyTower page captures.
+
+### Ultimate Weapons
+
+- `src/data/ultimate-weapons/stones.data.ts` contains level-by-level value and stone-cost ladders for all nine Ultimate Weapons and their nine UW+ abilities.
+- The MyTower.App [UltimateWeapons.md](UltimateWeapons.md) crosswalk now records all nine ordinary upgrade track caps, aggregate costs, UW+ per-level totals and Tower Hub page links.
+- One aggregate discrepancy remains: Inner Land Mines ordinary upgrades sum to 23,042 in the pinned SDK data, while Tower Hub v29.0.5 states 23,032. The 10-stone difference is preserved; do not silently normalize it.
+
+### Modules
+
+- `src/data/modules/info.data.ts` contains 52 named module records: 13 each in Cannon, Defense/Armor, Generator and Core families. Save `infoIndex` values are identity indices, not progression levels.
+- `src/data/modules/substats.ts` contains 72 chart-mirrored substat definitions plus one separately exposed Core definition (Death Wave - Quantity) that the source comments identify as missing from the chart-mirrored list: 73 SDK definitions total.
+- The MyTower.App [Modules.md](Modules.md) now includes all SDK substat values by rarity. It preserves literal anomalies (for example Chrono Field - Duration Legendary `43s`, Shockwave Frequency Mythic `+-3`) and the known Critical Chance mismatch against Tower Hub.
+
+### Relics
+
+- `src/data/relics/data.ts` contains 305 `RELIC_TEMPLATES`: 195 Standard, 71 Premium, 24 Milestone, 9 Tournament and 6 Anniversary.
+- The MyTower.App [Relics.md](Relics.md) now includes the complete 305-row pinned SDK template table.
+- Tower Hub's current indexed page reports 332 relics (v29.2.1), leaving a 27-record count difference against this older SDK snapshot. No identities are inferred for those 27 records.
+- The SDK source itself warns that aggregate Lab Speed totals conflict between old published comments, the literal total table and a sum of individual templates. Keep that internal conflict unresolved.
+
+### Cards
+
+- `src/data/cards/data.ts` defines 32 cards, seven ordinary card levels, nine mastery lab levels and ten mastery effect levels (0–9, including the unlock effect).
+- The MyTower.App [Cards.md](Cards.md) reference table covers all 32 SDK entries and Tower Hub mastery costs. It preserves the SDK Critical Chance mastery-label anomaly rather than silently correcting the source.
+
+### Source links
+
+- [UW stone ladders](https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/ultimate-weapons/stones.data.ts)
+- [Module identities](https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/modules/info.data.ts)
+- [Module substats](https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/modules/substats.ts)
+- [Relic templates and totals](https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/relics/data.ts)
+- [Card catalogue](https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/cards/data.ts)
