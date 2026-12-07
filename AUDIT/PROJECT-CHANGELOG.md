@@ -794,3 +794,13 @@ Owner authorization received for README alignment across all seven branches and 
 - The standard fixes the agreed 10-section report order and records SDK/UAP preservation, field mapping, module calculation, and validation requirements.
 - Execution evidence is bounded to the recorded TowerSDK 0.14.1 Loricca upload/session. Automatic upload and full report-output acceptance remain unverified/pending.
 - AUDIT documentation only; no other branch, runtime, SDK, parser, schema, CI, player data, merge, or branch operation changed.
+
+
+
+## 2026-12-07 — SJI player report standard v1.1.0
+
+- Updated the SJI player-report specification, template, field-mapping procedure, calculation rules, validation checklist, task records, and SJI staging entry point to match the Owner-confirmed report format.
+- The report must contain all ten sections in one completed response. Bots-Tourney uses one combined table. Raw JSON fields tables and unsolicited raw-field footnotes are excluded.
+- Added explicit source-layer separation: SDK-returned UAP, SDK catalog lookups, Samantha interpretation, and derived calculations.
+- Updated the AUDIT status overlay and REC-SJI-REPORT-001 tracking entry. Field/formula reconciliation and golden-output acceptance remain open.
+- Documentation-only changes on existing TestAccount and AUDIT paths. No new branch/folder, code, runtime, SDK, parser, schema, CI, or player data changed.
