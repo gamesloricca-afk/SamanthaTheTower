@@ -763,3 +763,8 @@ Scope: all 21 files listed in `MyTower.App/` on `TestAccount`. This is a file-le
 ## Path planner cross-source pass — 2026-12-07
 
 [Paths.md](Paths.md) now distinguishes MyTower's documented one-step greedy Lab Damage Path, the pinned SDK Effective Paths formula/planner layer, Tower Hub's own Tower Advisor (personalized ROI-ranked UW/lab advice), and the separate community Effective Paths link in Tower Hub's directory. The public Tower Hub summary does not expose its full inputs, formulas or result schema. Bot Paths and Module Paths remain unverified MyTower route leads.
+
+
+## Modules Core damage-substat formula check — 2026-12-07
+
+[Modules.md](Modules.md) now records Tower Hub's explicit rule that Core UW Damage [x] substats are added to the weapon's own damage multiplier, not multiplied by it. SDK 0.14.1 Effective Paths functions for Chain Lightning, Death Wave, Smart Missiles and Inner Land Mines implement `(base + substat)` before subsequent modifiers. This is distinct from the Core module main-effect multiplier. Tower Hub's Core table still exposes only 10/26 rows in the current text capture, and MyTower standalone module pages remain incomplete.
