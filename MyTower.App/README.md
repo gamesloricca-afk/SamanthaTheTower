@@ -446,3 +446,8 @@ The active Labs review has localized two known cross-source timing discrepancies
 [Farm.md](Farm.md) now compares MyTower's Farm Tracker against TheTowerSDK 0.14.1's BattleHistory reader and Tower Hub's Run Tracker. The SDK source exposes normalized BattleHistory entries and report fields; its run-tracker demo uses illustrative sample rows, while its game-stat coins/hour helper averages the three best eligible runs. Tower Hub states that its tracker separates Farming, Tournament and Dissonant runs. MyTower's complete metric schema, aggregation formulas, tags, archive/share behavior and storage remain unknown.
 
 [Tools.md](Tools.md) now maps the current Tower Hub tool directory to the closest MyTower tool families and clarifies that the SDK calculator registry is not a MyTower implementation catalogue. No Tower Hub or SDK output is relabelled as a MyTower observation.
+
+
+## Folder-wide source audit register — 2026-12-07
+
+A first-pass coverage register now accounts for all 21 files in this folder. It distinguishes reference-side coverage (SDK/Tower Hub) from MyTower page capture, records known source conflicts, and lists per-file remaining work in [Inventory.md](Inventory.md#folder-wide-source-comparison-register--first-pass-2026-12-07). `Profile.md` is excluded from content inspection under the repository's personal-data privacy boundary. This is an inventory checkpoint, not a declaration that every row-level comparison is complete.
