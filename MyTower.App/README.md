@@ -466,3 +466,8 @@ Help.md now records a version-pinned comparison of MyTower's UW timer/damage exp
 ## Paths planner comparison — 2026-12-07
 
 Paths.md now separates MyTower's own greedy Lab Damage Path from the SDK Effective Paths formula layer, Tower Hub's own Tower Advisor, and the separately listed community Effective Paths tool. Tower Hub's public summary confirms ROI-ranked UW/lab advice but does not expose enough detail to reproduce its ranking algorithm.
+
+
+## Modules formula check — 2026-12-07
+
+Modules.md now records that Tower Hub and SDK 0.14.1 apply Core UW Damage [x] substats additively to the weapon's own damage multiplier (`base + substat`), not as a multiplier of that stat. This is distinct from the Core module main-effect multiplier; the remaining Tower Hub Core rows and MyTower module pages are still incomplete.
