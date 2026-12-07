@@ -386,3 +386,60 @@ The newer indexed Cards result reports **32 cards** and includes the Cells card;
 The newer search-index snapshots are useful for identifying changed page counts and card additions, but they do not by themselves establish the complete current contents of every hidden table. Continue to label search-index extracts separately from opened HTML page captures.
 
 Sources: [Tower Hub Wiki current indexed result](https://www.tower-hub.com/wiki) · [Tower Hub Cards current indexed result](https://www.tower-hub.com/wiki/card) · [Tower Hub Cards opened HTML](https://www.tower-hub.com/wiki/card/cards).
+
+
+## Enemy and tier reference refresh — current indexed snapshots — 2026-12-07
+
+This section records newer indexed Tower Hub references for enemy behavior, enemy-stat calculations and static tier battle conditions. It supplements the earlier captured Tier 10 / wave 1,000 Enemy Stats example; it does not replace the historical page snapshots above.
+
+### Enemy Stats Calculator — v29 base-stat scope
+
+The current indexed [Enemy Stats Calculator](https://www.tower-hub.com/tools/enemy-stats) describes health and damage for every enemy type at a selected tier, tournament league and wave. Its values are explicitly **before enemy labs, Vault and battle conditions**, with level skips and trade-off perks included according to the calculator's inputs. The currently indexed example remains Tier 10 / wave 1,000 and matches the 16-row enemy table already recorded earlier in this file.
+
+The calculator also compares Basic enemy health/damage across Tiers 1–24 and gives a same-health wave for each tier. Those figures are scenario outputs, not fixed base constants independent of wave. Keep tier, wave, tournament/farm mode, level skips, trade-off perks, enemy labs, Vault and battle conditions aligned before comparing with MyTower or SDK results.
+
+### Enemy wiki — v29.1.2 and source caveats
+
+The current indexed [Enemies page](https://www.tower-hub.com/wiki/enemy/enemies) states **Last verified 2026-11-01**, with 16 data tables. It records:
+
+- Four categories: Normal, Elite, Fleet and Boss.
+- Shared mechanics: melee hit damage rises 4% per landed hit; enemies surviving more than three waves lose 50% coin value; enemy mass increases 4% per surviving wave.
+- Normal enemies: Basic, Fast, Ranged, Tank and Protector.
+- Elite enemies: Vampire, Ray and Scatter; the page describes a staged spawn chance and up to two elites per wave at higher progression.
+- Bosses: normally every 10 waves, subject to battle conditions; immunity and drop rules are described separately.
+- Fleets: Saboteur, Commander and Overcharge, with separate behavior, immunity and reward tables.
+
+The page says Tier 16–24 wave tables are defaults as of **v29.1.2**, may be overridden by the server, and only Tier 18 has been checked against real runs. Preserve that explicit limitation; do not present every Tier 16–24 row as a live-account observation.
+
+The page also reports a community figure of roughly 150 simultaneous enemies (120 Normal, 20 Elite, 10 Boss) and says Fleets do not count toward the Normal cap. It labels this as player-reported, not confirmed. Keep it unverified rather than treating it as a guaranteed hard cap.
+
+### Static tier conditions — v29.1.2
+
+The current indexed [Tiers page](https://www.tower-hub.com/wiki/system/tiers) states there are 24 tiers, that Tiers 2–15 unlock at wave 100 of the preceding tier, and Tiers 16–24 at wave 300. Static farming-tier Battle Conditions begin at Tier 14. The page's current table is labelled v29.1.2; its visible text extract exposes only part of the 24-row tier table and part of the full Battle Condition table.
+
+The page distinguishes fixed farming-tier conditions from tournament conditions, which can be fixed by league, random, or wave-triggered overheat. It also describes two late-run overheat effects: Skip Decay and More Fleets. Do not fill unexposed tier rows or condition levels from the prose summary.
+
+### Cross-source comparison boundary
+
+| Topic | MyTower evidence in this folder | SDK 0.14.1 | Tower Hub current indexed reference |
+|---|---|---|---|
+| Enemy categories / behavior | MyTower Data and Help snapshots; route inventory incomplete | `src/data/enemies/data.ts` declares categories, caps, shared behavior, Fleet facts, boss cadence, spawn/reward rows | Enemies page, 16 tables; Tier 16–24 wave rows explicitly defaults v29.1.2 with limited real-run validation |
+| Enemy stats by tier/wave | MyTower Elite Spawns and Data snapshots; some tables/columns incomplete | `src/mechanics/enemies/stats-simplified.ts`, `wave-stats.ts`, `level-skip.ts` implement inputs and calculations | Enemy Stats Calculator gives scenario outputs before enemy labs, Vault and BCs |
+| Static tier BCs | MyTower Tournament Heat captures 17 rows; full 19-column table incomplete | `src/data/tiers/data.ts` has Tier 1–24 data and BC definitions; generated heat index is a separate 30-key index | Tiers page v29.1.2; only part of tier and BC tables exposed in current text result |
+| Elite spawn | MyTower indexed Elite Spawns snapshots | `src/mechanics/enemies/elite-spawn-chance.ts` uses tier/wave thresholds and a separate double-spawn model | Enemies page summarizes staged chance; exact MyTower table is not replaced by the summary |
+
+### Disposition
+
+- Keep the existing Tier 10 / wave 1,000 calculator values as one captured scenario, not a universal enemy table.
+- Use the SDK's pinned code/data to compare model structure and source-declared values, but do not label SDK data as independent in-game verification.
+- Preserve Tower Hub's v29.1.2 Tier 16–24 caveat and its unconfirmed 150-enemy cap report.
+- The current indexed Tower Hub snippets do not expose every tier row, all 16 enemy tables, or the full Battle Condition matrix. Leave those unexposed rows pending; do not infer them.
+
+Sources:
+- [Tower Hub Enemy Stats Calculator](https://www.tower-hub.com/tools/enemy-stats)
+- [Tower Hub Enemies wiki](https://www.tower-hub.com/wiki/enemy/enemies)
+- [Tower Hub Tiers wiki](https://www.tower-hub.com/wiki/system/tiers)
+- [SDK enemy data — pinned 0.14.1](https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/enemies/data.ts)
+- [SDK tier data — pinned 0.14.1](https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/tiers/data.ts)
+- [SDK enemy stat model — pinned 0.14.1](https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/enemies/stats-simplified.ts)
+- [SDK elite spawn model — pinned 0.14.1](https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/mechanics/enemies/elite-spawn-chance.ts)
