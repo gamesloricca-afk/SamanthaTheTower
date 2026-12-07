@@ -408,3 +408,8 @@ Modules.md now captures additional Tower Hub sub-module rules and explicit hard-
 ## Bots mechanics source audit — 2026-12-07
 
 Bots.md and TheTowerSDK.md now record the pinned SDK's formula fixtures and implementation details for cooldown/duration/uptime, Bot Bot amplification, Bot+ effect axes, bot range/roaming and save selected-level handling. The SDK tests are regression checks against bundled v29.0.0 fixtures, not an independent live-game capture. A fresh direct page-open retry failed for all five MyTower Bot routes; existing indexed Standard tables remain available only for Golden and Thunder, with no Plus numeric tables captured. The MyTower-only Bot page audit is still incomplete.
+
+
+## Cards reference snapshot update — 2026-12-07
+
+Cards.md now records the Cells card's mastery progression and the source-version difference between Tower Hub's newer 32-card indexed result and its older opened 31-card HTML page. The SDK 0.14.1 Cells template agrees with the +2 to +14 card values and Cells+ 1.05×–1.32× mastery values. The direct MyTower card route retry returned access errors; the MyTower-only catalogue and mastery capture remains incomplete.
