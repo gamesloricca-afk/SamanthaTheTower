@@ -349,14 +349,14 @@ This improves provenance and localizes the discrepancy; it does not change direc
 
 ## Tower Hub detail-page fallback — selected backlog sample update — 2026-12-07
 
-A focused external-reference pass added Tower Hub first-10-level tables for Health, Wall Health, Wall Fortification, Protector Health, Protector Damage Reduction, Chain Thunder, Chrono Field Reduction %, Chrono Field Range, Death Wave Health and Death Wave Coin Bonus, plus the complete one-level Chrono Field Damage Reduction row. Full transcriptions and per-source verification dates are in [Labs.md](Labs.md#tower-hub-detail-page-fallback--priority-p1-sample-tables--2026-12-07).
+A focused external-reference pass added Tower Hub first-10-level tables for Health, Wall Health, Wall Fortification, Protector Health, Protector Damage Reduction, Chain Thunder, Chrono Field Reduction %, Chrono Field Range, Death Wave Health and Death Wave Coin Bonus, plus the complete one-level Chrono Field Damage Reduction row. Full transcriptions and per-source verification dates are in [Labs.md](Labs.md#tower-hub-detail-page-fallback--selected-backlog-sample-tables--2026-12-07).
 
 These are Tower Hub reference rows, not MyTower observations. Most source pages expose only 10 rows of a longer table; the SDK appendix has the complete pinned per-level reference for the corresponding candidate. MyTower direct coverage remains 18 complete + 1 partial, and the 211-candidate capture backlog is unchanged.
 
 
 ### Additional P1 fallback rows — 2026-12-07
 
-A second external-reference pass adds Tower Hub sample tables for Defense Absolute, Defense %, Dissonant Echo - Defense and Recovery Package Max. Together with the earlier batch, the selected fallback set now covers 15 MyTower backlog candidates (14 multi-level tables with first 10 rows retained, plus the complete one-level Chrono Field Damage Reduction table). Recovery Package Max is a search-index text capture because its page body could not be reopened. Full provenance and rows are in [Labs.md](Labs.md#additional-tower-hub-p1-fallback-tables--defense-echo-and-recovery--2026-12-07).
+A second external-reference pass adds Tower Hub sample tables for Defense Absolute, Defense %, Dissonant Echo - Defense and Recovery Package Max. Together with the earlier batch, the selected fallback set now covers 15 MyTower backlog candidates: 11 P1, 2 P2 and 2 P3 (14 multi-level tables with first 10 rows retained, plus the complete one-level Chrono Field Damage Reduction table). Recovery Package Max is a search-index text capture because its page body could not be reopened. Full provenance and rows are in [Labs.md](Labs.md#additional-tower-hub-p1-fallback-tables--defense-echo-and-recovery--2026-12-07).
 
 The 211 MyTower page-capture candidates and 18 complete + 1 partial direct-table count are unchanged.
 
