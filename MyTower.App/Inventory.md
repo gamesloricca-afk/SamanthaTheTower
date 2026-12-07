@@ -841,19 +841,19 @@ The 28-row SDK unique-module matrix is now present in [Modules.md](Modules.md). 
 
 ## Folder-wide comparison ledger — current pass — 2026-12-07
 
-Scope rechecked: all 22 non-Profile files in `MyTower.App` (20 existing Markdown/reference files plus the two new SDK Workshop JSON data artifacts). `Profile.md` remains intentionally excluded because it may contain private save/account information.
+Scope rechecked: all 23 files in `MyTower.App`: 21 Markdown files and two SDK Workshop JSON reference artifacts. The 22 non-Profile files (20 Markdown/reference files plus two JSON artifacts) are in scope; `Profile.md` remains intentionally excluded because it may contain private save/account information.
 
 | File | What is now available in the folder | Remaining MyTower/source gap |
 |---|---|---|
 | `Bots.md` | Five base Bot tracks, five Bot+ tracks and SDK research/formula references; MyTower Golden/Thunder Standard tables captured | Other direct Bot pages and all direct Plus tables remain incomplete; Bot Bot source conflict retained |
 | `Cards.md` | 32-card SDK L1–L7 and mastery M0–M9 ladders; shared Tower Hub Mastery Lab cost/time table; 6 MyTower samples | Full MyTower card catalogue/mastery route capture not recovered; old Tower Hub 31-card HTML vs newer 32-card index preserved |
 | `Data.md` | 30 SDK condition keys, SDK Tournament Heat model, Tower Hub enemy/tier references | MyTower Tournament Heat still only 17 directly indexed condition rows; full table not captured |
-| `Farm.md` | MyTower tracker concepts, SDK save-history schema and rate formulas, Tower Hub Run Tracker comparison | Exact MyTower live record schema and aggregation formula remain unknown |
+| `Farm.md` | MyTower tracker concepts; SDK BattleHistory schema/rates; Tower Hub Run Tracker ingestion/type separation; separate Tower Hub privacy upload-field disclosure | Exact MyTower live record schema, aggregation, tags, archive/share behavior and persistence remain unknown; Tower Hub privacy payload is not the Run Tracker row schema |
 | `Help.md` | Deep extraction of Ultimate Weapons Help and SDK/Tower Hub cross-checks | Other Help articles remain inventoried but not all fully extracted |
 | `Labs.md` | MyTower 18 complete + 1 partial tables; SDK level catalog; 15 Tower Hub candidate fallback tables | 211 candidate detail tables still incomplete on MyTower; four SDK identity-only and two name/subject review cases retained |
 | `LabIndex.md` | MyTower discovery index and candidate checklist | 211 individual detail tables still open |
 | `LabBacklog-Crosswalk-2026-12-07.md` | 211 candidates classified against SDK and Tower Hub | Individual MyTower capture and two semantic/name reviews remain |
-| `Modules.md` | 52 SDK module identities, all 28 unique-effect rarity ladders, 73 SDK substats, 40 visible Tower Hub rows | 33 Tower Hub rows not exposed in retrieved page body (7 Cannon, 7 Armor, 3 Generator, 16 Core); standalone MyTower module detail pages incomplete |
+| `Modules.md` | 52 SDK module identities, all 28 unique-effect rarity ladders, 73 SDK substats, 40 visible Tower Hub rows, raw-literal discrepancy QA | 33 Tower Hub rows not exposed (7 Cannon, 7 Armor, 3 Generator, 16 Core); standalone MyTower module pages incomplete; Critical Chance, Critical Factor, Multishot Chance, Golden Tower Cooldown and Chrono Field Duration source differences retained; Damage / Meter units unresolved |
 | `Paths.md` | MyTower Lab Damage/EHP/Stone EHP/ILM+ path notes and SDK/Tower Hub planner comparison | Bot Paths and Module Paths remain unverified |
 | `Relics.md` | 305 SDK templates; 16 Tower Hub orders 306–321 matched to SDK; 11 Tower Hub-only rows 322–332; aggregate comparisons | Full 305:332 one-to-one join and full Tower Hub aggregate table remain incomplete; MyTower detail pages absent |
 | `Tools.md` | MyTower calculator observations, SDK calculator registry and Tower Hub tools directory | Some individual calculator formulas/input/output contracts remain incomplete |
@@ -868,3 +868,10 @@ Scope rechecked: all 22 non-Profile files in `MyTower.App` (20 existing Markdown
 | `README.md` and `Inventory.md` | Source identity, audit history, file coverage and remaining gaps | Must continue to be updated as individual gaps are closed |
 
 **Completion rule:** a complete SDK or Tower Hub reference table closes only that source's reference-data gap. It does not close a MyTower observation gap. Every remaining unavailable row stays explicitly unavailable; no source's value is silently copied into another source's column.
+
+
+## Folder-wide audit continuation — Farm and Modules — 2026-12-07
+
+- `Farm.md`: added Tower Hub's disclosed account-upload field inventory from its Privacy page, explicitly separated from the Run Tracker's internal row schema and from MyTower's unknown schema.
+- `Modules.md`: rechecked the 40 Tower Hub-visible substat rows against the pinned SDK 0.14.1 raw source. Additional mismatches are recorded for Cannon Critical Factor (Epic), Common Multishot Chance availability/value and Golden Tower Cooldown (Legendary); the SDK Chrono Field Duration literal `43s` remains preserved against Tower Hub `+4s`. Damage / Meter remains a unit/scale question. The 33 Tower Hub rows not exposed by the current page capture remain unobserved.
+- No external value has been substituted into a MyTower column, and no unresolved source conflict has been silently resolved.
