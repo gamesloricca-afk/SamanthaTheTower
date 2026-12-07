@@ -75,3 +75,47 @@ Source: `mechanics/effective-paths/workshop-values.ts`.
 | Full effective in-game stats | NOT COMPUTED |
 
 No player-specific value or synthetic placeholder is presented as an account result.
+
+
+## 2026-12-07 — Formula mapping closure review (source-only)
+
+Pinned source: TowerSDK 0.14.1 / `9a95672578fa064d71ddd54fad2ce5027a310b3a`.
+
+### Core → UW target formulas
+
+The inspected `mechanics/effective-paths/ultimate-weapons.ts` directly defines these paths:
+
+| Target | Formula / behavior | Status |
+|---|---|---|
+| Chain Lightning chance | `base + substat` | VERIFIED |
+| Chain Lightning damage | `(base + substat) × (perk ? 2 : 1) × (1 + vaultPct)` | VERIFIED |
+| Chain Lightning quantity | `floor(base + substat) + (Death Chain ? 0.6 : 0)`; the 0.6 remainder is deliberately not floored | VERIFIED |
+| Death Wave damage | `(base + substat) × (1 + vaultPct)` | VERIFIED |
+| Death Wave cooldown | `(base + substat) × goldenComboReduction`; finite MVN cooldown overrides the computed value | VERIFIED |
+| Death Wave quantity | `floor(base + substat + (perk ? 1 : 0))` | VERIFIED |
+| Smart Missiles damage | `(base + substat) × (1 + vaultPct)` | VERIFIED |
+| Smart Missiles cooldown | `(base + substat) × goldenComboReduction` | VERIFIED |
+| Smart Missiles quantity | `floor(base + substat + (perk ? 4 : 0))` | VERIFIED |
+| Inner Land Mines damage | `(base + substat) × (1 + vaultPct)` | VERIFIED |
+| Inner Land Mines quantity | `floor(base + substat + (perk ? 6 : 0))` | VERIFIED |
+| Spotlight angle | `base + substat` | VERIFIED |
+| Spotlight Light Range factor | `1 + (finite lightRange ? lightRange × (damagePerMeter - 1) : 0)` | VERIFIED |
+| Spotlight damage | Product of base+substat, relic, shared UW vault, optional weapon vault, perk factor (1.5 or 1), and Light Range factor | VERIFIED |
+
+The file header says the damage path cares about seven UWs; the inspected functions above do **not** establish a complete Core-module effect-ID → UW target mapping for every Core substat or every UW. The total-damage composition helper also combines already-derived weapon values; it is not an effect-ID resolver.
+
+**Closure:** individual listed formula functions are verified; complete Core effect-ID → target mapping remains **OPEN** until the module effect catalog/consumer wiring is cross-referenced. Do not extrapolate these formulas to unsupported targets.
+
+### Module → Workshop
+
+The inspected `mechanics/effective-paths/workshop-values.ts` exposes `WORKSHOP_STAT_MAPPINGS`, unit scales, `WORKSHOP_STATS_DIVERGING_FROM_SHEET`, and `WORKSHOP_STATS_ABSENT_FROM_SHEET`. `workshopStatValue(stat, level)` returns null for diverging/unknown/out-of-range values. The file explicitly distinguishes sheet units from game combat previews (e.g. Recovery Amount).
+
+This is a Workshop level-to-value adapter, **not** a complete module effect-ID → Workshop stat mapping. The seven diverging stats are Cash Bonus, Coins / Kill Bonus, Knockback Force, Land Mine Chance, Rend Armor Chance, Shockwave Frequency, and Wall Rebuild. Bounce Shot Range is absent from the sheet. Generic ×100/÷100 conversion is prohibited.
+
+**Closure:** unit and refusal boundaries verified; complete module effect-ID → Workshop target map and per-effect contribution formulas remain **OPEN**. No unsupported contribution should be calculated.
+
+### Assist and formula composition guardrails
+
+- Assist substat efficiency and Assist multiplier efficiency are separate APIs/caps.
+- A decoded module substat display value is not itself proof of final effective contribution.
+- Preserve each target's rounding, caps, vault/perk/relic modifiers, and override paths; never use one generic additive formula.
