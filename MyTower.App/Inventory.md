@@ -827,3 +827,8 @@ Both are pinned to SDK 0.14.1 commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`.
 ## Modules unique-effect value matrix — 2026-12-07
 
 [Modules.md](Modules.md) now includes the full pinned SDK rarity-value ladder for all 28 unique module templates (Epic / Legendary / Mythic / Ancestral), with the SDK effect descriptions and a warning that raw units vary by module. This fills a missing SDK reference matrix; it does not imply direct MyTower detail-page capture or resolve the separately documented Tower Hub vs SDK substat mismatch.
+
+
+## Modules unique-effect table QA correction — 2026-12-07
+
+The 28-row SDK unique-module matrix is now present in [Modules.md](Modules.md). The Multiverse Nexus description explicitly lists its rarity offsets (+20s / +10s / +1s / -10s), and Gilded Sniper's raw 0.1/0.2/0.3/0.4 values are rendered as 10%/20%/30%/40% in the effect description. Raw source values remain preserved in their separate numeric column.
