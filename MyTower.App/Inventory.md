@@ -875,8 +875,3 @@ Scope rechecked: all 23 files in `MyTower.App`: 21 Markdown files and two SDK Wo
 - `Farm.md`: added Tower Hub's disclosed account-upload field inventory from its Privacy page, explicitly separated from the Run Tracker's internal row schema and from MyTower's unknown schema.
 - `Modules.md`: rechecked the 40 Tower Hub-visible substat rows against the pinned SDK 0.14.1 raw source. Additional mismatches are recorded for Cannon Critical Factor (Epic), Common Multishot Chance availability/value and Golden Tower Cooldown (Legendary); the SDK Chrono Field Duration literal `43s` remains preserved against Tower Hub `+4s`. Damage / Meter remains a unit/scale question. The 33 Tower Hub rows not exposed by the current page capture remain unobserved.
 - No external value has been substituted into a MyTower column, and no unresolved source conflict has been silently resolved.
-
-
-## Labs P1 reference expansion — Health and Death Wave Health — 2026-12-07
-
-[Labs.md](Labs.md) now adds Tower Hub's first 10 rows for **Health** (100-level lab) and **Death Wave Health** (30-level lab), with exact pinned SDK 0.14.1 cost/duration/value cross-checks. The visible effect progressions agree at displayed precision; minor coin/time display differences are preserved as source precision/rounding differences. These are Tower Hub/SDK fallback references only: the two MyTower individual routes remain uncaptured, so direct MyTower coverage is unchanged at 18 complete tables plus one partial table. The 211-candidate capture backlog is unchanged.
