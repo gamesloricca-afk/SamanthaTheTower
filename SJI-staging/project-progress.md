@@ -317,3 +317,16 @@ The new probe is a bounded native Python JSON inspector, not a TowerSDK implemen
 - **Validation:** GitHub Actions run [47861770411](https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/47861770411) completed **SUCCESS** on implementation HEAD `b9a02b3547c7df1e2deb34784992c71cd31c566d`. The existing SJI integration tests passed; the raw TowerSDK fixture + 16-section heading validator passed; synthetic Module crosswalk tests and SDK oracle comparison passed. Existing player-save validation was SKIPPED. This is CI evidence only. No fresh SDK execution, player JSON read, actual UAP generation, optional JSON generation, or end-to-end upload test was performed.
 - **Status:** DOCUMENTATION AND HEADING-VALIDATOR IMPLEMENTED; STAGING CI VERIFIED; FULL 16-SECTION UAP SEMANTIC ACCEPTANCE NOT VERIFIED.
 - **Next:** poll CI on the final commit; fix any test failures; then reconcile the final verified status into the AUDIT project records under the separately authorized reporting scope.
+
+## 2026-12-07 — SJI-UAP-16-SECTION-ALIGNMENT-001 final verification
+
+- [x] Rechecked the current `TestAccount` branch HEAD: `3db87cc9b38ccc8b751c543b0cae15160086b9cf`.
+- [x] Verified final-HEAD GitHub Actions run [47861976900](https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/47861976900): SUCCESS.
+- [x] Confirmed the Node.js job passed SJI integration tests and the pinned TowerSDK raw extraction + 16-section Markdown heading contract; synthetic Module crosswalk and SDK oracle comparison steps also passed.
+- [x] Confirmed the existing-player-save validation step was SKIPPED.
+- [ ] Build/verify the semantic UAP assembly layer: actual supported values, labels, mapping states, per-section coverage, formulas, units, and provenance.
+- [ ] Demonstrate one complete or explicitly partial 16-section UAP from the available SDK extraction without inventing uninspected domains.
+- [ ] Validate opt-in structured JSON parity with the displayed chat UAP.
+- [ ] Verify upload handoff in the supported current-session ChatGPT workflow; CI alone is insufficient.
+
+**Current disposition:** structural/heading contract CI is verified at the latest TestAccount HEAD. Semantic UAP generation and end-to-end delivery remain NOT VERIFIED. No new file/folder/branch or player-data publication was part of this checkpoint update.
