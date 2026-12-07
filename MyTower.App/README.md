@@ -14,7 +14,7 @@
 
 ## Current audit status — 2026-12-07
 
-**Latest active domain:** [Workshop.md](Workshop.md) — reference catalogue complete; MyTower numeric reconciliation remains incomplete.
+**Latest active work:** [Labs.md](Labs.md) and [LabIndex.md](LabIndex.md) — the pinned SDK 0.14.1 catalogue and Tower Hub comparison are cross-referenced; direct MyTower page capture remains partial. [Workshop.md](Workshop.md) remains a complete reference catalogue with unresolved direct MyTower numeric access.
 
 | Area | Reference-side coverage | MyTower direct recheck (2026-12-07) | Status |
 |---|---:|---:|---|
@@ -31,7 +31,7 @@ Earlier indexed MyTower evidence is retained separately: historical captures exi
 - Tower Hub: newer Enhancement snapshot is explicitly v29.0.5 and last verified 2026-11-01. Older 2026-07-29 page snapshots are retained as dated version variants rather than merged.
 - Neither SDK declarations nor community reference tables are automatically treated as verified in-game behavior or as MyTower page values.
 
-**Repository state:** the latest Workshop access-status table update is on `TestAccount`, commit `25dfbe0c4a097e24ce33fb6cedfa863762c0b99d`. No canonical `GKB` publication is implied by this MyTower.App documentation update.
+**Repository state:** these MyTower.App reference updates are maintained on `TestAccount`. They are staging/reference material; no canonical `GKB` publication is implied.
 
 Continue the Workshop audit only when readable MyTower page tables or user-provided captures become available; keep inaccessible values unknown and preserve each source's provenance.
 
@@ -47,6 +47,8 @@ Continue the Workshop audit only when readable MyTower page tables or user-provi
 | [Vault.md](Vault.md) | Vault node categories, key costs, levels, and integration notes |
 | [Labs.md](Labs.md) | MyTower-only direct lab/Mastery page snapshots, page inputs, and source caveats |
 | [LabIndex.md](LabIndex.md) | First-party lab discovery candidates from MyTower's Lab EHP path; not yet a complete page-table extraction |
+| [SDK-Lab-Catalog-0.14.1.md](SDK-Lab-Catalog-0.14.1.md) | Complete pinned TheTowerSDK 0.14.1 lab level reference (234 runtime records; external software data) |
+| [LabBacklog-Crosswalk-2026-12-07.md](LabBacklog-Crosswalk-2026-12-07.md) | 211-candidate MyTower ↔ SDK ↔ Tower Hub name, cap, category and capture-priority crosswalk |
 | [Modules.md](Modules.md) | Module names and mechanics referenced by Help and calculator pages; catalogue gaps |
 | [Relics.md](Relics.md) | Relic stat groupings and integrations referenced by paths and Help; catalogue gaps |
 | [UltimateWeapons.md](UltimateWeapons.md) | UW unlock prices and per-weapon upgrade tables |
