@@ -16,7 +16,7 @@
 
 [Priority-Roadmap.md](Priority-Roadmap.md) is the central status page for the 211-candidate Labs priority sequence: P1 34, P2 52 and P3 125. Cross-source identity reconciliation is complete for all 211 candidates: 205 have pinned SDK 0.14.1 per-level arrays, four remain SDK identity-only, and two remain explicit name/subject review cases. The Tower Hub wiki mapping is also recorded for all 211 candidates.
 
-This closes the **P1–P3 cross-source reconciliation queue** (211 → 0). It does **not** close the separate MyTower direct-page capture queue: 18 MyTower tables remain complete, one remains partial, and 211 candidate routes remain uninspected. External SDK/Tower Hub references are not counted as MyTower observations. The Tower Hub fallback tables in Labs.md now cover 16 candidates (15 multi-level first-10 extracts and one complete one-level table); Health Mastery effect values are tracked separately.
+This closes only the **P1–P3 cross-source reconciliation queue** (211 → 0); it does **not** mean the P1–P3 capture priorities are fully complete. Direct MyTower routes remain inaccessible through the current page reader. The separate MyTower direct-page capture queue is still open: 18 MyTower tables remain complete, one remains partial, and 211 candidate routes remain uninspected. External SDK/Tower Hub references are not counted as MyTower observations. The Tower Hub fallback tables in Labs.md now cover 16 candidates (15 multi-level first-10 extracts and one complete one-level table); Health Mastery effect values are tracked separately.
 
 ## Current audit status — 2026-12-07
 
