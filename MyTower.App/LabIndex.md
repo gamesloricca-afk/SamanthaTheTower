@@ -345,3 +345,10 @@ See [Labs.md](Labs.md#version-aware-review-of-material-lab-time-discrepancies--2
 - **Generator Effect Bans:** SDK 0.14.1 and Tower Hub agree at levels 1 and 3; level 2 differs by 37d 12h (SDK 162d 12h vs Tower Hub 125d). The source conflict remains unresolved.
 
 This improves provenance and localizes the discrepancy; it does not change direct MyTower coverage (18 complete, 1 partial) or the 211-candidate detail-page backlog.
+
+
+## Tower Hub detail-page fallback — P1 sample update — 2026-12-07
+
+A focused external-reference pass added Tower Hub first-10-level tables for Health, Wall Health, Wall Fortification, Protector Health, Protector Damage Reduction, Chain Thunder, Chrono Field Reduction %, Chrono Field Range, Death Wave Health and Death Wave Coin Bonus, plus the complete one-level Chrono Field Damage Reduction row. Full transcriptions and per-source verification dates are in [Labs.md](Labs.md#tower-hub-detail-page-fallback--priority-p1-sample-tables--2026-12-07).
+
+These are Tower Hub reference rows, not MyTower observations. Most source pages expose only 10 rows of a longer table; the SDK appendix has the complete pinned per-level reference for the corresponding candidate. MyTower direct coverage remains 18 complete + 1 partial, and the 211-candidate capture backlog is unchanged.
