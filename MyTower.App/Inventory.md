@@ -902,3 +902,14 @@ A direct-route retry for four representative candidate pages (P1 Standard Perks 
 ## Owner disposition — P1–P3 MyTower route-check backlog — 2026-12-07
 
 The Owner declared the remaining 211 route checks complete and not requiring further verification. Representative MyTower detail routes were inaccessible to the available page reader. Active check backlog is **closed by Owner disposition: 211 → 0 open**. Direct evidence coverage is unchanged at 18 complete + 1 partial table; 211 routes still have no captured MyTower detail table. This is not a data-capture or validation claim. Do not re-check unless explicitly reopened by the Owner or materially new accessible evidence is provided.
+
+
+## Enemy Types and Enemy Effects — owner-provided Help transcription — 2026-12-08
+
+- Added a full transcription to [Help.md](Help.md#enemy-types-and-enemy-effects--owner-provided-help-transcription), attributed to https://mytower.app/help/enemies.md.
+- The transcription includes the enemy health/contact-damage multiplier table for 13 types, individual enemy effect interactions and Ultimate-condition exceptions, plus the quick immunity matrix.
+- The text was supplied by the repository owner. The live URL was not independently retrieved in this pass; the transcription is therefore **USER-PROVIDED / EXTERNAL-UNVERIFIED**, not a direct page capture and not independent gameplay verification.
+- The supplied source note describes /data/enemy-types and /data/enemy-effects as browser-rendered pages and calls the Help article their readable equivalent. This equivalence has not been independently checked.
+- Do not conflate this exact /help/enemies.md source with the separately inventoried /help/enemies-and-waves route. The latter remains listed in the earlier user-supplied route audit as inaccessible to the available reader.
+- Data.md now points to the full transcription. No new standalone file was created; no SDK/Tower Hub values were substituted and no canonical GKB claims were published.
+
