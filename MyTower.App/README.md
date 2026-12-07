@@ -496,3 +496,8 @@ Vault.md now includes all 116 SDK v29.0.0 nodes / 1,368 level-cost entries, the 
 ## Labs P1 fallback expansion — second pass — 2026-12-07
 
 The Tower Hub fallback reference set now covers 15 MyTower backlog candidates: 14 multi-level tables with first 10 rows transcribed and one complete one-level table. The second pass adds Defense Absolute, Defense %, Dissonant Echo - Defense and Recovery Package Max. The Recovery Package Max evidence is search-index text only; other sources preserve their opened-page or indexed/HTML snapshot dates. MyTower direct coverage and the 211-candidate capture backlog are unchanged.
+
+
+## Labs MyTower route-search retry — 2026-12-07
+
+A site-restricted search retry for 10 P1 names surfaced only the Lab EHP discovery page, not individual detail tables. Account-derived states were excluded from the repository. The direct MyTower table count remains 18 complete + 1 partial; the 211-candidate backlog is unchanged.
