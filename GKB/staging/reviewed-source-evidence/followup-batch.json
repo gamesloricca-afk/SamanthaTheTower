@@ -11608,8 +11608,75 @@
         "authorizedBy": "Repository owner via explicit integration instruction",
         "authorizedAt": "2026-12-08"
       }
+    },
+    {
+      "domainNumber": 9,
+      "domainId": "modules",
+      "key": "d09-towerhub-module-slot-levels-2026-12-08",
+      "records": [
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "Tower Hub",
+              "sourceReference": "https://www.tower-hub.com/wiki/module/modules",
+              "sourceVersion": "Page last verified 2026-10-28 (search-indexed page result)",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "evidence": "Tower Hub's Modules page lists additional module sub-module effect slot unlock levels as 41, 101, 141, 161, 201, and 241.",
+              "limitations": [
+                "Tower Hub is an unofficial community/fan project and is not affiliated with or endorsed by TechTree Games.",
+                "The retrieved search-indexed page text reports last verified 2026-10-28; this is a source-page verification date, not a game-version identifier.",
+                "This claim preserves Tower Hub's source statement and does not independently verify current live-game behavior."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "NEW_CANDIDATE — preserve Tower Hub's independent community source statement. It supports the 241 position but does not resolve the SDK code-versus-guide 241/242 disagreement or establish live-game behavior.",
+            "canonical": {
+              "claimId": "CLM-D09-TOWERHUB-MODULE-SLOT-LEVELS-001",
+              "domain": "modules",
+              "subject": "module.subEffectSlots.unlockLevels.towerhub-2026-10-28",
+              "claim": "Tower Hub reports that additional module sub-module effect slots unlock at module levels 41, 101, 141, 161, 201, and 241.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "Tower Hub's Modules page lists additional module sub-module effect slot unlock levels as 41, 101, 141, 161, 201, and 241.",
+              "relatedClaims": [
+                "CLM-D09-SDK-001",
+                "CLM-D09-SDK-002",
+                "CLM-D09-TOWERSTATS-SLOT8-001"
+              ],
+              "relationships": [],
+              "limitations": [
+                "Tower Hub is an unofficial community/fan project and is not affiliated with or endorsed by TechTree Games.",
+                "The retrieved search-indexed page text reports last verified 2026-10-28; this is a source-page verification date, not a game-version identifier.",
+                "This claim preserves Tower Hub's source statement and does not independently verify current live-game behavior."
+              ]
+            }
+          }
+        }
+      ],
+      "publishAuthorization": {
+        "format": "SAMANTHA_GKB_EXPLICIT_PUBLISH_AUTHORIZATION",
+        "formatVersion": 1,
+        "repository": "gamesloricca-afk/SamanthaTheTower",
+        "branch": "GKB",
+        "batchKey": "d09-towerhub-module-slot-levels-2026-12-08",
+        "claimCount": 1,
+        "claimIds": [
+          "CLM-D09-TOWERHUB-MODULE-SLOT-LEVELS-001"
+        ],
+        "authorizedBy": "Repository owner via explicit integration instruction",
+        "authorizedAt": "2026-12-08"
+      }
     }
   ],
-  "authorizationRevision": 26,
-  "activePublishBatchKey": null
+  "authorizationRevision": 27,
+  "activePublishBatchKey": "d09-towerhub-module-slot-levels-2026-12-08"
 }
