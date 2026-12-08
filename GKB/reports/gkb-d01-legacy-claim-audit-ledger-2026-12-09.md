@@ -324,3 +324,17 @@ Claims 1521–1580 cover Cash Bonus levels 221–280. All 60 values were recalcu
 All 60 CSV rows were already FORMULA_RECALC_VERIFIED and STRUCTURAL_REVIEWED. Canonical blob SHAs for claims 1521 and 1580 were re-fetched and match the ledger. No CSV or canonical claim JSON change was needed. The Cash Bonus cap/source-scope divergence described in section 5.11 remains open for Owner review; this batch asserts only level values 221–280. All claims remain EXTERNAL-UNVERIFIED.
 
 Current source: https://www.tower-hub.com/wiki/currency/currency-cash
+
+
+### 5.16 Cash Bonus enhancement multiplier formula — 1581–1640
+
+Claims 1581–1640 cover Cash Bonus enhancement levels 281–340. The current Tower Hub Cash and Utility Enhancement references state that unlock adds x1 and each level adds 0.01x. Recalculation gives 3.81x–4.40x for levels 281–340; the values in all 60 CSV claim texts follow that sequence. The current Tower Hub Utility Enhancements page reports last verification 2026-11-01 and was retrieved on 2026-12-09.
+
+All 60 CSV rows were already marked FORMULA_RECALC_VERIFIED and STRUCTURAL_REVIEWED. Canonical JSON records at the first and last IDs (1581 and 1640) were re-fetched; their blob SHAs match the ledger, and both retain EXTERNAL-UNVERIFIED with the expected source reference. No CSV or canonical claim JSON change was needed.
+
+**Cash Bonus cap/source-scope issue remains open:** current Tower Hub Cash/Utility pages state level 600 / 7x, while Fandom still shows level 400 / 5x. This batch asserts only per-level values 281–340 and does not resolve the cap. Keep the earlier Owner-review qualification; do not select a source winner or promote claims.
+
+Current sources:
+- https://www.tower-hub.com/wiki/currency/currency-cash
+- https://www.tower-hub.com/wiki/workshop/workshop-enhancement-utility
+- https://the-tower-idle-tower-defense.fandom.com/wiki/Currency/Cash
