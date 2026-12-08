@@ -1,0 +1,88 @@
+{
+  "claimId": "CLM-D14-MYTOWER-UW-ULTIMATE-DAMAGE-ORDER-001",
+  "domain": "relics",
+  "subject": "relic.ultimateDamage.applicationOrder.mytower",
+  "claim": "The MyTower.app Ultimate Weapons help page reports the following damage-stat application order: Ultimate Damage relics, Ultimate Damage Vault, the weapon-specific damage Vault node, UW Dissonance boost, and the applicable weapon damage perk.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-12-09",
+  "provenance": [
+    {
+      "sourceType": "COMMUNITY",
+      "sourceName": "MyTower.app Help — Ultimate Weapons",
+      "sourceReference": "https://mytower.app/help/ultimate-weapons",
+      "sourceVersion": "TestAccount snapshot commit 45c4992d5e696796e239b744304cb8472d8afba2; MyTower.App/UltimateWeapons.md blob 4fca4f3b984f66cebfffa52785c7def58da0b8bc; page publication date and game version not stated.",
+      "sdkPackage": null,
+      "sdkVersion": null,
+      "publicationDate": null,
+      "retrievedAt": "2026-12-09",
+      "evidence": "MyTower.App/UltimateWeapons.md, damage-stat calculation order: Ultimate Damage relics → Ultimate Damage Vault → weapon-specific damage Vault node → UW Dissonance boost → applicable weapon damage perk.",
+      "limitations": [
+        "MyTower.app is an independent fan-made reference, not developer-official; this claim records its page statement, not independently verified game behavior.",
+        "The page publication date and applicable game version are not stated in the inspected snapshot.",
+        "No direct live-game capture is supplied by the source.",
+        "The page states an ordering but does not supply a version-matched runtime trace or numerical test fixture."
+      ]
+    }
+  ],
+  "relatedClaims": [
+    "CLM-D14-SDK-014"
+  ],
+  "relationships": [],
+  "limitations": [
+    "Created from an explicitly reviewed external source evidence envelope.",
+    "Verification is scoped to the source and applicable version recorded here; later versions are not inferred.",
+    "MyTower.app is an independent fan-made reference, not developer-official; this claim records its page statement, not independently verified game behavior.",
+    "The page publication date and applicable game version are not stated in the inspected snapshot.",
+    "No direct live-game capture is supplied by the source.",
+    "The page states an ordering but does not supply a version-matched runtime trace or numerical test fixture."
+  ],
+  "sourceRecord": {
+    "sourceEvidenceEnvelope": {
+      "formatVersion": 1,
+      "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+      "source": {
+        "sourceType": "COMMUNITY",
+        "sourceName": "MyTower.app Help — Ultimate Weapons",
+        "sourceReference": "https://mytower.app/help/ultimate-weapons",
+        "sourceVersion": "TestAccount snapshot commit 45c4992d5e696796e239b744304cb8472d8afba2; MyTower.App/UltimateWeapons.md blob 4fca4f3b984f66cebfffa52785c7def58da0b8bc; page publication date and game version not stated.",
+        "publicationDate": null,
+        "retrievedAt": "2026-12-09",
+        "evidence": "MyTower.App/UltimateWeapons.md, damage-stat calculation order: Ultimate Damage relics → Ultimate Damage Vault → weapon-specific damage Vault node → UW Dissonance boost → applicable weapon damage perk.",
+        "limitations": [
+          "MyTower.app is an independent fan-made reference, not developer-official; this claim records its page statement, not independently verified game behavior.",
+          "The page publication date and applicable game version are not stated in the inspected snapshot.",
+          "No direct live-game capture is supplied by the source.",
+          "The page states an ordering but does not supply a version-matched runtime trace or numerical test fixture."
+        ]
+      }
+    },
+    "reviewDecision": {
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-09",
+      "note": "NEW_CANDIDATE — explicit ordering of the Ultimate Damage relic within the MyTower damage-stat modifier sequence.",
+      "canonical": {
+        "claimId": "CLM-D14-MYTOWER-UW-ULTIMATE-DAMAGE-ORDER-001",
+        "domain": "relics",
+        "subject": "relic.ultimateDamage.applicationOrder.mytower",
+        "claim": "The MyTower.app Ultimate Weapons help page reports the following damage-stat application order: Ultimate Damage relics, Ultimate Damage Vault, the weapon-specific damage Vault node, UW Dissonance boost, and the applicable weapon damage perk.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "MyTower.App/UltimateWeapons.md, damage-stat calculation order: Ultimate Damage relics → Ultimate Damage Vault → weapon-specific damage Vault node → UW Dissonance boost → applicable weapon damage perk.",
+        "relatedClaims": [
+          "CLM-D14-SDK-014"
+        ],
+        "relationships": [],
+        "limitations": [
+          "MyTower.app is an independent fan-made reference, not developer-official; this claim records its page statement, not independently verified game behavior.",
+          "The page publication date and applicable game version are not stated in the inspected snapshot.",
+          "No direct live-game capture is supplied by the source.",
+          "The page states an ordering but does not supply a version-matched runtime trace or numerical test fixture."
+        ]
+      }
+    }
+  }
+}
