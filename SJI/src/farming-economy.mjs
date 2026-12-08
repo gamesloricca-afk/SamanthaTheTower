@@ -62,6 +62,9 @@ export function calculateFarmingEconomy(history, { forecast = null, evidenceSour
   }
 
   const values = eligibleRuns.map(run => run.coinsPerHour);
+  // TowerSDK BattleHistory is ordered newest-first; use the first ten eligible farming runs.
+  const recent10Runs = eligibleRuns.slice(0, 10);
+  const recent10 = summarize(recent10Runs.map(run => run.coinsPerHour));
   const tiers = new Map();
   for (const run of eligibleRuns) {
     if (run.tier === null || run.tier === undefined) continue;
@@ -85,6 +88,15 @@ export function calculateFarmingEconomy(history, { forecast = null, evidenceSour
       excludedRunCount: excludedRuns.length,
       excludedRuns,
       tierComparison,
+      recent10: {
+        status: recent10.sampleCount ? "measured" : "unavailable",
+        metric: "coins_per_hour",
+        statistic: "arithmetic_mean",
+        window: "up_to_10_most_recent_eligible_farming_runs",
+        ...recent10,
+        runIds: recent10Runs.map(run => run.runId),
+        ordering: "source_history_order_newest_first"
+      },
       sampleQuality: "descriptive_only_no_minimum_sample_threshold_configured"
     },
     forecast: forecast === null
