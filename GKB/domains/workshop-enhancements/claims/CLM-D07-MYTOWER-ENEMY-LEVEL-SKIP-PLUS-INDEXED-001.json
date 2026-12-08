@@ -1,0 +1,115 @@
+{
+  "claimId": "CLM-D07-MYTOWER-ENEMY-LEVEL-SKIP-PLUS-INDEXED-001",
+  "domain": "workshop-enhancements",
+  "subject": "workshopEnhancement.EnemyLevelSkip.mytower-indexed-2026-12-05",
+  "claim": "The MyTower.app indexed Enemy Level Skip + Enhancement page shows value 1.00 at level 0, 1.01 at level 1 with a 5.00B coin price, 1.02 at level 2 with a 15.50B price, and 1.03 at level 3 with a 202.98B price; a later displayed row shows level 22 at value 1.22.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-12-08",
+  "provenance": [
+    {
+      "sourceType": "COMMUNITY",
+      "sourceName": "MyTower.app — Workshop Enhancement indexed route captures",
+      "sourceReference": "https://mytower.app/workshop/enhancement/utility/Enemy%20Level%20Skip%20%2B",
+      "sourceVersion": "Indexed route capture inspected 2026-12-05; direct route recheck 2026-12-07 returned inaccessible/page shell only; applicable game version unknown",
+      "sdkPackage": null,
+      "sdkVersion": null,
+      "publicationDate": null,
+      "retrievedAt": "2026-12-05",
+      "evidence": "MyTower.App/Workshop.md lines 190–192. The indexed excerpt describes the route controls and the visible level 0–3 values/prices plus a later level 22 value. Direct page recheck on 2026-12-07 returned no readable numeric table.",
+      "limitations": [
+        "MyTower.app is an independent fan-made community reference, not an official developer source or independent proof of live-game behavior.",
+        "Evidence is an indexed route capture summarized in TestAccount/MyTower.App/Workshop.md; direct route rechecks on 2026-12-07 returned inaccessible pages or page shells without readable numeric tables.",
+        "The page publication date and applicable game version are unknown.",
+        "Only the explicitly visible rows, page-state values, and source-stated cap are preserved; missing levels, costs, caps, formulas, and discount effects are not inferred.",
+        "No account-specific progress, balances, or profile data are included.",
+        "The claim remains EXTERNAL-UNVERIFIED pending independent version-matched in-game confirmation.",
+        "The indexed excerpt does not show the complete level table or a MyTower-specific maximum level.",
+        "The lab × Vault note is retained as page context only; no discount formula or effective price is inferred."
+      ]
+    }
+  ],
+  "relatedClaims": [
+    "CLM-D07-SDK-018",
+    "CLM-D07-SDK-021",
+    "CLM-D07-SDK-023",
+    "CLM-D07-SDK-024"
+  ],
+  "relationships": [],
+  "limitations": [
+    "Created from an explicitly reviewed external source evidence envelope.",
+    "Verification is scoped to the source and applicable version recorded here; later versions are not inferred.",
+    "MyTower.app is an independent fan-made community reference, not an official developer source or independent proof of live-game behavior.",
+    "Evidence is an indexed route capture summarized in TestAccount/MyTower.App/Workshop.md; direct route rechecks on 2026-12-07 returned inaccessible pages or page shells without readable numeric tables.",
+    "The page publication date and applicable game version are unknown.",
+    "Only the explicitly visible rows, page-state values, and source-stated cap are preserved; missing levels, costs, caps, formulas, and discount effects are not inferred.",
+    "No account-specific progress, balances, or profile data are included.",
+    "The claim remains EXTERNAL-UNVERIFIED pending independent version-matched in-game confirmation.",
+    "The indexed excerpt does not show the complete level table or a MyTower-specific maximum level.",
+    "The lab × Vault note is retained as page context only; no discount formula or effective price is inferred."
+  ],
+  "sourceRecord": {
+    "sourceEvidenceEnvelope": {
+      "formatVersion": 1,
+      "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+      "source": {
+        "sourceType": "COMMUNITY",
+        "sourceName": "MyTower.app — Workshop Enhancement indexed route captures",
+        "sourceReference": "https://mytower.app/workshop/enhancement/utility/Enemy%20Level%20Skip%20%2B",
+        "sourceVersion": "Indexed route capture inspected 2026-12-05; direct route recheck 2026-12-07 returned inaccessible/page shell only; applicable game version unknown",
+        "publicationDate": null,
+        "retrievedAt": "2026-12-05",
+        "evidence": "MyTower.App/Workshop.md lines 190–192. The indexed excerpt describes the route controls and the visible level 0–3 values/prices plus a later level 22 value. Direct page recheck on 2026-12-07 returned no readable numeric table.",
+        "limitations": [
+          "MyTower.app is an independent fan-made community reference, not an official developer source or independent proof of live-game behavior.",
+          "Evidence is an indexed route capture summarized in TestAccount/MyTower.App/Workshop.md; direct route rechecks on 2026-12-07 returned inaccessible pages or page shells without readable numeric tables.",
+          "The page publication date and applicable game version are unknown.",
+          "Only the explicitly visible rows, page-state values, and source-stated cap are preserved; missing levels, costs, caps, formulas, and discount effects are not inferred.",
+          "No account-specific progress, balances, or profile data are included.",
+          "The claim remains EXTERNAL-UNVERIFIED pending independent version-matched in-game confirmation.",
+          "The indexed excerpt does not show the complete level table or a MyTower-specific maximum level.",
+          "The lab × Vault note is retained as page context only; no discount formula or effective price is inferred."
+        ],
+        "repository": "gamesloricca-afk/SamanthaTheTower",
+        "branch": "TestAccount",
+        "commit": "ff783d9bdddfc98c0760ad68c7951e8fe75e9a7c",
+        "sourceFile": "MyTower.App/Workshop.md",
+        "sourceBlobSha": "86814b6af179e9cf8fcd27573078cd960372d962"
+      }
+    },
+    "reviewDecision": {
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-08",
+      "note": "SAME_SUBJECT_REVIEW — preserve the MyTower-specific selected level/cost observations alongside the pinned SDK model; the sample does not establish a complete price curve or cap.",
+      "canonical": {
+        "claimId": "CLM-D07-MYTOWER-ENEMY-LEVEL-SKIP-PLUS-INDEXED-001",
+        "domain": "workshop-enhancements",
+        "subject": "workshopEnhancement.EnemyLevelSkip.mytower-indexed-2026-12-05",
+        "claim": "The MyTower.app indexed Enemy Level Skip + Enhancement page shows value 1.00 at level 0, 1.01 at level 1 with a 5.00B coin price, 1.02 at level 2 with a 15.50B price, and 1.03 at level 3 with a 202.98B price; a later displayed row shows level 22 at value 1.22.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "MyTower.App/Workshop.md lines 190–192. The indexed excerpt describes the route controls and the visible level 0–3 values/prices plus a later level 22 value. Direct page recheck on 2026-12-07 returned no readable numeric table.",
+        "relatedClaims": [
+          "CLM-D07-SDK-018",
+          "CLM-D07-SDK-021",
+          "CLM-D07-SDK-023",
+          "CLM-D07-SDK-024"
+        ],
+        "relationships": [],
+        "limitations": [
+          "MyTower.app is an independent fan-made community reference, not an official developer source or independent proof of live-game behavior.",
+          "Evidence is an indexed route capture summarized in TestAccount/MyTower.App/Workshop.md; direct route rechecks on 2026-12-07 returned inaccessible pages or page shells without readable numeric tables.",
+          "The page publication date and applicable game version are unknown.",
+          "Only the explicitly visible rows, page-state values, and source-stated cap are preserved; missing levels, costs, caps, formulas, and discount effects are not inferred.",
+          "No account-specific progress, balances, or profile data are included.",
+          "The claim remains EXTERNAL-UNVERIFIED pending independent version-matched in-game confirmation.",
+          "The indexed excerpt does not show the complete level table or a MyTower-specific maximum level.",
+          "The lab × Vault note is retained as page context only; no discount formula or effective price is inferred."
+        ]
+      }
+    }
+  }
+}

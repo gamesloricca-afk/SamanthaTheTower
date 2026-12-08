@@ -1,0 +1,109 @@
+{
+  "claimId": "CLM-D07-MYTOWER-FREE-UPGRADES-PLUS-INDEXED-001",
+  "domain": "workshop-enhancements",
+  "subject": "workshopEnhancement.FreeUpgrades.mytower-indexed-2026-12-05",
+  "claim": "The MyTower.app indexed Free Upgrades + Enhancement page shows a 150-level maximum and visible value growth from 1.00 at level 0 to 1.01 at level 1; the page notes coin-cost reduction by a lab × Vault discount.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-12-08",
+  "provenance": [
+    {
+      "sourceType": "COMMUNITY",
+      "sourceName": "MyTower.app — Workshop Enhancement indexed route captures",
+      "sourceReference": "https://mytower.app/workshop/enhancement/utility/Free%20Upgrades%20%2B",
+      "sourceVersion": "Indexed route capture inspected 2026-12-05; direct route recheck 2026-12-07 returned inaccessible/page shell only; applicable game version unknown",
+      "sdkPackage": null,
+      "sdkVersion": null,
+      "publicationDate": null,
+      "retrievedAt": "2026-12-05",
+      "evidence": "MyTower.App/Workshop.md lines 152–155 and 501–514. The indexed excerpt records the 150 maximum, opening level values, and lab × Vault reduction note. Direct page recheck on 2026-12-07 returned no readable numeric table.",
+      "limitations": [
+        "MyTower.app is an independent fan-made community reference, not an official developer source or independent proof of live-game behavior.",
+        "Evidence is an indexed route capture summarized in TestAccount/MyTower.App/Workshop.md; direct route rechecks on 2026-12-07 returned inaccessible pages or page shells without readable numeric tables.",
+        "The page publication date and applicable game version are unknown.",
+        "Only the explicitly visible rows, page-state values, and source-stated cap are preserved; missing levels, costs, caps, formulas, and discount effects are not inferred.",
+        "No account-specific progress, balances, or profile data are included.",
+        "The claim remains EXTERNAL-UNVERIFIED pending independent version-matched in-game confirmation.",
+        "The excerpt does not provide a complete per-level cost table or quantify the discount."
+      ]
+    }
+  ],
+  "relatedClaims": [
+    "CLM-D07-SDK-016",
+    "CLM-D07-SDK-021",
+    "CLM-D07-SDK-023"
+  ],
+  "relationships": [],
+  "limitations": [
+    "Created from an explicitly reviewed external source evidence envelope.",
+    "Verification is scoped to the source and applicable version recorded here; later versions are not inferred.",
+    "MyTower.app is an independent fan-made community reference, not an official developer source or independent proof of live-game behavior.",
+    "Evidence is an indexed route capture summarized in TestAccount/MyTower.App/Workshop.md; direct route rechecks on 2026-12-07 returned inaccessible pages or page shells without readable numeric tables.",
+    "The page publication date and applicable game version are unknown.",
+    "Only the explicitly visible rows, page-state values, and source-stated cap are preserved; missing levels, costs, caps, formulas, and discount effects are not inferred.",
+    "No account-specific progress, balances, or profile data are included.",
+    "The claim remains EXTERNAL-UNVERIFIED pending independent version-matched in-game confirmation.",
+    "The excerpt does not provide a complete per-level cost table or quantify the discount."
+  ],
+  "sourceRecord": {
+    "sourceEvidenceEnvelope": {
+      "formatVersion": 1,
+      "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+      "source": {
+        "sourceType": "COMMUNITY",
+        "sourceName": "MyTower.app — Workshop Enhancement indexed route captures",
+        "sourceReference": "https://mytower.app/workshop/enhancement/utility/Free%20Upgrades%20%2B",
+        "sourceVersion": "Indexed route capture inspected 2026-12-05; direct route recheck 2026-12-07 returned inaccessible/page shell only; applicable game version unknown",
+        "publicationDate": null,
+        "retrievedAt": "2026-12-05",
+        "evidence": "MyTower.App/Workshop.md lines 152–155 and 501–514. The indexed excerpt records the 150 maximum, opening level values, and lab × Vault reduction note. Direct page recheck on 2026-12-07 returned no readable numeric table.",
+        "limitations": [
+          "MyTower.app is an independent fan-made community reference, not an official developer source or independent proof of live-game behavior.",
+          "Evidence is an indexed route capture summarized in TestAccount/MyTower.App/Workshop.md; direct route rechecks on 2026-12-07 returned inaccessible pages or page shells without readable numeric tables.",
+          "The page publication date and applicable game version are unknown.",
+          "Only the explicitly visible rows, page-state values, and source-stated cap are preserved; missing levels, costs, caps, formulas, and discount effects are not inferred.",
+          "No account-specific progress, balances, or profile data are included.",
+          "The claim remains EXTERNAL-UNVERIFIED pending independent version-matched in-game confirmation.",
+          "The excerpt does not provide a complete per-level cost table or quantify the discount."
+        ],
+        "repository": "gamesloricca-afk/SamanthaTheTower",
+        "branch": "TestAccount",
+        "commit": "ff783d9bdddfc98c0760ad68c7951e8fe75e9a7c",
+        "sourceFile": "MyTower.App/Workshop.md",
+        "sourceBlobSha": "86814b6af179e9cf8fcd27573078cd960372d962"
+      }
+    },
+    "reviewDecision": {
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-08",
+      "note": "CONFLICT — MyTower's indexed 150 maximum aligns with the SDK auxiliary 150-row cost array and newer Tower Hub v29.0.5, while the pinned SDK runtime/test cap remains 100. Preserve both source layers.",
+      "canonical": {
+        "claimId": "CLM-D07-MYTOWER-FREE-UPGRADES-PLUS-INDEXED-001",
+        "domain": "workshop-enhancements",
+        "subject": "workshopEnhancement.FreeUpgrades.mytower-indexed-2026-12-05",
+        "claim": "The MyTower.app indexed Free Upgrades + Enhancement page shows a 150-level maximum and visible value growth from 1.00 at level 0 to 1.01 at level 1; the page notes coin-cost reduction by a lab × Vault discount.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "MyTower.App/Workshop.md lines 152–155 and 501–514. The indexed excerpt records the 150 maximum, opening level values, and lab × Vault reduction note. Direct page recheck on 2026-12-07 returned no readable numeric table.",
+        "relatedClaims": [
+          "CLM-D07-SDK-016",
+          "CLM-D07-SDK-021",
+          "CLM-D07-SDK-023"
+        ],
+        "relationships": [],
+        "limitations": [
+          "MyTower.app is an independent fan-made community reference, not an official developer source or independent proof of live-game behavior.",
+          "Evidence is an indexed route capture summarized in TestAccount/MyTower.App/Workshop.md; direct route rechecks on 2026-12-07 returned inaccessible pages or page shells without readable numeric tables.",
+          "The page publication date and applicable game version are unknown.",
+          "Only the explicitly visible rows, page-state values, and source-stated cap are preserved; missing levels, costs, caps, formulas, and discount effects are not inferred.",
+          "No account-specific progress, balances, or profile data are included.",
+          "The claim remains EXTERNAL-UNVERIFIED pending independent version-matched in-game confirmation.",
+          "The excerpt does not provide a complete per-level cost table or quantify the discount."
+        ]
+      }
+    }
+  }
+}

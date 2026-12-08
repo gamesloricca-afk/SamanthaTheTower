@@ -1,0 +1,115 @@
+{
+  "claimId": "CLM-D07-MYTOWER-CASH-BONUS-PLUS-INDEXED-001",
+  "domain": "workshop-enhancements",
+  "subject": "workshopEnhancement.CashBonus.mytower-indexed-2026-12-05",
+  "claim": "The MyTower.app indexed Cash Bonus + Enhancement page shows value 1.00 at level 0 and 1.01 at level 1, with visible rows increasing by 0.01 per level; the captured page snapshot displays a total cost of 441.24s.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-12-08",
+  "provenance": [
+    {
+      "sourceType": "COMMUNITY",
+      "sourceName": "MyTower.app — Workshop Enhancement indexed route captures",
+      "sourceReference": "https://mytower.app/workshop/enhancement/utility/Cash%20Bonus%20%2B",
+      "sourceVersion": "Indexed route capture inspected 2026-12-05; direct route recheck 2026-12-07 returned inaccessible/page shell only; applicable game version unknown",
+      "sdkPackage": null,
+      "sdkVersion": null,
+      "publicationDate": null,
+      "retrievedAt": "2026-12-05",
+      "evidence": "MyTower.App/Workshop.md lines 202–204 and the enhancement route crosswalk. The indexed excerpt records visible 0.01 value increments and a displayed total cost of 441.24s. Direct page recheck on 2026-12-07 returned no readable numeric table.",
+      "limitations": [
+        "MyTower.app is an independent fan-made community reference, not an official developer source or independent proof of live-game behavior.",
+        "Evidence is an indexed route capture summarized in TestAccount/MyTower.App/Workshop.md; direct route rechecks on 2026-12-07 returned inaccessible pages or page shells without readable numeric tables.",
+        "The page publication date and applicable game version are unknown.",
+        "Only the explicitly visible rows, page-state values, and source-stated cap are preserved; missing levels, costs, caps, formulas, and discount effects are not inferred.",
+        "No account-specific progress, balances, or profile data are included.",
+        "The claim remains EXTERNAL-UNVERIFIED pending independent version-matched in-game confirmation.",
+        "The excerpt does not establish the complete level table or a MyTower-specific maximum level.",
+        "The 441.24s amount is the displayed page snapshot amount; the excerpt does not independently define its unit or prove it is a universal undiscounted total."
+      ]
+    }
+  ],
+  "relatedClaims": [
+    "CLM-D07-SDK-013",
+    "CLM-D07-SDK-021",
+    "CLM-D07-SDK-023",
+    "CLM-D07-SDK-024"
+  ],
+  "relationships": [],
+  "limitations": [
+    "Created from an explicitly reviewed external source evidence envelope.",
+    "Verification is scoped to the source and applicable version recorded here; later versions are not inferred.",
+    "MyTower.app is an independent fan-made community reference, not an official developer source or independent proof of live-game behavior.",
+    "Evidence is an indexed route capture summarized in TestAccount/MyTower.App/Workshop.md; direct route rechecks on 2026-12-07 returned inaccessible pages or page shells without readable numeric tables.",
+    "The page publication date and applicable game version are unknown.",
+    "Only the explicitly visible rows, page-state values, and source-stated cap are preserved; missing levels, costs, caps, formulas, and discount effects are not inferred.",
+    "No account-specific progress, balances, or profile data are included.",
+    "The claim remains EXTERNAL-UNVERIFIED pending independent version-matched in-game confirmation.",
+    "The excerpt does not establish the complete level table or a MyTower-specific maximum level.",
+    "The 441.24s amount is the displayed page snapshot amount; the excerpt does not independently define its unit or prove it is a universal undiscounted total."
+  ],
+  "sourceRecord": {
+    "sourceEvidenceEnvelope": {
+      "formatVersion": 1,
+      "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+      "source": {
+        "sourceType": "COMMUNITY",
+        "sourceName": "MyTower.app — Workshop Enhancement indexed route captures",
+        "sourceReference": "https://mytower.app/workshop/enhancement/utility/Cash%20Bonus%20%2B",
+        "sourceVersion": "Indexed route capture inspected 2026-12-05; direct route recheck 2026-12-07 returned inaccessible/page shell only; applicable game version unknown",
+        "publicationDate": null,
+        "retrievedAt": "2026-12-05",
+        "evidence": "MyTower.App/Workshop.md lines 202–204 and the enhancement route crosswalk. The indexed excerpt records visible 0.01 value increments and a displayed total cost of 441.24s. Direct page recheck on 2026-12-07 returned no readable numeric table.",
+        "limitations": [
+          "MyTower.app is an independent fan-made community reference, not an official developer source or independent proof of live-game behavior.",
+          "Evidence is an indexed route capture summarized in TestAccount/MyTower.App/Workshop.md; direct route rechecks on 2026-12-07 returned inaccessible pages or page shells without readable numeric tables.",
+          "The page publication date and applicable game version are unknown.",
+          "Only the explicitly visible rows, page-state values, and source-stated cap are preserved; missing levels, costs, caps, formulas, and discount effects are not inferred.",
+          "No account-specific progress, balances, or profile data are included.",
+          "The claim remains EXTERNAL-UNVERIFIED pending independent version-matched in-game confirmation.",
+          "The excerpt does not establish the complete level table or a MyTower-specific maximum level.",
+          "The 441.24s amount is the displayed page snapshot amount; the excerpt does not independently define its unit or prove it is a universal undiscounted total."
+        ],
+        "repository": "gamesloricca-afk/SamanthaTheTower",
+        "branch": "TestAccount",
+        "commit": "ff783d9bdddfc98c0760ad68c7951e8fe75e9a7c",
+        "sourceFile": "MyTower.App/Workshop.md",
+        "sourceBlobSha": "86814b6af179e9cf8fcd27573078cd960372d962"
+      }
+    },
+    "reviewDecision": {
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-08",
+      "note": "SAME_SUBJECT_REVIEW — preserve the MyTower page-state value/cost observation separately from SDK shorthand, cap, and cost-model claims; do not infer a cap from the displayed total.",
+      "canonical": {
+        "claimId": "CLM-D07-MYTOWER-CASH-BONUS-PLUS-INDEXED-001",
+        "domain": "workshop-enhancements",
+        "subject": "workshopEnhancement.CashBonus.mytower-indexed-2026-12-05",
+        "claim": "The MyTower.app indexed Cash Bonus + Enhancement page shows value 1.00 at level 0 and 1.01 at level 1, with visible rows increasing by 0.01 per level; the captured page snapshot displays a total cost of 441.24s.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "MyTower.App/Workshop.md lines 202–204 and the enhancement route crosswalk. The indexed excerpt records visible 0.01 value increments and a displayed total cost of 441.24s. Direct page recheck on 2026-12-07 returned no readable numeric table.",
+        "relatedClaims": [
+          "CLM-D07-SDK-013",
+          "CLM-D07-SDK-021",
+          "CLM-D07-SDK-023",
+          "CLM-D07-SDK-024"
+        ],
+        "relationships": [],
+        "limitations": [
+          "MyTower.app is an independent fan-made community reference, not an official developer source or independent proof of live-game behavior.",
+          "Evidence is an indexed route capture summarized in TestAccount/MyTower.App/Workshop.md; direct route rechecks on 2026-12-07 returned inaccessible pages or page shells without readable numeric tables.",
+          "The page publication date and applicable game version are unknown.",
+          "Only the explicitly visible rows, page-state values, and source-stated cap are preserved; missing levels, costs, caps, formulas, and discount effects are not inferred.",
+          "No account-specific progress, balances, or profile data are included.",
+          "The claim remains EXTERNAL-UNVERIFIED pending independent version-matched in-game confirmation.",
+          "The excerpt does not establish the complete level table or a MyTower-specific maximum level.",
+          "The 441.24s amount is the displayed page snapshot amount; the excerpt does not independently define its unit or prove it is a universal undiscounted total."
+        ]
+      }
+    }
+  }
+}
