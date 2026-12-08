@@ -942,3 +942,8 @@ No live account JSON was used or committed. No main/TestAccount implementation c
 
 
 - GKB head subsequently advanced to `d0a7e3b9bdf1d5987508ac4fc81153320f434a98` through two documentation-only commits (Tournament reward changelog and review-progress ledger). The three recorded GKB SUCCESS validations apply to prior code head `57a701bf033b2415392667cbcad79c7e48f5ffd1`; GKB later advanced to `a104b86c2568eb31917de1e1107fade19bab7f19` with a CSV-only currency/Event evidence-review ledger update; no CF claims or adapter code changed. The prior complete three-workflow SUCCESS set remains on code head `57a701b`.
+
+
+- SJI commit `22270191c10c27935b14fe89aa40a88beeabc74e`: align BattleHistory duration conversion with pinned TowerSDK 0.14.1 `src/save/battle/duration.ts`; add upstream source URL to provenance.
+- SJI commit `c17187c7b42dc58b8b2a4ff4653cfac1cdb6a621`: add regression coverage for millisecond values, normal seconds, TimeSpan ticks, BigInt ticks and totalSeconds. SJI CI **13/13 PASS**, run `48129323010`.
+- SDE cross-branch workflow rerun against latest SJI HEAD is pending verification; do not infer integration success from SJI-only CI.
