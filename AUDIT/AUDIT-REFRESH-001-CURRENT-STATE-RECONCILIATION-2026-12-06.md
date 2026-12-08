@@ -268,3 +268,18 @@ The previously recorded **NOT OPERATIONAL** disposition remains in force. Owner-
 The pinned SDK reports its own CPH as the mean of the three best runs. SJI deliberately uses median CPH over all eligible classified farming runs as the sustained baseline and treats the SDK's top-three mean as a separate peak comparator.
 
 Disposition: SJI/SDE synthetic acceptance PASS; integrated runtime remains OPEN; Samantha remains NOT OPERATIONAL.
+
+
+## 12. 2026-12-09 — Numeric SJI-to-SDE CF regression rerun
+
+| Component | Latest verification | Finding |
+|---|---|---|
+| SJI | 12/12 PASS; run 48124661902; head `ce10fa1969cf986f28e01fa101cc504e7c7e2fb2` | Explicit snapshot identity, SDK wrapper coercion, conservative Tournament classification, raw alias trace |
+| SDE | 59/59 PASS; run 48124427955; head `7bff03b6ea2abde3be244d2200fecb8ca736632c` | Same-snapshot synthetic Duration/Range/DR/Save comparison with independent balance-minus-reservations affordability |
+| GKB | Three workflows SUCCESS; head `57a701bf033b2415392667cbcad79c7e48f5ffd1` | Existing CF claim values remain source-divergent and EXTERNAL-UNVERIFIED |
+| SOP | v1.8 gates present | Documentary control only; runtime enforcement still unproven |
+| REL | Partial logical capability | No complete account-specific survival/dependency graph |
+
+Synthetic account: 900M coins, 100M synthetic reservation, 800M spendable. Synthetic candidate costs deliberately straddle the balance. SDE independently returns Duration INFEASIBLE, Range FEASIBLE on affordability, DR INFEASIBLE, Save/Defer FEASIBLE. The overall result is comparative_only with no winner because survival effects remain UNKNOWN.
+
+The reservation and costs are synthetic test data, not player facts or approved game-economy claims. The adapter's real projection continues to leave reservedCoins missing. The SJI-to-SDE module integration test passes, but full account acceptance remains OPEN and Samantha remains **NOT OPERATIONAL**.
