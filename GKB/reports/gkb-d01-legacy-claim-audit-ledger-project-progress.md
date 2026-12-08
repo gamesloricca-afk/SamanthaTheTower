@@ -156,3 +156,11 @@ Twelve canonical JSON endpoint records were re-fetched and their blob SHAs match
 The Cash Bonus source note is clarified: current Tower Hub Cash / Utility / v29.0.5 pages report 600 levels / 7x; Fandom and TowerStats still report 400 / 5x. Some canonical limitation text incorrectly attributes the 400 / 5x figure to an older Tower Hub Utility page. Keep this stale attribution for Owner review; do not rewrite claims in this audit.
 
 **Overall ledger:** 2,340 claims, all EXTERNAL-UNVERIFIED. Manual semantic review remains 382 PENDING_MANUAL. Open owner/source queues remain as listed in the final checkpoint and ledger.
+
+## Final Milestones manual-review block — 2026-12-09
+
+Completed the remaining 382 manual semantic reviews (claims 0101–0484, excluding already separately dispositioned duplicate candidates 0230–0231). All were compared against the complete current Tower Hub Milestones source text, including the Tiers 1–24 tables and explanatory text. 381 match the current source. Claim 0216 is the only new source-drift exception: old claim 25 Gems versus current English Tower Hub Card: Cells at Tier 4 Wave 40 Standard. Current Elite Cells documentation also places the Cells card unlock at Tier 4 Wave 40. The older Japanese translation remains at its 2026-07-29 snapshot and shows 25 Gems. This discrepancy is left for Owner review; no canonical JSON edit was made.
+
+Four claims (0367–0370) match current table values but remain structurally incomplete because their canonical records lack sourceRecord envelopes. CSV semantic pending is now zero. Updated CSV counts: 976 SOURCE_TEXT_MATCHED_CURRENT_RETRIEVAL; 4 SOURCE_DRIFT_REQUIRES_OWNER_REVIEW; 0 PENDING_MANUAL. All 2,340 verification statuses remain EXTERNAL-UNVERIFIED. Seven canonical JSON spot-check files (0101, 0216, 0367–0370, 0484) were re-fetched; blob SHAs matched the ledger.
+
+Remaining Owner issues: 4 source drift claims (0062, 0914, 0915, 0216); source-scope claims 0026/0061; duplicate-owner claims 0230/0231; claim 0970 version-scope uncertainty; and missing sourceRecord envelopes 0367–0370.
