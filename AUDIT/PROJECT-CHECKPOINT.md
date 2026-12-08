@@ -1542,3 +1542,8 @@ Next gate: authorized official-export sample + explicit reservation evidence + v
 - No main/TestAccount writes, no new branches, no new AUDIT files.
 
 **Next closure gate:** authorized official export, separately verified reservation, version-resolved GKB CF costs, and evidence-backed survival effects, followed by a complete operational trace. Do not change NOT OPERATIONAL.
+
+
+### GKB head reconciliation at checkpoint closure
+
+GKB advanced after code validation from `57a701bf033b2415392667cbcad79c7e48f5ffd1` to `cc58fe0b48da2ec5e0ce499de3a47a4be7b05fa4` via a changelog-only Tournament reward review entry. The three SUCCESS workflows were on `57a701b`; latest-head CI was still in progress / one run cancelled when checked. No CF cost claim or adapter code changed in that intervening commit.
