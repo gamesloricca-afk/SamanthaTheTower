@@ -62,8 +62,14 @@ export function calculateFarmingEconomy(history, { forecast = null, evidenceSour
   }
 
   const values = eligibleRuns.map(run => run.coinsPerHour);
-  // TowerSDK BattleHistory is ordered newest-first; use the first ten eligible farming runs.
-  const recent10Runs = eligibleRuns.slice(0, 10);
+  // Prefer timestamps for true recency; do not assume undocumented BattleHistory ordering.
+  const timestampsComplete = eligibleRuns.every(run =>
+    typeof run.observedAt === "string" && Number.isFinite(Date.parse(run.observedAt))
+  );
+  const purchaseOrderRuns = timestampsComplete
+    ? [...eligibleRuns].sort((a, b) => Date.parse(b.observedAt) - Date.parse(a.observedAt))
+    : eligibleRuns;
+  const recent10Runs = purchaseOrderRuns.slice(0, 10);
   const recent10 = summarize(recent10Runs.map(run => run.coinsPerHour));
   const tiers = new Map();
   for (const run of eligibleRuns) {
@@ -95,7 +101,7 @@ export function calculateFarmingEconomy(history, { forecast = null, evidenceSour
         window: "up_to_10_most_recent_eligible_farming_runs",
         ...recent10,
         runIds: recent10Runs.map(run => run.runId),
-        ordering: "source_history_order_newest_first"
+        ordering: timestampsComplete ? "observed_at_descending" : "source_order_unverified"
       },
       sampleQuality: "descriptive_only_no_minimum_sample_threshold_configured"
     },
