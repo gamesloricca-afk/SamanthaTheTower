@@ -635,3 +635,17 @@
 - **Canonical counts:** overall `5443`; Modules `327`; net new persisted claims in this batch: +2. All writes remain on `GKB`; `main` was not modified.
 - **Preflight:** GKB HEAD before documentation updates: `9b269e4651ef27f6e7afe13c920e86f8187ad7b3`; conflict-register update commit: `6d81f2d20693da7798bf4d65f67304c250b6f5a4`; batch-selector cleanup commit: `686c80ede895d645346baf3a138c116a0131d7f9`.
 - **Remaining gaps:** merge cost schedule conflict remains OPEN; other Domain 09 substat, slot-8, unique-effect, Orbital Augment, Galaxy Compressor, Tower Hub 33-row visibility, and provenance gaps remain as documented. Do not advance to Domain 10.
+
+
+## Domain 09 — Modules — 2026-12-08 continuation 20 — Tower Hub unmerge behavior persisted
+
+- **Batch:** `d09-towerhub-module-unmerge-2026-12-08`; one claim approved and published: `CLM-D09-TOWERHUB-MODULE-UNMERGE-RESULTS-001`.
+- **Claim:** Tower Hub reports that unmerging returns the lower-level module and the Epic+ duplicate when the original merge required a duplicate Epic+ module; if any module of the required rarity was allowed, unmerging converts the module into shards of the unmerged type.
+- **Source/status:** Tower Hub Module Labs page, page last verified 2026-11-01, retrieved 2026-12-08. Claim remains `EXTERNAL-UNVERIFIED`; no game version or live-game verification is inferred. GRE exposes Unmerge method declarations but not method bodies; SDK 0.14.1 does not independently establish these outcomes.
+- **Domain boundary:** The same Tower Hub page states that the Unmerge Module lab unlocks at Tier 8 Wave 20 and has one level. That lab-unlock fact belongs to Research (Domain 08), so it was deliberately not imported into the active Modules domain; retain it as a Domain 08 backfill candidate.
+- **Pipeline:** preview `PREVIEW_READY`, approved 1; publisher `PUBLISHED`, created 1, skipped 0, rejected 0, exact semantic duplicates rejected 0; claim file persisted on `GKB`.
+- **Validation:** publisher workflow run `48099335441` SUCCESS. Canonical integrity audit `PASSED_WITH_WARNINGS`, errors 0, warnings 7,661 (one additional warning versus the prior 7,660 baseline, consistent with one new EXTERNAL-UNVERIFIED claim). `npm run validate:gkb` passed; full test summary 49 passed, 0 failed.
+- **Selector cleanup:** completed batch retained in append-only `followup-batch.json` history; `activePublishBatchKey` reset to null. Cleanup commit: `c76d069090d81366b22d6cea350c57adae77e373`.
+- **Canonical counts:** overall `5444`; Modules `328`; net new persisted claims in this batch: +1. Publisher commit: `a12e18b4ffeaac636940b8cf149db9983a7082dc`. No writes to `main`.
+- **Preflight:** GKB HEAD before cleanup: `b082e96d4c1c44f66d1ec1716dae568677addae7`.
+- **Domain status:** Domain 09 remains IN PROGRESS — NOT CLOSED. Outstanding gaps remain: substat numeric/availability/unit differences; Tower Hub 33 unexposed substat rows; SDK 241/242 slot-8 disagreement; merge-cost schedule discrepancy; unique-effect coverage gap; Orbital Augment and Galaxy Compressor source differences; original unique-catalog retrieval commit/date gap. Do not advance to Domain 10.
