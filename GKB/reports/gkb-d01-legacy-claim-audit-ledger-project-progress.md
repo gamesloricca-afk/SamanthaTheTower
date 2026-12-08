@@ -135,3 +135,8 @@ Sixty Cash Bonus multiplier claims for levels 101–160 were recalculated agains
 ## Latest review block — 1461–1520
 
 Sixty Cash Bonus multiplier claims for levels 161–220 were recalculated against the current Tower Hub Cash page's x1 unlock plus 0.01x-per-level rule. All 60 values match. The page self-reports last verification on 2026-11-01 and was retrieved on 2026-12-09. CSV dispositions were already FORMULA_RECALC_VERIFIED / STRUCTURAL_REVIEWED, and endpoint canonical blob hashes match; no CSV or claim JSON edit was needed. The Cash Bonus cap/source-scope divergence recorded earlier remains open; this batch asserts only per-level values, not a cap. All remain EXTERNAL-UNVERIFIED.
+
+
+## Latest review block — 1521–1580
+
+Sixty Cash Bonus multiplier claims for levels 221–280 were recalculated against the current Tower Hub Cash page's x1 unlock plus 0.01x-per-level rule. All 60 values match. The page self-reports last verification on 2026-11-01 and was retrieved on 2026-12-09. CSV dispositions were already FORMULA_RECALC_VERIFIED / STRUCTURAL_REVIEWED, and endpoint canonical blob hashes match; no CSV or claim JSON edit was needed. The Cash Bonus cap/source-scope divergence recorded earlier remains open; this batch asserts only per-level values, not a cap. All remain EXTERNAL-UNVERIFIED.
