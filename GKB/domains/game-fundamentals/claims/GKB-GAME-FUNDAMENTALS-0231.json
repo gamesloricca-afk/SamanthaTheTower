@@ -11,7 +11,7 @@
     {
       "sourceType": "COMMUNITY",
       "sourceName": "The Tower Wiki — Fandom, Lab/Flame Bot Cooldown",
-      "sourceId": "the-tower-wiki-fandom",
+      "sourceId": "tower-fandom-wiki",
       "sourceReference": "https://the-tower-idle-tower-defense.fandom.com/wiki/Lab/Flame_Bot_Cooldown",
       "sourceVersion": null,
       "sdkPackage": null,
@@ -36,6 +36,38 @@
     "reviewedAt": "2026-12-09",
     "reviewDecision": "RETAINED_WITH_DISTINCT_FANDOM_SOURCE",
     "reviewer": "Samantha GKB",
-    "note": "Owner-directed split: claim 0231 uses the Fandom Flame Bot Cooldown page as its single source. Claim 0230 uses Tower Hub as its separate single source. No merge or deletion."
+    "note": "Owner-directed split: claim 0231 uses the Fandom Flame Bot Cooldown page as its single source. Claim 0230 uses Tower Hub as its separate single source. No merge or deletion.",
+    "provenanceAmendments": [
+      {
+        "amendmentId": "AMD-SOURCE-ID-NORMALIZE-GKB-GAME-FUNDAMENTALS-0231-2026-12-09",
+        "reviewer": "Samantha GKB ingestion assistant",
+        "amendedAt": "2026-12-09",
+        "note": "Correct the provenance sourceId to the existing stable source-registry identity. Preserve the original sourceName, page URL, evidence, limitations, claim text, domain, verification status and applicable game version.",
+        "previousProvenance": {
+          "sourceType": "COMMUNITY",
+          "sourceName": "The Tower Wiki — Fandom, Lab/Flame Bot Cooldown",
+          "sourceId": "the-tower-wiki-fandom",
+          "sourceReference": "https://the-tower-idle-tower-defense.fandom.com/wiki/Lab/Flame_Bot_Cooldown",
+          "sourceVersion": null,
+          "sdkPackage": null,
+          "sdkVersion": null,
+          "publicationDate": null,
+          "retrievedAt": "2026-12-09",
+          "evidence": "Flame Bot Cooldown section states: unlock lab in Milestones at Tier 5, Wave 60.",
+          "limitations": [
+            "Community/source documentation; no independent in-game verification performed."
+          ]
+        },
+        "appliedPatch": {
+          "sourceId": "tower-fandom-wiki"
+        },
+        "reviewDecision": {
+          "decision": "APPROVE",
+          "reviewer": "Samantha GKB ingestion assistant",
+          "reviewedAt": "2026-12-09",
+          "note": "Source ID normalization only; no semantic claim or verification-status change."
+        }
+      }
+    ]
   }
 }
