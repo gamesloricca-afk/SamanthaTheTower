@@ -1527,3 +1527,18 @@ Checkpoint status: SJI/SDE SYNTHETIC PASS; SOP GATES DOCUMENTED; CF ECONOMIC DEC
 - No new files/branches and no main/TestAccount changes.
 
 Next gate: authorized official-export sample + explicit reservation evidence + version-resolved CF costs + evidence-backed survival effects, then a single integrated trace. Do not change NOT OPERATIONAL until that gate passes.
+
+
+## Checkpoint — 2026-12-09 — Numeric CF affordability regression
+
+**Checkpoint status:** SJI 12/12 PASS; SDE 59/59 PASS; GKB three workflows SUCCESS; module handoff PASS; full account acceptance OPEN.
+
+- SJI HEAD `ce10fa1969cf986f28e01fa101cc504e7c7e2fb2`; CI run `48124661902`. Explicit snapshot identity and SDK wrapper normalization are tested.
+- SDE HEAD `7bff03b6ea2abde3be244d2200fecb8ca736632c`; CI run `48124427955`. The workflow checks out SJI and executes the actual adapter/CPH modules with SDE v3.
+- GKB HEAD `57a701bf033b2415392667cbcad79c7e48f5ffd1`; PR Regression, GRE Structural Metadata Inventory and Origin/SDK Compatibility all SUCCESS.
+- Synthetic spendable coins 800M; candidate costs 850M/750M/1.2B. Independent results: Duration infeasible, Range affordable, DR infeasible, Save no-spend. Overall result comparative_only; no recommendation because survival effects remain unknown.
+- Synthetic costs/reservation are explicitly test-only. Real reservedCoins remains missing; canonical CF costs remain source-divergent and unverified.
+- SOP gates remain documented; REL graph remains partial.
+- No main/TestAccount writes, no new branches, no new AUDIT files.
+
+**Next closure gate:** authorized official export, separately verified reservation, version-resolved GKB CF costs, and evidence-backed survival effects, followed by a complete operational trace. Do not change NOT OPERATIONAL.
