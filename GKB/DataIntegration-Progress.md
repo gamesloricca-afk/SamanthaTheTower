@@ -605,3 +605,18 @@
 - **Persistence/counts:** branch `GKB`; overall canonical claims 5,440; Modules claims 324; net new claims 0. No claim files or schemas were changed by the substat comparison.
 - **Next action:** continue resolving Domain 09 evidence gaps. Do not advance to Domain 10 until remaining source gaps and conflicts have been reviewed and the domain is explicitly closed.
 - **Progress-only commit note:** this validation record is appended after the validated commit; the new progress-only commit will trigger the same CI workflows again. The result above is tied to the exact validated SHA, not pre-claimed for a later commit.
+
+
+## Domain 09 — Modules — 2026-12-08 continuation 18 — Tower Hub slot-threshold source claim persisted
+
+- **Source/governance:** Tower Hub is already present in the canonical source registry. The existing reviewed-source normalizer, pre-ingestion duplicate guard, and canonical publisher were reused; the existing reviewed-source workflow was extended to accept the registered Tower Hub source prefix. No new adapter, workflow file, or schema was created.
+- **Batch:** `d09-towerhub-module-slot-levels-2026-12-08`; one claim approved and published: `CLM-D09-TOWERHUB-MODULE-SLOT-LEVELS-001`.
+- **Claim content:** Tower Hub reports additional module sub-module effect slot unlock levels 41, 101, 141, 161, 201, and 241. Status remains `EXTERNAL-UNVERIFIED`; applicable game version is null; source version is page last verified 2026-10-28; retrieved 2026-12-08.
+- **Reconciliation caution:** Tower Hub's retrieved statement lists unlock thresholds but does not explicitly number the slot associated with each threshold. It is recorded as a separate source assertion and contextual support for 241, not as direct proof that slot 8 is 241. The 241/242 conflict remains OPEN.
+- **Pipeline counts:** extracted 1; staged 1; reviewed/APPROVE 1; preview validated 1; duplicate guard NEW_CANDIDATE 1 / EXACT_DUPLICATE 0 / SAME_SUBJECT_REVIEW 0 / POTENTIAL_TEXT_MATCH 0; publisher created 1 / skipped 0 / rejected 0; persisted 1.
+- **Workflow:** existing reviewed-source publisher run `48098040749` SUCCESS. The workflow's test summary reports 49 passed, 0 failed; canonical schema validation and canonical integrity audit passed; the publisher commit persisted the exact claim file. Publisher commit: `f3a4f517b30093c2633c1942a4bc33677aeb1533`.
+- **Related conflict:** `CNF-D09-MODULE-SUBEFFECT-SLOT8-LEVEL` now records Tower Hub as a fourth source position, with explicit limitation that the page does not number the slot. Conflict remains OPEN; no winning source selected.
+- **Selector cleanup:** completed batch remains in append-only `followup-batch.json` history and `activePublishBatchKey` has been reset to null. Cleanup commit: `228aeff6b5994898851f3890d1ad6d16a80fcc8a`.
+- **Canonical counts:** overall `5441`; Modules `325`; net new persisted claims in this batch: +1. No claims were added to or modified on `main`.
+- **Current preflight:** GKB HEAD before these documentation updates: `f3a4f517b30093c2633c1942a4bc33677aeb1533`. Conflict-register update commit: `3131fd38e9b2f4e8f3e6557c26726a730c8cb14d`. Source batch cleanup commit: `228aeff6b5994898851f3890d1ad6d16a80fcc8a`.
+- **Remaining Domain 09 gaps:** Tower Hub 33 substat rows remain unobserved; substat value/availability/unit differences remain OPEN; the SDK 241/242 slot-8 disagreement remains OPEN; merge-model conflict, unique-effect coverage gap, Orbital Augment damage-basis conflict, and Galaxy Compressor Poison Swamp exclusion remain OPEN; original unique-catalog retrieval commit/date remains unproven. Do not advance to Domain 10.
