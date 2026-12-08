@@ -164,11 +164,19 @@ test("official export adapter coerces SDK numeric wrappers and retains the snaps
   assert.equal(accountContext.accountRef,"SJI:fixture:wrapped-export");
 });
 
+
+test("official export adapter refuses to invent a snapshot identity", () => {
+  const adapted = adaptTheTowerSdkOfficialExport({versionNumber:39,battleHistory:[]});
+  assert.equal(adapted.status,"invalid_input");
+  assert.equal(adapted.reason,"explicit_snapshot_reference_required");
+  assert.deepEqual(adapted.evidenceSources,[]);
+});
+
 test("official export adapter fails closed when serialized BattleHistory size is absent", () => {
   const adapted = adaptTheTowerSdkOfficialExport({
     versionNumber:39,
     battleHistory:{_items:[{tier:10,isTournament:false,coinsEarned:100,realTime:3600}]}
-  });
+  },{snapshotRef:"SJI:fixture:missing-list-size"});
   assert.equal(adapted.status,"indeterminate");
   assert.equal(adapted.reason,"battle_history_live_size_missing_or_invalid");
   assert.equal(adapted.history.length,0);
@@ -178,7 +186,7 @@ test("official export adapter does not assume an unclassified run is farming", (
   const adapted = adaptTheTowerSdkOfficialExport({
     versionNumber:39,
     battleHistory:[{tier:10,coinsEarned:100,realTime:3600}]
-  });
+  },{snapshotRef:"SJI:fixture:unclassified-run"});
   assert.equal(adapted.history[0].runType,"UNKNOWN");
   const economy = calculateFarmingEconomy(adapted.history,{evidenceSources:adapted.evidenceSources});
   assert.equal(economy.historical.sampleCount,0);
