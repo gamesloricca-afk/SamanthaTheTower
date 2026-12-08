@@ -946,4 +946,4 @@ No live account JSON was used or committed. No main/TestAccount implementation c
 
 - SJI commit `22270191c10c27935b14fe89aa40a88beeabc74e`: align BattleHistory duration conversion with pinned TowerSDK 0.14.1 `src/save/battle/duration.ts`; add upstream source URL to provenance.
 - SJI commit `c17187c7b42dc58b8b2a4ff4653cfac1cdb6a621`: add regression coverage for millisecond values, normal seconds, TimeSpan ticks, BigInt ticks and totalSeconds. SJI CI **13/13 PASS**, run `48129323010`.
-- SDE cross-branch workflow rerun against latest SJI HEAD is pending verification; do not infer integration success from SJI-only CI.
+- SDE workflow run `48124427955` attempt 2 passed **59/59** after checking out exact SJI HEAD `c17187c7b42dc58b8b2a4ff4653cfac1cdb6a621`; cross-branch SJI → SDE regression passed.
