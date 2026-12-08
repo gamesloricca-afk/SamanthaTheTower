@@ -1250,3 +1250,18 @@ No player data or runtime change. Samantha remains NOT OPERATIONAL.
 | SOP gates | DOCUMENTED | Existing v1.8 addendum | Demonstrate consistent enforcement across the full workflow |
 | End-to-end acceptance | OPEN | No live account run | SJI → GKB/REL → SDE → SOP trace |
 | Samantha operational status | NOT OPERATIONAL | No runtime integration proven | End-to-end acceptance and architecture boundary proof |
+
+
+## 2026-12-09 — TowerSDK raw-field mapping and CF regression progress
+
+| Workstream | Status | Evidence | Remaining |
+|---|---|---|---|
+| SJI official-export adapter | IMPLEMENTED / 10-TEST PASS | Exact aliases, list size, tournament flag, duration normalization, raw preservation | Live export acceptance |
+| SJI account-to-SDE projection | IMPLEMENTED / SYNTHETIC PASS | Median CPH fact and missing reservation fact carried into v3 envelope | Separate verified reservation observation |
+| SJI sustained CPH | IMPLEMENTED / SYNTHETIC PASS | Median/mean/dispersion, exclusions, tier data | Real representative sample |
+| GKB CF cost evidence | BLOCKED / SOURCE DIVERGENCE | Four claims explicitly EXTERNAL-UNVERIFIED | Version resolution or independent validation |
+| SDE CF comparison | IMPLEMENTED / 58-TEST PASS | Same-snapshot Duration/Range/DR/Save; rejects unverified cost and abstains | Eligible costs and measurable candidate effects |
+| SOP | DOCUMENTED | Official-export, CPH and CF source gates | Demonstrate runtime enforcement |
+| REL | PARTIAL | Logical capability and one attributed prerequisite relation | Broader dependency and survival-effect graph |
+| Live end-to-end | OPEN | No live export/runtime execution | Full account trace |
+| Samantha status | NOT OPERATIONAL | Operational boundary not demonstrated | End-to-end acceptance |
