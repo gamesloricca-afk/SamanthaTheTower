@@ -168,7 +168,7 @@ jobs:
             assert.ok(fs.existsSync(f),'Missing canonical file '+id);
             const c=JSON.parse(fs.readFileSync(f,'utf8'));
             const rec=b.records.find(x=>x.review.canonical.claimId===id); assert.ok(rec,'Missing reviewed source record '+id);
-            assert.equal(c.domain,'battle-conditions'); assert.equal(c.verificationStatus,rec.review.canonical.verificationStatus);
+            assert.equal(c.domain,b.domainId); assert.equal(c.verificationStatus,rec.review.canonical.verificationStatus);
             assert.ok(c.provenance.some(x=>x.sourceName===rec.envelope.source.sourceName&&x.sourceReference===rec.envelope.source.sourceReference&&x.sourceType===rec.envelope.source.sourceType));
           }
           console.log(JSON.stringify({status:'PERSISTED_AND_INTEGRITY_VALIDATED',publisher:r.summary,integrity:a.summary,claimIds:b.publishAuthorization.claimIds}));
