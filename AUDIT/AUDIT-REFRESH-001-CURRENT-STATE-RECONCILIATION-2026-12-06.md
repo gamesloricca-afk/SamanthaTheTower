@@ -294,4 +294,4 @@ After the three GKB validation workflows passed on code commit `57a701bf033b2415
 
 SJI adapter duration normalization has been aligned to pinned TowerSDK 0.14.1 `src/save/battle/duration.ts`, including milliseconds, TimeSpan ticks, and BigInt ticks. SJI CI run `48129323010` passed **13/13** on `c17187c7b42dc58b8b2a4ff4653cfac1cdb6a621`.
 
-This is synthetic adapter validation, not a live player import. The SDE cross-branch workflow is being rerun to consume this latest SJI HEAD; until that rerun passes, record the new duration adapter as SJI-tested, not yet revalidated through SDE.
+This is synthetic adapter validation, not a live player import. The SDE was rerun (attempt 2) after the SJI update and passed **59/59** (run `48124427955`). Its job log explicitly records checkout of SJI HEAD `c17187c7b42dc58b8b2a4ff4653cfac1cdb6a621`; the cross-branch SJI → SDE regression passed.
