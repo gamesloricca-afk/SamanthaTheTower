@@ -283,3 +283,8 @@ Disposition: SJI/SDE synthetic acceptance PASS; integrated runtime remains OPEN;
 Synthetic account: 900M coins, 100M synthetic reservation, 800M spendable. Synthetic candidate costs deliberately straddle the balance. SDE independently returns Duration INFEASIBLE, Range FEASIBLE on affordability, DR INFEASIBLE, Save/Defer FEASIBLE. The overall result is comparative_only with no winner because survival effects remain UNKNOWN.
 
 The reservation and costs are synthetic test data, not player facts or approved game-economy claims. The adapter's real projection continues to leave reservedCoins missing. The SJI-to-SDE module integration test passes, but full account acceptance remains OPEN and Samantha remains **NOT OPERATIONAL**.
+
+
+### GKB branch-head note at audit closure
+
+After the three GKB validation workflows passed on code commit `57a701bf033b2415392667cbcad79c7e48f5ffd1`, GKB advanced to `cc58fe0b48da2ec5e0ce499de3a47a4be7b05fa4`. The intervening commit changes only `GKB/reports/gkb-d01-legacy-claim-audit-ledger-project-changelog.md` (Tournament reward review log); it does not change the CF claims or adapter code. CI for this newer documentation-only head was still in progress at audit closure (one PR Regression run was cancelled by the workflow system). Therefore the three SUCCESS results above apply to the validated code head `57a701b`, not a completed rerun of the newer documentation-only head.
