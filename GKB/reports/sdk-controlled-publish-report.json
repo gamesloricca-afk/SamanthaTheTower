@@ -1,82 +1,60 @@
 {
   "format": "SAMANTHA_GKB_CANONICAL_PUBLISH_REPORT",
   "formatVersion": 1,
-  "publishedAt": "2026-12-02T16:00:53.460Z",
+  "publishedAt": "2026-12-08T17:04:06.956Z",
   "previewFormat": "SAMANTHA_GKB_CONTROLLED_IMPORT_PREVIEW",
   "summary": {
-    "created": 3,
-    "skipped": 0,
+    "created": 1,
+    "skipped": 3,
     "rejected": 0,
     "exactSemanticDuplicatesRejected": 0
   },
   "records": [
     {
       "index": 0,
-      "status": "CREATED",
+      "status": "SKIPPED_DUPLICATE",
       "claimId": "CLM-D11-SDK-032",
       "domain": "bots",
       "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/bots/claims/CLM-D11-SDK-032.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D11-SDK-032",
-        "domainCandidates": [
-          "bots"
-        ],
-        "subject": "bot.range.towerRangeAmplification",
-        "claim": "The pinned TheTowerSDK Bots knowledge node states that Bot Range is amplified by the tower's own range. The claim records the SDK model's dependency statement only; it does not assert an independently measured in-game radius formula.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "bots": "370125db92dc60ed094e86dcd7593197b20c8c24f9c1b87472e72e78d75c744f"
-        },
-        "classification": "NEW_CANDIDATE",
-        "action": "STAGE_AS_NEW",
-        "matches": [],
-        "candidateComparisons": 16
-      }
+      "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
     },
     {
       "index": 1,
-      "status": "CREATED",
+      "status": "SKIPPED_DUPLICATE",
       "claimId": "CLM-D11-SDK-033",
       "domain": "bots",
       "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/bots/claims/CLM-D11-SDK-033.json",
-      "preIngestionMatch": {
-        "incomingId": "CLM-D11-SDK-033",
-        "domainCandidates": [
-          "bots"
-        ],
-        "subject": "bot.cooldown.downwardImprovement",
-        "claim": "The pinned TheTowerSDK Bot Cooldown knowledge node records that lower cooldown values are improvements (the stat improves downward). This is distinct from the existing claim that Cooldown is a universal bot stat.",
-        "applicableGameVersion": null,
-        "fingerprintByDomain": {
-          "bots": "070b740bcae8a3b745fe25ecca10900c216a19807ea0a7e2b0907730265835a0"
-        },
-        "classification": "NEW_CANDIDATE",
-        "action": "STAGE_AS_NEW",
-        "matches": [],
-        "candidateComparisons": 18
-      }
+      "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
     },
     {
       "index": 2,
-      "status": "CREATED",
+      "status": "SKIPPED_DUPLICATE",
       "claimId": "CLM-D11-SDK-034",
       "domain": "bots",
       "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/bots/claims/CLM-D11-SDK-034.json",
+      "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
+    },
+    {
+      "index": 3,
+      "status": "CREATED",
+      "claimId": "CLM-D11-SDK-035",
+      "domain": "bots",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/bots/claims/CLM-D11-SDK-035.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D11-SDK-034",
+        "incomingId": "CLM-D11-SDK-035",
         "domainCandidates": [
           "bots"
         ],
-        "subject": "bot.bonus.nonUniversalDistribution",
-        "claim": "The pinned TheTowerSDK model treats Bonus as a non-universal bot stat and records it on three of the five bot records.",
+        "subject": "bot.ThunderBot.maximumStatLevel",
+        "claim": "Within the pinned SDK catalog, the highest maxLevel among Thunder Bot's four base stats is 20; this is the maximum of its per-stat ceilings, not a shared cap for every stat.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "bots": "7d8ba9fa7f988e833052579274f6b274d7cec2c6d875cf59c922462850b7b870"
+          "bots": "f2231ed707aa9cb7d327c6f35e809c4a17d5b06eca6e33a77e1b23c1dcfe7aae"
         },
         "classification": "NEW_CANDIDATE",
         "action": "STAGE_AS_NEW",
         "matches": [],
-        "candidateComparisons": 21
+        "candidateComparisons": 6
       }
     }
   ]

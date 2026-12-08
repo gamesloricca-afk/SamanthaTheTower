@@ -1,0 +1,172 @@
+{
+  "claimId": "CLM-D11-SDK-035",
+  "domain": "bots",
+  "subject": "bot.ThunderBot.maximumStatLevel",
+  "claim": "Within the pinned SDK catalog, the highest maxLevel among Thunder Bot's four base stats is 20; this is the maximum of its per-stat ceilings, not a shared cap for every stat.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-12-08",
+  "provenance": [
+    {
+      "sourceType": "OTHER",
+      "sourceName": "TheTowerSDK 0.14.1 — Bot catalog and v29.0.0 reference fixtures",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/bots.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/bots/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/bots-reference-values.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/facts/v29.0.0/bots.json",
+      "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; BOT_UPGRADES_DATA at the same commit; supporting v29.0.0 reference fixture facts/v29.0.0/bots.json and tests/data/bots-reference-values.test.ts; no applicable game version assigned because graph and fixture version contexts are retained separately.",
+      "sdkPackage": "thetowersdk",
+      "sdkVersion": "0.14.1",
+      "publicationDate": null,
+      "retrievedAt": "2026-12-08",
+      "evidence": "SDK assertion sdk-graph-node-000204-assertion-002 records Thunder Bot maxUpgradeLevel 20. `src/data/bots/data.ts` and `facts/v29.0.0/bots.json` show Thunder Bot's Duration and Linger stat ceilings at 20, and Cooldown and Range at 15; `tests/data/bots-reference-values.test.ts` compares the per-stat caps against the v29.0.0 fixture.",
+      "limitations": [
+        "TheTowerSDK is a third-party reference implementation, not an official game source; this claim describes the pinned SDK model, not independently verified live-game behavior.",
+        "The SDK knowledge graph records readAgainstVersion v28.3.0, while the supporting regression fixture is explicitly v29.0.0; both contexts are preserved and no game version is assigned to the canonical claim.",
+        "Source code and package tests verify consistency within the SDK repository, not independent in-game behavior."
+      ],
+      "registryVersion": "1.0.0",
+      "sdkGraphReference": "thetowersdk/knowledge-graph.json",
+      "sdkGraphVersion": 3,
+      "sdkSchemaVersion": 1,
+      "sdkGraphGeneratedFor": "2026-10-15",
+      "sdkSourceReference": "thetowersdk/data BOT_UPGRADES_DATA",
+      "sdkReadAgainstVersion": "v28.3.0",
+      "sdkVerifiedAt": "2026-08-17",
+      "rawOrigin": "code",
+      "rawOrigins": [
+        {
+          "path": "$.origin",
+          "value": "code"
+        }
+      ],
+      "originMappingStatus": "UNMAPPED_REQUIRES_REVIEW"
+    }
+  ],
+  "relatedClaims": [
+    "CLM-D11-SDK-019",
+    "CLM-D11-SDK-028",
+    "CLM-D11-TOWERHUB-THUNDER-001",
+    "CLM-D11-MYTOWER-THUNDER-STANDARD-001"
+  ],
+  "relationships": [],
+  "limitations": [
+    "Created only after explicit Samantha review approval.",
+    "SDK verification labels remain in sourceRecord and are not automatically mapped.",
+    "Game version and source version are only populated from explicit review input.",
+    "This claim is the maximum of Thunder Bot's four per-stat ceilings, not a shared cap for every stat.",
+    "No independent version-matched in-game measurement was performed."
+  ],
+  "sourceRecord": {
+    "sourceAssertion": {
+      "subject": "bot.ThunderBot",
+      "predicate": "maxUpgradeLevel",
+      "value": 30,
+      "provenance": {
+        "origin": "code",
+        "ref": "thetowersdk/data BOT_UPGRADES_DATA",
+        "verifiedAt": "2026-08-17",
+        "readAgainstVersion": "v28.3.0"
+      }
+    },
+    "sourceNode": null,
+    "stagingEnvelope": {
+      "stagingVersion": "1.0.0",
+      "stagingId": "sdk-graph-node-000204-assertion-002",
+      "recordKind": "SDK_GRAPH_ASSERTION_ENVELOPE",
+      "sourceNodeStagingId": "sdk-graph-node-000204",
+      "sourceNodeId": "bot.ThunderBot",
+      "sourceAssertionIndex": 1,
+      "subject": "bot.ThunderBot",
+      "predicate": "maxUpgradeLevel",
+      "value": 30,
+      "claimPreview": "maxUpgradeLevel = 30",
+      "classificationCandidate": "OBJECTIVE",
+      "sourceNodeClaimType": "objective",
+      "sourceVerification": null,
+      "sourceVerificationPresent": false,
+      "sourceNodeVerification": "verified_here",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "provenance": {
+        "sourceId": "sdk-knowledge-graph",
+        "sourceName": "TheTowerSDK Knowledge Graph",
+        "sourceReference": "thetowersdk/knowledge-graph.json",
+        "sdkPackage": "thetowersdk",
+        "sdkVersion": "0.14.1",
+        "registryVersion": "1.0.0",
+        "sdkGraphVersion": 3,
+        "sdkSchemaVersion": 1,
+        "sdkGraphGeneratedFor": "2026-10-15",
+        "registryGameVersion": null,
+        "retrievedAt": "2026-12-08",
+        "sdkSourceReference": "thetowersdk/data BOT_UPGRADES_DATA",
+        "sdkReadAgainstVersion": "v28.3.0",
+        "sdkVerifiedAt": "2026-08-17",
+        "rawOrigin": "code",
+        "rawOrigins": [
+          {
+            "path": "$.origin",
+            "value": "code"
+          }
+        ],
+        "originMappingStatus": "UNMAPPED_REQUIRES_REVIEW"
+      },
+      "sourceRecord": {
+        "subject": "bot.ThunderBot",
+        "predicate": "maxUpgradeLevel",
+        "value": 30,
+        "provenance": {
+          "origin": "code",
+          "ref": "thetowersdk/data BOT_UPGRADES_DATA",
+          "verifiedAt": "2026-08-17",
+          "readAgainstVersion": "v28.3.0"
+        }
+      },
+      "limitations": [
+        "Assertion staging only; not a canonical GKB claim.",
+        "The complete source assertion is preserved in sourceRecord.",
+        "Parent node context is linked by sourceNodeStagingId; the parent node envelope retains the complete node.",
+        "SDK verification is retained as source metadata and is not mapped to Samantha verificationStatus.",
+        "Missing assertion verification is not inherited from the parent node.",
+        "readAgainstVersion is preserved as an SDK field and is not automatically mapped to applicableGameVersion.",
+        "verifiedAt is not interpreted as publicationDate or Samantha lastReviewedAt.",
+        "Raw source origin is preserved; no source type mapping is performed.",
+        "No mechanics, values, or relationships are independently verified."
+      ]
+    },
+    "reviewDecision": {
+      "decision": "APPROVE",
+      "reviewer": "User-directed review",
+      "reviewNote": "NEW_CANDIDATE — the previously imported per-bot maximum-level assertions covered Flame, Golden, Amplify and Bot Bot but omitted Thunder Bot. The exact staged assertion 000204-002 and pinned catalog/fixture agree on maxUpgradeLevel 20. Preserve per-stat ceilings and EXTERNAL-UNVERIFIED status.",
+      "claimId": "CLM-D11-SDK-035",
+      "domain": "bots",
+      "subject": "bot.ThunderBot.maximumStatLevel",
+      "claim": "Within the pinned SDK catalog, the highest maxLevel among Thunder Bot's four base stats is 20; this is the maximum of its per-stat ceilings, not a shared cap for every stat.",
+      "classification": "OBJECTIVE",
+      "reviewedAt": "2026-12-08",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "evidence": "SDK assertion sdk-graph-node-000204-assertion-002 records Thunder Bot maxUpgradeLevel 20. `src/data/bots/data.ts` and `facts/v29.0.0/bots.json` show Thunder Bot's Duration and Linger stat ceilings at 20, and Cooldown and Range at 15; `tests/data/bots-reference-values.test.ts` compares the per-stat caps against the v29.0.0 fixture.",
+      "sourceName": "TheTowerSDK 0.14.1 — Bot catalog and v29.0.0 reference fixtures",
+      "sourceType": "OTHER",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/bots.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/bots/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/bots-reference-values.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/facts/v29.0.0/bots.json",
+      "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; BOT_UPGRADES_DATA at the same commit; supporting v29.0.0 reference fixture facts/v29.0.0/bots.json and tests/data/bots-reference-values.test.ts; no applicable game version assigned because graph and fixture version contexts are retained separately.",
+      "publicationDate": null,
+      "provenanceLimitations": [
+        "TheTowerSDK is a third-party reference implementation, not an official game source; this claim describes the pinned SDK model, not independently verified live-game behavior.",
+        "The SDK knowledge graph records readAgainstVersion v28.3.0, while the supporting regression fixture is explicitly v29.0.0; both contexts are preserved and no game version is assigned to the canonical claim.",
+        "Source code and package tests verify consistency within the SDK repository, not independent in-game behavior."
+      ],
+      "limitations": [
+        "This claim is the maximum of Thunder Bot's four per-stat ceilings, not a shared cap for every stat.",
+        "No independent version-matched in-game measurement was performed."
+      ],
+      "relatedClaims": [
+        "CLM-D11-SDK-019",
+        "CLM-D11-SDK-028",
+        "CLM-D11-TOWERHUB-THUNDER-001",
+        "CLM-D11-MYTOWER-THUNDER-STANDARD-001"
+      ],
+      "relationships": []
+    }
+  }
+}
