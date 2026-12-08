@@ -5,12 +5,17 @@
 | Work item | Status | Evidence / next action |
 |---|---|---|
 | Locate pinned TowerSDK 0.14.1 bundle | COMPLETE | Existing GitHub Actions artifact retrieved |
-| Execute SDK against first supplied JSON | COMPLETE | `readSjiBrowserExport(Blob)` returned successfully |
-| Verify normalized root shape | COMPLETE | 456 top-level fields in Fixture 1 |
-| Execute seven typed extractors | COMPLETE | All seven domains returned; zero warnings in reported warning arrays |
-| Verify Battle History count | COMPLETE | 17 records in Fixture 1 |
+| Execute SDK against Loricca fixture | COMPLETE | `readSjiBrowserExport(Blob)` returned successfully |
+| Verify normalized root shape | COMPLETE | 456 top-level fields in Loricca fixture |
+| Execute seven typed extractors on Loricca | COMPLETE | All seven domains returned; zero warnings in reported warning arrays |
+| Verify Loricca Battle History count | COMPLETE | 17 records |
+| Locate four player-save fixtures in TestAccount | COMPLETE | Loricca, Tr3, Tom, and VX files found |
 | Define generic multi-account target | COMPLETE | Reader must derive account data from input, without player-specific hardcoding |
-| Define multi-account fixture matrix | COMPLETE | Lower/higher progression, differing inventory/presets, locked/sparse states, alternate supported export version |
+| Define multi-account fixture matrix | COMPLETE | Existing four fixtures are candidates; classify actual state from SDK output |
+| SDK execution against Tr3 | NOT YET EXECUTED | Run pinned SDK when an approved execution facility is available |
+| SDK execution against Tom | NOT YET EXECUTED | Run pinned SDK when an approved execution facility is available |
+| SDK execution against VX | NOT YET EXECUTED | Run pinned SDK when an approved execution facility is available |
+| Compare normalized field coverage across four accounts | NOT STARTED | Requires successful SDK outputs for all four |
 | Field-by-field 16-section UAP reconciliation | IN PROGRESS | Compare exact normalized SDK field paths and typed outputs |
 | Tier/highest-wave index semantics | OPEN | Verify SDK/source index contract |
 | Workshop preset content | OPEN | Typed preset output is partial relative to root preset labels |
@@ -18,12 +23,10 @@
 | Module Primary/Assist preset resolution | OPEN | Reconcile references and typed module records locally |
 | Guardian preset usability | OPEN | Distinguish saved, unlocked, selected, and usable states |
 | Tournament record-level mapping | OPEN | Verify record identity/date/league/rank source |
-| Additional account fixtures | PENDING INPUT | Requires separately supplied/authorized fixture files; do not publish them |
-| Cross-fixture regression tests | NOT STARTED | Begin after additional authorized fixtures are available |
-| Game-version compatibility | UNVERIFIED | Preserve SDK compatibility status |
-| Generic multi-account acceptance | NOT PASSED | Requires fixture matrix and semantic checks |
+| Game-version compatibility | UNVERIFIED | Preserve SDK compatibility status for each fixture |
+| Generic multi-account acceptance | NOT PASSED | Requires execution and semantic checks across fixtures |
 | Full UAP acceptance | NOT PASSED | Blocked by unresolved mappings |
 
 ## Current conclusion
 
-TowerSDK 0.14.1 successfully processed the first supplied fixture. This is a single-fixture execution result, not proof of generic multi-account compatibility. The reader's acceptance target is now explicitly account-agnostic; the next validation stage needs additional authorized fixtures and completion of semantic reconciliation.
+TowerSDK 0.14.1 successfully processed the initial Loricca fixture. Three additional player-save fixtures (Tr3, Tom, VX) are present in the existing TestAccount repository, but discovery is not execution. Cross-account validation remains pending until the same pinned reader is run against each file and the resulting normalized outputs are compared. No player-save files were modified or copied into this task folder.
