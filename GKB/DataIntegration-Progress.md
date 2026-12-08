@@ -2,18 +2,18 @@
 
 ## Current state
 
-- Status: **IN PROGRESS — Domains 01–11 completed for their inspected source snapshots with documented evidence gaps; Domain 12 Guardians is now active. A targeted Domain 13 Perks evidence-maintenance batch was published earlier without changing the required domain sequence.**
+- Status: **IN PROGRESS — Domains 01–12 completed for their inspected source snapshots with documented evidence gaps; Domain 13 Perks is now active. A targeted Domain 13 evidence-maintenance batch was published earlier, but Domain 13 has not yet been fully re-reconciled or closed.**
 - Last checked: 2026-12-08
-- Canonical target: `GKB` branch only
-- Completed domains: **11/20**
-- Current domain: **Guardians (Domain 12)**
-- Current publishing batch: none active. Domain 11's seven-decision SDK batch is complete; no new publishing batch is active.
-- Current canonical inventory: **5,466 claim files**. Domain 09 Modules: **328**; Domain 10 Cards and Masteries: **186**; Domain 11 Bots: **46** (4 GRE, 38 SDK, 3 MyTower, 1 Tower Hub); Domain 12 Guardians existing inventory: **61**. Domain 11's final SDK catalog batch persisted three new claims; no existing canonical claim file was overwritten or deleted.
+- Canonical target: GKB branch only
+- Completed domains: **12/20**
+- Current domain: **Perks (Domain 13)**
+- Current publishing batch: none active.
+- Current canonical inventory: **5,466 claim files**. Domain 09 Modules: **328**; Domain 10 Cards and Masteries: **186**; Domain 11 Bots: **46**; Domain 12 Guardians: **61**; Domain 13 Perks: **134**. Domain 11 added three persisted claims; Domain 12 revalidation added none. No existing canonical claim file was overwritten or deleted.
 
 
 ## Current repository and source heads
 - Repository: `gamesloricca-afk/SamanthaTheTower`
-- Current pre-progress-update heads: `GKB` `8a4abc2acf519fc267e3ae595248d53b7fe257f9`; `TestAccount` `45c4992d5e696796e239b744304cb8472d8afba2`; `main` `eecda8f5d782496286fc04be671e586ca962ff0f` (not modified). SDK remains pinned to `thetowersdk@0.14.1`, commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`.
+- Current pre-progress-update heads: GKB 046874859f148739fc0bf251bb4486b7cca88532; TestAccount 45c4992d5e696796e239b744304cb8472d8afba2; main eecda8f5d782496286fc04be671e586ca962ff0f (not modified). SDK remains pinned to thetowersdk@0.14.1, commit 9a95672578fa064d71ddd54fad2ce5027a310b3a.
 - `GKB` HEAD at the start of the targeted Perks maintenance: `9b6edda7d30a69e34808bfa0550bad98ecd5bd9b`. Workflow extension commit: `e239ef75a75f920b5e3679e80d738596f861a48b`; reviewed-source preview commit: `9a43a0953af3514590c6a2857ab12317aeded1b2`; publication-authorization commit: `15f2f25f9729b03701d6363780b9921c9e242719`; canonical claim publication commit: `881f7a573a5e3389b246a2370d0cdb97cb2389f9`. Active batch selection was then cleared; `GKB` HEAD immediately before this progress update: `93b7a1abb94de9bad451000b85f07425bbd1dc79`.
 - `TestAccount` HEAD: `ff783d9bdddfc98c0760ad68c7951e8fe75e9a7c`
 - `TestAccount` advanced from `ec648d4ebbb9f24de01d656df867b4360f0736ff` during this review; the intervening commit changed only `SJI-staging/UO-11-UAP-GOLDEN-OUTPUT-001/`. No GRE, MyTower.App, or SDK snapshot paths in scope changed.
@@ -789,4 +789,17 @@ Domain 09 — Modules has now been re-reviewed, populated where evidence permits
 - **Open conflicts preserved:** `CNF-D11-THUNDER-MAX-LEVEL-SDK-INTERNAL-001` (SDK graph aggregate 30 vs catalog/fixture highest per-stat cap 20); `CNF-D11-BOTBOT-SDK-TOWERHUB-TRACK-CAPS-001` (SDK stat table vs older Tower Hub dedicated-page narrative). Both affected claims remain `CONFLICTING`; corrected conflict metadata contains no self-reference.
 - **Remaining gaps:** MyTower Standard numeric tables 2/5, Plus tables 0/5; Flame, Amplify, and Bot Bot MyTower detail tables not captured; MyTower Estimated coverage formula undisclosed; no independent version-matched live-game verification; GRE v39 is metadata format only; SDK graph v28.3.0 and fixture v29.0.0 provenance remain separate.
 - **Next action:** start Domain 12 Guardians from current source heads; inspect the existing 61 canonical claims and current GRE/MyTower/SDK coverage before staging anything.
+
+
+
+## Domain 12 — Guardians — source-snapshot revalidation closure — 2026-12-08
+
+- **Disposition:** CLOSED for the inspected source snapshots, with documented source, catalog, and metadata gaps. The historical 2026-12-02 closure remains intact; the existing report GKB/reports/domain-12-guardians-closure-2026-12-02.md now includes this revalidation addendum.
+- **Heads:** GKB before documentation 99df354be90ead49801720d9e22983255cb6ca59; TestAccount 45c4992d5e696796e239b744304cb8472d8afba2; main eecda8f5d782496286fc04be671e586ca962ff0f (not modified); SDK thetowersdk@0.14.1 commit 9a95672578fa064d71ddd54fad2ce5027a310b3a.
+- **Sources:** GRE JSON blob b90726fbdc2425c0aed6b7a7830b1d73ae3eb05c; GRE Audit 29 blob f14d5b863c390714b7c543d6c53255ba3c1dce90; SDK upgrades data blob c63e315bf709c201fbc45e6deb220b66918fdf93, save reader blob 5ac69982cd1a7e67e5093501326b7dae9e31d11a, catalog resolver blob 84c60bad71d4823c9798ddcc8869d7acfda867d5, knowledge compartment blob 383d8c91ead63c977068a6776994d5ebfa63ec6c, and chip enum source blob 2c9e6855c0e3c3dc2bc1eaf431bb46fb3070aceb.
+- **Reconciliation:** five GRE declaration claims and 56 approved SDK claims remain persisted. The 56 SDK decisions span three packets (24 + 25 + 7); no additional MyTower Guardian page/source was present in the inspected TestAccount tree. Current D12 claim count remains 61.
+- **Quality gaps:** GRE field-type references are unresolved (0/1,274); method return references 847/858 and parameter references 324/404 are resolved. Full per-level SDK values/costs for 18 upgrade tracks are present in source but are not represented as raw catalog claims; the selected existing catalog staging adapter does not include Guardians and no D12 catalog batch workflow exists. No new adapter or staging file was created. CLM-D12-SDK-014 has an inconsistent subject key (saveEnumOmitsScout) while the claim text/source assertion says Scout is present; it remains unchanged pending a supported correction path.
+- **Validation:** saved D12 integrity audit PASSED_WITH_WARNINGS, 0 errors, 6,416 warnings, 3,988 info. The subsequent full GKB validator at 5,466 claims passed 49/49 with 0 failed; no D12 claim files changed during that run.
+- **Counts:** D12 61 → 61; total GKB 5,466 → 5,466; net new persisted D12 claims 0.
+- **Next action:** begin Domain 13 Perks. Reconcile the existing 134 claims against current GRE, MyTower, and pinned SDK evidence, including the previously targeted user-provided Perks claim and any outstanding post-closure source additions.
 
