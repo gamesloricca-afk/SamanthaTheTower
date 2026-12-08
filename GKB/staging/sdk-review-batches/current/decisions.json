@@ -161,5 +161,5 @@
       }
     }
   ],
-  "note": "Prepared from the correct staged assertion IDs and exact pinned SDK source context. This batch is staged for the existing controlled-import workflow; it is not a canonical publisher preview and does not claim publication or persistence. Added one previously omitted per-bot maxUpgradeLevel assertion for Thunder Bot, node 204 assertion 002; all four earlier decisions are preserved."
+  "note": "Prepared from the correct staged assertion IDs and exact pinned SDK source context. This batch is staged for the existing controlled-import workflow; it is not a canonical publisher preview and does not claim publication or persistence. Added one previously omitted per-bot maxUpgradeLevel assertion for Thunder Bot, node 204 assertion 002; all four earlier decisions are preserved. Retry after first publisher attempt 48113391063: preview, normalization, publisher and validation succeeded (1 created, 3 skipped, 0 rejected; 0 validation test failures), but its push was rejected because concurrent commit 5c52ee01be8c8b61b05927b5d88c85638424b8ef advanced GKB. No canonical claim was persisted by that failed push; re-run the same reviewed decisions against the current GKB head."
 }
