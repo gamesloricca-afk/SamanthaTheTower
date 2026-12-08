@@ -609,3 +609,12 @@ The Owner has declared the remaining 211 P1–P3 MyTower route checks complete a
 [Help.md](Help.md#perks--owner-provided-help-transcription--2026-12-08) now records the owner-provided Perks article notes: pick timing, offer generation, perk groups and eligibility, labs, auto-pick, priority and bans, First Perk Choice, stacking, special perks, tournaments and testing tools. [Data.md](Data.md#perks--help-reference-update) indexes the reference.
 
 **Provenance:** USER-PROVIDED / EXTERNAL-UNVERIFIED. The live Help page was not independently retrieved in this update. No external values were substituted, no new files were created, and no canonical GKB publication is implied.
+
+
+## Owner-provided Help references — Enemies and Waves and full Tower Stats — 2026-12-08
+
+[Help.md](Help.md#enemies-and-waves--owner-provided-help-transcription--2026-12-08) now contains the owner-provided Enemies and Waves article, covering wave timing, enemy scaling, spawn mechanics, bosses, protectors, elites, fleets, skips, conditions and Simulator testing.
+
+[Help.md](Help.md#tower-stats--full-owner-provided-help-transcription--2026-12-08) expands the earlier condensed Tower Stats notes with attack/defense formulas, targeting, crits, range, DPM, projectiles, Rend, orbs, mines, thorns, knockback, shockwave, frame rate, health, mitigation order, Defense %, wall, lifesteal, packages, life savers and eHP/eRec. [Data.md](Data.md#enemies-and-waves--help-reference-update--2026-12-08) indexes both.
+
+Provenance: both article texts were supplied by the repository owner on 2026-12-08; live pages were not independently retrieved. USER-PROVIDED / EXTERNAL-UNVERIFIED; no game version is inferred. Protector Thorns and Damage Taken order remain unresolved source-specific reports. No canonical GKB publication is implied.
