@@ -95,7 +95,10 @@ async function main() {
     { domain: 'Perks', exportName: 'PERK_LABS', sourceRef: 'thetowersdk/data#PERK_LABS', records: data.PERK_LABS },
     { domain: 'Perks', exportName: 'PERK_CHOICE_FACTS', sourceRef: 'thetowersdk/data#PERK_CHOICE_FACTS', records: data.PERK_CHOICE_FACTS },
     { domain: 'Perks', exportName: 'STANDARD_PERK_MATH_FACTS', sourceRef: 'thetowersdk/data#STANDARD_PERK_MATH_FACTS', records: data.STANDARD_PERK_MATH_FACTS },
-    { domain: 'Perks', exportName: 'RANDOM_UW_PERK_STATS', sourceRef: 'thetowersdk/data#RANDOM_UW_PERK_STATS', records: data.RANDOM_UW_PERK_STATS }
+    { domain: 'Perks', exportName: 'RANDOM_UW_PERK_STATS', sourceRef: 'thetowersdk/data#RANDOM_UW_PERK_STATS', records: data.RANDOM_UW_PERK_STATS },
+    { domain: 'Vault', exportName: 'VAULT_V29_POWER', sourceRef: 'thetowersdk/data#VAULT_V29_POWER', records: [data.VAULT_V29_POWER] },
+    { domain: 'Vault', exportName: 'VAULT_V29_HARMONY', sourceRef: 'thetowersdk/data#VAULT_V29_HARMONY', records: [data.VAULT_V29_HARMONY] },
+    { domain: 'Vault', exportName: 'VAULT_V29_ENEMY', sourceRef: 'thetowersdk/data#VAULT_V29_ENEMY', records: [data.VAULT_V29_ENEMY] }
   ];
   const report = buildSdkDomainCatalogStaging({
     catalogs: catalogSpecs,
