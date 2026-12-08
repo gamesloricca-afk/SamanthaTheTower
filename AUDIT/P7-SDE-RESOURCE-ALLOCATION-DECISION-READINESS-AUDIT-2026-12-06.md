@@ -560,3 +560,12 @@ Validation: SJI CI run 48132082594 passed **14/14**. SDE CI run for latest valid
 - The SDE test includes a cross-branch SJI → SDE handoff assertion for the ten-run CPH fact and the ≥10× alternative Lab suggestion.
 - The SDE test also confirms an unverified GKB cost is accepted as a provisional hypothesis while feasibility remains indeterminate; this does not convert that cost into a verified fact or falsely declare it affordable.
 - These are CI/synthetic results only. No real player export, live Samantha workflow, or production acceptance is claimed.
+
+
+### 18.2 Recency ordering correction and final rerun
+
+TowerSDK source confirms it reads the serialized BattleHistory live list but does not document that the list is newest-first. SJI therefore must not assume array order represents recency. It now sorts the purchase window by the actual BattleHistory battleDate field when all eligible runs have valid dates; otherwise it preserves source order but marks ordering as source_order_unverified. Snapshot/import time is not substituted for a run's battle date.
+
+- SJI HEAD 320675bd8e167c38f10211a5ebaf5013e7cb7146: run 48134058668, **14/14 PASS**.
+- SDE HEAD 819ae48c55554b23c907ba6f7fd0fb28bb244f39: rerun 48133792482, **62/62 PASS**. Job log confirms it checked out exact SJI HEAD 320675bd8e167c38f10211a5ebaf5013e7cb7146.
+- Where BattleHistory dates are absent, the CPH result is explicitly marked ordering-unverified; the recommendation remains a provisional hypothesis rather than a false claim of exact recency.
