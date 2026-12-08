@@ -103,3 +103,66 @@ Two material source differences were identified from the persisted Towerstats fa
 **Source-scope omission, not an automatic conflict:** Towerstats' Black Hole Digestor text omits the caveat that free upgrades cannot increase Tower Range. The pinned SDK and MyTower Help include that caveat. Preserve the omission without inferring a contradiction.
 
 The 27-row rarity-array crosswalk is complete; the semantic effectTemplate/baseEffect crosswalk remains partial. No canonical effect template or rarity value was overwritten, and no source winner was selected.
+
+
+## Semantic effect-template / baseEffect crosswalk — 2026-12-08
+
+Compared all 27 Towerstats rows against the canonical compact catalog and pinned SDK 0.14.1 descriptions. The four exact-string matches and the remaining wording variants were reviewed for meaning rather than treated as automatic conflicts.
+
+| Family | Module | Result |
+|---|---|---|
+| Cannon | Astral Deliverance | ALIGNED |
+| Cannon | Being Annihilator | ALIGNED |
+| Cannon | Death Penalty | ALIGNED |
+| Cannon | Havoc Bringer | ALIGNED |
+| Cannon | Shrink Ray | ALIGNED |
+| Cannon | Amplifying Strike | ALIGNED |
+| Cannon | Gilded Sniper | ALIGNED; percentage-scale display versus SDK fractional storage |
+| Armor | Anti-Cube Portal | ALIGNED |
+| Armor | Negative Mass Projector | ALIGNED |
+| Armor | Wormhole Redirector | ALIGNED |
+| Armor | Space Displacer | ALIGNED |
+| Armor | Sharp Fortitude | ALIGNED |
+| Armor | Orbital Augment | OPEN — damage basis differs |
+| Armor | Sentry Protocol | ALIGNED |
+| Generator | Singularity Harness | ALIGNED |
+| Generator | Galaxy Compressor | OPEN — Poison Swamp scope differs |
+| Generator | Pulsar Harvester | ALIGNED |
+| Generator | Black Hole Digestor | ALIGNED; Towerstats omits temporary-duration and no-Tower-Range-upgrade caveats |
+| Generator | Project Funding | ALIGNED |
+| Generator | Restorative Bonus | ALIGNED |
+| Generator | Infinity Threshold | ALIGNED |
+| Core | Om Chip | ALIGNED |
+| Core | Harmony Conductor | ALIGNED |
+| Core | Dimension Core | ALIGNED |
+| Core | Multiverse Nexus | ALIGNED; rarity offsets 20/10/1/-10 match all three sources |
+| Core | Magnetic Hook | ALIGNED |
+| Core | Primordial Collapse | ALIGNED |
+
+**Result:** 25 semantically aligned rows, two OPEN source differences, one canonical/SDK module absent from the Towerstats page (Tactical Barrage). Black Hole Digestor's missing caveats are treated as source-scope omissions, not contradictions.
+
+### Six SDK baseEffect fields
+
+- Being Annihilator — next five shots are guaranteed Super Crits; aligns with Towerstats.
+- Shrink Ray — 1% hit trigger; aligns with Towerstats.
+- Amplifying Strike — 5x Tower damage after Boss/Elite/Fleet defeat; aligns with Towerstats.
+- Sharp Fortitude — each subsequent Thorns hit adds 1% damage; aligns with Towerstats.
+- Singularity Harness — Flame Bot hits cause double damage; aligns with Towerstats.
+- Tactical Barrage — doubles Smart Missile Radius and Amplifier lab bonuses; absent from Towerstats, but the same base-effect concept is described in MyTower Help.
+
+The canonical compact catalog has no separate `baseEffect` property; the comparison does not flatten these SDK fields into a new canonical field.
+
+### Open source differences
+
+1. **Orbital Augment — CNF-D09-ORBITAL-AUGMENT-DAMAGE-BASIS**
+   - SDK and canonical catalog: each Electron deals 10% of wave health.
+   - Towerstats: 15% of enemy remaining health, quartered against bosses and fleets.
+   - MyTower glossary: a share of enemies' remaining health, without a numeric value.
+   - Preserve each statement; no winner or live-game behavior is selected.
+
+2. **Galaxy Compressor — CNF-D09-GALAXY-COMPRESSOR-POISON-SWAMP-EXCLUSION**
+   - SDK and canonical catalog: all Ultimate Weapons, with no stated Poison Swamp exception.
+   - Towerstats and MyTower Help: Poison Swamp is excluded.
+   - Preserve the scope difference; no winner or live-game behavior is selected.
+
+No canonical catalog value, claim, or source metadata was overwritten. The unique-catalog provenance gap and the separate Towerstats 27-versus-28 coverage conflict remain OPEN.
