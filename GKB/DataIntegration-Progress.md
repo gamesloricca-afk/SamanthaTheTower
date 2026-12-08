@@ -1075,3 +1075,14 @@ The PR Regression and canonical integrity results validate the 5,522-claim GKB i
 - Recounted claim JSON files on branch `GKB`: **5,535**. No canonical claim file, registry, schema, adapter, or workflow was changed in this intake.
 - Phase accounting for this intake: account-export review 1; supplementary-repository inspection 1; claims extracted for canonical ingestion 0; staged 0; reviewed for publication 0; validated 0; published 0; persisted 0.
 - Next action: continue from the completed 20-domain baseline when a new in-scope MyTower.App, GRE, or pinned TheTowerSDK@0.14.1 snapshot is available. Treat Tower Idle Toolkit as a separate source-governance candidate rather than silently expanding the four-source integration scope.
+
+
+## Post-intake CI results — 2026-12-09
+
+The following workflows completed against progress/intake commit `ef042240a4ad1b18e4666cde71298efd4b533aaf`:
+
+- **GKB PR Regression** run `48149535086`: SUCCESS. The `gkb-regression` job completed successfully; the consolidated GKB validation step and canonical integrity audit step both succeeded. The run metadata inspected here does not expose a numeric pass/fail total, so no new 49/49 figure is asserted.
+- **GKB Origin and SDK Compatibility Tests** run `48149535073`: SUCCESS; `gkb-origin` job completed successfully.
+- **GRE Structural Metadata Inventory** run `48149535168`: SUCCESS; `gre-structural-inventory` job completed successfully.
+
+These workflows validate the documentation/intake commit and current pipeline checks; they do not represent a new canonical claim publication. Canonical claim inventory remains 5,535, with zero claims added by this intake.
