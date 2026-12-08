@@ -133,6 +133,7 @@ test("official TowerSDK export adapter maps exact BattleHistory fields and exclu
   assert.equal(accountContext.status,"partial");
   assert.equal(accountContext.facts.find(x=>x.field==="coins_per_hour").value,1500);
   assert.equal(accountContext.facts.find(x=>x.field==="reservedCoins").state,"missing");
+  assert.ok(accountContext.evidenceSources.some(x=>x.ref===adapted.accountEvidenceRef&&x.owner==="SJI"));
 });
 
 test("official export adapter fails closed when serialized BattleHistory size is absent", () => {
