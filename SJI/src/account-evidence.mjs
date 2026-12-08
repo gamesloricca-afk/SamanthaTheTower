@@ -195,13 +195,34 @@ function readLiveList(value) {
   return { status: "present", items: items.slice(0, value._size) };
 }
 
-function finiteSaveNumber(value) {
+function finiteSaveNumber(value, seen = new Set()) {
   if (typeof value === "number" && Number.isFinite(value)) return value;
+  if (typeof value === "bigint") {
+    const parsed = Number(value);
+    return Number.isFinite(parsed) ? parsed : null;
+  }
   if (typeof value === "string" && value.trim() !== "") {
     const parsed = Number(value.trim());
     if (Number.isFinite(parsed)) return parsed;
   }
+  if (!value || typeof value !== "object" || seen.has(value) || seen.size >= 32) return null;
+  seen.add(value);
+  if (Object.hasOwn(value, "__value")) return finiteSaveNumber(value.__value, seen);
+  if (Object.hasOwn(value, "value__")) return finiteSaveNumber(value.value__, seen);
+  if (Object.hasOwn(value, "mantissa") && Object.hasOwn(value, "exponent")) {
+    const mantissa = finiteSaveNumber(value.mantissa, seen);
+    const exponent = finiteSaveNumber(value.exponent, seen);
+    if (mantissa === null || exponent === null) return null;
+    const parsed = mantissa * (10 ** exponent);
+    return Number.isFinite(parsed) ? parsed : null;
+  }
   return null;
+}
+
+function readSdkBoolean(value) {
+  if (typeof value === "boolean") return value;
+  const numeric = finiteSaveNumber(value);
+  return numeric === 1 ? true : numeric === 0 ? false : null;
 }
 
 function normalizeSdkDurationMagnitude(abs, forceTicks = false) {
@@ -292,7 +313,7 @@ export function adaptTheTowerSdkOfficialExport(parsedRoot, {
     const timeField = firstPresentValue(entry, ["realTime", "realTimeThisRound", "gameplayTimeThisRound"]);
     const coinsRaw = coinsField.value;
     const timeRaw = timeField.value;
-    const tournament = entry.isTournament;
+    const tournament = readSdkBoolean(entry.isTournament);
     return {
       runId: entry.battleDate != null ? String(entry.battleDate) : `battleHistory:${index}`,
       runType: tournament === true ? "TOURNAMENT" : tournament === false ? "FARMING" : "UNKNOWN",
@@ -303,8 +324,8 @@ export function adaptTheTowerSdkOfficialExport(parsedRoot, {
       provenanceRef: accountEvidenceRef,
       rawIndex: index,
       sourceFields: {
-        coinsEarned: Object.hasOwn(entry, "coinsEarned") ? "coinsEarned" : "coinsEarnedThisRound",
-        realTime: Object.hasOwn(entry, "realTime") ? "realTime" : Object.hasOwn(entry, "realTimeThisRound") ? "realTimeThisRound" : "gameplayTimeThisRound",
+        coinsEarned: coinsField.key,
+        realTime: timeField.key,
         isTournament: typeof tournament === "boolean" ? "isTournament" : null
       }
     };
@@ -313,6 +334,8 @@ export function adaptTheTowerSdkOfficialExport(parsedRoot, {
   const coinsValue = coinsPresent ? finiteSaveNumber(parsedRoot.coins) : null;
   return {
     status: "adapted",
+    snapshotRef,
+    observedAt,
     saveFormatVersion,
     sdkVersion,
     sdkCommit,
