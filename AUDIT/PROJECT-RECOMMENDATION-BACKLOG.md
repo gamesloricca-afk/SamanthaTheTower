@@ -970,3 +970,15 @@ The follow-up source trace in `TestAccount/SJI-staging/SJI-STATIC-FIELD-CATALOG-
 | Match pinned TowerSDK BattleHistory duration reader | SJI | IMPLEMENTED / 13-TEST PASS | Validate against authorized official export |
 | Re-run SJI → SDE module integration on latest SJI HEAD | SDE | SYNTHETIC MODULE PASS | Run `48124427955`, attempt 2; 59/59; job log verifies exact SJI HEAD checkout |
 | Full account decision acceptance | AUDIT | OPEN | Real export, verified reservation, version-eligible costs and survival evidence |
+
+
+## 2026-12-09 — Lab purchase decision simplification
+
+| Item | Owner | Status | Closure condition |
+|---|---|---|---|
+| Ten newest eligible farming-run CPH mean | SJI | IMPLEMENTED / 14-TEST PASS | Compare with authorized live account BattleHistory |
+| GKB Lab cost ÷ ten-run CPH heuristic | SDE | IMPLEMENTED / latest CI pending final confirmation | End-to-end decision request consumes GKB prices and SJI rate |
+| ≥10× alternative Lab suggestion | SDE | IMPLEMENTED | Confirm Samantha presentation shows alternative and ratio |
+| Registered unverified GKB costs as provisional hypotheses | SDE | IMPLEMENTED | UI must retain unverified label and uncertainty |
+| Remove reservation dependency from Lab price/CPH heuristic | SDE | IMPLEMENTED BY SEPARATE ASSESSMENT | Do not conflate with wallet balance affordability |
+| Full account decision acceptance | AUDIT | OPEN | Authorized live export and end-to-end Samantha runtime |
