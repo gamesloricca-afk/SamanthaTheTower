@@ -157,7 +157,7 @@ jobs:
 
       - name: Publish through the existing canonical publisher
         working-directory: GKB/runtime
-        run: npm run publish:canonical -- --publish ../staging/gre-domain-09-modules-followup-01/gre-controlled-import-preview.json --report ../reports/gre-domain-09-followup-01-publish-report.json
+        run: npm run publish:canonical -- --publish ../staging/gre-domain-09-modules-followup-01/gre-controlled-import-preview.json --report ../reports/gre-domain-09-followup-01-conflict-publish-report.json
 
       - name: Verify publisher results
         working-directory: GKB/runtime
@@ -165,7 +165,7 @@ jobs:
           node --input-type=module <<'NODE'
           import fs from 'node:fs';
           import assert from 'node:assert/strict';
-          const report = JSON.parse(fs.readFileSync('../reports/gre-domain-09-followup-01-publish-report.json', 'utf8'));
+          const report = JSON.parse(fs.readFileSync('../reports/gre-domain-09-followup-01-conflict-publish-report.json', 'utf8'));
           assert.equal(report.summary.created, 1);
           assert.equal(report.summary.skipped, 9);
           assert.equal(report.summary.rejected, 0);
@@ -188,7 +188,7 @@ jobs:
           import {auditCanonicalIntegrity} from '../adapter/canonical-integrity-audit.mjs';
           import {searchCanonicalClaims} from '../adapter/canonical-search.mjs';
           const audit = auditCanonicalIntegrity();
-          fs.writeFileSync('../reports/gre-domain-09-followup-01-integrity-audit.json', JSON.stringify(audit, null, 2)+'\n');
+          fs.writeFileSync('../reports/gre-domain-09-followup-01-conflict-integrity-audit.json', JSON.stringify(audit, null, 2)+'\n');
           assert.equal(audit.summary.errors, 0, JSON.stringify(audit.findings.filter(x => x.severity === 'ERROR'), null, 2));
           const domain = searchCanonicalClaims({domain:'modules', limit:100});
           assert.ok(domain.results.some(x => x.claimId === 'CLM-D09-GRE-009'));
@@ -212,7 +212,7 @@ jobs:
           git add GKB/domains/modules/claims/CLM-D09-GRE-009.json GKB/domains/modules/claims/CLM-D09-GRE-010.json
           git add GKB/reports/gre-domain-09-conflict-register-2026-12-01.json
           git add GKB/staging/gre-domain-09-modules-followup-01 GKB/staging/gre-import/decisions-d09-d1918c66.jsonl
-          git add GKB/reports/gre-domain-09-followup-01-publish-report.json GKB/reports/gre-domain-09-followup-01-integrity-audit.json
+          git add GKB/reports/gre-domain-09-followup-01-conflict-publish-report.json GKB/reports/gre-domain-09-followup-01-conflict-integrity-audit.json
           git rm GKB/staging/gre-import/publish-d09-followup-01.json
           git commit -m "data(GKB): publish GRE Domain 09 merge conflict claim"
           git push origin HEAD:GKB
