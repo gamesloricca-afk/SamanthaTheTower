@@ -22,6 +22,9 @@ const staging = {
     ]},
     { domain: 'Perks', sourceRef: 'sdk/data#ALL_PERKS', recordCount: 1, records: [
       { sourceIndex: 0, rawRecord: { perk: 'x1.20 Max Health' } }
+    ]},
+    { domain: 'Vault', sourceRef: 'sdk/data#VAULT_V29_POWER', recordCount: 1, records: [
+      { sourceIndex: 0, rawRecord: { categories: [{ name: 'Attack' }], upgrades: [{ name: 'Damage', levelCosts: [10,20] }] } }
     ]}
   ]
 };
@@ -30,12 +33,14 @@ const result = buildSdkDataCatalogCrosswalk({
 });
 assert.equal(result.status, 'PASSED');
 assert.equal(result.scope.graphNodeCount, 5);
-assert.equal(result.summary.domainSummary.length, 4);
+assert.equal(result.summary.domainSummary.length, 5);
 assert.equal(result.records[0].domainCandidates[0].status, 'EXACT_SOURCE_ID_MATCH');
 assert.equal(result.records[0].domainCandidates[0].candidates[0].matchMethods.includes('EXACT_LABEL'), true);
 assert.equal(result.records[1].domainCandidates[1].status, 'EXACT_SOURCE_ID_MATCH');
 assert.equal(result.records[2].domainCandidates[2].status, 'EXACT_LABEL_CANDIDATE');
 assert.equal(result.records[3].domainCandidates[3].status, 'EXACT_LABEL_CANDIDATE');
+assert.equal(result.records[0].domainCandidates[4].status, 'UNMATCHED');
+assert.equal(result.records[0].domainCandidates[4].candidateCount, 0);
 assert.equal(result.records[4].domainCandidates.every(item => item.status === 'UNMATCHED'), true);
 assert.equal(result.summary.nodeCountWithAtLeastOneCandidate, 4);
 assert.equal(result.policy.canonicalIdsCreated, false);
