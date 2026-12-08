@@ -1291,3 +1291,14 @@ No player data or runtime change. Samantha remains NOT OPERATIONAL.
 | SJI → SDE latest-head handoff | SYNTHETIC MODULE PASS | SDE run `48124427955`, attempt 2; 59/59; log confirms checkout of SJI HEAD `c17187c7b42dc58b8b2a4ff4653cfac1cdb6a621` | Live account acceptance |
 | Full account acceptance | OPEN | Synthetic-only tests | Real export, reservation evidence, eligible CF costs and survival effects |
 | Samantha operational readiness | NOT OPERATIONAL | No production trace | Full end-to-end acceptance |
+
+
+## 2026-12-09 — Simplified Lab purchase assessment
+
+| Workstream | Status | Evidence | Remaining |
+|---|---|---|---|
+| SJI ten-run CPH | IMPLEMENTED / 14-TEST PASS | Mean CPH over up to ten newest eligible farming runs; run 48132082594 | Validate against authorized live export |
+| SJI → SDE purchase-rate handoff | IMPLEMENTED | coins_per_hour_10_run account fact | Actual player data acceptance |
+| SDE Lab price/CPH rule | IMPLEMENTED / CI PENDING FINAL HEAD | ≥10× threshold suggests another priced Lab or deferral | Final latest-head CI and end-to-end caller integration |
+| Provisional GKB hypothesis costs | ENABLED | Registered unverified GKB costs accepted without status promotion | Ensure UI clearly labels provisional source status |
+| Full Samantha runtime | OPEN / NOT OPERATIONAL | Module-level tests only | Actual upload → GKB → SDE → recommendation acceptance |
