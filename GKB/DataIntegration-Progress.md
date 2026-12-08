@@ -927,3 +927,89 @@ Domain 09 — Modules has now been re-reviewed, populated where evidence permits
 - **Remaining gaps:** ad-gem, Daily Mission coin and Mythic-Key discrepancies remain unresolved; Guild Store item pricing/limits/rotation are not sourced; Fetch coin formula still needs version-matched independent verification; complete currency routes should continue to be reconciled source-by-source rather than collapsed into one matrix. MyTower page version/date remains unspecified. Domain 16 remains active.
 - **Branch boundary:** GKB HEAD before this progress update was `bf99c3fb6a0887702fe0f553bd1a89a2b45f6c3f`; main remains `eecda8f5d782496286fc04be671e586ca962ff0f`; TestAccount remains `45c4992d5e696796e239b744304cb8472d8afba2`. No changes were made to main or TestAccount.
 - **Next action:** continue Domain 16 from the remaining currency/Guild/Fetch evidence gaps, preserve the three explicit conflicts, finish cross-domain routing and close Domain 16 only after the remaining reconciliation, validation and gap documentation are complete.
+
+
+---
+
+# Domains 16–20 — final source-snapshot reconciliation and closure — 2026-12-09
+
+## Session preflight and branch boundaries
+
+- Re-read the complete `GKB/DataIntegration-Plan.md` and this complete progress file before resuming.
+- Repository: `gamesloricca-afk/SamanthaTheTower`.
+- GKB branch before this progress update: `ff19d49c30af9ff05f7c60f0d502ba3a44ef458d` (the preceding commit adds the Domain 16 revalidation addendum to its existing closure report).
+- TestAccount HEAD: `45c4992d5e696796e239b744304cb8472d8afba2`.
+- main HEAD: `eecda8f5d782496286fc04be671e586ca962ff0f` — unchanged; no writes to main or TestAccount.
+- SDK pinned target: `thetowersdk@0.14.1`, exact release commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`. The package manifest at that commit declares version 0.14.1.
+- Current canonical inventory at pre-update GKB HEAD: **5,522 claim files**. Domain counts: D16=80, D17=83, D18=13, D19=11, D20=27.
+- Existing 20-domain registry, schemas, source registry, staging/review pipeline, duplicate guard, publisher, and validators were retained. No new adapter, workflow, schema, or domain was created.
+
+## Domain 16 — Economy and Progression
+
+**Disposition: CLOSED FOR INSPECTED SOURCE COVERAGE; unresolved source conflicts and verification gaps retained.**
+
+- Revalidated GRE Domain 16 JSON/Markdown at TestAccount HEAD: JSON blob `d8aec98a2202730a667668940c1e7f090c016466`; Markdown blob `6fd94cdfa4966975440c81fdffade89461ba66ed`.
+- Re-read MyTower `Files/Economy.md` blob `9b74a41fe6b68b6e4f1812a1edac33dc79fc3f43`, Farm tracker reference blob `dd7ea5d877070805f1c7cd7a7e07bae73dc067f1`, the six GRE canonical claims, all 53 SDK claims, all four legacy claims, and the 17 MyTower canonical claims.
+- Current D16 composition: 6 GRE + 53 SDK + 4 legacy + 17 MyTower = **80**. No new D16 claim was published in this revalidation; the five MyTower follow-up claims were already persisted by commit `9888df4b2cca39d6ace9c572d1ac7d121156217a`.
+- The five-claim MyTower follow-up batch had 5 `NEW_CANDIDATE`, 0 exact duplicates, 0 version variants, 0 same-subject matches, 0 potential text matches, and 0 invalid records; publisher run `48135016497` succeeded and all five files were fetched back. Historical publication validation: 49/49 PASS, 0 failed; provenance audit PASS; PR Regression, GRE Structural Inventory, and Origin/SDK Compatibility runs SUCCESS.
+- Cross-source reconciliation preserved corroborating/complementary source records without merging provenance. Open conflicts remain: Ad Gems; Daily Mission coin rewards; Legend-only versus Legend+Mythic Key sources. Fetch coin-find formulas remain distinct source models. Guild Store offer categories are recorded, but prices/limits/rotation are unknown. The 30-player tournament bracket, highest-wave placement, 14-day/8-day event schedule, and SDK currency-source statements remain source-attributed and EXTERNAL-UNVERIFIED.
+- Cross-domain routing retained: Fetch odds/caps and Guardian-chip mechanics → D12; Daily Mission Shards lab scaling → D08; module/reroll-shard drops → D09 and/or D02; farming-tier recommendations → D18.
+- Detailed evidence, claim IDs, provenance, conflicts, and gaps are appended to the existing report `GKB/reports/domain-16-economy-progression-closure-2026-12-02.md` (report update commit `ff19d49c30af9ff05f7c60f0d502ba3a44ef458d`).
+- Remaining gaps: no independent version-matched live-game verification; MyTower page version/date unspecified; three reward/source conflicts remain open; Guild Store pricing/limits/rotation unavailable; Fetch formula needs independent version-matched validation; GRE metadata v39 is not a public game release; SDK graph context is not a verified applicable game version.
+
+## Domain 17 — Formulas and Calculations
+
+**Disposition: CLOSED FOR INSPECTED SOURCE COVERAGE; Protector Thorns conflict remains OPEN.**
+
+- GRE source at current TestAccount HEAD: `GRE/2/17_formulas_calculations.json` blob `b6cc574abe109730d7140ca8525a8d14e071144a`; Markdown blob `c1f59ee05f28e1f0289f9283526d3414a5caf72a`. SDK remains pinned to the version/commit above.
+- Current canonical composition: 3 GRE + 79 SDK + 1 Game Vault source claim = **83**. Existing GRE publisher report records 3 created, 0 skipped, 0 rejected. Existing SDK review batches and corrections are retained; no claims were republished in this revalidation.
+- Prior review reconciliation: initial D17 review recorded 63 source assertions, 56 new approvals, 7 deferred items, 6 exact duplicates, 1 same-subject review, and 3 conflict records; corrected publication/second-pass batches populated the 79 SDK IDs. The internal Free Upgrades 0.9075 cap discrepancy was reconciled within the pinned SDK source and remains EXTERNAL-UNVERIFIED, not an open canonical conflict.
+- The Protector Thorns conflict remains explicit: `CLM-D17-SDK-042` records code-origin 30%; `CLM-D17-SDK-043` records wiki-origin 60%; both remain CONFLICTING and reference `GKB-CONFLICT-D17-THORNS-PROTECTOR-PENALTY-001`. The separate Game Vault claim `CLM-D17-GAMEVAULT-PROTECTOR-001` also reports 60%, but it is a community source and does not establish a winner. No source was selected.
+- Remaining gaps: SDK formula models are not independently validated against a current live build; GRE method/field declarations do not prove implementation/order; applicable game version remains unassigned; Thorns 30%/60% remains unresolved.
+
+## Domain 18 — Strategies and Build Interactions
+
+**Disposition: CLOSED FOR INSPECTED SOURCE COVERAGE; source-model limits retained.**
+
+- GRE source at current TestAccount HEAD: `GRE/3/18_strategy_interactions.json` blob `2cf4d5b8867bea26919d3a228a44da8a44a0c35b`; Markdown blob `a90be9f89548c40f5b8e973a0ee1ad2f67acf419`.
+- Current canonical composition: 2 GRE + 10 SDK + 1 Tower Hub = **13**. Existing GRE publisher report records 2 created, 0 skipped, 0 rejected. SDK review packet records 10 approvals, 0 deferrals, 0 rejections, and no exact duplicates/conflicts. Tower Hub follow-up claim `CLM-D18-TOWERHUB-CF-CAP-001` is separately persisted as EXTERNAL-UNVERIFIED.
+- Reconciliation preserves the SDK's community build-target grammar and slow model as source-specific claims, not a game-native build mode or universal build recommendation.
+- Scope distinction retained: the SDK model's 75% Chrono Field own-stat maximum and Tower Hub's 90% cap statement in the Assist Module sub-effect context are not collapsed into one cap. The Tower Hub statement does not, by itself, establish that every slow source is additive or that the SDK's own-stat maximum is 90%.
+- Remaining gaps: no independent live-game verification of target reachability, quantity flooring, slow stacking, or version applicability; GRE preset-manager declarations do not establish full runtime application order.
+
+## Domain 19 — Game Version History
+
+**Disposition: CLOSED FOR INSPECTED SOURCE COVERAGE; one mislabeled SDK aggregate remains deferred.**
+
+- GRE source at current TestAccount HEAD: `GRE/3/19_version_history.json` blob `7a3617f564b7a7e4b301b1bc61fbb5da95aec8a3`; Markdown blob `b62d58dc84b065fb91983f9cb577cd1968e38a00`.
+- Current canonical composition: 4 GRE + 7 SDK = **11**. Existing GRE publisher report records 4 created, 0 skipped, 0 rejected. SDK review packet records 8 assertions, 7 approved, 1 deferred, 0 rejected.
+- Reconciliation retained the generated SDK patch-note archive count of 246 alongside its stale prose-comment count of 232; 184 records explicitly state a version. The archive's earliest recorded post date is 2021-07-15, not proof of the game's first release. The deferred `distinctVersions` predicate is a mislabeled count of notes with explicit versions already represented by `CLM-D19-SDK-003`; no duplicate claim was created.
+- GRE `VERSION_NUMBER=1301`, `VERSION_UPDATE_NOTES=642`, `CURRENT_DATA_VERSION=35`, and SaveType enum numeric values remain decoded candidates; no public game release is inferred from them.
+- Remaining gaps: remote VersionLockManager behavior, save migration/cloud merge semantics, mapping of decoded constants to public releases, and independent verification of SDK archive/parser behavior.
+
+## Domain 20 — Experimental and Community Knowledge
+
+**Disposition: CLOSED FOR INSPECTED SOURCE COVERAGE; internal Dissonance wording mismatch and source-version gaps retained.**
+
+- GRE source at current TestAccount HEAD: `GRE/3/20_experimental_community.json` blob `ec73023f67a120de1dddc55daf09aa2b798c074c`; Markdown blob `4ff49a9775245f00fb12c08cf66cda1c75221f25`.
+- Current canonical composition: 5 GRE + 20 SDK + 2 Tower Hub = **27**. Existing GRE publisher report records 5 created, 0 skipped, 0 rejected. SDK review packet records 20 approvals, 0 deferrals, 0 rejections, and no exact duplicates/conflicts in that packet. The two Tower Hub follow-up claims remain EXTERNAL-UNVERIFIED and retain their page snapshot date (2026-07-29).
+- GRE's first four Dissonance claims are VERIFIED only for metadata declaration/shape; the decoded DissonanceType enum values remain EXTERNAL-UNVERIFIED.
+- Tower Hub Dissonant Boost claim records its Wave 5,000 caps and exponent 1.75; the Dissonance Echo claim records cross-tier carry and starting 0.5%. These remain separate community-source claims, not proof of live-game behavior.
+- SDK internal wording mismatch retained: the Dissonance Echo summary says lower tiers, while the tier-range disambiguation/code model says all other tiers. `CLM-D20-SDK-019` and `CLM-D20-SDK-020` remain separate; no silent rewrite or invented conflict winner.
+- Remaining gaps: Dissonance unlock, curve, caps, and Echo values lack independent version-matched game validation; GRE remote-data declarations do not establish server-side values; SDK's v28.0.3 sheet context is not automatically assigned as applicable game version.
+
+## Consolidated outcome — Domains 16–20
+
+| Domain | Claims at current GKB HEAD | New persisted claims in this revalidation | Disposition |
+|---|---:|---:|---|
+| 16 Economy and Progression | 80 | 0 | CLOSED with three open reward/source conflicts and documented gaps |
+| 17 Formulas and Calculations | 83 | 0 | CLOSED with open Protector Thorns conflict |
+| 18 Strategies and Build Interactions | 13 | 0 | CLOSED with source-model scope limitations |
+| 19 Game Version History | 11 | 0 | CLOSED with one deferred mislabeled aggregate |
+| 20 Experimental and Community Knowledge | 27 | 0 | CLOSED with Dissonance wording mismatch documented |
+| **Total** | **214** | **0** | **Domains 16–20 processed and closed for inspected source snapshots** |
+
+- Canonical total before/after this revalidation: **5,522 → 5,522**. No claim file was created, overwritten, or deleted during this revalidation. The five Domain 16 MyTower follow-up claims are already included in the current 5,522 inventory and were published earlier by commit `9888df4b2cca39d6ace9c572d1ac7d121156217a`.
+- Planning/extraction/staging/review/publication/persistence for this revalidation: existing claims and source records were re-read and reconciled; no new claim batch was staged or published. New claims persisted in this revalidation = 0.
+- The GKB PR Regression workflow is triggered by this progress update. The prior Domain 16 publication's 49/49 validation is historical; do not treat it as a fresh validator result for the current documentation commit. Record and verify the workflow result before reporting final completion.
+- **Domain order:** Domains 16–20 are now processed in the required order, with each domain's remaining evidence gaps and source conflicts documented. No domain was added or skipped.
