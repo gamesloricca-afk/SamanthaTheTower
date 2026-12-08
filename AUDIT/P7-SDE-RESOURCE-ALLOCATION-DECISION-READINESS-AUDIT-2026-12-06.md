@@ -521,3 +521,15 @@ The caller marks the paid alternatives PASS deliberately; SDE's independent calc
 ### Audit disposition
 
 The SJI → SDE module handoff and same-snapshot synthetic affordability comparison are now exercised by CI. This is stronger than the prior uncertainty-only comparison, but it remains a synthetic module integration test. Actual GKB CF costs are still ineligible, the real account's reserved coin amount is not present in the pinned SDK field catalog, and CF survival effects remain unproven. No live account decision is authorized by this regression.
+
+
+## 17. TowerSDK duration-reader parity follow-up — 2026-12-09
+
+A further SJI adapter review found that BattleHistory duration conversion was locally implemented but did not fully preserve the pinned SDK's duration candidate selection rules. The adapter has now been aligned with the upstream `src/save/battle/duration.ts` logic, including raw-seconds, decoder-milliseconds, and .NET TimeSpan tick candidates, with the exact pinned source URL added to the adapter provenance list.
+
+A regression covers 180,000 ms → 180 seconds, ordinary 3,600-second values, TimeSpan ticks, BigInt ticks, and explicit totalSeconds. This avoids silently drifting from the selected SDK decoder semantics.
+
+- SJI current HEAD: `c17187c7b42dc58b8b2a4ff4653cfac1cdb6a621`.
+- SJI CI: **13/13 PASS**, run `48129323010`.
+- SDE integration workflow rerun against the newest SJI branch is being re-executed; its result must be checked before declaring cross-branch regression current.
+- This remains synthetic adapter validation. No official player export was supplied.
