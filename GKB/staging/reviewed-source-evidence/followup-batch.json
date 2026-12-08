@@ -4541,8 +4541,98 @@
           }
         }
       ]
+    },
+    {
+      "domainNumber": 13,
+      "domainId": "perks",
+      "key": "d13-player-observation-pwr-stacking-2026-12-08",
+      "publishAuthorization": {
+        "format": "SAMANTHA_GKB_EXPLICIT_PUBLISH_AUTHORIZATION",
+        "formatVersion": 1,
+        "repository": "gamesloricca-afk/SamanthaTheTower",
+        "branch": "GKB",
+        "baseCommit": "e239ef75a75f920b5e3679e80d738596f861a48b",
+        "batchKey": "d13-player-observation-pwr-stacking-2026-12-08",
+        "claimCount": 1,
+        "claimIds": [
+          "CLM-D13-PLAYERTEST-PWR-STACKING-001"
+        ],
+        "authorizationNote": "One-time owner-authorized publication of the reviewed PLAYER_TESTING observation. Preserve GKB-PERKS-0001 and GKB-PERKS-0002; do not resolve GKB-CONFLICT-PERKS-WAVE-REQUIREMENT-001."
+      },
+      "records": [
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "PLAYER_TESTING",
+              "sourceName": "Owner-reported gameplay observation",
+              "sourceReference": "Owner-reported gameplay observation in this conversation, 2026-12-08",
+              "sourceVersion": null,
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "evidence": "The user confirms one gameplay run with Standard Perks Bonus at MAX and three Perk Wave Requirement copies in that same run; all perks were collected by approximately wave 3,500. The reported outcome is closer to the Additive comparison estimate (~3,500 waves) than the Multiplicative estimate (~6,000 waves).",
+              "limitations": [
+                "This is an owner-reported gameplay observation classified USER-PROVIDED; no screenshot, video, or raw run log was attached.",
+                "The user confirms SPB MAX and three PWR copies occurred in one run.",
+                "The completion point is approximate (~3,500 waves); the exact wave and individual perk-pick schedule are unavailable.",
+                "The applicable game version is unknown.",
+                "The ~6,000-wave Multiplicative result is a comparison estimate, not an independently observed run.",
+                "Additive comparison assumption: W(n) = W0 × (1 − 0.25n), assuming each copy subtracts 25 percentage points from the original interval.",
+                "Multiplicative comparison assumption: W(n) = W0 × 0.75^n, assuming each copy reduces the remaining interval by another 25%.",
+                "These are competing comparison formulas, not verified live-game formulas; exact rounding and schedule recalculation order remain unknown.",
+                "The reported ~3,500-wave result is approximate. The ~6,000-wave Multiplicative value is a comparison estimate, not a second runtime observation.",
+                "Additive is preferred as the working model for strategy calculations only. This record does not verify the exact live-game formula or close the source conflict."
+              ]
+            }
+          },
+          "review": {
+            "stagingRecordId": "d13-player-observation-pwr-stacking-2026-12-08",
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "NEW_CANDIDATE — preserve the owner-reported PLAYER_TESTING observation as USER-PROVIDED. Prefer Additive for working calculations only; retain the Multiplicative source claim and keep the canonical conflict OPEN.",
+            "canonical": {
+              "claimId": "CLM-D13-PLAYERTEST-PWR-STACKING-001",
+              "domain": "perks",
+              "subject": "perk.perkWaveRequirement — three-copy runtime observation with SPB MAX",
+              "claim": "The owner reports that, in one run with Standard Perks Bonus at MAX and three Perk Wave Requirement copies, all perks were collected by approximately wave 3,500. This outcome is more consistent with the Additive comparison estimate (~3,500 waves) than the Multiplicative estimate (~6,000 waves), so Additive is the preferred working model for strategy calculations. The observation does not establish the exact live-game formula.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "USER-PROVIDED",
+              "applicableGameVersion": null,
+              "evidence": "The user confirms one gameplay run with Standard Perks Bonus at MAX and three Perk Wave Requirement copies in that same run; all perks were collected by approximately wave 3,500. The review comparison estimates ~3,500 waves for Additive and ~6,000 for Multiplicative.",
+              "relatedClaims": [
+                "GKB-PERKS-0001",
+                "GKB-PERKS-0002"
+              ],
+              "relationships": [],
+              "conflict": {
+                "conflictId": "GKB-CONFLICT-PERKS-WAVE-REQUIREMENT-001",
+                "relatedClaimIds": [
+                  "GKB-PERKS-0001",
+                  "GKB-PERKS-0002"
+                ],
+                "status": "OPEN",
+                "note": "The owner-reported runtime observation supports Additive as the preferred working calculation model, but it does not independently establish the exact formula. Both original source claims remain intact and the conflict remains OPEN."
+              },
+              "limitations": [
+                "This is an owner-reported gameplay observation classified USER-PROVIDED; no screenshot, video, or raw run log was attached.",
+                "The user confirms SPB MAX and three PWR copies occurred in one run.",
+                "The completion point is approximate (~3,500 waves); the exact wave and individual perk-pick schedule are unavailable.",
+                "The applicable game version is unknown.",
+                "The ~6,000-wave Multiplicative result is a comparison estimate, not an independently observed run.",
+                "Additive comparison assumption: W(n) = W0 × (1 − 0.25n), assuming each copy subtracts 25 percentage points from the original interval.",
+                "Multiplicative comparison assumption: W(n) = W0 × 0.75^n, assuming each copy reduces the remaining interval by another 25%.",
+                "These are competing comparison formulas, not verified live-game formulas; exact rounding and schedule recalculation order remain unknown.",
+                "The reported ~3,500-wave result is approximate. The ~6,000-wave Multiplicative value is a comparison estimate, not a second runtime observation.",
+                "Additive is preferred as the working model for strategy calculations only. This record does not verify the exact live-game formula or close the source conflict."
+              ]
+            }
+          }
+        }
+      ]
     }
   ],
   "authorizationRevision": 22,
-  "activePublishBatchKey": "d06-mytower-base-workshop-indexed-samples"
+  "activePublishBatchKey": "d13-player-observation-pwr-stacking-2026-12-08"
 }
