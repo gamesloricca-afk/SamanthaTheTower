@@ -1013,3 +1013,14 @@ Domain 09 — Modules has now been re-reviewed, populated where evidence permits
 - Planning/extraction/staging/review/publication/persistence for this revalidation: existing claims and source records were re-read and reconciled; no new claim batch was staged or published. New claims persisted in this revalidation = 0.
 - The GKB PR Regression workflow is triggered by this progress update. The prior Domain 16 publication's 49/49 validation is historical; do not treat it as a fresh validator result for the current documentation commit. Record and verify the workflow result before reporting final completion.
 - **Domain order:** Domains 16–20 are now processed in the required order, with each domain's remaining evidence gaps and source conflicts documented. No domain was added or skipped.
+
+
+## Post-revalidation CI results — 2026-12-09
+
+The following workflows completed against progress commit `00287062eb9fb0900c9ea230bb8153198a197e2f`:
+
+- **GKB PR Regression** run `48139298689`: SUCCESS. Consolidated `npm run validate:gkb` passed **49/49, 0 failed**. Canonical integrity audit: `PASSED_WITH_WARNINGS`, sourceCount 5,522, **0 errors**, 7,801 warnings, 5,263 informational findings. Source provenance audit and all included registry/schema/normalizer/publisher/duplicate-guard tests passed. The warnings remain visible; this is not a warning-free audit.
+- **GRE Structural Metadata Inventory** run `48139298586`: SUCCESS.
+- **GKB Origin and SDK Compatibility** run `48139299084`: workflow SUCCESS, but the embedded compatibility reports remain `COMPLETED_WITH_CONFLICTS`. SDK execution and origin-evidence integrity passed; schema validation reports 70 expected `ORIGIN_GRAPH_SCHEMA_MISMATCH` occurrences because graph origin `game` is not allowed by the current schema. The report marks these as expected origin conflicts only and preserves them without automatic normalization. This is an existing cross-source schema conflict, not a canonical claim validator failure; it remains documented and unresolved.
+
+The PR Regression and canonical integrity results validate the 5,522-claim GKB inventory and the then-current progress/report files. The documentation-only commit below triggers the same workflows again; no canonical claims or counts are changed by that commit.
