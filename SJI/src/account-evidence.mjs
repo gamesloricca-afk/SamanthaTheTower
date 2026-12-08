@@ -283,13 +283,16 @@ function firstPresentValue(record, keys) {
  * This does not decrypt private saves or treat an SDK catalog as live-game proof.
  */
 export function adaptTheTowerSdkOfficialExport(parsedRoot, {
-  snapshotRef = "SJI:synthetic-or-user-snapshot",
+  snapshotRef = null,
   observedAt = null
 } = {}) {
   const sdkVersion = TOWER_SDK_VERSION;
   const sdkCommit = TOWER_SDK_COMMIT;
   if (!parsedRoot || typeof parsedRoot !== "object" || Array.isArray(parsedRoot)) {
     return { status: "invalid_input", reason: "decoded_save_root_must_be_an_object", history: [], evidenceSources: [] };
+  }
+  if (typeof snapshotRef !== "string" || !snapshotRef.trim() || snapshotRef !== snapshotRef.trim()) {
+    return { status: "invalid_input", reason: "explicit_snapshot_reference_required", history: [], evidenceSources: [] };
   }
   const versionNumber = finiteSaveNumber(parsedRoot.versionNumber);
   const saveFormatVersion = versionNumber === null ? null : String(versionNumber);
