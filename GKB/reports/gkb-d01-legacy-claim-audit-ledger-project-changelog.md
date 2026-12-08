@@ -16,3 +16,14 @@
 - Preserved 0026/0061 as distinct source-scope claims and 0230/0231 as an exact duplicate candidate pending owner disposition.
 - Kept every canonical claim `EXTERNAL-UNVERIFIED`; no claim JSON was edited, merged, deleted, or promoted.
 - Updated only existing files in `GKB/reports/`; no new branch or folder was created.
+
+
+## 2026-12-09 — Semantic source review block 0013–0052
+
+- Compared all 40 claim texts individually against the currently retrieved Tower Hub Gameplay, Game Speed, Tiers, and Milestones pages.
+- Marked 38 records `SOURCE_TEXT_MATCHED_CURRENT_RETRIEVAL`.
+- Recorded claim 0026 as source-text matched while preserving its open source-scope review against claim 0061.
+- Recorded claim 0046 as supported for its Tier 16–21 subset, but scope-limited against the current Tier 16–24 page coverage.
+- Revalidated Milestones claims 0047–0050 against the page last verified 2026-11-19.
+- Reduced manual semantic review pending from 984 to 945 and Milestones snapshot revalidation queue from 419 to 415.
+- No canonical claim JSON was changed; all verification statuses remain `EXTERNAL-UNVERIFIED`.
