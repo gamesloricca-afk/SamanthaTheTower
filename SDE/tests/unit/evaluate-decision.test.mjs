@@ -180,3 +180,65 @@ test("farm-time equivalent is not mislabeled as incremental economic payback", (
   assert.equal(recovery.economicPayback.status,"calculated");
   assert.equal(recovery.economicPayback.hours,4);
 });
+
+test("CF same-snapshot comparison abstains when source-divergent Lab costs and effects are unverified", () => {
+  const request = structuredClone(fixture);
+  request.requestId = "cf-same-snapshot-unverified-cost-regression";
+  request.contextStatus = "partial";
+  request.accountContext.status = "partial";
+  request.accountContext.facts = [
+    {field:"coins",state:"known",value:900,unit:"Coins",provenance:{ref:"fixture:SJI:coins",owner:"SJI",status:"verified"}},
+    {field:"reservedCoins",state:"known",value:100,unit:"Coins",provenance:{ref:"fixture:SJI:reserved",owner:"SJI",status:"verified"}},
+    {field:"coins_per_hour",state:"known",value:1250,unit:"Coins/hour",provenance:{ref:"fixture:SJI:measured-cph",owner:"SJI",status:"verified"}}
+  ];
+  const criteria = ["account_fit","objective_fit","existing_synergy","resource_cost","opportunity_cost","immediate_value","long_term_value","reliability","flexibility"]
+    .map(criterionId=>({criterionId,assessment:"unknown"}));
+  const alternatives = [
+    ["CF-DURATION","Chrono Field Duration"],
+    ["CF-RANGE","Chrono Field Range"],
+    ["CF-DR","Chrono Field Damage Reduction"],
+    ["SAVE","Save / Defer"]
+  ];
+  request.alternatives = alternatives.map(([id,label])=>({
+    id,label,
+    constraintChecks:[{constraintId:"coin_affordability",status:id==="SAVE"?"pass":"unknown",evidenceRef:id==="SAVE"?"fixture:SJI:coins":null}],
+    criteria:structuredClone(criteria),
+    costs:[],
+    benefits:[{metric:"survival_effect",state:"unknown"},{metric:"coins_per_hour",state:"unknown"}],
+    risks:[]
+  }));
+  request.constraints = [{id:"coin_affordability",description:"A CF purchase must be independently affordable from verified spendable coins and eligible cost evidence",hard:true}];
+  request.evidence = {
+    status:"supported",
+    confidence:"Moderate",
+    sources:[
+      {ref:"fixture:SJI:coins",owner:"SJI",status:"verified"},
+      {ref:"fixture:SJI:reserved",owner:"SJI",status:"verified"},
+      {ref:"fixture:SJI:measured-cph",owner:"SJI",status:"verified"},
+      {ref:"fixture:GKB:cf-duration",owner:"GKB",status:"external-unverified"},
+      {ref:"fixture:GKB:cf-range",owner:"GKB",status:"external-unverified"},
+      {ref:"fixture:GKB:cf-dr",owner:"GKB",status:"external-unverified"}
+    ]
+  };
+  const result = evaluateDecision(request);
+  assert.equal(result.status,"abstained");
+  assert.equal(result.recommendation,null);
+  assert.deepEqual(result.alternatives.map(x=>x.id),["CF-DURATION","CF-RANGE","CF-DR","SAVE"]);
+  assert.deepEqual(result.alternatives.slice(0,3).map(x=>x.feasibility.status),["indeterminate","indeterminate","indeterminate"]);
+  assert.equal(result.alternatives[3].feasibility.status,"feasible");
+  assert.ok(result.alternatives.every(x=>x.benefits.every(b=>b.state==="unknown")));
+});
+
+test("CF Lab cost with EXTERNAL-UNVERIFIED GKB provenance is rejected, not treated as affordable", () => {
+  const request = structuredClone(fixture);
+  request.alternatives = [structuredClone(request.alternatives[0]),structuredClone(request.alternatives[1])];
+  request.alternatives[0].costs = [{
+    resource:"Coins",amount:496983,unit:"Coins",costType:"direct",
+    provenance:{ref:"fixture:GKB:cf-duration-towerhub",owner:"GKB",status:"external-unverified"}
+  }];
+  request.evidence.sources.push({ref:"fixture:GKB:cf-duration-towerhub",owner:"GKB",status:"external-unverified"});
+  const result = evaluateDecision(request);
+  assert.equal(result.status,"invalid_input");
+  assert.equal(result.recommendation,null);
+  assert.ok(result.errors.some(x=>x.includes("ineligible source status")));
+});
