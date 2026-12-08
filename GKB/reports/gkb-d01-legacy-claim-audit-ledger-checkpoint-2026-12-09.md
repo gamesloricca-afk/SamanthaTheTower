@@ -174,3 +174,21 @@ No canonical claim JSON was changed. No missing metadata was inferred or backfil
 - No CSV or canonical JSON change was needed.
 - Cap conflict remains open: current Tower Hub Cash/Utility pages say 600 / 7x, while Fandom shows 400 / 5x. These claims concern levels 281–340 only; no cap conclusion or promotion was made.
 - Manual semantic-review pending count remains 382.
+
+
+## Final continuation review — 2026-12-09 — Claims 1641–2340
+
+- Completed the remaining legacy claim review from the existing ledger; no batch reports were published during the work.
+- Reviewed 700 CSV rows: 260 Cash Bonus multiplier claims, 150 Free Upgrades multiplier claims, and 290 Coin Bonus cost/cumulative claims.
+- Recalculated all 410 multiplier values against the stated 1.00x unlock base plus 0.01x per level; all matched.
+- Compared all 290 Coin Bonus cost and cumulative values for levels 11–300 against TheTowerSDK `enhancement-costs.json` at pinned commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`; all matched using integer arithmetic.
+- Re-fetched canonical JSON endpoint records 1641, 1700, 1701, 1760, 1801, 1820, 1821, 2000, 2001, 2051, 2061, and 2340; each blob SHA matches the CSV ledger. This was endpoint validation, not a fetch of all 700 JSON files.
+- All 700 rows were already STRUCTURAL_REVIEWED. All 700 claims remain EXTERNAL-UNVERIFIED.
+- Current Tower Hub Cash, Utility Enhancements, and v29.0.5 Workshop Enhancements sources agree on Cash Bonus level 600 / 7x. Fandom and TowerStats still show 400 / 5x. The stale canonical limitation attribution to an older Tower Hub Utility page remains an Owner-review item; no canonical JSON was edited.
+- Full CSV population: 2,340 rows, IDs 0001–2340. All verification statuses remain EXTERNAL-UNVERIFIED.
+- Outstanding queue unchanged: 382 PENDING_MANUAL; 3 source-drift revalidation; 2 source-scope review; 378 snapshot revalidation; 2 duplicate-owner review; 4 missing sourceRecord envelopes (0367–0370). See final ledger section 5.17 for full counts and source details.
+- No CSV or canonical claim JSON edits; no branch or folder created.
+
+## Final disposition
+
+**The legacy claim audit continuation is complete.** Remaining work is owner/semantic disposition of the explicitly listed open items, not further mechanical recalculation of claims 1641–2340.
