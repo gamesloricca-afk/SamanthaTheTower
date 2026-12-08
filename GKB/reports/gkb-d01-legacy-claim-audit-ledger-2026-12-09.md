@@ -4,7 +4,7 @@
 - Authorization: Explicit owner authorization, 2026-12-09
 - Branch: GKB
 - Audit input: Owner-uploaded `GKB-game-fundamentals-claims.zip`
-- Status: **FULL LEGACY CLAIM AUDIT COMPLETE FOR ALL 2,340 CANONICAL RECORDS; MANUAL SEMANTIC AND OWNER DISPOSITIONS REMAIN OPEN**
+- Status: **FULL LEGACY CLAIM AUDIT COMPLETE FOR ALL 2,340 CANONICAL RECORDS; MILESTONES MANUAL REVIEW CLOSED; OWNER DISPOSITIONS REMAIN OPEN**
 - Location: Existing `GKB/reports/` only
 - Canonical claim write boundary: Read-only
 
@@ -371,3 +371,35 @@ Sources:
 **Final population status:** the CSV ledger contains exactly 2,340 rows, from claim 0001 through 2340. All 2,340 retain `EXTERNAL-UNVERIFIED`. Current audit-status counts are: 1,916 `STRUCTURAL_REVIEWED`; 35 `STRUCTURAL_AND_SOURCE_REVALIDATED`; 3 `SOURCE_DRIFT_REVALIDATION_REQUIRED`; 2 `SOURCE_SCOPE_REVIEW_REQUIRED`; 378 `SOURCE_SNAPSHOT_REVALIDATION_REQUIRED`; 2 `SOURCE_SNAPSHOT_REVALIDATION_AND_DUPLICATE_OWNER_REVIEW_REQUIRED`; and 4 `SOURCE_SNAPSHOT_REVALIDATION_AND_SOURCE_RECORD_MISSING`. The semantic-review queue remains 382 `PENDING_MANUAL`; duplicate-owner review remains open for claims 0230–0231; the four missing sourceRecord envelopes remain 0367–0370. These are not cleared by formula or structural checks.
 
 No canonical claim JSON, CSV classification, or verification status was changed. No branch or folder was created.
+
+### 5.18 Final manual semantic review — Milestones claims 0101–0484
+
+The remaining 382 `PENDING_MANUAL` records were compared against the complete current Tower Hub Milestones text in `https://www.tower-hub.com/llms-full.txt`, Milestones section (tables for Tiers 1–24, lines 6823–7117 in the retrieved full-text index). The English Milestones page identifies itself as last verified 2026-11-19. The previous claim evidence snapshots identify 2026-07-29, which explains why a revalidation was required.
+
+**Disposition:**
+- 381/382 claim texts match the current Tower Hub Milestones tables or description text.
+- Claim `GKB-GAME-FUNDAMENTALS-0216` does not match the current source: the claim says Tier 4, Wave 40, Standard reward = 25 Gems; the current English Tower Hub table lists `Card: Cells` at that position. The current Elite Cells page independently states that the Cells card unlocks at Tier 4, Wave 40. The older Japanese Milestones translation still carries a 2026-07-29 last-verified stamp and shows 25 Gems for that position; retain this as a language-snapshot/source-drift discrepancy for Owner review. No canonical claim wording was changed.
+- Claims 0322–0328 match the current four-group Battle Conditions description; claims 0329–0330 match the Milestones unlock/earning description; claims 0317–0321 match the listed reward categories.
+- Claims 0367–0370 match the current Tier 17/18 Wave 60 table values, but their canonical JSON still lacks the `sourceRecord` envelope. The CSV now records the source-text match separately from that unresolved structural gap.
+- All 382 ledger rows have left `PENDING_MANUAL`: 381 are `SOURCE_TEXT_MATCHED_CURRENT_RETRIEVAL`; claim 0216 is `SOURCE_DRIFT_REQUIRES_OWNER_REVIEW`.
+
+The CSV classifications were updated accordingly: 377 ordinary records became `STRUCTURAL_AND_SOURCE_REVALIDATED`; four records 0367–0370 are `SOURCE_RECORD_MISSING`; claim 0216 is `SOURCE_DRIFT_REVALIDATION_REQUIRED`. No canonical claim JSON was edited or promoted.
+
+Canonical JSON re-fetch spot checks: 0101, 0216, 0367, 0368, 0369, 0370, and 0484. Their blob SHAs match the pre-update ledger values. This is a spot check; the 382 semantic comparisons were performed against the existing CSV claim texts and current full Tower Hub source text, not by re-fetching all 382 JSON blobs individually.
+
+**Updated ledger disposition counts:**
+- `STRUCTURAL_REVIEWED`: 1,916
+- `STRUCTURAL_AND_SOURCE_REVALIDATED`: 412
+- `SOURCE_DRIFT_REVALIDATION_REQUIRED`: 4
+- `SOURCE_SCOPE_REVIEW_REQUIRED`: 2
+- `SOURCE_SNAPSHOT_REVALIDATION_AND_DUPLICATE_OWNER_REVIEW_REQUIRED`: 2
+- `SOURCE_RECORD_MISSING`: 4
+- `PENDING_MANUAL`: 0
+
+Semantic counts now include 976 `SOURCE_TEXT_MATCHED_CURRENT_RETRIEVAL`, 4 `SOURCE_DRIFT_REQUIRES_OWNER_REVIEW`, and zero `PENDING_MANUAL`. All 2,340 canonical records remain `EXTERNAL-UNVERIFIED`.
+
+Sources:
+- Current English Milestones page: https://www.tower-hub.com/wiki/guide/milestones (last verified 2026-11-19)
+- Full Tower Hub wiki text, Milestones tables: https://www.tower-hub.com/llms-full.txt
+- Current Elite Cells page, Cells card unlock: https://www.tower-hub.com/wiki/currency/currency-elite-cells
+- Older Japanese Milestones translation snapshot: https://www.tower-hub.com/ja/wiki/guide/milestones (last verified 2026-07-29)
