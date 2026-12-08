@@ -918,3 +918,13 @@ Owner authorization received for README alignment across all seven branches and 
 - **AUDIT:** updated existing P7, P8, Refresh, changelog, checkpoint, progress and backlog documents; no new AUDIT files.
 
 No live account JSON was used or committed. No main/TestAccount implementation changes or new branches were made by this work. Full end-to-end account acceptance remains OPEN; Samantha remains NOT OPERATIONAL.
+
+
+## 2026-12-09 — TowerSDK adapter and CF end-to-end regression
+
+- SJI added adaptTheTowerSdkOfficialExport, pinned to TheTowerSDK 0.14.1 / 9a95672578fa064d71ddd54fad2ce5027a310b3a. It maps official-export BattleHistory aliases, enforces live _size, excludes unclassified runs, preserves raw root, and projects SDE v3 account context. SJI CI: 10/10 PASS (run 48121195919).
+- SJI explicitly leaves reservedCoins missing; the SDK field catalog exposes coins but not a reserved balance field. Save versionNumber is retained as an internal version, not inferred to be a semantic game version.
+- SDE added a same-snapshot CF Duration/Range/DR/Save regression. Ineligible CF cost provenance is rejected and unresolved alternatives do not receive a winner. SDE CI: 58/58 PASS (run 48121286774).
+- SOP v1.8 received BattleHistory and CF source-eligibility gates.
+- All four GKB CF Lab claims remain EXTERNAL-UNVERIFIED with no applicable game version; no costs were promoted to SDE-eligible evidence.
+- No live player export, raw private save, or account identifier was used. No new files or branches were created. Full runtime integration remains OPEN.
