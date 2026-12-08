@@ -88,3 +88,12 @@
 - Matched Recovery Package / Utility / Ultimate Weapon lockout exceptions, Echo formulas and boost milestones, and Event Shop currencies, themes, songs, relics and bot rules.
 - Reduced manual semantic review pending from 582 to 522.
 - No canonical claim JSON was edited or promoted.
+
+
+## 2026-12-09 — Source review block 0861–0920
+
+- Compared 60 claims with current Tower Hub Events, Currency, and Cash pages.
+- Matched 58 claim texts covering bot respec/Bot+, Gems, Cash, Coin income/spending, and Power Stones.
+- Flagged claims 0914 and 0915 for the same Coin Bonus cap source drift as 0062: old level-200 / 3x claim versus current level-300 / 4x source.
+- Reduced manual semantic review pending from 522 to 464.
+- No canonical claim JSON was edited or promoted.
