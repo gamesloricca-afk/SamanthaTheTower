@@ -338,3 +338,11 @@ Its escorts are ordinary [Ranged](https://mytower.app/help/enemies.md) enemies: 
 With [Overcharge's Ultimate](https://mytower.app/help/battle-conditions.md): each Overcharge bolt grows faster than the last.
 
 - It changes nothing in the list above: the same things affect it.
+
+## Unified enemy-mechanics index
+
+For cross-category questions, use [Enemies and Mechanics](./Enemies-Mechanics.md) as the unified reference for all 13 enemy types and all 30 named mechanics across Tower, Cards, Ultimate Weapons, Bots, and Guardian.
+
+**Guardian interaction category:** Guardian Attack, Guardian Ally, and Guardian Bounty are recorded as their own mechanic group in the unified matrix. They are not Tower, Card, Ultimate Weapon, or Bot effects. Use the Guardian subsection of each enemy profile and the Guardian matrix columns; do not infer Guardian behavior from another category.
+
+**Lookup rule:** first identify the enemy, then read its baseline mechanic statuses, then apply only that enemy's own Ultimate Battle Condition. A dot marker (•) in the supplied matrix is not an effectiveness status.
