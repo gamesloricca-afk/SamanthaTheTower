@@ -350,3 +350,138 @@ The authorized comparison of GKB D01–D06 against the inspected GRE and MyTower
 | **Done** | Authorization, branch snapshot, claim counts, six GRE inventories, MyTower domain mapping, commit-level deltas, representative claim provenance checks, key source conflicts, integrity report syntax check, report verification |
 | **Still open** | Full D01 legacy semantic/provenance audit; exhaustive claim-level review of all D02–D06 additions; detailed complete MyTower claim review; integrity report repair/regeneration |
 | **Next** | Obtain separate owner authorization for whichever deeper review or repository repair is selected. No further files or claims will be changed under this completed domain-level pass. |
+
+
+## 20. D01 legacy deep-audit follow-up — checkpoint 2026-12-09
+
+- **Follow-up authorization:** Owner instruction “oke, lanjutkan” received on 2026-12-09 for the recommended D01 deep audit.
+- **Scope of this checkpoint:** read-only review of the current D01 inventory, existing D01 review artifacts, the prior canonical integrity findings, targeted claim samples, and available GRE/MyTower source coverage. No canonical claim writes.
+- **Current GKB HEAD inspected:** `43f906030a924e33696ad0a271b459474084cad7`.
+- **D01 count at this HEAD:** 2,362 claim files.
+
+### 20.1 Exact legacy inventory check
+
+The current D01 tree contains:
+- 2 GRE claims: `CLM-D01-GF-001` and `CLM-D01-GF-002`.
+- 20 SDK claims: `CLM-D01-SDK-GF-001` through `CLM-D01-SDK-GF-020`.
+- 2,340 legacy claims: `GKB-GAME-FUNDAMENTALS-0001` through `GKB-GAME-FUNDAMENTALS-2340`.
+
+The legacy filename sequence is contiguous:
+- Total files: 2,340.
+- Lowest suffix: 0001.
+- Highest suffix: 2340.
+- Unique suffixes: 2,340.
+- Missing suffixes in that range: 0.
+
+This confirms file inventory completeness by identifier sequence. It does **not** prove semantic completeness or correctness of the claims.
+
+### 20.2 Existing manual review coverage
+
+The pre-existing `legacy-subject-group-review-2026-12-02.md` records a human review of all 26 subject groups surfaced by the then-current canonical integrity audit. Two groups belong to D01:
+
+1. `economy.coins.earning-sources`
+   - `GKB-GAME-FUNDAMENTALS-0026` reports the broader earning-source list from Tower Hub Gameplay.
+   - `GKB-GAME-FUNDAMENTALS-0061` reports a four-source list from Tower Hub Currency.
+   - The sources are different pages and the lists are not identical. This is a same-subject/source-scope review, not an exact duplicate and not proof that either page is complete. Preserve both attributed statements.
+
+2. `milestone.tier-5.wave-60.standard-reward`
+   - `GKB-GAME-FUNDAMENTALS-0230` and `GKB-GAME-FUNDAMENTALS-0231` have identical claim text, source page, table coordinates, and evidence wording.
+   - The group review classifies this as `EXACT_DUPLICATE`.
+   - Both records remain in canonical storage. No deletion, merge, supersession, or status change is authorized by this audit.
+
+This prior review is limited to the 26 groups surfaced by the integrity audit. It is not an exhaustive semantic comparison of all 2,340 legacy claims.
+
+### 20.3 Existing integrity findings scoped to D01
+
+The historical `gre-domain-01-integrity-audit.json` was parsed and its findings filtered to `game-fundamentals/claims/`.
+
+| Finding | D01 finding count | Unique affected claims | Interpretation |
+|---|---:|---:|---|
+| `PROVENANCE_COMPLETENESS` | 4,121 | 2,062 | Missing optional `publicationDate` and/or `sourceVersion` fields |
+| `DATE_AND_VERSION_CONTEXT` | 2,092 | 2,092 | Applicable game version is not recorded; the audit classifies this as INFO |
+| `CLAIM_SUBJECT_DUPLICATES` | 2 groups | 4 claims | The two D01 groups described above |
+
+The 4,121 provenance findings break down into:
+- Missing `publicationDate`: 2,064 findings.
+- Missing `sourceVersion`: 2,057 findings.
+
+The two provenance counts are finding counts, not necessarily unique claim counts; a single claim can carry more than one provenance warning. The 2,062 unique affected-claim figure is the union of the affected records.
+
+**Staleness limitation:** the integrity artifact reports `sourceCount=3724` and was generated against an older repository snapshot. It is not a fresh validation run against current GKB HEAD `43f9060...`. The D01-specific findings are useful as a diagnostic baseline, but must be regenerated before they are presented as current validator output. The artifact itself reports `PASSED_WITH_WARNINGS`, zero errors, and 9,269 findings across its historical full-repository input.
+
+### 20.4 Targeted legacy record inspection
+
+A targeted sample was reopened from low, middle, and high portions of the legacy identifier range, including records around:
+- 0001–0003: run-history fields, export instructions, and wave structure;
+- 0026 and 0061: different Coin earning-source lists;
+- 0100: tournament promotion/demotion rules with v25 source wording;
+- 0230–0231: milestone reward duplicate pair;
+- 0300, 0500, 0700: milestone, Fleet unlock and static Battle Condition statements;
+- 0900: Coin sinks;
+- 1000: Cash value at a specific wave;
+- 1100, 1400, 1700, 1800, 1950, 2000, 2038–2043, 2050: Workshop Enhancement multiplier rows and level-specific statements;
+- 2100, 2150, 2200, 2250, 2300, 2320, 2340: SDK Coin Bonus enhancement per-level cost and cumulative-spend statements.
+
+In the targeted sample, the records retain explicit source references, retrieval/review dates, limitations, and `sourceRecord.reviewDecision=ACCEPT_AS_EXTERNAL_UNVERIFIED`; sampled verification status remains `EXTERNAL-UNVERIFIED`. The sample includes Tower Hub community pages and pinned TheTowerSDK 0.14.1 cost data. This is a targeted sample, not a census of all 2,340 records; no claim is made that every record has identical provenance quality or review metadata.
+
+### 20.5 D01 source coverage comparison
+
+**GRE**
+- The inspected GRE export contains 53 type records: 16 named/non-generated and 37 compiler-generated/helper records.
+- Relevant declarations include `StatType`, `ActiveStatsTracker`, `FTUEManager`, `GameClock`, `GameInitializer`, `GameplayUI`, `UpgradeType`, `UpgradeMultiplier`, and shared data types.
+- The export is Assembly-CSharp metadata v39. It contains declarations/signatures, not method bodies or a verified game release identifier. It cannot independently prove runtime semantics or numeric behavior.
+
+**MyTower.App**
+- `Data.md` provides selected indexed data snapshots and route coverage, including Battle Conditions, Elite Spawns, and Workshop. Its own coverage statement says it is not a complete export of every generated upgrade row.
+- `Help.md` is a large explanatory reference, but the inspected current document is focused primarily on Ultimate Weapons; it is not a complete Game Fundamentals reference catalogue.
+- `Profile.md` describes public profiles, save synchronization, and profile comparison. These are useful tool/account-context notes, not a comprehensive D01 gameplay mechanics source.
+- Therefore, MyTower has relevant fragments for D01 subjects, but the inspected files do not provide a complete independent crosswalk for all 2,340 legacy records.
+
+### 20.6 D01 interim findings and risk classification
+
+| Finding | Severity | Status | Required treatment |
+|---|---|---|---|
+| 2,340 legacy files form a contiguous ID sequence | LOW | MATCHED at inventory level | Keep count; do not equate sequence continuity with semantic validation |
+| 2,062 unique D01 claims have historical provenance completeness warnings | HIGH | HISTORICAL BASELINE | Inspect affected fields claim-by-claim; distinguish optional metadata gaps from absent source evidence |
+| 2,092 D01 claims lack applicable game-version metadata in historical audit | MEDIUM | HISTORICAL BASELINE | Preserve unknown version; do not infer from retrieval date or SDK readAgainstVersion |
+| Coin earning-source same-subject pair | MEDIUM | PARTIAL / SOURCE-SCOPE DIFFERENCE | Preserve both source-page claims; do not force completeness or conflict |
+| Milestone reward exact duplicate pair | MEDIUM | EXACT DUPLICATE IDENTIFIED | Request separate owner disposition before any canonical cleanup |
+| 42 SDK assertions already reviewed (20 approve / 22 defer) | MEDIUM | REVIEWED FOR THAT BATCH | Do not reopen as unreviewed; retain all deferred evidence gaps and conflict boundaries |
+| GRE 53 declarations | MEDIUM | STRUCTURAL ONLY | Do not use as runtime proof |
+| MyTower D01 coverage | MEDIUM | PARTIAL | Use as source-specific corroboration only where the relevant page is actually captured |
+
+### 20.7 D01 work state
+
+**Completed in this follow-up**
+- Current GKB HEAD and D01 inventory rechecked.
+- Exact contiguous legacy ID range confirmed.
+- Existing D01 checkpoint, SDK review, review manifest, duplicate dispositions, and legacy subject-group review re-read.
+- All D01-specific findings in the historical integrity artifact counted and categorized.
+- Two D01 subject-group cases checked against their canonical claim records.
+- Targeted samples inspected across the legacy identifier range.
+- GRE and MyTower D01-relevant source coverage rechecked.
+
+**Still open**
+- Full individual semantic/provenance review of all 2,340 legacy claims has **not** been completed.
+- The 2,062-claim provenance-warning set needs a current per-claim field audit.
+- The 2,092 missing-version records need a current per-claim scope audit.
+- The exact duplicate pair `GKB-GAME-FUNDAMENTALS-0230/0231` needs owner disposition before canonical cleanup.
+- The historical integrity report needs a fresh run against the current GKB tree before its findings can be called current.
+
+**Next**
+1. Build a per-claim audit ledger for the 2,340 legacy records, separating provenance completeness, applicable-version context, source scope, source-record decision, and subject overlap.
+2. Prioritize records with missing source reference/evidence or ambiguous source identity before records missing only optional publication dates.
+3. Reconcile the per-claim ledger against the two known D01 duplicate groups and any new subject groups discovered by semantic comparison.
+4. Submit the exact duplicate pair as a separate canonical disposition request; do not alter either claim in this audit.
+5. Request separate authorization before adding any new validator/workflow or changing canonical claim JSON.
+
+## 21. Updated D01 progress log
+
+| Date | Status | Update |
+|---|---|---|
+| 2026-12-09 | AUTHORIZED | Owner approved continuation of the D01 deep-audit follow-up. |
+| 2026-12-09 | INVENTORY VERIFIED | Confirmed 2,362 D01 files and a contiguous 2,340-file legacy ID range. |
+| 2026-12-09 | HISTORICAL FINDINGS RECOUNTED | Filtered D01 findings from the prior integrity artifact: 4,121 provenance findings and 2,092 missing-version INFO findings. |
+| 2026-12-09 | DUPLICATE GROUPS RECHECKED | Re-read the two D01 legacy subject groups; one is source-scope difference, one exact duplicate pair. |
+| 2026-12-09 | SOURCE COVERAGE RECHECKED | GRE structural-only and MyTower partial coverage boundaries recorded. |
+| 2026-12-09 | IN PROGRESS | Full claim-by-claim audit ledger for all 2,340 legacy records remains to be built; no canonical claims changed. |
