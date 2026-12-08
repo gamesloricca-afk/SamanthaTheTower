@@ -394,6 +394,21 @@ export function buildDecisionAccountContext(adaptedExport, farmingEconomy) {
   const history = farmingEconomy?.historical;
   const hasMeasuredCph = history?.status === "measured" &&
     Number.isFinite(history.median) && history.median >= 0 && history.sampleCount > 0;
+  const recent10 = history?.recent10;
+  const hasRecent10Cph = recent10?.status === "measured" &&
+    Number.isFinite(recent10.mean) && recent10.mean >= 0 && recent10.sampleCount > 0;
+  facts.push({
+    field: "coins_per_hour_10_run",
+    state: hasRecent10Cph ? "known" : "unknown",
+    value: hasRecent10Cph ? recent10.mean : null,
+    unit: "Coins/hour",
+    provenance: hasRecent10Cph
+      ? { ref: adaptedExport.accountEvidenceRef, owner: "SJI", status: "verified" }
+      : null,
+    statistic: "arithmetic_mean",
+    sampleCount: recent10?.sampleCount ?? 0,
+    runIds: recent10?.runIds ?? []
+  });
   facts.push({
     field: "coins_per_hour",
     state: hasMeasuredCph ? "known" : "unknown",
