@@ -264,9 +264,21 @@
         "CNF-D09-ORBITAL-AUGMENT-DAMAGE-BASIS",
         "CNF-D09-GALAXY-COMPRESSOR-POISON-SWAMP-EXCLUSION"
       ]
+    },
+    "substatIdentifierCrosswalk": {
+      "greNonNoneIdentifiers": 74,
+      "sdkEnumRows": 74,
+      "exactNameAndValueMatches": 74,
+      "valueCatalogExceptions": [
+        "Poison Swamp - Chance versus Poison Swamp - Cooldown registry label",
+        "Death Wave - Quantity is separate from published chart",
+        "Spotlight Quantity enum has no substat value definition"
+      ],
+      "towerHubRowsVisible": 40,
+      "towerHubRowsUnexposed": 33
     }
   },
-  "decision": "No canonical unique-module catalog values or source metadata are overwritten. The 27 Towerstats unique-effect rows have been semantically compared with canonical and pinned SDK descriptions: 25 align, two remain OPEN source differences (Orbital Augment damage basis; Galaxy Compressor Poison Swamp exclusion), and Towerstats does not list Tactical Barrage. Black Hole Digestor's omitted temporary-duration and Tower Range caveats are scope omissions, not contradictions. All six SDK baseEffect fields were reviewed; five align with Towerstats, while Tactical Barrage's baseEffect is supported by MyTower Help. Preserve all source positions and obtain version-matched evidence before changing canonical catalog values.",
+  "decision": "No canonical unique-module catalog values or source metadata are overwritten. The 27 Towerstats unique-effect rows have been semantically compared with canonical and pinned SDK descriptions: 25 align, two remain OPEN source differences (Orbital Augment damage basis; Galaxy Compressor Poison Swamp exclusion), and Towerstats does not list Tactical Barrage. Black Hole Digestor's omitted temporary-duration and Tower Range caveats are scope omissions, not contradictions. All six SDK baseEffect fields were reviewed; five align with Towerstats, while Tactical Barrage's baseEffect is supported by MyTower Help. Preserve all source positions and obtain version-matched evidence before changing canonical catalog values. The canonical catalog's Git history was also traced: it was added on 2026-11-27 with targetVersion 0.14.1 and sourceRef/retrievedRef main, then refactored 16 minutes later to leave sourceVersion and retrievedAt null. Current SDK main is exactly the pinned 0.14.1 commit and templates.ts has an identical blob at both refs; this narrows but does not eliminate the historical retrieval-provenance gap. The catalog source metadata and values remain unchanged.",
   "corrections": [
     {
       "correctionId": "CORR-D09-MODULES-MVN-ANCESTRAL-001",
@@ -504,5 +516,49 @@
       }
     ],
     "note": "The 25 aligned entries include exact matches and semantic paraphrases. Black Hole Digestor is a scope omission, not a contradictory statement. The two OPEN conflicts are Orbital Augment damage basis and Galaxy Compressor Poison Swamp exclusion. No source winner or live-game behavior is inferred."
+  },
+  "canonicalSourceHistoryReconciliation": {
+    "reviewedAt": "2026-12-08",
+    "canonicalFile": "GKB/domains/modules-unique.json",
+    "canonicalFileBlobSha": "f58874322f35cbd3ec6172c925b59905b4475d2f",
+    "history": [
+      {
+        "commit": "ed3399b4f6e4308362bf5fb43fe167e088c272ce",
+        "date": "2026-11-27T03:31:25Z",
+        "message": "feat(gkb): add compact unique module effects catalog",
+        "sourceMetadataAtCreation": {
+          "targetVersion": "0.14.1",
+          "sourceRef": "https://github.com/TmRxJD/TheTowerSDK/blob/main/src/data/modules/templates.ts",
+          "retrievedRef": "main",
+          "sourceCommitCaptured": false,
+          "retrievedAtCaptured": false
+        }
+      },
+      {
+        "commit": "9ec5900fa7e8b07206624a369cf74422620a363e",
+        "date": "2026-11-27T03:47:47Z",
+        "message": "refactor(gkb): separate module catalog SDK and source provenance",
+        "sourceMetadataAfterRefactor": {
+          "sdkVersion": "0.14.1",
+          "sourceVersion": null,
+          "sourceRevision": "main",
+          "retrievedAt": null,
+          "versionCaveat": "Exact source commit and retrieval date not captured."
+        }
+      }
+    ],
+    "currentUpstreamComparison": {
+      "sdkRepository": "TmRxJD/TheTowerSDK",
+      "sdkMainHead": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+      "sdkPinnedVersion": "0.14.1",
+      "sdkPinnedCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+      "sdkMainAndPinnedResolveSameCommit": true,
+      "templatesFile": "src/data/modules/templates.ts",
+      "templatesBlobAtMain": "b1e351e0b4ec826a678ddea5c6475d76213ce322",
+      "templatesBlobAtPinned": "b1e351e0b4ec826a678ddea5c6475d76213ce322",
+      "templatesBlobIdentical": true,
+      "sdkReleaseCommitDate": "2026-11-06T02:51:09Z"
+    },
+    "conclusion": "The original GKB add commit records targetVersion 0.14.1 and sourceRef/retrievedRef main, but does not record the exact source commit or retrieval date. The current SDK main branch resolves to the exact pinned 0.14.1 release commit, and templates.ts has the same blob at main and the pinned commit. This corroborates present-day equivalence of main with 0.14.1, but does not retroactively prove the branch head at the original retrieval time. Keep the canonical catalog's original sourceRevision=main, sourceVersion=null, and retrievedAt=null unchanged; no catalog values or provenance fields were overwritten."
   }
 }
