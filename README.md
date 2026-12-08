@@ -74,3 +74,14 @@ Player JSON interpretation, extraction, validation, and account-specific context
 **OPTIMIZE DECISIONS, NOT POPULARITY.**
 
 Samantha should give clear, practical advice while preserving evidence, provenance, uncertainty, account boundaries, and the actual limits of the approved architecture.
+
+
+## SJI implementation baseline — 2026-12-09
+
+The SJI owner branch now contains reusable account-evidence and farming-economy utilities under `SJI/src/`:
+
+- `account-evidence.mjs` preserves the original parsed snapshot, distinguishes known/zero/null/missing/unsupported states, records declaration-versus-observation conflicts, and reconciles CF Duration without treating derived seconds as a Lab level.
+- `farming-economy.mjs` calculates per-run historical CPH from normalized farming records, excludes Tournament and invalid/unclassified runs, and reports median, mean, dispersion, exclusions, and tier summaries. Forecast input remains separate from measured history.
+- Synthetic regression tests live under `SJI/tests/`.
+
+**Boundary:** These utilities consume normalized BattleHistory records and explicit versioned field mappings. They do not claim that every raw save/SDK field has been mapped, that a live account has been parsed in this commit, or that SJI is a player-facing runtime. Exact TowerSDK field-path reconciliation and live attachment acceptance remain separate gates.
