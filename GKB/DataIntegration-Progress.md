@@ -507,3 +507,15 @@
 - **Branch preflight:** GKB HEAD before this progress write: bc784d4edff2d8afe32f22b5339839b32232065b; TestAccount HEAD: e363ec2140384c580921d303db2f68f4a062b103; main HEAD: eecda8f5d782496286fc04be671e586ca962ff0f (not modified). Latest TestAccount changes remain confined to SJI-staging; in-scope MyTower/GRE/SDK files are unchanged.
 - **Canonical totals unchanged:** 5440 overall / 324 Modules. Net new claims in this step: 0; TowerLoop claim already existed and was linked rather than duplicated.
 - **Domain status:** Domain 09 remains IN PROGRESS. Continue with the remaining substat source differences, unique-effect semantic crosswalk, canonical catalog provenance gap, and module merge/slot unlock conflicts. Do not advance to Domain 10.
+
+
+## Domain 09 — Modules — 2026-12-08 continuation 11 — unique effect conflicts added
+
+- **Orbital Augment:** Added OPEN conflict CNF-D09-ORBITAL-AUGMENT-DAMAGE-BASIS. Pinned SDK/canonical say 10% of wave health; Towerstats says 15% of enemy remaining health, one quarter against bosses/fleets; the owner-provided MyTower glossary supports the remaining-health basis but gives no numeric value. Preserve all positions.
+- **Galaxy Compressor:** Added OPEN conflict CNF-D09-GALAXY-COMPRESSOR-POISON-SWAMP-EXCLUSION. Pinned SDK/canonical say all Ultimate Weapons; Towerstats and MyTower Help explicitly exclude Poison Swamp. MyTower Help also says The Dome timer is affected. Preserve all source positions; no winner selected.
+- **Black Hole Digestor:** Towerstats' unique-effect text omits the Tower Range caveat, while SDK and MyTower Help include it. Recorded as SOURCE_SCOPE_OMISSION_NOT_AUTO_CONFLICT; no conflict was manufactured from omission alone.
+- **Conflict register:** Updated GKB/reports/gre-domain-09-conflict-register-2026-12-01.json with both new OPEN conflicts. The register now has 5 open entries: slot-8 level, module merge model, Towerstats unique-effect count, Orbital Augment damage basis, and Galaxy Compressor Poison Swamp scope. No winner selected.
+- **Unique-catalog report:** JSON addendum commit 067bef3fdf1f4583dd6ffd26223719feaeb0a1d7; Markdown addendum commit 79539e311be21777f963dd00548f133133324baf. The 27-row rarity crosswalk remains complete (27/27 Towerstats-to-canonical; 26/27 raw Towerstats-to-SDK, Gilded Sniper representation difference); semantic effectTemplate/baseEffect crosswalk remains partial.
+- **Branch preflight:** GKB HEAD before this progress write: 79539e311be21777f963dd00548f133133324baf; TestAccount HEAD: e363ec2140384c580921d303db2f68f4a062b103; main HEAD: eecda8f5d782496286fc04be671e586ca962ff0f (not modified). In-scope MyTower/GRE/SDK source blobs remain unchanged; latest TestAccount changes are confined to SJI-staging.
+- **Canonical totals unchanged:** 5440 overall / 324 Modules. Net new claims in this step: 0; the Towerstats and MyTower evidence claims already existed and were linked.
+- **Domain status:** Domain 09 remains IN PROGRESS. Continue the full effectTemplate/baseEffect semantic review, substat conflicts and GRE mapping, unique catalog provenance, and remaining merge/slot evidence. Do not advance to Domain 10.
