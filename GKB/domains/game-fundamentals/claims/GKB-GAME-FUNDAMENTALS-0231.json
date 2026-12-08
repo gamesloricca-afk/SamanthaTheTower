@@ -1,43 +1,41 @@
 {
   "claimId": "GKB-GAME-FUNDAMENTALS-0231",
   "domain": "game-fundamentals",
-  "subject": "milestone.tier-5.wave-60.standard-reward",
-  "claim": "Tower Hub's Milestones table lists Flame Bot Cooldown as the Standard reward for Tier 5, Wave 60.",
+  "subject": "lab.flame-bot-cooldown.unlock-milestone",
+  "claim": "The Fandom Flame Bot Cooldown Lab page states that the lab unlocks through Milestones at Tier 5, Wave 60.",
   "classification": "OBJECTIVE",
   "verificationStatus": "EXTERNAL-UNVERIFIED",
   "applicableGameVersion": null,
-  "lastReviewedAt": "2026-11-30",
+  "lastReviewedAt": "2026-12-09",
   "provenance": [
     {
       "sourceType": "COMMUNITY",
-      "sourceName": "Tower Hub",
-      "sourceId": "tower-hub",
-      "sourceReference": "https://www.tower-hub.com/wiki/guide/milestones",
+      "sourceName": "The Tower Wiki — Fandom, Lab/Flame Bot Cooldown",
+      "sourceId": "the-tower-wiki-fandom",
+      "sourceReference": "https://the-tower-idle-tower-defense.fandom.com/wiki/Lab/Flame_Bot_Cooldown",
       "sourceVersion": null,
       "sdkPackage": null,
       "sdkVersion": null,
       "publicationDate": null,
-      "retrievedAt": "2026-11-30",
-      "evidence": "Tiers 4, 5 and 6 reward table, Tier 5, Wave 60, Standard column. The page snapshot marks the Milestones page last verified 2026-07-29.",
+      "retrievedAt": "2026-12-09",
+      "evidence": "Flame Bot Cooldown section states: unlock lab in Milestones at Tier 5, Wave 60.",
       "limitations": [
-        "Tower Hub is an unofficial community source, not a developer-official publication.",
-        "The milestone page snapshot states last verified 2026-07-29; applicable game version is not specified.",
-        "These reward-table entries are source-attributed and have not been independently tested in the live game."
+        "Community/source documentation; no independent in-game verification performed."
       ]
     }
   ],
   "relatedClaims": [],
   "relationships": [],
   "limitations": [
-    "Applicable game version is unknown.",
-    "Preserve the table's Standard/Premium labels; do not infer eligibility beyond the source table.",
-    "External claim only; no independent in-game verification."
+    "This claim records the milestone unlock location and tier/wave, not the full lab progression.",
+    "Fandom is a community-maintained secondary source.",
+    "This record is an externally sourced claim. GKB does not have an independent game-truth verifier; retain EXTERNAL-UNVERIFIED."
   ],
   "sourceRecord": {
     "intake": "MANUAL_SOURCE_REVIEW",
-    "reviewedAt": "2026-11-30",
-    "reviewDecision": "ACCEPT_AS_EXTERNAL_UNVERIFIED",
+    "reviewedAt": "2026-12-09",
+    "reviewDecision": "RETAINED_WITH_DISTINCT_FANDOM_SOURCE",
     "reviewer": "Samantha GKB",
-    "note": "Atomic reward-table entry; source wording and track preserved."
+    "note": "Owner-directed split: claim 0231 uses the Fandom Flame Bot Cooldown page as its single source. Claim 0230 uses Tower Hub as its separate single source. No merge or deletion."
   }
 }
