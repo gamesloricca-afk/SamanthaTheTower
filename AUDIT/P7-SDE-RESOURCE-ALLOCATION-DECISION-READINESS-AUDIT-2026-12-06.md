@@ -435,3 +435,26 @@ P8 test case `CF-ECON-REGRESSION-001` is the authoritative regression specificat
 
 **Disposition:** P0 cross-module requirement. SDE remains NOT READY for economic resource-allocation decisions until independent affordability verification and its acceptance evidence are implemented and executed. The CF regression plan itself is PROPOSED, not a test result.
 
+
+
+## 15. Implementation follow-up — 2026-12-09
+
+**Status:** SDE economic feasibility and recovery calculations implemented in the SDE owner branch; synthetic regression suite PASS.
+
+### Changes verified on SDE
+
+- `SDE/src/feasibility/check-feasibility.mjs` independently calculates direct coin affordability from observed account coins minus reserved coins, then compares spendable coins with eligible GKB upgrade cost evidence.
+- Caller-supplied constraint PASS does not override the independently calculated affordability result.
+- Missing balance/reservation evidence, conflicting facts, invalid amounts, unregistered/ineligible provenance, or mismatched units produce INDETERMINATE rather than a positive feasibility result.
+- `decision-request.v3.schema.json` and `validate-request-v3.mjs` now permit a separate `baselineProvenance` for measured CPH. SJI owns the account-specific baseline; GKB evidence supports the expected effect/formula.
+- `evaluate-decision-v3.mjs` reports farm-time equivalent separately from incremental economic payback. Payback is calculated only for positive, source-supported incremental CPH. The existing decision-result v2 envelope is preserved for compatibility.
+
+### Validation
+
+- SDE Standalone Tests: **56/56 PASS**, GitHub Actions run 54, commit `6820fcc594a6277cc23a5eadf615f0843ee99317`.
+- Synthetic coverage includes insufficient spendable coins despite caller PASS, missing reservations, non-coin opportunity cost, and distinct 2-hour farm-time-equivalent versus 4-hour incremental payback example.
+- This is module-level synthetic acceptance, not a live CF account execution or end-to-end Samantha runtime test.
+
+### Remaining boundary
+
+SDE still relies on validated SJI facts and source-supported GKB costs/effects supplied in its request. It does not independently parse raw player JSON or execute an upstream GKB/SJI/REL runtime. Full CF Duration/Range/DR/Save comparison remains an end-to-end acceptance gate.
