@@ -158,7 +158,7 @@ Sources: Events https://www.tower-hub.com/wiki/system/events (last verified 2026
 
 ### 4.10 Current-source review — claims 0921–0980
 
-Sixty claims were checked against current Currency, Milestones, and Profile pages. Claims 0921–0927 match Power Stone, Medal, and Elite Cell source/sink descriptions. Claims 0928–0940 and 0971–0980 match the current Tier 14–21 base Elite Cell table. Claims 0941–0955 match Bits use, sources, weekly totals, Guild Store purchase prices/quantities, Chip slot costs, and Token sources. Claims 0956–0962 match the current Milestones page's reward nature, claim interface, and Tier 23 Fleet lab / unknown-order note; these seven Milestones records were revalidated. Claims 0963–0969 match Profile access and display details. Claim 0970's statement that the guild display began in v26.0 is not repeated on the current Profile page, although the page still shows the current guild field; its version-introduction detail remains unconfirmed rather than being inferred.
+Sixty claims were checked against current Currency, Milestones, and Profile pages. Claims 0921–0927 match Power Stone, Medal, and Elite Cell source/sink descriptions. Claims 0928–0940 and 0971–0980 match the current Tier 14–21 base Elite Cell table. Claims 0941–0955 match Bits use, sources, weekly totals, Guild Store purchase prices/quantities, Chip slot costs, and Token sources. Claims 0956–0962 match the current Milestones page's reward nature, claim interface, and Tier 23 Fleet lab / unknown-order note. Their evidence already identified the page as last verified 2026-11-19, so they were semantically rechecked but were not part of the stale-snapshot queue. Claims 0963–0969 match Profile access and display details. Claim 0970's statement that the guild display began in v26.0 is not repeated on the current Profile page, although the page still shows the current guild field; its version-introduction detail remains unconfirmed rather than being inferred.
 
 Sources: Currency https://www.tower-hub.com/wiki/currency/currency (last verified 2026-11-01; lines 94–125 and 126–156); Milestones https://www.tower-hub.com/wiki/guide/milestones (last verified 2026-11-19; lines 9–13, 26–32, 155–160); Profile https://www.tower-hub.com/wiki/system/profile (last verified 2026-07-29; lines 10–30).
 
@@ -215,8 +215,8 @@ All 2,340 canonical records have now received structural and provenance-field in
 
 | Follow-up | Count |
 |---|---:|
-| Manual semantic review still pending | 384 |
-| Milestones source-snapshot revalidation required | 377 |
+| Manual semantic review still pending | 382 |
+| Milestones source-snapshot revalidation required | 384 |
 | Missing `sourceRecord` envelope | 4 |
 | Current-source drift owner review (claims 0062, 0914, 0915) | 3 |
 | Exact duplicate owner disposition | 2 |
