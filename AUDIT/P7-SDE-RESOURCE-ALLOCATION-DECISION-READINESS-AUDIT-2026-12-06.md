@@ -551,3 +551,12 @@ The player clarified that Lab purchase guidance must not depend on a full balanc
 Implementation recorded: SJI exposes coins_per_hour_10_run; SDE emits labPurchaseAssessment and accepts registered provisional GKB cost evidence for hypothesis evaluation. The assessment is guidance alongside the broader decision result; it does not assert strategic superiority from price alone.
 
 Validation: SJI CI run 48132082594 passed **14/14**. SDE CI run for latest validator/test commit 70f1cbeb098ca773d7e08bca295442f7e9c73e99 is recorded separately after completion. No live player export was used; no end-to-end Samantha runtime is claimed.
+
+
+### 18.1 Final CI confirmation
+
+- SJI HEAD: 5a7e4323ad72b9824a5c505ec5a42cd71e346e7a — run 48132082594 **14/14 PASS**.
+- SDE HEAD: c5f8686c05602ab1df5dfd20847b4fc8085cef0a — run 48133243973 **62/62 PASS**.
+- The SDE test includes a cross-branch SJI → SDE handoff assertion for the ten-run CPH fact and the ≥10× alternative Lab suggestion.
+- The SDE test also confirms an unverified GKB cost is accepted as a provisional hypothesis while feasibility remains indeterminate; this does not convert that cost into a verified fact or falsely declare it affordable.
+- These are CI/synthetic results only. No real player export, live Samantha workflow, or production acceptance is claimed.
