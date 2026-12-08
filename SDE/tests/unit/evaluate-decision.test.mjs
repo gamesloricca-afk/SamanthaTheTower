@@ -235,7 +235,7 @@ test("CF same-snapshot comparison abstains when source-divergent Lab costs and e
   assert.ok(result.alternatives.every(x=>x.benefits.every(b=>b.state==="unknown")));
 });
 
-test("CF Lab cost with EXTERNAL-UNVERIFIED GKB provenance is rejected, not treated as affordable", () => {
+test("CF Lab cost with EXTERNAL-UNVERIFIED GKB provenance remains usable as a provisional hypothesis", () => {
   const request = structuredClone(fixture);
   request.alternatives = [structuredClone(request.alternatives[0]),structuredClone(request.alternatives[1])];
   request.alternatives[0].costs = [{
@@ -244,9 +244,10 @@ test("CF Lab cost with EXTERNAL-UNVERIFIED GKB provenance is rejected, not treat
   }];
   request.evidence.sources.push({ref:"fixture:GKB:cf-duration-towerhub",owner:"GKB",status:"unverified"});
   const result = evaluateDecision(request);
-  assert.equal(result.status,"invalid_input");
+  assert.notEqual(result.status,"invalid_input");
   assert.equal(result.recommendation,null);
-  assert.ok(result.errors.some(x=>x.includes("ineligible source status")));
+  assert.ok(!result.errors);
+  assert.equal(result.alternatives[0].feasibility.status,"indeterminate");
 });
 
 (sjiEvidenceModule && sjiFarmingModule ? test : test.skip)("cross-branch SJI → SDE synthetic CF trace preserves uncertainty and abstains", () => {
