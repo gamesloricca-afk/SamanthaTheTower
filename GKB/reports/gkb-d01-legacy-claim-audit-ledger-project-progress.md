@@ -98,3 +98,8 @@ No canonical claim JSON was edited, merged, deleted, or promoted. No new branch 
 ## Latest review block — 1001–1100
 
 One hundred Coin Bonus enhancement multiplier claims were compared with the current Tower Hub Coins Per Kill Bonus page. All values for levels 11–110 match the stated x1 unlock plus 0.01x per level rule. The page self-reports last verification on 2026-11-01 and was retrieved on 2026-12-09. The 1041–1100 CSV dispositions were already recorded as FORMULA_RECALC_VERIFIED and their canonical blob hashes match; no CSV or claim JSON edit was needed. All remain EXTERNAL-UNVERIFIED as game truth. Manual semantic-review pending remains 382.
+
+
+## Latest review block — 1101–1160
+
+Sixty Coin Bonus enhancement multiplier claims for levels 111–170 were recalculated against the current Tower Hub x1 unlock plus 0.01x-per-level rule. All 60 values match. The page self-reports last verification on 2026-11-01 and was retrieved on 2026-12-09. CSV dispositions were already FORMULA_RECALC_VERIFIED / STRUCTURAL_REVIEWED, and canonical endpoint blob hashes match; no CSV or claim JSON edit was needed. All remain EXTERNAL-UNVERIFIED as game truth. Manual semantic-review pending remains 382.
