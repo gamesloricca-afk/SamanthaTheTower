@@ -1598,3 +1598,12 @@ GKB advanced after code validation from `57a701bf033b2415392667cbcad79c7e48f5ffd
 - SJI HEAD 320675bd8e167c38f10211a5ebaf5013e7cb7146: 14/14 PASS, run 48134058668.
 - SDE HEAD 819ae48c55554b23c907ba6f7fd0fb28bb244f39: 62/62 PASS, rerun 48133792482; workflow log confirms exact SJI HEAD checkout.
 - Live player export and Samantha end-to-end acceptance remain open. Samantha remains NOT OPERATIONAL.
+
+
+### Latest SDE Lab objective recognition — 2026-12-09
+
+- SDE HEAD cd954587cef9f20461df8aa7d09ddb27b64aa4f3 passed 62/62, run 48134713574.
+- The decision objective now identifies Lab-purchase requests; priced Coin alternatives supplied from GKB are compared with SJI ten-run CPH.
+- SDE consumes GKB-sourced costs in its request; direct Samantha runtime retrieval from GKB is still not demonstrated and remains open.
+- SJI HEAD 320675bd8e167c38f10211a5ebaf5013e7cb7146 passed 14/14, run 48134058668.
+- Synthetic CI only. Samantha remains NOT OPERATIONAL pending live upload-to-recommendation acceptance.
