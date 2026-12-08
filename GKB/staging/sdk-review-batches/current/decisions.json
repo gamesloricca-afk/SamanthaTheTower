@@ -14,7 +14,7 @@
   "reconciliation": {
     "source": "GKB/staging/objects/6453c7eceb1b07d423370beec54557c27456985bb6e1f0ba3197014e37fb2439.json",
     "parentNodes": "GKB/staging/objects/5208cb1ceb6051279a9da721d4b26ee5c67950eaa4c71eedba71d07233fe86d9.json",
-    "note": "These decisions use the actual staged source assertion IDs and their parent nodes 199–201. They do not reuse the rejected node-map artifact's incorrect IDs 457–467 or its colliding claim IDs 001–011. This continuation also reviews Thunder Bot's per-bot assertion `sdk-graph-node-000204-assertion-002`; it is separate from the previously reviewed nodes 199–201."
+    "note": "These decisions use the actual staged source assertion IDs and their parent nodes 199–201. They do not reuse the rejected node-map artifact's incorrect IDs 457–467 or its colliding claim IDs 001–011. This continuation also reviews Thunder Bot's per-bot assertion `sdk-graph-node-000204-assertion-002`; it is separate from the previously reviewed nodes 199–201. This continuation adds three data-catalog crosswalk claims using the per-Bot statOrder graph assertions as source identity anchors; numeric values are separately evidenced by BOT_UPGRADES_DATA and the v29.0.0 fixture. Bot Bot retains its Tower Hub detail-page conflict."
   },
   "decisions": [
     {
@@ -127,28 +127,29 @@
       "decision": "APPROVE",
       "reviewer": "User-directed review",
       "reviewedAt": "2026-12-08",
-      "note": "NEW_CANDIDATE — the previously imported per-bot maximum-level assertions covered Flame, Golden, Amplify and Bot Bot but omitted Thunder Bot. The exact staged assertion 000204-002 and pinned catalog/fixture agree on maxUpgradeLevel 20. Preserve per-stat ceilings and EXTERNAL-UNVERIFIED status.",
+      "note": "CONFLICTING — corrected after publication: the graph assertion is 30, while BOT_UPGRADES_DATA and the v29.0.0 fixture give highest per-stat cap 20. The existing canonical record is amended with a correction audit trail; this approved decision is retained for source history and will be skipped by the create-only publisher because its claim ID already exists.",
       "canonical": {
         "claimId": "CLM-D11-SDK-035",
         "domain": "bots",
         "subject": "bot.ThunderBot.maximumStatLevel",
-        "claim": "Within the pinned SDK catalog, the highest maxLevel among Thunder Bot's four base stats is 20; this is the maximum of its per-stat ceilings, not a shared cap for every stat.",
+        "claim": "The pinned TheTowerSDK 0.14.1 sources conflict on Thunder Bot's maximum base-stat level: knowledge-graph assertion `sdk-graph-node-000204-assertion-002` says `maxUpgradeLevel=30`, while `BOT_UPGRADES_DATA` and the v29.0.0 fixture list Duration and Linger at 20 and Cooldown and Range at 15 (highest per-stat ceiling 20). No winning source is selected.",
         "classification": "OBJECTIVE",
-        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "verificationStatus": "CONFLICTING",
         "applicableGameVersion": null,
-        "evidence": "SDK assertion sdk-graph-node-000204-assertion-002 records Thunder Bot maxUpgradeLevel 20. `src/data/bots/data.ts` and `facts/v29.0.0/bots.json` show Thunder Bot's Duration and Linger stat ceilings at 20, and Cooldown and Range at 15; `tests/data/bots-reference-values.test.ts` compares the per-stat caps against the v29.0.0 fixture.",
+        "evidence": "The SDK knowledge graph assertion `sdk-graph-node-000204-assertion-002` records `bot.ThunderBot.maxUpgradeLevel = 30` (graph v3, readAgainstVersion v28.3.0). In contrast, `src/data/bots/data.ts` and `facts/v29.0.0/bots.json` list Thunder Bot Duration maxLevel 20, Cooldown 15, Linger 20, and Range 15; `tests/data/bots-reference-values.test.ts` documents that the fixture pins the per-stat values and tests catalog/fixture consistency. The highest per-stat ceiling in the data catalog/fixture is therefore 20. This is an unresolved internal SDK source conflict, not a selected game cap.",
         "sourceName": "TheTowerSDK 0.14.1 — Bot catalog and v29.0.0 reference fixtures",
         "sourceType": "OTHER",
         "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/bots.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/bots/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/bots-reference-values.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/facts/v29.0.0/bots.json",
         "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; BOT_UPGRADES_DATA at the same commit; supporting v29.0.0 reference fixture facts/v29.0.0/bots.json and tests/data/bots-reference-values.test.ts; no applicable game version assigned because graph and fixture version contexts are retained separately.",
         "publicationDate": null,
         "provenanceLimitations": [
-          "TheTowerSDK is a third-party reference implementation, not an official game source; this claim describes the pinned SDK model, not independently verified live-game behavior.",
-          "The SDK knowledge graph records readAgainstVersion v28.3.0, while the supporting regression fixture is explicitly v29.0.0; both contexts are preserved and no game version is assigned to the canonical claim.",
-          "Source code and package tests verify consistency within the SDK repository, not independent in-game behavior."
+          "TheTowerSDK is a third-party reference implementation, not an official game source; this claim records an internal source conflict, not independently verified live-game behavior.",
+          "The SDK knowledge graph v3 records readAgainstVersion v28.3.0 and asserts maxUpgradeLevel 30, while the SDK data catalog and v29.0.0 fixture show a highest per-stat cap of 20; both source contexts are preserved.",
+          "The SDK reference-values test checks internal consistency between BOT_UPGRADES_DATA and the v29.0.0 fixture; it does not independently validate live-game behavior."
         ],
         "limitations": [
-          "This claim is the maximum of Thunder Bot's four per-stat ceilings, not a shared cap for every stat.",
+          "The knowledge graph assertion and the data catalog/fixture disagree; neither is selected as the winning source.",
+          "The value 20 is the maximum of the four per-stat ceilings in BOT_UPGRADES_DATA and the v29.0.0 fixture, not the knowledge-graph maxUpgradeLevel assertion.",
           "No independent version-matched in-game measurement was performed."
         ],
         "relatedClaims": [
@@ -159,7 +160,119 @@
         ],
         "relationships": []
       }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000203-assertion-001",
+      "decision": "APPROVE",
+      "reviewer": "User-directed review",
+      "reviewedAt": "2026-12-08",
+      "note": "NEW_CANDIDATE — numeric curves are taken from BOT_UPGRADES_DATA and the v29.0.0 fixture; the graph statOrder assertion anchors the stat identity. Preserve the Flame Damage comment caveat.",
+      "canonical": {
+        "claimId": "CLM-D11-SDK-036",
+        "domain": "bots",
+        "subject": "bot.FlameBot.baseStatCatalog.sdk-0.14.1",
+        "claim": "The pinned TheTowerSDK 0.14.1 BOT_UPGRADES_DATA catalog lists Flame Bot base stats as Damage Reduction 20% +3 percentage points/level (max level 25, 95%); Cooldown 75 s −3 s/level (max 15, 30 s); Damage 50× +8×/level (max 30, 290×); and Range 30 m +4 m/level (max 15, 90 m). The SDK code comment cautions that the Damage field relates to Enflamed amplification duration, not ordinary burn DPS.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "`src/data/bots/data.ts` defines Flame Bot's four base stat curves and includes a code comment that the Damage field is not a damage stat in practice: Enflamed amplification duration depends on Flame Bot damage. `facts/v29.0.0/bots.json` records the same max levels and base/per-level/max benefits; `tests/data/bots-reference-values.test.ts` describes the fixture as pinning stat curves and checks catalog/fixture consistency. Graph assertion `sdk-graph-node-000203-assertion-001` identifies Flame Bot's stat order as Damage Reduction, Cooldown, Damage, Range.",
+        "sourceName": "TheTowerSDK 0.14.1 — Bot catalog and v29.0.0 reference fixtures",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/bots.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/bots/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/facts/v29.0.0/bots.json; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/bots-reference-values.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; BOT_UPGRADES_DATA at the same commit; supporting v29.0.0 reference fixture facts/v29.0.0/bots.json and tests/data/bots-reference-values.test.ts; no applicable game version assigned because graph and fixture version contexts are retained separately.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK model, not independently verified live-game behavior.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0, while the supporting regression fixture is explicitly v29.0.0; both contexts are preserved and no game version is assigned to the canonical claim.",
+          "Source code and package tests verify consistency within the SDK repository, not independent in-game behavior."
+        ],
+        "limitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK model, not independently verified live-game behavior.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0, while the supporting regression fixture is explicitly v29.0.0; both contexts are preserved and no game version is assigned to the canonical claim.",
+          "Source code and package tests verify consistency within the SDK repository, not independent in-game behavior."
+        ],
+        "relatedClaims": [
+          "CLM-D11-SDK-018",
+          "CLM-D11-SDK-023"
+        ],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000206-assertion-001",
+      "decision": "APPROVE",
+      "reviewer": "User-directed review",
+      "reviewedAt": "2026-12-08",
+      "note": "NEW_CANDIDATE — numeric base-stat curves are supported by the pinned catalog and v29.0.0 fixture. Keep Echoing Shot as a separate Bot+ track.",
+      "canonical": {
+        "claimId": "CLM-D11-SDK-037",
+        "domain": "bots",
+        "subject": "bot.AmplifyBot.baseStatCatalog.sdk-0.14.1",
+        "claim": "The pinned TheTowerSDK 0.14.1 BOT_UPGRADES_DATA catalog lists Amplify Bot base stats as Duration 20 s +0.5 s/level (max level 30, 35 s); Cooldown 120 s −3 s/level (max 15, 75 s); Bonus 3.5× +0.4×/level (max 30, 15.5×); and Range 25 m +2 m/level (max 18, 61 m).",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "`src/data/bots/data.ts` defines Amplify Bot's Duration, Cooldown, Bonus and Range base/per-level/maxLevel values. `facts/v29.0.0/bots.json` records the same per-stat curves and endpoints; `tests/data/bots-reference-values.test.ts` describes the fixture as pinning the per-stat values and checks catalog/fixture consistency. Graph assertion `sdk-graph-node-000206-assertion-001` identifies Amplify Bot's stat order as Duration, Cooldown, Bonus, Range.",
+        "sourceName": "TheTowerSDK 0.14.1 — Bot catalog and v29.0.0 reference fixtures",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/bots.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/bots/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/facts/v29.0.0/bots.json; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/bots-reference-values.test.ts",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; BOT_UPGRADES_DATA at the same commit; supporting v29.0.0 reference fixture facts/v29.0.0/bots.json and tests/data/bots-reference-values.test.ts; no applicable game version assigned because graph and fixture version contexts are retained separately.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK model, not independently verified live-game behavior.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0, while the supporting regression fixture is explicitly v29.0.0; both contexts are preserved and no game version is assigned to the canonical claim.",
+          "Source code and package tests verify consistency within the SDK repository, not independent in-game behavior."
+        ],
+        "limitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; these claims describe the pinned SDK model, not independently verified live-game behavior.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0, while the supporting regression fixture is explicitly v29.0.0; both contexts are preserved and no game version is assigned to the canonical claim.",
+          "Source code and package tests verify consistency within the SDK repository, not independent in-game behavior."
+        ],
+        "relatedClaims": [
+          "CLM-D11-SDK-021",
+          "CLM-D11-SDK-025",
+          "CLM-D11-SDK-014"
+        ],
+        "relationships": []
+      }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000207-assertion-001",
+      "decision": "APPROVE",
+      "reviewer": "User-directed review",
+      "reviewedAt": "2026-12-08",
+      "note": "CONFLICTING SOURCE POSITION — publish the pinned SDK catalog values as one source position while preserving Tower Hub's older dedicated-page range and Bonus statements. Do not normalize the Tower Hub page to match the SDK.",
+      "canonical": {
+        "claimId": "CLM-D11-SDK-038",
+        "domain": "bots",
+        "subject": "bot.BotBot.baseStatCatalog.sdk-0.14.1",
+        "claim": "The pinned TheTowerSDK 0.14.1 BOT_UPGRADES_DATA catalog lists Bot Bot base stats as Duration 20 s +0.5 s/level (max level 30, 35 s); Cooldown 120 s −3 s/level (max 15, 75 s); Bonus 1.05× +0.05×/level (max 19, 2.00×); and Range 20 m +2 m/level (max 20, 60 m). The catalog comments identify this Bonus as amplification of other Bots' base effects; Bot Bot+'s Maximum Power is a separate Bot+ stat. Tower Hub's older dedicated Bot Bot page conflicts on Range base/cap and contains an internally inconsistent Bonus narrative; no source winner is selected.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "CONFLICTING",
+        "applicableGameVersion": null,
+        "evidence": "`src/data/bots/data.ts` and `facts/v29.0.0/bots.json` give Bot Bot Duration 20+0.5/max30, Cooldown 120−3/max15, Bonus 1.05+0.05/max19, and Range 20+2/max20. The code comment identifies Bonus as the Bot Bot amplification of other Bots' BASE effects and says Bot Bot+ Maximum Power boosts Bot+ abilities separately. Tower Hub's dedicated Bot Bot page snapshot (footer last verified 2026-07-29) instead states Range 25 m with 18 levels to 61 m and a narrative of 30 Bonus levels at +0.5, while its visible rows progress 1.05, 1.10, 1.15… (+0.05). Tower Hub's overview reports 44,440 medals, which matches the SDK 19-level Bonus and 20-level Range caps, not the dedicated page narrative. Preserve both source positions.",
+        "sourceName": "TheTowerSDK 0.14.1 and Tower Hub Bot Bot community source snapshot",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/bots.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/bots/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/facts/v29.0.0/bots.json; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/bots-reference-values.test.ts; https://www.tower-hub.com/wiki/bot/bot-bot; https://www.tower-hub.com/wiki/bot",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; BOT_UPGRADES_DATA at the same commit; supporting v29.0.0 reference fixture facts/v29.0.0/bots.json and tests/data/bots-reference-values.test.ts; no applicable game version assigned because graph and fixture version contexts are retained separately. Tower Hub Bot Bot detail page snapshot recorded 2026-12-05, footer last verified 2026-07-29; Tower Hub overview snapshot recorded 2026-12-05.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK catalog and Tower Hub's older dedicated Bot Bot page conflict; neither source is selected as the winner.",
+          "The SDK Bonus field is the base-effect multiplier; Bot Bot+ Maximum Power is a separate Bot+ effect.",
+          "The Tower Hub page is an unofficial community snapshot with an internally inconsistent Bonus narrative; no independent in-game verification was performed."
+        ],
+        "limitations": [
+          "TheTowerSDK catalog and Tower Hub's older dedicated Bot Bot page conflict; neither source is selected as the winner.",
+          "The SDK Bonus field is the base-effect multiplier; Bot Bot+ Maximum Power is a separate Bot+ effect.",
+          "The Tower Hub page is an unofficial community snapshot with an internally inconsistent Bonus narrative; no independent in-game verification was performed."
+        ],
+        "relatedClaims": [
+          "CLM-D11-SDK-022",
+          "CLM-D11-SDK-026"
+        ],
+        "relationships": []
+      }
     }
   ],
-  "note": "Prepared from the correct staged assertion IDs and exact pinned SDK source context. This batch is staged for the existing controlled-import workflow; it is not a canonical publisher preview and does not claim publication or persistence. Added one previously omitted per-bot maxUpgradeLevel assertion for Thunder Bot, node 204 assertion 002; all four earlier decisions are preserved. Retry after first publisher attempt 48113391063: preview, normalization, publisher and validation succeeded (1 created, 3 skipped, 0 rejected; 0 validation test failures), but its push was rejected because concurrent commit 5c52ee01be8c8b61b05927b5d88c85638424b8ef advanced GKB. No canonical claim was persisted by that failed push; re-run the same reviewed decisions against the current GKB head."
+  "note": "Prepared from the correct staged assertion IDs and exact pinned SDK source context. This batch is staged for the existing controlled-import workflow; it is not a canonical publisher preview and does not claim publication or persistence. Added one previously omitted per-bot maxUpgradeLevel assertion for Thunder Bot, node 204 assertion 002; all four earlier decisions are preserved. Retry after first publisher attempt 48113391063: preview, normalization, publisher and validation succeeded (1 created, 3 skipped, 0 rejected; 0 validation test failures), but its push was rejected because concurrent commit 5c52ee01be8c8b61b05927b5d88c85638424b8ef advanced GKB. No canonical claim was persisted by that failed push; re-run the same reviewed decisions against the current GKB head. Added D11 base-stat catalog claims for Flame, Amplify and Bot Bot from the pinned SDK data catalog and v29.0.0 fixture; Bot Bot is explicitly CONFLICTING with the older Tower Hub detail page. The existing Thunder max-level decision is updated to the corrected CONFLICTING wording; the canonical correction audit remains on the claim file."
 }
