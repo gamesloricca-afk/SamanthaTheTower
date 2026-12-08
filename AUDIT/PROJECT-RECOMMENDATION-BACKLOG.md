@@ -982,3 +982,14 @@ The follow-up source trace in `TestAccount/SJI-staging/SJI-STATIC-FIELD-CATALOG-
 | Registered unverified GKB costs as provisional hypotheses | SDE | IMPLEMENTED | UI must retain unverified label and uncertainty |
 | Remove reservation dependency from Lab price/CPH heuristic | SDE | IMPLEMENTED BY SEPARATE ASSESSMENT | Do not conflate with wallet balance affordability |
 | Full account decision acceptance | AUDIT | OPEN | Authorized live export and end-to-end Samantha runtime |
+
+
+### Final validation — 2026-12-09
+
+| Item | Owner | Status | Closure condition |
+|---|---|---|---|
+| Ten-run CPH and accountContext handoff | SJI | 14/14 PASS; SDE cross-branch assertion PASS | Authorized live export |
+| Lab cost ÷ ten-run CPH and ≥10× alternative suggestion | SDE | 62/62 PASS, run 48133243973 | Samantha runtime/UI consumes and presents result |
+| Provisional unverified GKB costs | SDE | 62/62 PASS; hypothesis accepted without affordability promotion | Visible provisional label in user-facing result |
+| Full account decision acceptance | AUDIT | OPEN | Actual player export and complete operational trace |
+| Samantha operational readiness | AUDIT | NOT OPERATIONAL | End-to-end acceptance |
