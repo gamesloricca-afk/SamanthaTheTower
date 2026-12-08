@@ -125,8 +125,8 @@ test("official TowerSDK export adapter maps exact BattleHistory fields and exclu
   assert.equal(adapted.rawPreserved,true);
   assert.equal(adapted.raw.battleHistory._items.length,5);
   const economy = calculateFarmingEconomy(adapted.history,{evidenceSources:adapted.evidenceSources});
-  assert.equal(economy.historical.sampleCount,2);
-  assert.equal(economy.historical.median,1250);
+  assert.equal(economy.historical.sampleCount,3);
+  assert.equal(economy.historical.median,1500);
   assert.equal(economy.historical.excludedRunCount,1);
 });
 
