@@ -1235,3 +1235,18 @@ No player data or runtime change. Samantha remains NOT OPERATIONAL.
 - Scanned controlling UAP documents; no active UAP rule permitting section omission remains. Ten-section SJI Player Report v1.1.0 remains a distinct unresolved reconciliation item.
 - No CI/runtime/SDK/parser/player-data/UAP generation/end-to-end tests were run. Documentation verification does not prove implementation conformance.
 - **Status:** AUDIT documentation write and post-write content/scope verification complete; implementation and end-to-end acceptance not verified.
+
+
+## 2026-12-09 — CF/CPH implementation progress
+
+| Workstream | Status | Evidence | Open work |
+|---|---|---|---|
+| SJI account evidence | IMPLEMENTED / SYNTHETIC PASS | 7/7 tests | Raw SDK/save field mapping and live acceptance |
+| SJI farming economy | IMPLEMENTED / SYNTHETIC PASS | Tournament exclusion, real-time CPH, median/mean/dispersion, tier grouping, provenance checks | Exact BattleHistory raw-field adapter and larger account samples |
+| GKB CF cost evidence | SOURCE COMPARISON RECORDED | Four existing CF Lab claims updated; first ten rows compared | Remaining rows and applicable-version resolution |
+| GKB CF relationships | PARTIAL | One `GATES` edge with Tower Hub provenance | Broader CF/Range/DR/module/UW/BC dependency evidence |
+| SDE affordability | IMPLEMENTED / TEST PASS | 56/56 tests | Real SJI/GKB request assembly |
+| SDE economic recovery | IMPLEMENTED / TEST PASS | Farm-time equivalent separated from incremental payback | Real positive incremental CPH evidence and actual candidate comparison |
+| SOP gates | DOCUMENTED | Existing v1.8 addendum | Demonstrate consistent enforcement across the full workflow |
+| End-to-end acceptance | OPEN | No live account run | SJI → GKB/REL → SDE → SOP trace |
+| Samantha operational status | NOT OPERATIONAL | No runtime integration proven | End-to-end acceptance and architecture boundary proof |
