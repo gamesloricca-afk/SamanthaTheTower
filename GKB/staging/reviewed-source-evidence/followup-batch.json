@@ -11397,8 +11397,219 @@
         "authorizedBy": "Repository owner via explicit integration instruction",
         "authorizedAt": "2026-12-08"
       }
+    },
+    {
+      "domainNumber": 9,
+      "domainId": "modules",
+      "key": "d09-towerstats-unique-effects-2026-12-08",
+      "records": [
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "Towerstats — The Tower Modules: Substats, Assist & Uniques",
+              "sourceReference": "https://towerstats.org/guide/modules/",
+              "sourceVersion": "Updated November 19, 2026",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "evidence": "The Towerstats page's Cannon unique effects table lists 7 natural-epic module effects with Epic, Legendary, Mythic, and Ancestral values. Effect wording and values are transcribed as displayed. Page updated November 19, 2026; retrieved December 8, 2026.",
+              "limitations": [
+                "Towerstats is a community-maintained source, not developer-official.",
+                "The page update date is not a verified game release/build identifier.",
+                "The page reports 27 unique effects overall (7 Cannon, 7 Armor, 7 Generator, 6 Core); its Core table does not list Tactical Barrage.",
+                "Displayed effect wording and rarity values are preserved as shown; no paraphrase normalization or unit conversion is applied.",
+                "Differences from the pinned SDK 0.14.1 templates and canonical GKB catalog remain source-scoped; this claim does not independently verify live-game behavior."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "NEW_CANDIDATE — preserve this complete Towerstats family table as a source-scoped assertion; retain exact wording and rarity values without normalizing differences against SDK or canonical data.",
+            "canonical": {
+              "claimId": "CLM-D09-TOWERSTATS-CANNON-UNIQUE-EFFECTS-001",
+              "domain": "modules",
+              "subject": "module.uniqueEffect.cannon.towerstats-2026-11-19",
+              "claim": "Towerstats' Cannon unique effects table lists 7 natural-epic module effects with these descriptions and values by rarity:\n\n| Module | Unique effect ([x] = value) | Epic | Legendary | Mythic | Ancestral |\n|---|---|---|---|---|---|\n| Astral Deliverance | Bounce Shot range grows by 3% of total tower range. Every bounce adds [x]% damage to the projectile. | 20 | 40 | 60 | 80 |\n| Being Annihilator | Super Crit chance +[x]%. A Super Crit guarantees the next 5 shots are Super Crits too. | 5 | 7 | 10 | 14 |\n| Death Penalty | [x]% chance to mark an enemy as it spawns. The first hit on a marked enemy destroys it. | 5 | 8 | 11 | 15 |\n| Havoc Bringer | [x]% chance for Rend Armor to jump straight to its maximum. | 10 | 13 | 15 | 20 |\n| Shrink Ray | Attacks have a 1% chance to cut an enemy's mass by [x]%. Does not stack. | 10 | 20 | 30 | 40 |\n| Amplifying Strike | Killing a boss, elite or fleet enemy gives 5x tower damage for [x] seconds. | 5 | 11 | 18 | 26 |\n| Gilded Sniper | [x]% chance on enemy death to apply every active coin bonus, even out of range. | 10 | 20 | 30 | 40 |",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "The Towerstats page's Cannon unique effects table lists 7 natural-epic module effects with Epic, Legendary, Mythic, and Ancestral values. Effect wording and values are transcribed as displayed. Page updated November 19, 2026; retrieved December 8, 2026.",
+              "relatedClaims": [],
+              "relationships": [],
+              "limitations": [
+                "Towerstats is a community-maintained source, not developer-official.",
+                "The page update date is not a verified game release/build identifier.",
+                "The page reports 27 unique effects overall (7 Cannon, 7 Armor, 7 Generator, 6 Core); its Core table does not list Tactical Barrage.",
+                "Displayed effect wording and rarity values are preserved as shown; no paraphrase normalization or unit conversion is applied.",
+                "Differences from the pinned SDK 0.14.1 templates and canonical GKB catalog remain source-scoped; this claim does not independently verify live-game behavior."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "Towerstats — The Tower Modules: Substats, Assist & Uniques",
+              "sourceReference": "https://towerstats.org/guide/modules/",
+              "sourceVersion": "Updated November 19, 2026",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "evidence": "The Towerstats page's Armor unique effects table lists 7 natural-epic module effects with Epic, Legendary, Mythic, and Ancestral values. Effect wording and values are transcribed as displayed. Page updated November 19, 2026; retrieved December 8, 2026.",
+              "limitations": [
+                "Towerstats is a community-maintained source, not developer-official.",
+                "The page update date is not a verified game release/build identifier.",
+                "The page reports 27 unique effects overall (7 Cannon, 7 Armor, 7 Generator, 6 Core); its Core table does not list Tactical Barrage.",
+                "Displayed effect wording and rarity values are preserved as shown; no paraphrase normalization or unit conversion is applied.",
+                "Differences from the pinned SDK 0.14.1 templates and canonical GKB catalog remain source-scoped; this claim does not independently verify live-game behavior."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "NEW_CANDIDATE — preserve this complete Towerstats family table as a source-scoped assertion; retain exact wording and rarity values without normalizing differences against SDK or canonical data.",
+            "canonical": {
+              "claimId": "CLM-D09-TOWERSTATS-ARMOR-UNIQUE-EFFECTS-001",
+              "domain": "modules",
+              "subject": "module.uniqueEffect.armor.towerstats-2026-11-19",
+              "claim": "Towerstats' Armor unique effects table lists 7 natural-epic module effects with these descriptions and values by rarity:\n\n| Module | Unique effect ([x] = value) | Epic | Legendary | Mythic | Ancestral |\n|---|---|---|---|---|---|\n| Anti-Cube Portal | Enemies hit by a shockwave take [x]x damage for 7 seconds. | 10 | 15 | 20 | 25 |\n| Negative Mass Projector | An orb hit that does not kill stacks a debuff of [x]% less damage and speed per hit, up to 50%. | 1.0 | 1.5 | 2.0 | 2.5 |\n| Wormhole Redirector | Health Regen can heal up to [x]% of Package Max Recovery. | 25 | 50 | 75 | 100 |\n| Space Displacer | Land mines have a [x]% chance to spawn as Inner Land Mines (20 max) that move and arrange themselves around the tower. | 15 | 20 | 25 | 30 |\n| Sharp Fortitude | Wall health and regen x[x]. Each further wall thorns hit on an enemy deals +1% more. | 1.25 | 1.5 | 2 | 2.5 |\n| Orbital Augment | Adds [x] orbiting Electrons. Each hits for 15% of an enemy's remaining health, a quarter as much against bosses and fleets. | 2 | 4 | 6 | 8 |\n| Sentry Protocol | Orb Speed drops to zero. Each orb fires [x] mini orbs instead. | 1 | 2 | 3 | 4 |",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "The Towerstats page's Armor unique effects table lists 7 natural-epic module effects with Epic, Legendary, Mythic, and Ancestral values. Effect wording and values are transcribed as displayed. Page updated November 19, 2026; retrieved December 8, 2026.",
+              "relatedClaims": [],
+              "relationships": [],
+              "limitations": [
+                "Towerstats is a community-maintained source, not developer-official.",
+                "The page update date is not a verified game release/build identifier.",
+                "The page reports 27 unique effects overall (7 Cannon, 7 Armor, 7 Generator, 6 Core); its Core table does not list Tactical Barrage.",
+                "Displayed effect wording and rarity values are preserved as shown; no paraphrase normalization or unit conversion is applied.",
+                "Differences from the pinned SDK 0.14.1 templates and canonical GKB catalog remain source-scoped; this claim does not independently verify live-game behavior."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "Towerstats — The Tower Modules: Substats, Assist & Uniques",
+              "sourceReference": "https://towerstats.org/guide/modules/",
+              "sourceVersion": "Updated November 19, 2026",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "evidence": "The Towerstats page's Generator unique effects table lists 7 natural-epic module effects with Epic, Legendary, Mythic, and Ancestral values. Effect wording and values are transcribed as displayed. Page updated November 19, 2026; retrieved December 8, 2026.",
+              "limitations": [
+                "Towerstats is a community-maintained source, not developer-official.",
+                "The page update date is not a verified game release/build identifier.",
+                "The page reports 27 unique effects overall (7 Cannon, 7 Armor, 7 Generator, 6 Core); its Core table does not list Tactical Barrage.",
+                "Displayed effect wording and rarity values are preserved as shown; no paraphrase normalization or unit conversion is applied.",
+                "Differences from the pinned SDK 0.14.1 templates and canonical GKB catalog remain source-scoped; this claim does not independently verify live-game behavior."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "NEW_CANDIDATE — preserve this complete Towerstats family table as a source-scoped assertion; retain exact wording and rarity values without normalizing differences against SDK or canonical data.",
+            "canonical": {
+              "claimId": "CLM-D09-TOWERSTATS-GENERATOR-UNIQUE-EFFECTS-001",
+              "domain": "modules",
+              "subject": "module.uniqueEffect.generator.towerstats-2026-11-19",
+              "claim": "Towerstats' Generator unique effects table lists 7 natural-epic module effects with these descriptions and values by rarity:\n\n| Module | Unique effect ([x] = value) | Epic | Legendary | Mythic | Ancestral |\n|---|---|---|---|---|---|\n| Singularity Harness | Every bot gains +[x]m range. Enemies hit by the Flame Bot take double damage. | 5 | 8 | 11 | 15 |\n| Galaxy Compressor | Each recovery package cuts [x] seconds from the cooldown of every Ultimate Weapon except Poison Swamp. | 10 | 13 | 17 | 20 |\n| Pulsar Harvester | Each projectile hit has a [x]% chance to lower the enemy's Health and Attack level by 1. | 1.0 | 1.5 | 2.0 | 2.5 |\n| Black Hole Digestor | [x]% extra Coins / Kill Bonus for each free upgrade gained on the current wave. | 3 | 5 | 7 | 10 |\n| Project Funding | Tower damage is multiplied by [x]% of the number of digits in your current cash. | 12.5 | 25 | 50 | 100 |\n| Restorative Bonus | A package gives +50% attack speed for [x] seconds, then decays over 60 seconds. | 15 | 20 | 25 | 30 |\n| Infinity Threshold | Free Upgrades to Damage, Health, and Health Regen can exceed the in-run limit by [x] levels. | 1,000 | 2,000 | 3,000 | 4,000 |",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "The Towerstats page's Generator unique effects table lists 7 natural-epic module effects with Epic, Legendary, Mythic, and Ancestral values. Effect wording and values are transcribed as displayed. Page updated November 19, 2026; retrieved December 8, 2026.",
+              "relatedClaims": [],
+              "relationships": [],
+              "limitations": [
+                "Towerstats is a community-maintained source, not developer-official.",
+                "The page update date is not a verified game release/build identifier.",
+                "The page reports 27 unique effects overall (7 Cannon, 7 Armor, 7 Generator, 6 Core); its Core table does not list Tactical Barrage.",
+                "Displayed effect wording and rarity values are preserved as shown; no paraphrase normalization or unit conversion is applied.",
+                "Differences from the pinned SDK 0.14.1 templates and canonical GKB catalog remain source-scoped; this claim does not independently verify live-game behavior."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "Towerstats — The Tower Modules: Substats, Assist & Uniques",
+              "sourceReference": "https://towerstats.org/guide/modules/",
+              "sourceVersion": "Updated November 19, 2026",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "evidence": "The Towerstats page's Core unique effects table lists 6 natural-epic module effects with Epic, Legendary, Mythic, and Ancestral values. Effect wording and values are transcribed as displayed. Page updated November 19, 2026; retrieved December 8, 2026.",
+              "limitations": [
+                "Towerstats is a community-maintained source, not developer-official.",
+                "The page update date is not a verified game release/build identifier.",
+                "The page reports 27 unique effects overall (7 Cannon, 7 Armor, 7 Generator, 6 Core); its Core table does not list Tactical Barrage.",
+                "Displayed effect wording and rarity values are preserved as shown; no paraphrase normalization or unit conversion is applied.",
+                "Differences from the pinned SDK 0.14.1 templates and canonical GKB catalog remain source-scoped; this claim does not independently verify live-game behavior."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "NEW_CANDIDATE — preserve this complete Towerstats family table as a source-scoped assertion; retain exact wording and rarity values without normalizing differences against SDK or canonical data.",
+            "canonical": {
+              "claimId": "CLM-D09-TOWERSTATS-CORE-UNIQUE-EFFECTS-001",
+              "domain": "modules",
+              "subject": "module.uniqueEffect.core.towerstats-2026-11-19",
+              "claim": "Towerstats' Core unique effects table lists 6 natural-epic module effects with these descriptions and values by rarity:\n\n| Module | Unique effect ([x] = value) | Epic | Legendary | Mythic | Ancestral |\n|---|---|---|---|---|---|\n| Om Chip | Spotlight locks onto a boss. Enemies near the boss take x[x] damage. | 2 | 4 | 7 | 15 |\n| Harmony Conductor | Poisoned enemies have a [x]% chance to miss their attack. Halved for bosses. | 15 | 20 | 25 | 30 |\n| Dimension Core | Chain Lightning has a 60% chance to hit the initial target. Shock chance and multiplier are doubled, and repeated shocks stack up to [x] times. | 5 | 10 | 15 | 20 |\n| Multiverse Nexus | Death Wave, Golden Tower and Black Hole always fire together. Their shared cooldown is the average of the three plus [x] seconds. | 20 | 10 | 1 | -10 |\n| Magnetic Hook | Fires [x] Inner Land Mines at each boss and fleet enemy entering tower range, and at 25% of elites. | 1 | 2 | 3 | 4 |\n| Primordial Collapse | Adds one extra Black Hole. Enemies inside a Black Hole deal [x]% less damage. | 60 | 65 | 75 | 90 |",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "The Towerstats page's Core unique effects table lists 6 natural-epic module effects with Epic, Legendary, Mythic, and Ancestral values. Effect wording and values are transcribed as displayed. Page updated November 19, 2026; retrieved December 8, 2026.",
+              "relatedClaims": [],
+              "relationships": [],
+              "limitations": [
+                "Towerstats is a community-maintained source, not developer-official.",
+                "The page update date is not a verified game release/build identifier.",
+                "The page reports 27 unique effects overall (7 Cannon, 7 Armor, 7 Generator, 6 Core); its Core table does not list Tactical Barrage.",
+                "Displayed effect wording and rarity values are preserved as shown; no paraphrase normalization or unit conversion is applied.",
+                "Differences from the pinned SDK 0.14.1 templates and canonical GKB catalog remain source-scoped; this claim does not independently verify live-game behavior."
+              ]
+            }
+          }
+        }
+      ],
+      "publishAuthorization": {
+        "format": "SAMANTHA_GKB_EXPLICIT_PUBLISH_AUTHORIZATION",
+        "formatVersion": 1,
+        "repository": "gamesloricca-afk/SamanthaTheTower",
+        "branch": "GKB",
+        "batchKey": "d09-towerstats-unique-effects-2026-12-08",
+        "claimCount": 4,
+        "claimIds": [
+          "CLM-D09-TOWERSTATS-CANNON-UNIQUE-EFFECTS-001",
+          "CLM-D09-TOWERSTATS-ARMOR-UNIQUE-EFFECTS-001",
+          "CLM-D09-TOWERSTATS-GENERATOR-UNIQUE-EFFECTS-001",
+          "CLM-D09-TOWERSTATS-CORE-UNIQUE-EFFECTS-001"
+        ],
+        "authorizedBy": "Repository owner via explicit integration instruction",
+        "authorizedAt": "2026-12-08"
+      }
     }
   ],
   "authorizationRevision": 26,
-  "activePublishBatchKey": null
+  "activePublishBatchKey": "d09-towerstats-unique-effects-2026-12-08"
 }
