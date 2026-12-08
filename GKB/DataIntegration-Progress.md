@@ -765,3 +765,11 @@ Domain 09 — Modules has now been re-reviewed, populated where evidence permits
 - **Correction:** explicit `conflict` metadata was added to the Thunder SDK internal conflict decision and Bot Bot SDK/Tower Hub track-cap conflict decision, using registered claim schema fields `conflictId`, `relatedClaimIds`, `status`, and `note`. The already-persisted Thunder claim `CLM-D11-SDK-035` now also carries its required top-level conflict object. The previous canonical correction audit remains intact.
 - **Retry batch:** the same seven approved decisions are retained; four are already-persisted D11 SDK claims and three are new catalog claims `CLM-D11-SDK-036`, `CLM-D11-SDK-037`, `CLM-D11-SDK-038`. The new claims use the SDK per-Bot statOrder assertion envelopes as identity anchors and explicitly cite BOT_UPGRADES_DATA plus the v29.0.0 fixture for numeric curves. Flame's Damage-unit caveat and Bot Bot's Tower Hub conflict are preserved.
 - **Current phase:** retry preview pending; no publication count is claimed until the SDK controlled publisher reports success and files are fetched back from GKB.
+
+
+## Domain 11 SDK catalog batch — integrity-audit correction — 2026-12-08
+
+- **Attempt:** SDK controlled-publish run `48114818720` passed runtime installation, SDK assertion staging, reviewed-claim normalization, controlled preview and publisher (workspace: 3 created, 4 skipped, 0 rejected), but `npm run validate:gkb` failed at `test:canonical-integrity-audit`.
+- **Exact validator errors:** `REFERENCE_SELF_AND_DUPLICATE` for `conflict.relatedClaimIds` in `CLM-D11-SDK-035` and `CLM-D11-SDK-038`; both conflict objects had included their own claim ID. No canonical commit or persistence occurred.
+- **Correction:** removed each conflict's self-reference while retaining the other related claim IDs; the Thunder claim correction audit and current SDK review decisions remain aligned. This is a metadata integrity fix only; no source values or claim text changed.
+- **Retry status:** ready to rerun the same seven reviewed decisions; no new claim count is asserted until validation and GKB persistence succeed.
