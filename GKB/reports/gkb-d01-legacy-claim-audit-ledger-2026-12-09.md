@@ -315,3 +315,12 @@ Claims 1461–1520 cover Cash Bonus levels 161–220. All 60 values were recalcu
 All 60 CSV rows were already FORMULA_RECALC_VERIFIED and STRUCTURAL_REVIEWED. Canonical blob SHAs for claims 1461 and 1520 were re-fetched and match the ledger. No CSV or canonical claim JSON change was needed. The Cash Bonus cap/source-scope divergence described in section 5.11 remains open for Owner review; this batch asserts only level values 161–220. All claims remain EXTERNAL-UNVERIFIED.
 
 Current source: https://www.tower-hub.com/wiki/currency/currency-cash
+
+
+### 5.15 Cash Bonus enhancement multiplier formula — 1521–1580
+
+Claims 1521–1580 cover Cash Bonus levels 221–280. All 60 values were recalculated against the current Tower Hub Cash page's x1 unlock plus 0.01x-per-level rule and matched. The page reports last verification on 2026-11-01 and was retrieved on 2026-12-09.
+
+All 60 CSV rows were already FORMULA_RECALC_VERIFIED and STRUCTURAL_REVIEWED. Canonical blob SHAs for claims 1521 and 1580 were re-fetched and match the ledger. No CSV or canonical claim JSON change was needed. The Cash Bonus cap/source-scope divergence described in section 5.11 remains open for Owner review; this batch asserts only level values 221–280. All claims remain EXTERNAL-UNVERIFIED.
+
+Current source: https://www.tower-hub.com/wiki/currency/currency-cash
