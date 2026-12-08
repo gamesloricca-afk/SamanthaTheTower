@@ -192,11 +192,31 @@
         "correctedCanonicalState": {
           "claim": "The pinned TheTowerSDK 0.14.1 sources conflict on Thunder Bot's maximum base-stat level: knowledge-graph assertion `sdk-graph-node-000204-assertion-002` says `maxUpgradeLevel=30`, while `BOT_UPGRADES_DATA` and the v29.0.0 fixture list Duration and Linger at 20 and Cooldown and Range at 15 (highest per-stat ceiling 20). No winning source is selected.",
           "verificationStatus": "CONFLICTING",
-          "evidence": "The SDK knowledge graph assertion `sdk-graph-node-000204-assertion-002` records `bot.ThunderBot.maxUpgradeLevel = 30` (graph v3, readAgainstVersion v28.3.0). In contrast, `src/data/bots/data.ts` and `facts/v29.0.0/bots.json` list Thunder Bot Duration maxLevel 20, Cooldown 15, Linger 20, and Range 15; `tests/data/bots-reference-values.test.ts` documents that the fixture pins the per-stat values and tests catalog/fixture consistency. The highest per-stat ceiling in the data catalog/fixture is therefore 20. This is an unresolved internal SDK source conflict, not a selected game cap."
+          "evidence": "The SDK knowledge graph assertion `sdk-graph-node-000204-assertion-002` records `bot.ThunderBot.maxUpgradeLevel = 30` (graph v3, readAgainstVersion v28.3.0). In contrast, `src/data/bots/data.ts` and `facts/v29.0.0/bots.json` list Thunder Bot Duration maxLevel 20, Cooldown 15, Linger 20, and Range 15; `tests/data/bots-reference-values.test.ts` documents that the fixture pins the per-stat values and tests catalog/fixture consistency. The highest per-stat ceiling in the data catalog/fixture is therefore 20. This is an unresolved internal SDK source conflict, not a selected game cap.",
+          "conflict": {
+            "conflictId": "CNF-D11-THUNDER-MAX-LEVEL-SDK-INTERNAL-001",
+            "relatedClaimIds": [
+              "CLM-D11-SDK-035",
+              "CLM-D11-MYTOWER-THUNDER-STANDARD-001",
+              "CLM-D11-TOWERHUB-THUNDER-001"
+            ],
+            "status": "OPEN",
+            "note": "SDK Knowledge Graph v3 assertion 000204-002 says Thunder Bot maxUpgradeLevel=30; the same pinned SDK BOT_UPGRADES_DATA and v29.0.0 fixture show Duration20, Cooldown15, Linger20, Range15 (highest per-stat cap 20). MyTower Standard and Tower Hub source snapshots support the data-table caps, but no winning source is selected."
+          }
         },
         "originalReviewDecisionPreserved": true,
         "publisherConstraint": "The canonical publisher is create-only and refuses to overwrite existing claim IDs; this correction amends the existing claim with an audit trail rather than attempting a destructive republish."
       }
     ]
+  },
+  "conflict": {
+    "conflictId": "CNF-D11-THUNDER-MAX-LEVEL-SDK-INTERNAL-001",
+    "relatedClaimIds": [
+      "CLM-D11-SDK-035",
+      "CLM-D11-MYTOWER-THUNDER-STANDARD-001",
+      "CLM-D11-TOWERHUB-THUNDER-001"
+    ],
+    "status": "OPEN",
+    "note": "SDK Knowledge Graph v3 assertion 000204-002 says Thunder Bot maxUpgradeLevel=30; the same pinned SDK BOT_UPGRADES_DATA and v29.0.0 fixture show Duration20, Cooldown15, Linger20, Range15 (highest per-stat cap 20). MyTower Standard and Tower Hub source snapshots support the data-table caps, but no winning source is selected."
   }
 }
