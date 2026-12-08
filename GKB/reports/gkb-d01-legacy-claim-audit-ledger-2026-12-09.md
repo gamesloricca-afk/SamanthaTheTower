@@ -288,3 +288,12 @@ Current sources:
 - https://www.tower-hub.com/wiki/workshop/workshop-enhancement-utility
 - https://the-tower-idle-tower-defense.fandom.com/wiki/Workshop_Enhancement/Utility
 - https://towerstats.org/workshop-enhancement/
+
+
+### 5.12 Cash Bonus enhancement multiplier formula — 1341–1400
+
+Claims 1341–1400 cover Cash Bonus levels 41–100. All 60 values were recalculated against the current Tower Hub Cash page's x1 unlock plus 0.01x-per-level rule and match. The page reports last verification on 2026-11-01 and was retrieved on 2026-12-09.
+
+All 60 CSV rows were already FORMULA_RECALC_VERIFIED and STRUCTURAL_REVIEWED. Canonical blob SHAs for claims 1341 and 1400 were re-fetched and match the ledger. No CSV or canonical claim JSON change was needed. The Cash Bonus cap divergence and stale limitation wording recorded in section 5.11 also apply to these claims: the claims assert only level values 41–100, not a cap. Keep the cap/source-scope issue open for Owner review; all claims remain EXTERNAL-UNVERIFIED.
+
+Current source: https://www.tower-hub.com/wiki/currency/currency-cash
