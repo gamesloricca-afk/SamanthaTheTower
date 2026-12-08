@@ -72,3 +72,11 @@
 - Retained claim 0698 as a scope-limited statement for Tier 16–21 while current Tiers documentation covers Tier 16–24.
 - Reduced manual semantic review pending from 702 to 652.
 - No canonical claim JSON was edited or promoted.
+
+
+## 2026-12-09 — Source review block 0731–0800
+
+- Compared 70 claims against current Tower Hub Dissonance, Events, Guilds, and Tournaments pages.
+- Matched Dissonance unlock/boost/lockout/exception rules, Events cycle and booster rules, Guild weekly chest rows, and Tournament entry/difficulty rules.
+- Reduced manual semantic review pending from 652 to 582.
+- No canonical claim JSON was edited or promoted.
