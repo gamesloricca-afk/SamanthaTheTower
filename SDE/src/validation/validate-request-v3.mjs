@@ -52,7 +52,7 @@ export function validateRequest(request){
     if(required||c?.evidenceRef)validateReference(evidenceIndex,c?.evidenceRef,`${base}/constraintChecks/${j}/evidenceRef`,errors,{required,requireEligible:required});
    }
    for(const [j,c] of (Array.isArray(a?.costs)?a.costs:[]).entries()){
-    validateReference(evidenceIndex,c?.provenance?.ref,`${base}/costs/${j}/provenance/ref`,errors,{required:true,requireEligible:true,allowedOwners:["GKB"],provenance:c?.provenance});
+    validateReference(evidenceIndex,c?.provenance?.ref,`${base}/costs/${j}/provenance/ref`,errors,{required:true,requireEligible:false,allowedOwners:["GKB"],provenance:c?.provenance});
     if(c?.costType==="direct"&&/^coins?$/i.test(String(c?.resource??"").trim())&&(typeof c?.amount!=="number"||!Number.isFinite(c.amount)||c.amount<0))errors.push(`${base}/costs/${j}/amount must be a nonnegative finite number for direct coin costs`);
    }
    for(const [j,b] of (Array.isArray(a?.benefits)?a.benefits:[]).entries()){
