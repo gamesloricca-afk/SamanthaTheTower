@@ -331,3 +331,48 @@ SJI tests: 10/10 PASS (run 48122102048). SDE tests: 59/59 PASS (run 48122943681)
 ### Acceptance disposition
 
 The synthetic regression confirms that the pipeline preserves uncertainty and abstains at the correct gates. It does not establish operational end-to-end integration. The next valid closure inputs are: (1) an authorized/minimized official export, (2) separately evidenced reserved coin amount, (3) version-resolved eligible CF costs, and (4) evidence-backed marginal survival effects for the candidate alternatives.
+
+
+## 13. Re-run — SJI adapter hardening and numeric affordability trace — 2026-12-09
+
+### Verified module path
+
+`Decoded official-export root → SJI adapter → normalized BattleHistory → measured CPH → SJI accountContext → SDE v3 validation/evaluation`
+
+The SDE GitHub Actions workflow checks out the SJI owner branch and imports the actual SJI modules. The regression is not a mocked SJI output.
+
+### Synthetic same-snapshot inputs and expected result
+
+- Observed coins: 900,000,000.
+- Synthetic-only reserved coins: 100,000,000.
+- Independently calculated spendable coins: 800,000,000.
+- Synthetic-only candidate costs: Duration 850,000,000; Range 750,000,000; DR 1,200,000,000.
+- Save/Defer has no immediate coin expenditure.
+- SJI CPH fixture has three eligible farming runs and a median of 1,500 Coins/hour. Tournament is excluded.
+- All survival effects remain UNKNOWN; no incremental CPH effect is invented.
+
+| Alternative | Expected feasibility | Actual regression result |
+|---|---|---|
+| Duration | Infeasible | PASS — spendable coins below synthetic cost |
+| Range | Feasible on affordability only | PASS — synthetic cost below spendable coins |
+| DR | Infeasible | PASS — spendable coins below synthetic cost |
+| Save/Defer | Feasible as no-spend option | PASS |
+
+SDE returns `comparative_only` and no recommendation. This is correct: the regression verifies independent affordability and uncertainty preservation, not the strategic superiority of Range or Save.
+
+### Additional adapter checks
+
+- Explicit snapshot identity is mandatory; adapter no longer fabricates a default snapshot reference.
+- SDK numeric wrappers and numeric Tournament flags are covered.
+- The adapter preserves the original decoded root and the actual raw key selected for each BattleHistory value.
+- Missing/invalid list size remains INDETERMINATE.
+
+### Validation
+
+- SJI: 12/12 tests PASS — run `48124661902`.
+- SDE: 59/59 tests PASS — run `48124427955`.
+- GKB: three owner-branch workflows SUCCESS — commit `57a701bf033b2415392667cbcad79c7e48f5ffd1`.
+
+### Acceptance boundary
+
+**Module integration regression: PASS. Full account-analysis acceptance: OPEN.** The synthetic reservation and costs are not real player observations or canonical GKB values. The four CF Lab claims remain EXTERNAL-UNVERIFIED and source-divergent. No live export, verified reservation observation, applicable-version CF cost, or evidence-backed survival effect was supplied. Therefore the system must continue to abstain from a real CF recommendation.
