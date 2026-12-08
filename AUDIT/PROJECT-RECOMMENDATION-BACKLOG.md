@@ -1003,3 +1003,12 @@ The follow-up source trace in `TestAccount/SJI-staging/SJI-STATIC-FIELD-CATALOG-
 | Preserve uncertainty when BattleHistory order is unknown | SJI/SDE | IMPLEMENTED / SDE 62/62 PASS | User-facing output must expose source_order_unverified |
 | Ten-run CPH → GKB Lab price ratio → alternative suggestion | SDE | 62/62 PASS, rerun 48133792482 | Wire into live Samantha UI/runtime |
 | Full account decision acceptance | AUDIT | OPEN | Actual export and end-to-end operational trace |
+
+
+### GKB request-builder integration remains open
+
+| Item | Owner | Status | Closure condition |
+|---|---|---|---|
+| SDE consume GKB-sourced Lab costs and preserve status | SDE | 62/62 PASS, run 48134713574 | Already validated at module boundary |
+| Samantha request builder fetches current applicable Lab rows from GKB | Samantha integration / GKB | OPEN | Runtime trace proves GKB record → SDE request without manual duplication |
+| Present ≥10× alternative suggestion with CPH and source quality | Samantha integration | OPEN | Player-facing acceptance with real account data |
