@@ -376,3 +376,10 @@ SDE returns `comparative_only` and no recommendation. This is correct: the regre
 ### Acceptance boundary
 
 **Module integration regression: PASS. Full account-analysis acceptance: OPEN.** The synthetic reservation and costs are not real player observations or canonical GKB values. The four CF Lab claims remain EXTERNAL-UNVERIFIED and source-divergent. No live export, verified reservation observation, applicable-version CF cost, or evidence-backed survival effect was supplied. Therefore the system must continue to abstain from a real CF recommendation.
+
+
+## 14. Duration normalization parity — 2026-12-09
+
+SJI now mirrors the pinned TowerSDK 0.14.1 duration reader's candidate-selection behavior for raw seconds, milliseconds, TimeSpan ticks, and BigInt ticks. The pinned SDK duration source is explicitly included in adapter provenance. Regression examples cover the distinct encodings and assert normalized seconds.
+
+SJI CI passed **13/13** on commit `c17187c7b42dc58b8b2a4ff4653cfac1cdb6a621` (run `48129323010`). This proves the synthetic adapter examples only. Re-running the SDE cross-branch test against the latest SJI head remains a separate acceptance check.
