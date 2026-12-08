@@ -13,7 +13,7 @@ The catalog is not an exact snapshot of the pinned SDK template:
 | Field comparison | Result |
 |---|---:|
 | Identity fields | 28/28 exact |
-| Rarity bonus arrays | 26/28 exact |
+| Rarity bonus arrays | 27/28 exact |
 | Effect template strings | 4/28 exact |
 | SDK `baseEffect` properties | 6, with no separate canonical field |
 
@@ -24,10 +24,11 @@ The catalog is not an exact snapshot of the pinned SDK template:
    - SDK: 0.1, 0.2, 0.3, 0.4.
    - The SDK description multiplies the value by 100 when rendering the percentage. This suggests a unit-scale difference, but the canonical catalog does not declare the unit contract. No normalization is applied.
 
-2. **Multiverse Nexus — INSUFFICIENT_EVIDENCE**
-   - Canonical includes Ancestral = -10.
-   - SDK template contains Epic = 20, Legendary = 10, Mythic = 1, with no Ancestral row.
-   - The original canonical catalog source revision is unpinned, so this is preserved as an unresolved source difference. No winner is selected.
+2. **Multiverse Nexus — corrected 2026-12-08: EXACT_DUPLICATE**
+   - Canonical: 20, 10, 1, -10.
+   - Pinned SDK 0.14.1 templates.ts: 20, 10, 1, -10, including Ancestral = -10.
+   - Towerstats 2026-11-19 table: 20, 10, 1, -10.
+   - The earlier report incorrectly stated that the SDK omitted the Ancestral row. Direct inspection of the exact pinned SDK source disproves that statement. The rarity arrays match across all three sources; no Multiverse Nexus rarity-array exception remains. This source agreement is not live-game verification.
 
 ## Effect templates
 
@@ -47,7 +48,7 @@ That does **not** prove the original canonical file was generated from that comm
 
 ## Decision
 
-No catalog data or source metadata is changed. The field-level differences are recorded for later review. Resolve Gilded Sniper units, the Multiverse Nexus Ancestral value, and the effect-template/baseEffect mappings before changing the canonical file.
+No catalog data or source metadata is changed. The field-level differences are recorded for later review. Resolve the Gilded Sniper unit contract and the effect-template/baseEffect mappings before changing the canonical file. The Multiverse Nexus Ancestral -10 value is an exact source-array match across canonical, pinned SDK, and Towerstats.
 
 
 ## Addendum — Towerstats unique-effect cross-check (2026-12-08)
@@ -57,8 +58,15 @@ Source: [Towerstats — The Tower Modules](https://towerstats.org/guide/modules/
 Two rarity-array observations are now supported by the Towerstats page:
 
 1. **Gilded Sniper:** Towerstats displays 10, 20, 30, 40, matching the canonical catalog. The pinned SDK stores 0.1, 0.2, 0.3, 0.4 and its description multiplies the value by 100. This supports a unit-scale interpretation but does not establish the original canonical source or justify rewriting its unit contract.
-2. **Multiverse Nexus:** Towerstats displays Epic 20, Legendary 10, Mythic 1, Ancestral -10, matching the canonical array. The pinned SDK template has no Ancestral row. The prior INSUFFICIENT_EVIDENCE field classification is updated to SAME_SUBJECT_REVIEW as of this addendum: the third community source supports the canonical Ancestral -10, but live-game behavior remains unverified and the SDK omission remains preserved.
+2. **Multiverse Nexus:** Towerstats displays Epic 20, Legendary 10, Mythic 1, Ancestral -10, matching both the canonical array and the pinned SDK 0.14.1 templates.ts block. The previous report's statement that the SDK omitted Ancestral -10 was incorrect. Direct source inspection confirms the SDK also contains Ancestral = -10; the rarity arrays are an exact match across all three sources. This is source agreement, not live-game verification.
 
 The 27 Towerstats effect descriptions have been stored as four source-scoped tables. A complete semantic crosswalk of all Towerstats descriptions against the canonical effectTemplate and SDK description/baseEffect fields has not yet been completed. The original canonical source metadata remains unchanged because its original commit and retrieval date are unknown.
 
 **Decision remains unchanged:** no canonical catalog value or source metadata is overwritten; all Towerstats entries remain EXTERNAL-UNVERIFIED; no source winner is selected.
+
+
+## Correction — Multiverse Nexus SDK rarity row (2026-12-08)
+
+A direct reinspection of the exact pinned SDK source block found that Multiverse Nexus does contain an Ancestral rarity bonus of -10. The earlier reconciliation text incorrectly stated that the SDK template stopped at Mythic. The correction is recorded in the JSON report under CORR-D09-MODULES-MVN-ANCESTRAL-001.
+
+Updated result: rarity arrays match for 27/28 modules. Multiverse Nexus is removed from the exception list. Gilded Sniper remains the sole SAME_SUBJECT_REVIEW because the canonical/Towerstats values are percentages (10/20/30/40) while the SDK stores probability fractions (0.1/0.2/0.3/0.4) and multiplies by 100 when rendering. No canonical values were changed.
