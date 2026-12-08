@@ -1,17 +1,19 @@
 # Data Integration Progress
 
 ## Current state
-- Status: **IN PROGRESS — Domains 01–08 revalidated and closed for their inspected snapshots with documented evidence gaps; Domain 09 Modules is now active. A targeted Domain 13 Perks evidence-maintenance batch was published without closing Domain 13 or changing the domain sequence.**
+
+- Status: **IN PROGRESS — Domains 01–11 completed for their inspected source snapshots with documented evidence gaps; Domain 12 Guardians is now active. A targeted Domain 13 Perks evidence-maintenance batch was published earlier without changing the required domain sequence.**
 - Last checked: 2026-12-08
 - Canonical target: `GKB` branch only
-- Completed domains: **8/20**
-- Current domain: **Modules (Domain 09)**
-- Current publishing batch: none active. Domain 06, Domain 07, and Domain 08 reviewed-source batches were published and their active selectors cleared; Domains 06–08 are CLOSED for inspected source coverage with documented evidence gaps.
-- Current verified canonical inventory: **5,382 claim files**; Domain 06 Workshop: **28** (5 GRE, 7 SDK, 16 MyTower); Domain 07 Workshop Enhancements: **35** (4 GRE, 25 SDK, 1 Tower Hub, 5 MyTower); Domain 08 Research: **315** (8 GRE, 240 SDK/SDK knowledge graph, 48 legacy SDK Knowledge Graph, 19 MyTower). Nineteen new Domain 08 MyTower page-table claims were persisted. Twenty-three Domain 05 claims and one separate USER-PROVIDED Perks claim remain persisted; no existing canonical claim file was overwritten or deleted.
+- Completed domains: **11/20**
+- Current domain: **Guardians (Domain 12)**
+- Current publishing batch: none active. Domain 11's seven-decision SDK batch is complete; no new publishing batch is active.
+- Current canonical inventory: **5,466 claim files**. Domain 09 Modules: **328**; Domain 10 Cards and Masteries: **186**; Domain 11 Bots: **46** (4 GRE, 38 SDK, 3 MyTower, 1 Tower Hub); Domain 12 Guardians existing inventory: **61**. Domain 11's final SDK catalog batch persisted three new claims; no existing canonical claim file was overwritten or deleted.
+
 
 ## Current repository and source heads
 - Repository: `gamesloricca-afk/SamanthaTheTower`
-- Current pre-progress-update heads: `GKB` `e6142f18f3d492a9c9e3289ada924981391542c5`; `TestAccount` `ff783d9bdddfc98c0760ad68c7951e8fe75e9a7c`; `main` `eecda8f5d782496286fc04be671e586ca962ff0f` (not modified). SDK remains pinned to `thetowersdk@0.14.1`, commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`.
+- Current pre-progress-update heads: `GKB` `8a4abc2acf519fc267e3ae595248d53b7fe257f9`; `TestAccount` `45c4992d5e696796e239b744304cb8472d8afba2`; `main` `eecda8f5d782496286fc04be671e586ca962ff0f` (not modified). SDK remains pinned to `thetowersdk@0.14.1`, commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`.
 - `GKB` HEAD at the start of the targeted Perks maintenance: `9b6edda7d30a69e34808bfa0550bad98ecd5bd9b`. Workflow extension commit: `e239ef75a75f920b5e3679e80d738596f861a48b`; reviewed-source preview commit: `9a43a0953af3514590c6a2857ab12317aeded1b2`; publication-authorization commit: `15f2f25f9729b03701d6363780b9921c9e242719`; canonical claim publication commit: `881f7a573a5e3389b246a2370d0cdb97cb2389f9`. Active batch selection was then cleared; `GKB` HEAD immediately before this progress update: `93b7a1abb94de9bad451000b85f07425bbd1dc79`.
 - `TestAccount` HEAD: `ff783d9bdddfc98c0760ad68c7951e8fe75e9a7c`
 - `TestAccount` advanced from `ec648d4ebbb9f24de01d656df867b4360f0736ff` during this review; the intervening commit changed only `SJI-staging/UO-11-UAP-GOLDEN-OUTPUT-001/`. No GRE, MyTower.App, or SDK snapshot paths in scope changed.
@@ -773,3 +775,18 @@ Domain 09 — Modules has now been re-reviewed, populated where evidence permits
 - **Exact validator errors:** `REFERENCE_SELF_AND_DUPLICATE` for `conflict.relatedClaimIds` in `CLM-D11-SDK-035` and `CLM-D11-SDK-038`; both conflict objects had included their own claim ID. No canonical commit or persistence occurred.
 - **Correction:** removed each conflict's self-reference while retaining the other related claim IDs; the Thunder claim correction audit and current SDK review decisions remain aligned. This is a metadata integrity fix only; no source values or claim text changed.
 - **Retry status:** ready to rerun the same seven reviewed decisions; no new claim count is asserted until validation and GKB persistence succeed.
+
+
+## Domain 11 — Bots — final re-review closure — 2026-12-08
+
+- **Disposition:** CLOSED for the inspected source snapshots, with documented conflicts and coverage gaps. The prior 2026-12-02 closure is historical and remains intact; see the refreshed existing closure report `GKB/reports/domain-11-bots-final-closure-2026-12-02.md`.
+- **Pre-write heads:** GKB `8a4abc2acf519fc267e3ae595248d53b7fe257f9`; TestAccount `45c4992d5e696796e239b744304cb8472d8afba2`; main `eecda8f5d782496286fc04be671e586ca962ff0f` (not modified); SDK pinned `thetowersdk@0.14.1` commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`.
+- **Source snapshots:** MyTower Bots.md blob `2b78f3cedb18283c89d6e89d6798d4524a393c69`; MyTower Help.md blob `89e951460ffbaa628633924de0a33d5799bb735d`; GRE `GRE/2/11_bots.json` blob `f6b8107c565bc05a883a99649713929cc6b07a1e`; SDK `src/data/bots/data.ts` blob `e7942dd2d98ad18820330caef8f8dff36742422e`, v29.0.0 bot fixture blob `81b1449e6204cc85f2c87ae129a36f62ae03568a`, and formula fixture blob `cfa9a48c2fbf8cd9ba4812c8005ce748b3cec5e3`.
+- **Final SDK batch:** seven reviewed decisions; run `48115107957` SUCCESS. Publisher created 3, skipped 4 existing IDs, rejected 0, exact semantic duplicates rejected 0. New claims: `CLM-D11-SDK-036`, `037`, `038`; the four existing claims 032–035 were not overwritten. Publisher report blob `7b0f78f3daf5d434c88f8f8b4102aeadddeb8954`; publication commit `29f4c279435972e166d7a1c2e11802d266e38038`.
+- **Phase counts:** for this seven-decision batch, EXTRACTED=7, STAGED=7, REVIEWED=7, VALIDATED=7, PUBLISHED=3 newly created (4 safely skipped as existing), PERSISTED=3 new claims; all seven approved IDs verified present on GKB.
+- **Validation:** `npm run validate:gkb` passed **49/49, 0 failed**. Canonical integrity audit self-test PASSED; repository audit `PASSED_WITH_WARNINGS`, sourceCount 5,466, 12,896 findings (0 errors, 7,689 warnings, 5,207 info). GKB PR Regression run `48115500085` SUCCESS; Origin/SDK Compatibility run `48115499490` SUCCESS; GRE Structural Metadata Inventory run `48115500098` SUCCESS.
+- **Canonical inventory:** 5,463 → 5,466 total claims; 43 → 46 Bots claims for this batch. Current Bots composition: 4 GRE, 38 SDK, 3 MyTower, 1 Tower Hub. No existing claim file overwritten.
+- **Open conflicts preserved:** `CNF-D11-THUNDER-MAX-LEVEL-SDK-INTERNAL-001` (SDK graph aggregate 30 vs catalog/fixture highest per-stat cap 20); `CNF-D11-BOTBOT-SDK-TOWERHUB-TRACK-CAPS-001` (SDK stat table vs older Tower Hub dedicated-page narrative). Both affected claims remain `CONFLICTING`; corrected conflict metadata contains no self-reference.
+- **Remaining gaps:** MyTower Standard numeric tables 2/5, Plus tables 0/5; Flame, Amplify, and Bot Bot MyTower detail tables not captured; MyTower Estimated coverage formula undisclosed; no independent version-matched live-game verification; GRE v39 is metadata format only; SDK graph v28.3.0 and fixture v29.0.0 provenance remain separate.
+- **Next action:** start Domain 12 Guardians from current source heads; inspect the existing 61 canonical claims and current GRE/MyTower/SDK coverage before staging anything.
+
