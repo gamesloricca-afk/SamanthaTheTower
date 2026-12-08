@@ -132,3 +132,47 @@ These gaps are not reasons to fabricate claims or silently choose a conflicting 
 Canonical result: **133 persisted claims**, including **5 net new GRE metadata claims** in the final follow-up batch. Validation: publisher success, canonical integrity audit with zero errors, and full GKB test suite passed. Conflicts and evidence gaps remain visible and unresolved where the sources do not support a stronger conclusion.
 
 Next roadmap domain: **Domain 14 — Relics**.
+
+
+## Reopening and final MyTower source integration addendum — 2026-12-08
+
+The prior 2026-12-01 closure and its original 133-claim inventory are retained as historical state. Domain 13 was reopened after the MyTower Perks Help source was re-reviewed against the existing SDK and GRE claims. This addendum records the new evidence and current persisted state.
+
+### Source snapshots
+
+- GKB pre-documentation HEAD: c19ba940afd2aaeb81a51ffcdaa0cf45cd8f03cd; TestAccount HEAD: 45c4992d5e696796e239b744304cb8472d8afba2; main HEAD: eecda8f5d782496286fc04be671e586ca962ff0f (not modified).
+- TheTowerSDK remains pinned to thetowersdk@0.14.1, commit 9a95672578fa064d71ddd54fad2ce5027a310b3a.
+- MyTower.App/Files/Perks.md blob: 57bf1c2b7861efbb618a41a9a9b81625f58c4a1f. Source reference: https://mytower.app/help/perks. Page publication date and applicable game version are not stated.
+- GRE GRE/2/13_perks.json blob: 0dfbc592dec429c7ef46371d9c9a5e451a4fe5bc; GRE Audit 30 blob: 4d21176b864f4c448c77d3de2fdfbf0ef6302b69.
+- SDK src/data/perks/data.ts blob: ec4e483edc63ee075ee9a2670d0b4d7f1bce91a2; src/save/catalogs/perks.ts blob: acb07678ff9f2c0212a13f813420eea92db14c1a; src/mechanics/perks/benefit.ts blob: 2e1dd8e926199bbdb05eceee731dbdb4e897a6d5.
+
+### Reconciliation and publication
+
+- MyTower Help produced 23 source-scoped candidate claims, reviewed and published in two batches using the existing reviewed-source normalizer, duplicate guard, canonical publisher, and GKB validator. No new adapter, schema, or staging file was created.
+- The existing workflow .github/workflows/gkb-publish-domain02-fleet-sources.yml was extended to allow the reviewed Domain 13 batch and CONFLICTING status for Perks. Workflow extension commit: b7da08d6783787a486e176d42b4d9b99f239d080.
+- Batch 1 key d13-mytower-perks-help-2026-12-08: 17 incoming; duplicate guard classified 17 NEW_CANDIDATE, 0 EXACT_DUPLICATE, 0 VERSION_VARIANT, 0 SAME_SUBJECT_REVIEW, 0 POTENTIAL_TEXT_MATCH; existingCount 5,466. Publisher created 17, skipped 0, rejected 0. Run 48121397671 SUCCESS; publication commit 8ac87a27410181ff1747ae283bb07f50c5d9e451.
+- Batch 2 key d13-mytower-perks-help-followup-2026-12-08: 6 incoming; duplicate guard classified 6 NEW_CANDIDATE, 0 EXACT_DUPLICATE, 0 VERSION_VARIANT, 0 SAME_SUBJECT_REVIEW, 0 POTENTIAL_TEXT_MATCH; existingCount 5,483. Publisher created 6, skipped 0, rejected 0. Run 48122195680 SUCCESS; publication commit 32a2306e230712cce06dd5206f1156c6f4626b05.
+- All 23 exact claim files were fetched from GKB after publication. The activePublishBatchKey was cleared; both reviewed batch records remain preserved in the existing followup-batch.json.
+- Phase counts across both batches: EXTRACTED=23, STAGED=23, REVIEWED=23, VALIDATED=23, PUBLISHED=23, PERSISTED=23. No existing claim ID/file was overwritten.
+- Both publication runs completed npm run validate:gkb with 49 passed, 0 failed. The second run's repository integrity audit was PASSED_WITH_WARNINGS at sourceCount 5,489: 12,982 findings (0 errors, 7,752 warnings, 5,230 info). GKB PR Regression run 48122530777 SUCCESS; Origin and SDK Compatibility run 48122530824 SUCCESS; GRE Structural Metadata Inventory run 48122530778 SUCCESS after the active batch was cleared.
+
+### New source assertions and unresolved conflicts
+
+- New MyTower claims: 23 total; 4 remain CONFLICTING and 19 remain EXTERNAL-UNVERIFIED. They preserve source statements, not live-game verification.
+- The four open conflict groups are:
+  1. GKB-CONFLICT-PERKS-WAVE-REQUIREMENT-001 — SDK code-origin multiply classification versus SDK wiki-origin add classification, with the MyTower 20%-per-copy / 25%-at-max-SPB / 75%-three-copy report retained as a third source assertion.
+  2. GKB-CONFLICT-PERKS-POOL-RATES-001 — SDK direct 65%/20%/15% pool shares versus MyTower's sequential 20% UW roll followed by a conditional 15% trade-off roll. The 20%/12%/68% effective shares are a derived implication of the MyTower wording, not a quoted percentage set.
+  3. GKB-CONFLICT-PERKS-UW-PERK-COUNT-001 — MyTower lists ten UW perks including The Dome Cooldown and 80 total copies; SDK 0.14.1 lists nine UW entries and sums to 79. MyTower page version is unstated; SDK package game marker is v28.3.0. Preserve as an unresolved source/version difference.
+  4. GKB-CONFLICT-PERKS-FIRST-PERK-CHOICE-LEVELS-001 — MyTower describes three First Perk Choice levels/slots; SDK PERK_LABS records one level. Neither source is independently validated against a current live game build.
+- Additional source-scoped MyTower claims preserve the base pick schedule, schedule recalculation after PWR, Wave Skip and Intro Sprint landing, pending-pick queue, seeded offer/no-reroll behavior, auto-pick ranking window, bans/First Perk Choice interactions, Defense Percent 98% offer gate, Ranged trade-off qualitative effect, tournament no-perk behavior, lab-only offer modifiers, run-only duration, Ban Perks maximum count, Random UW seed dependence/granted state/availability, and immediate game-speed application.
+- Existing user-provided claim CLM-D13-PLAYERTEST-PWR-STACKING-001 remains USER-PROVIDED; it is not treated as independent verification. Existing GKB-PERKS-0001 and GKB-PERKS-0002 remain CONFLICTING and unchanged.
+
+### Canonical inventory and closure
+
+- Domain 13 Perks: 134 → 157 claims (+23 net new persisted). Current composition: 19 GRE, 112 SDK (39 graph + 59 catalog + 11 notes + 3 wave), 2 existing GKB-PERKS conflict claims, 1 USER-PROVIDED claim, and 23 MyTower claims.
+- Total canonical inventory: 5,466 → 5,489 claim files. Current GKB HEAD after active-batch cleanup: c19ba940afd2aaeb81a51ffcdaa0cf45cd8f03cd.
+- No source winner was selected for any conflict. MyTower statements remain COMMUNITY / EXTERNAL-UNVERIFIED or CONFLICTING; SDK data remains third-party source evidence; GRE remains declaration metadata.
+
+**Domain 13 — Perks: CLOSED for the inspected MyTower, GRE, and pinned SDK source snapshots, with four open conflict groups and version/verification gaps documented.** All eligible claims extracted from the inspected MyTower Help page were reconciled, duplicate-checked, published through the existing pipeline, validated, and fetched back from GKB.
+
+Next roadmap domain: **Domain 14 — Relics**.
