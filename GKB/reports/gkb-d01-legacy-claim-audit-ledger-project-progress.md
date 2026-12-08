@@ -21,16 +21,21 @@
 | Dissonance / Events / Guilds / Tournaments checks (0731–0800; 70) | COMPLETE |
 | Dissonance detail / Event Shop checks (0801–0860; 60) | COMPLETE |
 | Events / Currency / Cash / Coins / Power Stones checks (0861–0920; 60) | COMPLETE WITH COIN BONUS CAP DRIFT |
+| Power Stones / Medals / Elite Cells / Bits / Milestones / Profile checks (0921–0980; 60) | COMPLETE WITH VERSION QUALIFICATION |
 | Tower Hub Coin Bonus level 1–10 cost transcription (10) | COMPLETE |
 | Formula-derived enhancement multiplier recalculation (1,040) | COMPLETE |
 | SDK Coin Bonus costs and cumulative totals, levels 11–300 (290) | COMPLETE |
-| Manual semantic review | OPEN — 464 pending; 522 additional claims source-text checked or qualified |
-| Milestones evidence snapshot revalidation | OPEN — 384 flagged; claims 0047–0050, 0076–0090, and 0485–0500 revalidated |
+| Manual semantic review | OPEN — 404 pending; 582 additional claims source-text checked or qualified |
+| Milestones evidence snapshot revalidation | OPEN — 377 flagged; claims 0047–0050, 0076–0090, 0485–0500, and 0956–0962 revalidated |
 | Exact duplicate owner disposition (0230/0231) | OPEN |
 | Same-subject source-scope disposition (0026/0061) | OPEN |
 | Missing sourceRecord envelope follow-up (0367–0370) | OPEN — 4 records |
 | Fandom secondary corroboration revalidation | OPEN — 10 references |
 | Claim 0046 scope completeness review | OPEN |
+
+## Latest review block — 0921–0980
+
+Sixty claims were checked against current Currency, Milestones, and Profile pages. Fifty-nine matched current source text; claim 0970's v26.0 introduction detail is not confirmed by the current Profile page. Milestones claims 0956–0962 were revalidated against the current page.
 
 ## Latest review block — 0861–0920
 
