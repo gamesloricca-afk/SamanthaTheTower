@@ -284,3 +284,28 @@ Do not rank alternatives using a generic label such as expensive, cheap, worth i
 
 For each assertion, record fixture ID/version, branch and commit SHA, runtime/tool version, exact command, expected result, actual result, pass/fail/blocked status, output artifact, and reviewer/date. This section is a test specification only; no assertion is marked passed by its inclusion here.
 
+
+
+## 12. Implementation follow-up — 2026-12-09
+
+### Owner-branch implementation status
+
+| Owner | Implemented change | Validation | Remaining acceptance |
+|---|---|---|---|
+| SJI | Lossless account fact extraction, declaration/observation reconciliation, CF duration reconciliation, provenance-backed normalized farming CPH | 7/7 synthetic tests PASS; run 4 | Exact raw TowerSDK/save field mapping, live attachment, account-to-SDE integration |
+| GKB | Tower Hub vs pinned SDK CF Lab comparison stored in four existing canonical claims; CF Damage Reduction `GATES` relationship recorded; CPH and REL contracts documented | GKB PR Regression, Origin/SDK Compatibility, GRE Structural Metadata Inventory all SUCCESS on current GKB head | Remaining Tower Hub rows beyond the first ten exposed rows; version resolution and broader CF dependency evidence |
+| SDE | Independent spendable-coin affordability; separate SJI baseline CPH provenance; farm-time equivalent vs incremental payback | 56/56 standalone tests PASS; run 54 | Full request assembled from real SJI/GKB evidence and CF alternatives |
+| SOP | Operational addendum for account economy, affordability, CF alternatives, abstention and traceability | Document update verified; no SOP executable test suite exists | Demonstrate consistent runtime/workflow enforcement |
+| REL | Implemented as a logical GKB relationship contract and one source-attributed CF prerequisite edge; no REL branch created | GKB validation workflows SUCCESS | Broader evidence-backed CF/Range/DR/Module/UW/Battle Condition graph |
+
+### Regression status
+
+The new SJI and SDE tests are synthetic module-level regressions. They establish the tested calculations and fail-closed behavior, not a successful live account analysis. No original player JSON was committed or used as a fixture. The CF Level 14 example remains a conflict when an eligible version-specific mapping states Level 14 contributes 14 seconds while the observed total/base imply 13 seconds; absent eligible mapping, the Lab-level relationship remains unresolved.
+
+### End-to-end status
+
+**NOT YET PASSED.** The following remain required before the Samantha account-analysis workflow can be called operational:
+1. Bind the exact raw save and BattleHistory paths from the pinned SDK to SJI's versioned mappings.
+2. Resolve the mapping and source-version conflicts without promoting community data automatically.
+3. Build the same-snapshot CF Duration, Range, DR, and Save/Defer alternatives from SJI facts and GKB evidence.
+4. Execute the full SJI → GKB/REL → SDE → SOP path with traceable input/output and no caller-trusted feasibility shortcut.
