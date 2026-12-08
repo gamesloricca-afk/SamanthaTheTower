@@ -6,7 +6,7 @@
   "classification": "OBJECTIVE",
   "verificationStatus": "EXTERNAL-UNVERIFIED",
   "applicableGameVersion": null,
-  "lastReviewedAt": "2026-12-01",
+  "lastReviewedAt": "2026-12-09",
   "provenance": [
     {
       "sourceType": "OTHER",
@@ -40,7 +40,8 @@
     "This claim records a pinned third-party SDK data-catalog entry; it is not independent proof of live-game behavior.",
     "The SDK source describes LAB_CATALOG as hand-owned front-end data with no live lab API; its costs and times are checked against a community Effective Paths sheet.",
     "No game-version applicability or runtime effect is inferred from the catalog record.",
-    "The complete raw record and merged LAB_CATALOG source index are preserved in sourceRecord."
+    "The complete raw record and merged LAB_CATALOG source index are preserved in sourceRecord.",
+    "Tower Hub cross-source comparison is recorded in sourceRecord.crossSourceComparison. Some costs and/or research-time values differ from the pinned SDK catalog; this is a source divergence, not a resolved live-game value."
   ],
   "sourceRecord": {
     "sourceCatalogRecord": {
@@ -592,6 +593,111 @@
       ],
       "relatedClaims": [],
       "relationships": []
+    },
+    "crossSourceComparison": {
+      "comparisonStatus": "SOURCE_DIVERGENCE_RECORDED",
+      "source": {
+        "sourceName": "Tower Hub — Chrono Field, Lab — Chrono Field Duration",
+        "sourceReference": "https://www.tower-hub.com/wiki/uw/chrono-field",
+        "pageLastVerified": "2026-11-01",
+        "retrievedAt": "2026-12-09",
+        "sourceType": "COMMUNITY",
+        "applicableGameVersion": null
+      },
+      "comparedRows": [
+        {
+          "level": 1,
+          "sdkCost": 250000,
+          "towerHubCost": 250000,
+          "sdkResearchTime": "19:59:00",
+          "towerHubResearchTime": "20:00:00",
+          "costComparison": "AGREES",
+          "timeComparison": "DIFFERS"
+        },
+        {
+          "level": 2,
+          "sdkCost": 285000,
+          "towerHubCost": 285000,
+          "sdkResearchTime": "23:21:00",
+          "towerHubResearchTime": "23:21:00",
+          "costComparison": "AGREES",
+          "timeComparison": "AGREES"
+        },
+        {
+          "level": 3,
+          "sdkCost": 496980,
+          "towerHubCost": 496983,
+          "sdkResearchTime": "26:53:00",
+          "towerHubResearchTime": "26:53:00",
+          "costComparison": "DIFFERS",
+          "timeComparison": "AGREES"
+        },
+        {
+          "level": 4,
+          "sdkCost": 1450000,
+          "towerHubCost": 1451215,
+          "sdkResearchTime": "30:54:00",
+          "towerHubResearchTime": "30:55:00",
+          "costComparison": "DIFFERS",
+          "timeComparison": "DIFFERS"
+        },
+        {
+          "level": 5,
+          "sdkCost": 4230000,
+          "towerHubCost": 4230235,
+          "sdkResearchTime": "35:49:00",
+          "towerHubResearchTime": "35:49:00",
+          "costComparison": "DIFFERS",
+          "timeComparison": "AGREES"
+        },
+        {
+          "level": 6,
+          "sdkCost": 10500000,
+          "towerHubCost": 10504107,
+          "sdkResearchTime": "42:06:00",
+          "towerHubResearchTime": "42:06:00",
+          "costComparison": "DIFFERS",
+          "timeComparison": "AGREES"
+        },
+        {
+          "level": 7,
+          "sdkCost": 22580000,
+          "towerHubCost": 22584546,
+          "sdkResearchTime": "50:17:00",
+          "towerHubResearchTime": "50:17:00",
+          "costComparison": "DIFFERS",
+          "timeComparison": "AGREES"
+        },
+        {
+          "level": 8,
+          "sdkCost": 43470000,
+          "towerHubCost": 43469902,
+          "sdkResearchTime": "60:58:00",
+          "towerHubResearchTime": "60:59:00",
+          "costComparison": "DIFFERS",
+          "timeComparison": "DIFFERS"
+        },
+        {
+          "level": 9,
+          "sdkCost": 76880000,
+          "towerHubCost": 76884092,
+          "sdkResearchTime": "74:49:00",
+          "towerHubResearchTime": "74:50:00",
+          "costComparison": "DIFFERS",
+          "timeComparison": "DIFFERS"
+        },
+        {
+          "level": 10,
+          "sdkCost": 127310000,
+          "towerHubCost": 127311123,
+          "sdkResearchTime": "92:31:00",
+          "towerHubResearchTime": "92:32:00",
+          "costComparison": "DIFFERS",
+          "timeComparison": "DIFFERS"
+        }
+      ],
+      "scope": "Only rows exposed in the retrieved Tower Hub page text were compared; no inference is made about unobserved rows.",
+      "interpretation": "Preserve source-specific values. Do not average, round, overwrite, or select a winner without an applicable game-version or independent test basis."
     }
   }
 }
