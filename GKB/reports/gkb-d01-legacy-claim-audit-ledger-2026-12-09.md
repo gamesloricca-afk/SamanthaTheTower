@@ -234,3 +234,12 @@ The manual semantic-review status is intentionally not treated as a game-truth v
 - No new branch or folder was created.
 - Only existing report files under `GKB/reports/` were updated.
 - The CSV ledger contains one row for each of the 2,340 canonical claim IDs, including observed metadata flags, source references, computed Git blob SHA, and explicit audit/semantic-review dispositions.
+
+
+### 5.7 Coin Bonus enhancement multiplier formula — 1001–1100
+
+Claims 1001–1100 were checked against the current Tower Hub Coins Per Kill Bonus page. The page states that Coin Bonus unlocks at x1, adds 0.01x per level, and reaches level 300 / 4x. All 100 claim values (levels 11–110) match the calculation 1 + 0.01 × level, including the 60 claims 1041–1100 (levels 51–110). The page identifies itself as last verified 2026-11-01 and was retrieved for this review on 2026-12-09.
+
+The ledger's FORMULA_RECALC_VERIFIED dispositions and canonical blob SHA values for 1041–1100 were already present and match the current GKB claim files; no CSV row or canonical JSON change was needed. This is source-text/formula correspondence only. The source is an unofficial community reference, no applicable game version is recorded, and all claims remain EXTERNAL-UNVERIFIED.
+
+Current source: https://www.tower-hub.com/wiki/workshop/coins-per-kill-bonus
