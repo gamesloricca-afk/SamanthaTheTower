@@ -18,7 +18,7 @@ concurrency:
 
 jobs:
   publish-perks-catalog:
-    if: ${{ github.event_name == 'workflow_dispatch' || contains(github.event.commits.*.modified, 'GKB/staging/sdk-review-batches/perks-catalog/READY.json') }}
+    if: ${{ github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.modified, 'GKB/staging/sdk-review-batches/perks-catalog/READY.json') }}
     runs-on: ubuntu-24.04
     timeout-minutes: 60
     steps:
@@ -103,7 +103,7 @@ jobs:
             git push origin HEAD:GKB
           fi
   publish-vault-catalog:
-    if: ${{ github.event_name == 'push' && contains(github.event.commits.*.modified, 'GKB/staging/sdk-review-batches/vault-catalog/READY.json') }}
+    if: ${{ github.event_name == 'push' && contains(github.event.head_commit.modified, 'GKB/staging/sdk-review-batches/vault-catalog/READY.json') }}
     runs-on: ubuntu-24.04
     timeout-minutes: 60
     steps:
