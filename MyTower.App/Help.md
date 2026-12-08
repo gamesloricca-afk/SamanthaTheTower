@@ -493,7 +493,7 @@ The user supplied the following exact MyTower Help URLs for this copy task. Each
 
 No content has been inferred for pages without supplied text. The Help index and Builds article remain without readable or owner-supplied content. Ultimate Weapons has indexed article text; Perks, Enemies and Waves, Tower Stats and Glossary have owner-provided text summarized in this file. The public reader's failure is an access limitation, not evidence that the pages are empty or absent. These URLs are source references; the owner-provided summaries are not direct live-page captures.
 
-**Next action:** obtain readable rendered content for remaining gaps such as Builds and the Help index. Enemies and Waves and Tower Stats owner-provided article text has since been summarized in the sections below; neither summary is a direct live-page capture. Preserve MyTower's attribution/linkback and keep all statements classified as third-party documentation unless independently verified.
+**Next action:** obtain readable rendered content for remaining gaps such as Builds and the Help index. Perks, Enemies and Waves, Tower Stats and Glossary owner-provided text has been summarized in the sections below; none of these summaries is a direct live-page capture. Preserve MyTower's attribution/linkback and keep all statements classified as third-party documentation unless independently verified.
 
 
 ## Internal-link inventory — Ultimate Weapons article — 2026-12-05
@@ -514,12 +514,12 @@ No content has been inferred for pages without supplied text. The Help index and
 | Spotlight Coverage Path | MyTower path/tool | Exact href not exposed | No exact URL to test | LABEL FOUND; HREF UNRESOLVED |
 | SM Damage Calculator | MyTower calculator/tool | Exact href not exposed | No exact URL to test | LABEL FOUND; HREF UNRESOLVED |
 | Coverage | MyTower coverage tool/view | Exact href not exposed | No exact URL to test | LABEL FOUND; HREF UNRESOLVED |
-| Enemies and waves | Help article | User-supplied route https://mytower.app/help/enemies-and-waves | Direct reader previously returned inaccessible; no article text found in search results | ROUTE KNOWN; CONTENT UNAVAILABLE |
+| Enemies and waves | Help article | User-supplied route https://mytower.app/help/enemies-and-waves | Owner-provided article text received 2026-12-08; detailed structured summary in Help.md; live page not independently retrieved | OWNER TEXT SUMMARIZED |
 | Sync Visualizer | MyTower tool/view | Exact href not exposed | No exact URL to test | LABEL FOUND; HREF UNRESOLVED |
 | Perma view of UW Timing | MyTower tool/view | Exact href not exposed | No exact URL to test | LABEL FOUND; HREF UNRESOLVED |
 | MVN Cooldown view of UW Timing | MyTower tool/view | Exact href not exposed | No exact URL to test | LABEL FOUND; HREF UNRESOLVED |
 | Advanced | Help article | Exact href not exposed | No exact URL to test | LABEL FOUND; HREF UNRESOLVED |
-| Perks | Help article | User-supplied route https://mytower.app/help/perks | Direct reader previously returned inaccessible; no article text found in search results | ROUTE KNOWN; CONTENT UNAVAILABLE |
+| Perks | Help article | User-supplied route https://mytower.app/help/perks | Owner-provided article text supplied; detailed structured summary in Help.md; live page not independently retrieved | OWNER TEXT SUMMARIZED |
 | How to test an upgrade | Help article/how-to | Exact href not exposed | No exact URL to test | LABEL FOUND; HREF UNRESOLVED |
 | UW Plus Path | MyTower path/tool | Exact href not exposed | No exact URL to test | LABEL FOUND; HREF UNRESOLVED |
 | How a stat adds up | In-page section/reference | Article section “How a stat adds up” | Present in the indexed article text | IN-PAGE REFERENCE |
