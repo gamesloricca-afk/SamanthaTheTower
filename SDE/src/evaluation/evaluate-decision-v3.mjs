@@ -12,10 +12,11 @@ function calculateEconomicRecovery(alternative,evidenceIndex){
  const costSourcesValid=coinCosts.every(c=>{const r=resolveEvidenceReference(evidenceIndex,c.provenance?.ref,{allowedOwners:["GKB"],requireEligible:true});return Boolean(r.source&&!r.reason);});
  const cph=alternative.benefits.filter(b=>b.metric==="coins_per_hour"&&b.state==="known");
  if(units.size!==1||totalCost===null||!costSourcesValid||cph.length!==1)return {status:"indeterminate",farmTimeEquivalent:{status:"not_calculated",reason:"A single numeric direct coin cost with eligible GKB provenance and one evidenced coins_per_hour baseline are required."},economicPayback:{status:"not_calculated",reason:"A single numeric direct coin cost with eligible GKB provenance and one evidenced coins_per_hour benefit are required."}};
- const benefit=cph[0],resolved=resolveEvidenceReference(evidenceIndex,benefit.provenance?.ref,{allowedOwners:["GKB"],requireEligible:true});
+ const benefit=cph[0],resolved=resolveEvidenceReference(evidenceIndex,benefit.provenance?.ref,{allowedOwners:["GKB","external"],requireEligible:true});
+ const baselineSource=resolveEvidenceReference(evidenceIndex,benefit.baselineProvenance?.ref,{allowedOwners:["SJI"],requireEligible:true});
  const costUnit=[...units][0],benefitUnit=String(benefit.unit??"");
  const rateUnit=benefitUnit.endsWith("/hour")?benefitUnit.slice(0,-5):null;
- if(!resolved.source||resolved.reason||rateUnit!==costUnit||typeof benefit.baseline!=="number"||!Number.isFinite(benefit.baseline)||typeof benefit.expected!=="number"||!Number.isFinite(benefit.expected)||typeof benefit.formula!=="string"){
+ if(!resolved.source||resolved.reason||!baselineSource.source||baselineSource.reason||rateUnit!==costUnit||typeof benefit.baseline!=="number"||!Number.isFinite(benefit.baseline)||typeof benefit.expected!=="number"||!Number.isFinite(benefit.expected)||typeof benefit.formula!=="string"){
   return {status:"indeterminate",farmTimeEquivalent:{status:"not_calculated",reason:"Coin cost and CPH units, numeric values, formula, and eligible GKB provenance must reconcile."},economicPayback:{status:"not_calculated",reason:"Coin cost and CPH units, numeric values, formula, and eligible GKB provenance must reconcile."}};
  }
  const incremental=benefit.expected-benefit.baseline;
