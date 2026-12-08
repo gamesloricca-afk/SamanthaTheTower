@@ -375,6 +375,7 @@ export function buildDecisionAccountContext(adaptedExport, farmingEconomy) {
     status,
     accountRef: adaptedExport.snapshotRef ?? null,
     observedAt: adaptedExport.observedAt ?? null,
-    facts
+    facts,
+    evidenceSources: structuredClone(adaptedExport.evidenceSources ?? [])
   };
 }
