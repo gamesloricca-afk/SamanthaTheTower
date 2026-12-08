@@ -26,7 +26,7 @@
     {
       "sourceType": "COMMUNITY",
       "sourceName": "The Tower Wiki — Fandom, Profile",
-      "sourceId": "the-tower-wiki-fandom",
+      "sourceId": "tower-fandom-wiki",
       "sourceReference": "https://the-tower-idle-tower-defense.fandom.com/wiki/Profile",
       "sourceVersion": null,
       "sdkPackage": null,
@@ -50,6 +50,38 @@
     "reviewedAt": "2026-12-09",
     "reviewDecision": "VERSION_INTRODUCTION_SOURCE_MATCHED",
     "reviewer": "Samantha GKB",
-    "note": "The v26.0 detail is present in both Tower Hub and Fandom Profile references. Applicable current game version remains unspecified; verification remains EXTERNAL-UNVERIFIED."
+    "note": "The v26.0 detail is present in both Tower Hub and Fandom Profile references. Applicable current game version remains unspecified; verification remains EXTERNAL-UNVERIFIED.",
+    "provenanceAmendments": [
+      {
+        "amendmentId": "AMD-SOURCE-ID-NORMALIZE-GKB-GAME-FUNDAMENTALS-0970-2026-12-09",
+        "reviewer": "Samantha GKB ingestion assistant",
+        "amendedAt": "2026-12-09",
+        "note": "Correct the provenance sourceId to the existing stable source-registry identity. Preserve the original sourceName, page URL, evidence, limitations, claim text, domain, verification status and applicable game version.",
+        "previousProvenance": {
+          "sourceType": "COMMUNITY",
+          "sourceName": "The Tower Wiki — Fandom, Profile",
+          "sourceId": "the-tower-wiki-fandom",
+          "sourceReference": "https://the-tower-idle-tower-defense.fandom.com/wiki/Profile",
+          "sourceVersion": null,
+          "sdkPackage": null,
+          "sdkVersion": null,
+          "publicationDate": null,
+          "retrievedAt": "2026-12-09",
+          "evidence": "Profile Display section states that the active guild display was added in v26.0.",
+          "limitations": [
+            "Community/source documentation; no independent in-game verification performed."
+          ]
+        },
+        "appliedPatch": {
+          "sourceId": "tower-fandom-wiki"
+        },
+        "reviewDecision": {
+          "decision": "APPROVE",
+          "reviewer": "Samantha GKB ingestion assistant",
+          "reviewedAt": "2026-12-09",
+          "note": "Source ID normalization only; no semantic claim or verification-status change."
+        }
+      }
+    ]
   }
 }
