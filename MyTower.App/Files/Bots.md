@@ -198,3 +198,15 @@ Links bots in space. In a bot preset you choose which bots it covers. The first 
 - A bot switched off with its battle button leaves the group until you switch it on again.
 
 Every step and its stone cost: [Synchronicity table](https://mytower.app/bots/synchronicity).
+
+## Enemy interaction cross-reference — Bots
+
+Use this cross-reference when evaluating bot effects against a specific enemy. The full enemy-by-enemy interaction statuses and Ultimate-condition changes are in [Enemies and Mechanics](./Enemies-Mechanics.md#bots).
+
+**Mechanics indexed here:** Flame Bot; Thunder Bot stun; Thunder Bot slow; Amplify Bot.
+
+**Enemy lookup terms:** Basic, Fast, Tank, Ranged, Protector, Boss, Vampire, Ray, Scatter, Scatter Child, Saboteur, Commander, Overcharge.
+
+**Important interpretation:** Thunder Bot stun and Thunder Bot slow are separate mechanics. An enemy may be immune to the stun while still receiving the slow; lingering slow after leaving the field can also differ from the in-field effect. Enemy Ultimate conditions may further alter the linger or fixed-speed behavior. Do not collapse these into a single “Thunder Bot affects enemy” boolean.
+
+**Canonical interaction source:** [Enemies-Mechanics.md](./Enemies-Mechanics.md#bots). Use the per-enemy notes for conditional behavior.
