@@ -1,7 +1,7 @@
 {
   "format": "SAMANTHA_GKB_MODULES_UNIQUE_CATALOG_RECONCILIATION",
   "formatVersion": 1,
-  "reviewedAt": "2026-12-01",
+  "reviewedAt": "2026-12-08",
   "domain": "modules",
   "canonicalFile": "GKB/domains/modules-unique.json",
   "canonicalFileBlobSha": "f58874322f35cbd3ec6172c925b59905b4475d2f",
@@ -27,7 +27,8 @@
   "comparisons": {
     "moduleCount": {
       "canonical": 28,
-      "sdk": 28
+      "sdk": 28,
+      "towerstats": 27
     },
     "identityFields": {
       "fields": [
@@ -85,12 +86,18 @@
               "value": 0.4
             }
           ],
-          "supportingContext": "The SDK description computes the percentage as (value ?? 0.4) * 100. This suggests a unit-scale representation difference, but the canonical catalog does not declare units for rarityBonuses.",
-          "resolution": "Do not normalize or overwrite without confirming the canonical field's unit contract."
+          "supportingContext": "The SDK description computes the percentage as (value ?? 0.4) * 100. This suggests a unit-scale representation difference, but the canonical catalog does not declare units for rarityBonuses. Towerstats' 2026-11-19 unique-effects table independently displays 10, 20, 30, 40 for Gilded Sniper; this supports the canonical percentage-scale representation but does not establish the original canonical source or live-game behavior.",
+          "resolution": "Do not normalize or overwrite without confirming the canonical field's unit contract.",
+          "towerstats": [
+            10,
+            20,
+            30,
+            40
+          ]
         },
         {
           "moduleId": "multiverse-nexus",
-          "classification": "INSUFFICIENT_EVIDENCE",
+          "classification": "SAME_SUBJECT_REVIEW",
           "canonical": [
             {
               "rarity": "Epic",
@@ -124,7 +131,14 @@
             }
           ],
           "difference": "The canonical catalog has an additional Ancestral -10 row absent from the pinned SDK template.",
-          "resolution": "Preserve the canonical value and the SDK omission as separate source positions. Do not infer a winner; the original canonical source revision is unknown."
+          "resolution": "Preserve the canonical and Towerstats Ancestral -10 positions alongside the SDK omission. The original canonical source revision remains unpinned; do not promote the value to VERIFIED or infer the SDK omission is a gameplay conflict.",
+          "towerstats": [
+            20,
+            10,
+            1,
+            -10
+          ],
+          "supportingContext": "Towerstats' 2026-11-19 Core unique-effects table reports Epic 20, Legendary 10, Mythic 1, Ancestral -10, matching the canonical array. The pinned SDK template contains only Epic, Legendary, and Mythic. This adds an independent community-source position for Ancestral -10 but does not verify live-game behavior."
         }
       ]
     },
@@ -133,29 +147,49 @@
       "total": 28,
       "wordingDifferences": 24,
       "classification": "POTENTIAL_TEXT_MATCH",
-      "note": "Most descriptions are paraphrased rather than verbatim. Textual differences are not treated as semantic conflicts without a field-by-field meaning review."
+      "note": "Most descriptions are paraphrased rather than verbatim. Textual differences are not treated as semantic conflicts without a field-by-field meaning review.",
+      "towerstatsCoverage": "Four family tables covering 27 effects are now persisted as source-scoped claims. A full semantic comparison of all Towerstats wording against canonical and SDK effectTemplate/baseEffect fields is not yet complete."
     },
     "sdkBaseEffectFields": {
       "count": 6,
       "canonicalSeparateFieldCount": 0,
       "note": "The SDK templates contain six baseEffect fields. The canonical file has no separate baseEffect property; some information appears combined or paraphrased in effectTemplate. These should not be silently flattened or treated as exact equivalents."
+    },
+    "towerstats": {
+      "sourceName": "Towerstats — The Tower Modules: Substats, Assist & Uniques",
+      "sourceUrl": "https://towerstats.org/guide/modules/",
+      "pageUpdatedAt": "2026-11-19",
+      "retrievedAt": "2026-12-08",
+      "uniqueEffectCount": 27,
+      "familyCounts": {
+        "Cannon": 7,
+        "Armor": 7,
+        "Generator": 7,
+        "Core": 6
+      },
+      "browseListOmits": [
+        "Tactical Barrage"
+      ],
+      "sourceClaims": [
+        "CLM-D09-TOWERSTATS-CANNON-UNIQUE-EFFECTS-001",
+        "CLM-D09-TOWERSTATS-ARMOR-UNIQUE-EFFECTS-001",
+        "CLM-D09-TOWERSTATS-GENERATOR-UNIQUE-EFFECTS-001",
+        "CLM-D09-TOWERSTATS-CORE-UNIQUE-EFFECTS-001",
+        "CLM-D09-TOWERSTATS-UNIQUE-CATALOG-COVERAGE-001"
+      ],
+      "scope": "Community-published source assertions; no live-game verification or game-build identifier."
     }
   },
   "reconciliation": {
     "exactDuplicate": 0,
     "identityFieldExactMatches": 28,
-    "sameSubjectReview": 1,
+    "sameSubjectReview": 2,
     "potentialTextMatch": 24,
-    "insufficientEvidence": 1,
+    "insufficientEvidence": 0,
     "conflict": 0,
     "versionVariant": 0,
     "newCandidate": 0,
-    "note": "Identity fields match, but the full catalog records are not exact duplicates. Classifications apply to individual fields as detailed above, not to all 310 SDK graph assertions."
+    "note": "Identity fields match, but the full catalog records are not exact duplicates. Classifications apply to individual fields as detailed above, not to all 310 SDK graph assertions. Towerstats adds a third community-source position for the unique catalog: 27 entries (7/7/7/6), omitting Tactical Barrage; it supports Gilded Sniper 10/20/30/40 and Multiverse Nexus Ancestral -10. These observations remain EXTERNAL-UNVERIFIED and do not resolve the source-count conflict or live-game behavior."
   },
-  "decision": {
-    "updateCanonicalCatalog": false,
-    "rewriteSourceRevision": false,
-    "reason": "The original source revision is unpinned and the complete effect-template/rarity-bonus data does not match exactly. Revalidation against the pinned SDK does not retroactively establish the catalog's original source commit.",
-    "nextAction": "Keep the current canonical catalog unchanged. Resolve Gilded Sniper units, Multiverse Nexus Ancestral bonus, and paraphrased effect-template/baseEffect mappings before changing catalog values or source provenance."
-  }
+  "decision": "No canonical catalog data or original source metadata is changed. Towerstats adds a source-scoped 27-entry unique-effect table and supports the canonical Gilded Sniper percentage scale and Multiverse Nexus Ancestral -10, while omitting Tactical Barrage. Preserve the 27-versus-28 catalog coverage discrepancy and the original canonical provenance gap. Complete the field-by-field effectTemplate/baseEffect comparison and obtain version-matched evidence before changing canonical catalog values."
 }
