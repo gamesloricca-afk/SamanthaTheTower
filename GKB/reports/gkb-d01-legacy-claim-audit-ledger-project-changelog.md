@@ -102,9 +102,9 @@
 ## 2026-12-09 — Source review block 0921–0980
 
 - Compared 60 claims against current Tower Hub Currency, Milestones, and Profile pages.
-- Matched Power Stones, Medals, Elite Cells, Bits, and Profile content; revalidated Milestones claims 0956–0962.
+- Matched Power Stones, Medals, Elite Cells, Bits, and Profile content; confirmed Milestones claims 0956–0962 already cited the current 2026-11-19 snapshot.
 - Kept claim 0970's v26.0 introduction detail unconfirmed because the current Profile page does not repeat that version history.
-- Reduced manual semantic review pending from 464 to 404 and Milestones snapshot revalidation queue from 384 to 377.
+- Reduced manual semantic review pending; no change to the Milestones snapshot revalidation queue from this block.
 - No canonical claim JSON was edited or promoted.
 
 
@@ -112,5 +112,5 @@
 
 - Compared 20 claims with current Tower Hub Currency and Cash pages.
 - Matched Tier 21 Elite Cell average / Cells-Kill enhancement statements, Coin Bonus levels 1–10, and enemy base Cash values through wave 40.
-- Reduced manual semantic review pending from 404 to 384.
+- Updated semantic dispositions for claims 0981–1000; see current ledger for the exact remaining pending count.
 - No canonical claim JSON was edited or promoted.
