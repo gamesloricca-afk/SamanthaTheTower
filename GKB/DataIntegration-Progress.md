@@ -2,18 +2,18 @@
 
 ## Current state
 
-- Status: **IN PROGRESS — Domains 01–05 and 07–20 are processed for their inspected source snapshots; Domain 02 was reopened and reclosed for the 2026-12-09 MyTower Enemies and Mechanics source. Domain 06 Workshop remains the first incomplete domain because its pre-existing MyTower claims and batch history still require reconciliation.**
+- Status: **COMPLETE FOR THE CURRENTLY INSPECTED SOURCE SNAPSHOTS — all 20 domains have been processed in the required order, reconciled, validated, and their remaining evidence gaps documented. Domain 02 was reopened and reclosed for the 2026-12-09 MyTower Enemies and Mechanics source. No domain or publishing batch is currently active; new evidence may reopen the relevant domain.**
 - Last checked: 2026-12-09
 - Canonical target: GKB branch only
-- Completed domains: **19/20** (Domain 02 revalidation closed; Domain 06 remains active)
-- Current domain: **Workshop (Domain 06)**
+- Completed domains: **20/20**
+- Current domain: **None — all domains closed for inspected source coverage**
 - Current publishing batch: none active; `d02-mytower-enemy-interaction-profiles-2026-12-09` is persisted and its selector has been cleared.
-- Current canonical inventory: **5,535 claim files**. Domain 02 Enemies: **1,421** (up from 1,408); Domain 11 Bots: **46**; Domain 12 Guardians: **61**; Domain 13 Perks: **157**; Domain 14 Relics: **45**; Domain 15 Vault: **47**; Domain 16 Economy and Progression: **80**. Domain 02 added 13 persisted MyTower profile claims; no existing claim file was overwritten or deleted.
+- Current canonical inventory: **5,535 claim files**. Domain counts: Game Fundamentals 2,362; Enemies 1,421; Battle Conditions 43; Combat Mechanics 99; Ultimate Weapons 148; Workshop 28; Workshop Enhancements 35; Research 315; Modules 328; Cards and Masteries 186; Bots 46; Guardians 61; Perks 157; Relics 45; Vault 47; Economy and Progression 80; Formulas and Calculations 83; Strategies and Build Interactions 13; Game Version History 11; Experimental and Community Knowledge 27. The Domain 02 batch added 13 persisted MyTower profile claims; no existing claim file was overwritten or deleted.
 
 
 ## Current repository and source heads
 - Repository: `gamesloricca-afk/SamanthaTheTower`
-- Current heads before this plan/progress correction: GKB 40df7c5e1493a800c18f786b3695980b17080f2a; TestAccount 45c4992d5e696796e239b744304cb8472d8afba2; main eecda8f5d782496286fc04be671e586ca962ff0f (not modified). SDK remains pinned to thetowersdk@0.14.1, release commit 9a95672578fa064d71ddd54fad2ce5027a310b3a.
+- Current heads before this progress correction: GKB 8b24151187b8a104bd5a62adfb21e8fcee3bbb78; TestAccount 45c4992d5e696796e239b744304cb8472d8afba2; main eecda8f5d782496286fc04be671e586ca962ff0f (not modified). SDK remains pinned to thetowersdk@0.14.1, release commit 9a95672578fa064d71ddd54fad2ce5027a310b3a.
 - `GKB` HEAD at the start of the targeted Perks maintenance: `9b6edda7d30a69e34808bfa0550bad98ecd5bd9b`. Workflow extension commit: `e239ef75a75f920b5e3679e80d738596f861a48b`; reviewed-source preview commit: `9a43a0953af3514590c6a2857ab12317aeded1b2`; publication-authorization commit: `15f2f25f9729b03701d6363780b9921c9e242719`; canonical claim publication commit: `881f7a573a5e3389b246a2370d0cdb97cb2389f9`. Active batch selection was then cleared; `GKB` HEAD immediately before this progress update: `93b7a1abb94de9bad451000b85f07425bbd1dc79`.
 - `TestAccount` HEAD: `ff783d9bdddfc98c0760ad68c7951e8fe75e9a7c`
 - `TestAccount` advanced from `ec648d4ebbb9f24de01d656df867b4360f0736ff` during this review; the intervening commit changed only `SJI-staging/UO-11-UAP-GOLDEN-OUTPUT-001/`. No GRE, MyTower.App, or SDK snapshot paths in scope changed.
@@ -29,8 +29,8 @@
 - Canonical domain registry: 20 domains; unchanged.
 - Current canonical source registry: 10 source identities. Added `mytower-app` (fan-made/community; visible linkback requested; license unassessed), `techtreegames-official` (official developer), and `towerstats` (community). Registry blob `bd0713ecb4e8e6bf16e55479ae6e544aae690685`; latest source-governance commit `89f16f792054761bc5442e638169b3dbec359eba`. Manual checks against `source-registry.schema.json` required fields, enums, IDs, aliases, and policy: PASS. GKB PR Regression `47743420419` SUCCESS; GKB Origin and SDK Compatibility `47743420451` SUCCESS.
 - Canonical claim files at the pre-publication baseline for the targeted Perks batch: **5,355**; after persistence: **5,356**.
-- Current Domain 13 Perks claim files: **134** (133 before the targeted batch).
-- Current Domain 06 Workshop claim files: **26**. Fourteen Domain 06 MyTower claim files were already present at starting GKB HEAD `9b6edda7...` but were not yet reflected in this progress tracker; Domain 06 remains open pending reconciliation of that state and its batch history.
+- Current Domain 13 Perks claim files: **157**.
+- Current Domain 06 Workshop claim files: **28** (5 GRE, 7 SDK, 16 MyTower). Fourteen MyTower claims were already present at starting GKB HEAD `9b6edda7...` but were not yet reflected in this progress tracker; the subsequent Domain 06 review reconciled the full 28-claim inventory and closed the domain for available source coverage.
 - Game Fundamentals claim files: **2,362**.
 - Enemies claim files at the pre-publication checkpoint: **1,408**; after the 2026-12-09 MyTower interaction-profile batch: **1,421**.
 - Battle Conditions claim files: **43**.
@@ -1046,5 +1046,5 @@ The PR Regression and canonical integrity results validate the 5,522-claim GKB i
 - Phase accounting: EXTRACTED 13; STAGED 13; REVIEWED 13; VALIDATED 13; PUBLISHED 13; PERSISTED 13.
 - The completed batch remains in `GKB/staging/reviewed-source-evidence/followup-batch.json` as history. Its `activePublishBatchKey` was cleared after publication; no active Domain 02 batch remains.
 - Remaining gaps: the live MyTower pages were not independently retrievable; the source/game version and publication date are unknown; original interactive tooltip text for dot markers was not supplied; every imported profile remains EXTERNAL-UNVERIFIED pending independent, version-matched evidence or controlled testing. The Fleet Thorns and Protector Thorns conflicts remain unresolved.
-- Domain 02 is closed for this specific MyTower source revalidation pass. The first incomplete domain in the required order is Domain 06 Workshop: the existing 14 MyTower claim files and their batch history noted in the Canonical baseline section still require reconciliation. Do not advance past Domain 06 until that work is completed.
+- Domain 02 is closed for this specific MyTower source revalidation pass. Domain 06 Workshop is also closed for available source coverage: its full 28-claim inventory (5 GRE, 7 SDK, 16 MyTower) and batch history were reconciled in the Domain 06 section above. All 20 domains have been processed and closed for the inspected snapshots; no active domain remains. Reopen the relevant domain when new evidence arrives.
 - Operational-plan correction: the earlier Plan statement describing the existing reviewed-source preview adapter as Fleet-only was stale after the owner-approved generalization already recorded in prior Progress. The 2026-12-09 batch used the existing follow-up envelope with its explicit batch key; no adapter, workflow, schema, folder, or report infrastructure was added. `DataIntegration-Plan.md` was corrected to distinguish the fixed Fleet example from the existing generalized follow-up path.
