@@ -5121,8 +5121,1141 @@
         "authorizedBy": "Repository owner via explicit integration instruction",
         "authorizedAt": "2026-12-08"
       }
+    },
+    {
+      "domainNumber": 8,
+      "domainId": "research",
+      "key": "d08-mytower-indexed-lab-tables-2026-12-08",
+      "records": [
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceId": "mytower-app",
+              "sourceName": "MyTower.app",
+              "sourceReference": "https://mytower.app/labs/Death%20Wave%20Cells%20Bonus",
+              "sourceVersion": "Indexed lab page snapshot captured/rechecked 2026-12-05; Labs.md audit updated 2026-12-07; applicable game version unknown",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-05",
+              "evidence": "MyTower.App/Labs.md lines 198–226; route https://mytower.app/labs/Death%20Wave%20Cells%20Bonus. Indexed snapshot date 2026-12-05. The page states a maximum value 3.00 at level 20 and a captured default-state remaining amount of 6.65T coins, 233 days 12 hours 4 minutes 33 seconds, and 29,907 gems. The page exposes speedup, lab speed, relic bonus, lab discount, and Gold Boxes inputs; exact input settings are not all enumerated in this excerpt.",
+              "limitations": [
+                "MyTower.app is an independent fan-made community reference, not developer-official and not independent proof of live-game behavior.",
+                "This is a historical indexed page snapshot captured/rechecked 2026-12-05 and transcribed in TestAccount/MyTower.App/Labs.md; the applicable game release version is not stated.",
+                "Displayed coin, time, throughput, and gem outputs are page/calculator snapshots and can depend on Lab Speed, relic bonus, lab discount, Gold Boxes, speedup, and other page inputs. Do not generalize them as universal formulas or per-account costs.",
+                "The source requests visible credit/linkback to mytower.app; no reuse license is inferred (license terms unassessed).",
+                "Direct page retries in the 2026-12-07 audit did not provide readable current tables for some selected routes; these claims preserve the historical indexed snapshots and do not claim a fresh live-page read.",
+                "The claim remains EXTERNAL-UNVERIFIED pending independent version-matched in-game evidence.",
+                "MyTower's page-state remaining-time summary is not directly interchangeable with the SDK 0.14.1 summed base duration or Tower Hub's rounded aggregate time."
+              ],
+              "repository": "gamesloricca-afk/SamanthaTheTower",
+              "branch": "TestAccount",
+              "commit": "ff783d9bdddfc98c0760ad68c7951e8fe75e9a7c",
+              "sourceFile": "MyTower.App/Labs.md",
+              "sourceBlobSha": "685467b1cbc513da7fdb83743fe1022acfb6bb7c"
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "SAME_SUBJECT_REVIEW — the MyTower page-state remaining time differs from pinned SDK 0.14.1 summed base time and Tower Hub aggregate time. Preserve each source and its distinct context; coin-cost comparison is separate.",
+            "canonical": {
+              "claimId": "CLM-D08-MYTOWER-LAB-DEATH-WAVE-CELLS-BONUS-INDEXED-001",
+              "domain": "research",
+              "subject": "lab.catalog.death_wave_cells_bonus",
+              "claim": "MyTower.app's indexed Death Wave Cells Bonus page snapshot records all 20 displayed levels. The table below preserves the displayed columns and values exactly as transcribed in the source.\n\n| Level | Value | Coins | Total coins | Gems |\n|---:|---:|---:|---:|---:|\n| 1 | 1.10 | 1.00B | 1.00B | 476 |\n| 2 | 1.20 | 1.50B | 2.50B | 530 |\n| 3 | 1.30 | 2.25B | 4.75B | 591 |\n| 4 | 1.40 | 3.38B | 8.13B | 659 |\n| 5 | 1.50 | 5.06B | 13.19B | 735 |\n| 6 | 1.60 | 7.59B | 20.78B | 821 |\n| 7 | 1.70 | 11.39B | 32.17B | 916 |\n| 8 | 1.80 | 17.09B | 49.26B | 1,019 |\n| 9 | 1.90 | 25.63B | 74.89B | 1,114 |\n| 10 | 2.00 | 38.44B | 113.33B | 1,221 |\n| 11 | 2.10 | 57.67B | 171.00B | 1,340 |\n| 12 | 2.20 | 86.50B | 257.50B | 1,474 |\n| 13 | 2.30 | 129.75B | 387.25B | 1,624 |\n| 14 | 2.40 | 194.62B | 581.87B | 1,792 |\n| 15 | 2.50 | 291.93B | 873.80B | 1,980 |\n| 16 | 2.60 | 437.89B | 1.31T | 2,191 |\n| 17 | 2.70 | 656.84B | 1.97T | 2,427 |\n| 18 | 2.80 | 985.26B | 2.95T | 2,691 |\n| 19 | 2.90 | 1.48T | 4.43T | 2,987 |\n| 20 | 3.00 | 2.22T | 6.65T | 3,319 |\n\nThe page states a maximum value 3.00 at level 20 and a captured default-state remaining amount of 6.65T coins, 233 days 12 hours 4 minutes 33 seconds, and 29,907 gems. The page exposes speedup, lab speed, relic bonus, lab discount, and Gold Boxes inputs; exact input settings are not all enumerated in this excerpt.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower.App/Labs.md lines 198–226; route https://mytower.app/labs/Death%20Wave%20Cells%20Bonus. Indexed snapshot date 2026-12-05. The page states a maximum value 3.00 at level 20 and a captured default-state remaining amount of 6.65T coins, 233 days 12 hours 4 minutes 33 seconds, and 29,907 gems. The page exposes speedup, lab speed, relic bonus, lab discount, and Gold Boxes inputs; exact input settings are not all enumerated in this excerpt.",
+              "relatedClaims": [
+                "CLM-D08-SDK-LAB-death_wave_cells_bonus"
+              ],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is an independent fan-made community reference, not developer-official and not independent proof of live-game behavior.",
+                "This is a historical indexed page snapshot captured/rechecked 2026-12-05 and transcribed in TestAccount/MyTower.App/Labs.md; the applicable game release version is not stated.",
+                "Displayed coin, time, throughput, and gem outputs are page/calculator snapshots and can depend on Lab Speed, relic bonus, lab discount, Gold Boxes, speedup, and other page inputs. Do not generalize them as universal formulas or per-account costs.",
+                "The source requests visible credit/linkback to mytower.app; no reuse license is inferred (license terms unassessed).",
+                "Direct page retries in the 2026-12-07 audit did not provide readable current tables for some selected routes; these claims preserve the historical indexed snapshots and do not claim a fresh live-page read.",
+                "The claim remains EXTERNAL-UNVERIFIED pending independent version-matched in-game evidence.",
+                "MyTower's page-state remaining-time summary is not directly interchangeable with the SDK 0.14.1 summed base duration or Tower Hub's rounded aggregate time."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceId": "mytower-app",
+              "sourceName": "MyTower.app",
+              "sourceReference": "https://mytower.app/labs/Spotlight%20Coin%20Bonus",
+              "sourceVersion": "Indexed lab page snapshot captured/rechecked 2026-12-05; Labs.md audit updated 2026-12-07; applicable game version unknown",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-05",
+              "evidence": "MyTower.App/Labs.md lines 236–264; route https://mytower.app/labs/Spotlight%20Coin%20Bonus. Indexed snapshot date 2026-12-05. The page states maximum value 3.00 at level 20; captured default-state remaining amount is 91.92B coins, 214 days 1 hour 18 minutes 31 seconds, and 27,179 gems. The snapshot records total speed 1× and Gold Box bonus 1.000×. The Help article separately describes the effect as ×1 plus 0.1 per lab level, up to ×3, for kills on lit enemies.",
+              "limitations": [
+                "MyTower.app is an independent fan-made community reference, not developer-official and not independent proof of live-game behavior.",
+                "This is a historical indexed page snapshot captured/rechecked 2026-12-05 and transcribed in TestAccount/MyTower.App/Labs.md; the applicable game release version is not stated.",
+                "Displayed coin, time, throughput, and gem outputs are page/calculator snapshots and can depend on Lab Speed, relic bonus, lab discount, Gold Boxes, speedup, and other page inputs. Do not generalize them as universal formulas or per-account costs.",
+                "The source requests visible credit/linkback to mytower.app; no reuse license is inferred (license terms unassessed).",
+                "Direct page retries in the 2026-12-07 audit did not provide readable current tables for some selected routes; these claims preserve the historical indexed snapshots and do not claim a fresh live-page read.",
+                "The claim remains EXTERNAL-UNVERIFIED pending independent version-matched in-game evidence.",
+                "Nine per-level coin displays are rounded to two decimal places and differ slightly from pinned SDK raw integer coin costs; do not replace either source's values."
+              ],
+              "repository": "gamesloricca-afk/SamanthaTheTower",
+              "branch": "TestAccount",
+              "commit": "ff783d9bdddfc98c0760ad68c7951e8fe75e9a7c",
+              "sourceFile": "MyTower.App/Labs.md",
+              "sourceBlobSha": "685467b1cbc513da7fdb83743fe1022acfb6bb7c"
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "SAME_SUBJECT_REVIEW — nine MyTower displayed per-level coin amounts differ from pinned SDK raw integers by 1,351–4,595 coins due to two-decimal display precision. Preserve the MyTower display values and SDK integers separately.",
+            "canonical": {
+              "claimId": "CLM-D08-MYTOWER-LAB-SPOTLIGHT-COIN-BONUS-INDEXED-001",
+              "domain": "research",
+              "subject": "lab.catalog.spotlight_coin_bonus",
+              "claim": "MyTower.app's indexed Spotlight Coin Bonus page snapshot records all 20 displayed levels. The table below preserves the displayed columns and values exactly as transcribed in the source.\n\n| Level | Value | Coins | Total coins | Gems |\n|---:|---:|---:|---:|---:|\n| 1 | 1.10 | 20.00M | 20.00M | 256 |\n| 2 | 1.20 | 21.41M | 41.41M | 305 |\n| 3 | 1.30 | 23.12M | 64.53M | 355 |\n| 4 | 1.40 | 26.63M | 91.16M | 407 |\n| 5 | 1.50 | 35.84M | 126.99M | 465 |\n| 6 | 1.60 | 58.25M | 185.24M | 530 |\n| 7 | 1.70 | 106.16M | 291.41M | 607 |\n| 8 | 1.80 | 197.87M | 489.28M | 698 |\n| 9 | 1.90 | 358.88M | 848.15M | 808 |\n| 10 | 2.00 | 623.09M | 1.47B | 940 |\n| 11 | 2.10 | 1.03B | 2.50B | 1,078 |\n| 12 | 2.20 | 1.64B | 4.14B | 1,229 |\n| 13 | 2.30 | 2.52B | 6.66B | 1,409 |\n| 14 | 2.40 | 3.74B | 10.40B | 1,621 |\n| 15 | 2.50 | 5.41B | 15.81B | 1,870 |\n| 16 | 2.60 | 7.63B | 23.44B | 2,161 |\n| 17 | 2.70 | 10.52B | 33.96B | 2,497 |\n| 18 | 2.80 | 14.23B | 48.19B | 2,883 |\n| 19 | 2.90 | 18.93B | 67.12B | 3,325 |\n| 20 | 3.00 | 24.80B | 91.92B | 3,735 |\n\nThe page states maximum value 3.00 at level 20; captured default-state remaining amount is 91.92B coins, 214 days 1 hour 18 minutes 31 seconds, and 27,179 gems. The snapshot records total speed 1× and Gold Box bonus 1.000×. The Help article separately describes the effect as ×1 plus 0.1 per lab level, up to ×3, for kills on lit enemies.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower.App/Labs.md lines 236–264; route https://mytower.app/labs/Spotlight%20Coin%20Bonus. Indexed snapshot date 2026-12-05. The page states maximum value 3.00 at level 20; captured default-state remaining amount is 91.92B coins, 214 days 1 hour 18 minutes 31 seconds, and 27,179 gems. The snapshot records total speed 1× and Gold Box bonus 1.000×. The Help article separately describes the effect as ×1 plus 0.1 per lab level, up to ×3, for kills on lit enemies.",
+              "relatedClaims": [
+                "CLM-D08-SDK-LAB-spotlight_coin_bonus"
+              ],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is an independent fan-made community reference, not developer-official and not independent proof of live-game behavior.",
+                "This is a historical indexed page snapshot captured/rechecked 2026-12-05 and transcribed in TestAccount/MyTower.App/Labs.md; the applicable game release version is not stated.",
+                "Displayed coin, time, throughput, and gem outputs are page/calculator snapshots and can depend on Lab Speed, relic bonus, lab discount, Gold Boxes, speedup, and other page inputs. Do not generalize them as universal formulas or per-account costs.",
+                "The source requests visible credit/linkback to mytower.app; no reuse license is inferred (license terms unassessed).",
+                "Direct page retries in the 2026-12-07 audit did not provide readable current tables for some selected routes; these claims preserve the historical indexed snapshots and do not claim a fresh live-page read.",
+                "The claim remains EXTERNAL-UNVERIFIED pending independent version-matched in-game evidence.",
+                "Nine per-level coin displays are rounded to two decimal places and differ slightly from pinned SDK raw integer coin costs; do not replace either source's values."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceId": "mytower-app",
+              "sourceName": "MyTower.app",
+              "sourceReference": "https://mytower.app/labs/Free%20Upgrades%20Mastery",
+              "sourceVersion": "Indexed lab page snapshot captured/rechecked 2026-12-05; Labs.md audit updated 2026-12-07; applicable game version unknown",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-05",
+              "evidence": "MyTower.App/Labs.md lines 279–296; route https://mytower.app/labs/Free%20Upgrades%20Mastery. Indexed snapshot date 2026-12-05. The page labels the capture as default indexed snapshot, total speed 1× and Gold Box bonus 1.000×. The table includes nine Mastery values and page-configurable cost, cumulative cost, remaining cost, throughput, time, cumulative time, remaining time, and gem columns.",
+              "limitations": [
+                "MyTower.app is an independent fan-made community reference, not developer-official and not independent proof of live-game behavior.",
+                "This is a historical indexed page snapshot captured/rechecked 2026-12-05 and transcribed in TestAccount/MyTower.App/Labs.md; the applicable game release version is not stated.",
+                "Displayed coin, time, throughput, and gem outputs are page/calculator snapshots and can depend on Lab Speed, relic bonus, lab discount, Gold Boxes, speedup, and other page inputs. Do not generalize them as universal formulas or per-account costs.",
+                "The source requests visible credit/linkback to mytower.app; no reuse license is inferred (license terms unassessed).",
+                "Direct page retries in the 2026-12-07 audit did not provide readable current tables for some selected routes; these claims preserve the historical indexed snapshots and do not claim a fresh live-page read.",
+                "The claim remains EXTERNAL-UNVERIFIED pending independent version-matched in-game evidence."
+              ],
+              "repository": "gamesloricca-afk/SamanthaTheTower",
+              "branch": "TestAccount",
+              "commit": "ff783d9bdddfc98c0760ad68c7951e8fe75e9a7c",
+              "sourceFile": "MyTower.App/Labs.md",
+              "sourceBlobSha": "685467b1cbc513da7fdb83743fe1022acfb6bb7c"
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "SAME_SUBJECT_REVIEW — source label and effect values are preserved as MyTower's Free Upgrades Mastery page. Shared cost/time columns are not generalized into a universal Mastery formula.",
+            "canonical": {
+              "claimId": "CLM-D08-MYTOWER-LAB-FREE-UPGRADES-MASTERY-INDEXED-001",
+              "domain": "research",
+              "subject": "lab.catalog.free_upgrades_mastery",
+              "claim": "MyTower.app's indexed Free Upgrades Mastery page snapshot records all 9 displayed levels. The table below preserves the displayed columns and values exactly as transcribed in the source.\n\n| Level | Value | Coins | Total Coins | Remaining Coins | Coins/hr | Next Level Coins/hr | Time | Total Time | Remaining Time | Gems | Total Gems | Remaining Gems |\n|---:|---:|---:|---:|---:|---:|---:|---|---|---|---:|---:|---:|\n| 1 | 2.00 | 1.10q | 1.10q | 48.90q | 2.20T | 2.60T | 20 days, 20h | 20 days, 20h | 1 year, 176 days, 16h | 2,534 | 2,534 | 50,576 |\n| 2 | 3.00 | 1.30q | 2.40q | 47.60q | 1.73T | 2.67T | 31 days, 6h | 52 days, 2h | 1 year, 145 days, 10h | 3,643 | 6,177 | 46,933 |\n| 3 | 4.00 | 2.00q | 4.40q | 45.60q | 2.00T | 3.40T | 41 days, 16h | 93 days, 18h | 1 year, 103 days, 18h | 4,416 | 10,593 | 42,517 |\n| 4 | 5.00 | 3.40q | 7.80q | 42.20q | 2.72T | 4.48T | 52 days, 2h | 145 days, 20h | 1 year, 51 days, 16h | 5,188 | 15,781 | 37,329 |\n| 5 | 6.00 | 5.60q | 13.40q | 36.60q | 3.73T | 5.13T | 62 days, 12h | 208 days, 8h | 354 days, 4h | 5,961 | 21,742 | 31,368 |\n| 6 | 7.00 | 7.70q | 21.10q | 28.90q | 4.40T | 5.20T | 72 days, 22h | 281 days, 6h | 281 days, 6h | 6,733 | 28,475 | 24,635 |\n| 7 | 8.00 | 9.10q | 30.20q | 19.80q | 4.55T | 4.90T | 83 days, 8h | 364 days, 14h | 197 days, 22h | 7,506 | 35,981 | 17,129 |\n| 8 | 9.00 | 9.80q | 40.00q | 10.00q | 4.36T | 4.44T | 93 days, 18h | 1 year, 93 days, 8h | 104 days, 4h | 8,237 | 44,218 | 8,892 |\n| 9 | 10.00 | 10.00q | 50.00q | 0 | 4.00T | — | 104 days, 4h | 1 year, 197 days, 12h | 0s | 8,892 | 53,110 | 0 |\n\nThe page labels the capture as default indexed snapshot, total speed 1× and Gold Box bonus 1.000×. The table includes nine Mastery values and page-configurable cost, cumulative cost, remaining cost, throughput, time, cumulative time, remaining time, and gem columns.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower.App/Labs.md lines 279–296; route https://mytower.app/labs/Free%20Upgrades%20Mastery. Indexed snapshot date 2026-12-05. The page labels the capture as default indexed snapshot, total speed 1× and Gold Box bonus 1.000×. The table includes nine Mastery values and page-configurable cost, cumulative cost, remaining cost, throughput, time, cumulative time, remaining time, and gem columns.",
+              "relatedClaims": [
+                "CLM-D08-SDK-LAB-free_upgrades_mastery"
+              ],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is an independent fan-made community reference, not developer-official and not independent proof of live-game behavior.",
+                "This is a historical indexed page snapshot captured/rechecked 2026-12-05 and transcribed in TestAccount/MyTower.App/Labs.md; the applicable game release version is not stated.",
+                "Displayed coin, time, throughput, and gem outputs are page/calculator snapshots and can depend on Lab Speed, relic bonus, lab discount, Gold Boxes, speedup, and other page inputs. Do not generalize them as universal formulas or per-account costs.",
+                "The source requests visible credit/linkback to mytower.app; no reuse license is inferred (license terms unassessed).",
+                "Direct page retries in the 2026-12-07 audit did not provide readable current tables for some selected routes; these claims preserve the historical indexed snapshots and do not claim a fresh live-page read.",
+                "The claim remains EXTERNAL-UNVERIFIED pending independent version-matched in-game evidence."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceId": "mytower-app",
+              "sourceName": "MyTower.app",
+              "sourceReference": "https://mytower.app/labs/Energy%20Net%20Mastery",
+              "sourceVersion": "Indexed lab page snapshot captured/rechecked 2026-12-05; Labs.md audit updated 2026-12-07; applicable game version unknown",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-05",
+              "evidence": "MyTower.App/Labs.md lines 298–315; route https://mytower.app/labs/Energy%20Net%20Mastery. Indexed snapshot date 2026-12-05. The page labels the capture as default indexed snapshot, total speed 1× and Gold Box bonus 1.000×. The table includes nine Mastery values and page-configurable cost, cumulative cost, remaining cost, throughput, time, cumulative time, remaining time, and gem columns.",
+              "limitations": [
+                "MyTower.app is an independent fan-made community reference, not developer-official and not independent proof of live-game behavior.",
+                "This is a historical indexed page snapshot captured/rechecked 2026-12-05 and transcribed in TestAccount/MyTower.App/Labs.md; the applicable game release version is not stated.",
+                "Displayed coin, time, throughput, and gem outputs are page/calculator snapshots and can depend on Lab Speed, relic bonus, lab discount, Gold Boxes, speedup, and other page inputs. Do not generalize them as universal formulas or per-account costs.",
+                "The source requests visible credit/linkback to mytower.app; no reuse license is inferred (license terms unassessed).",
+                "Direct page retries in the 2026-12-07 audit did not provide readable current tables for some selected routes; these claims preserve the historical indexed snapshots and do not claim a fresh live-page read.",
+                "The claim remains EXTERNAL-UNVERIFIED pending independent version-matched in-game evidence."
+              ],
+              "repository": "gamesloricca-afk/SamanthaTheTower",
+              "branch": "TestAccount",
+              "commit": "ff783d9bdddfc98c0760ad68c7951e8fe75e9a7c",
+              "sourceFile": "MyTower.App/Labs.md",
+              "sourceBlobSha": "685467b1cbc513da7fdb83743fe1022acfb6bb7c"
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "SAME_SUBJECT_REVIEW — retain Energy Net's own value progression; identical displayed cost/time columns across Mastery pages do not imply identical effects.",
+            "canonical": {
+              "claimId": "CLM-D08-MYTOWER-LAB-ENERGY-NET-MASTERY-INDEXED-001",
+              "domain": "research",
+              "subject": "lab.catalog.energy_net_mastery",
+              "claim": "MyTower.app's indexed Energy Net Mastery page snapshot records all 9 displayed levels. The table below preserves the displayed columns and values exactly as transcribed in the source.\n\n| Level | Value | Coins | Total Coins | Remaining Coins | Coins/hr | Next Level Coins/hr | Time | Total Time | Remaining Time | Gems | Total Gems | Remaining Gems |\n|---:|---:|---:|---:|---:|---:|---:|---|---|---|---:|---:|---:|\n| 1 | 4.00 | 1.10q | 1.10q | 48.90q | 2.20T | 2.60T | 20 days, 20h | 20 days, 20h | 1 year, 176 days, 16h | 2,534 | 2,534 | 50,576 |\n| 2 | 6.00 | 1.30q | 2.40q | 47.60q | 1.73T | 2.67T | 31 days, 6h | 52 days, 2h | 1 year, 145 days, 10h | 3,643 | 6,177 | 46,933 |\n| 3 | 8.00 | 2.00q | 4.40q | 45.60q | 2.00T | 3.40T | 41 days, 16h | 93 days, 18h | 1 year, 103 days, 18h | 4,416 | 10,593 | 42,517 |\n| 4 | 10.00 | 3.40q | 7.80q | 42.20q | 2.72T | 4.48T | 52 days, 2h | 145 days, 20h | 1 year, 51 days, 16h | 5,188 | 15,781 | 37,329 |\n| 5 | 12.00 | 5.60q | 13.40q | 36.60q | 3.73T | 5.13T | 62 days, 12h | 208 days, 8h | 354 days, 4h | 5,961 | 21,742 | 31,368 |\n| 6 | 14.00 | 7.70q | 21.10q | 28.90q | 4.40T | 5.20T | 72 days, 22h | 281 days, 6h | 281 days, 6h | 6,733 | 28,475 | 24,635 |\n| 7 | 16.00 | 9.10q | 30.20q | 19.80q | 4.55T | 4.90T | 83 days, 8h | 364 days, 14h | 197 days, 22h | 7,506 | 35,981 | 17,129 |\n| 8 | 18.00 | 9.80q | 40.00q | 10.00q | 4.36T | 4.44T | 93 days, 18h | 1 year, 93 days, 8h | 104 days, 4h | 8,237 | 44,218 | 8,892 |\n| 9 | 20.00 | 10.00q | 50.00q | 0 | 4.00T | — | 104 days, 4h | 1 year, 197 days, 12h | 0s | 8,892 | 53,110 | 0 |\n\nThe page labels the capture as default indexed snapshot, total speed 1× and Gold Box bonus 1.000×. The table includes nine Mastery values and page-configurable cost, cumulative cost, remaining cost, throughput, time, cumulative time, remaining time, and gem columns.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower.App/Labs.md lines 298–315; route https://mytower.app/labs/Energy%20Net%20Mastery. Indexed snapshot date 2026-12-05. The page labels the capture as default indexed snapshot, total speed 1× and Gold Box bonus 1.000×. The table includes nine Mastery values and page-configurable cost, cumulative cost, remaining cost, throughput, time, cumulative time, remaining time, and gem columns.",
+              "relatedClaims": [
+                "CLM-D08-SDK-LAB-energy_net_mastery"
+              ],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is an independent fan-made community reference, not developer-official and not independent proof of live-game behavior.",
+                "This is a historical indexed page snapshot captured/rechecked 2026-12-05 and transcribed in TestAccount/MyTower.App/Labs.md; the applicable game release version is not stated.",
+                "Displayed coin, time, throughput, and gem outputs are page/calculator snapshots and can depend on Lab Speed, relic bonus, lab discount, Gold Boxes, speedup, and other page inputs. Do not generalize them as universal formulas or per-account costs.",
+                "The source requests visible credit/linkback to mytower.app; no reuse license is inferred (license terms unassessed).",
+                "Direct page retries in the 2026-12-07 audit did not provide readable current tables for some selected routes; these claims preserve the historical indexed snapshots and do not claim a fresh live-page read.",
+                "The claim remains EXTERNAL-UNVERIFIED pending independent version-matched in-game evidence."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceId": "mytower-app",
+              "sourceName": "MyTower.app",
+              "sourceReference": "https://mytower.app/labs/Berserker%20Mastery",
+              "sourceVersion": "Indexed lab page snapshot captured/rechecked 2026-12-05; Labs.md audit updated 2026-12-07; applicable game version unknown",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-05",
+              "evidence": "MyTower.App/Labs.md lines 317–339; route https://mytower.app/labs/Berserker%20Mastery. Indexed snapshot date 2026-12-05. The page labels the capture as default indexed snapshot, total speed 1× and Gold Box bonus 1.000×. MyTower spells the name “Berserker”; the pinned SDK record spells it “Berzerker”. The table includes nine value rows and page-configurable cost/time/gem columns.",
+              "limitations": [
+                "MyTower.app is an independent fan-made community reference, not developer-official and not independent proof of live-game behavior.",
+                "This is a historical indexed page snapshot captured/rechecked 2026-12-05 and transcribed in TestAccount/MyTower.App/Labs.md; the applicable game release version is not stated.",
+                "Displayed coin, time, throughput, and gem outputs are page/calculator snapshots and can depend on Lab Speed, relic bonus, lab discount, Gold Boxes, speedup, and other page inputs. Do not generalize them as universal formulas or per-account costs.",
+                "The source requests visible credit/linkback to mytower.app; no reuse license is inferred (license terms unassessed).",
+                "Direct page retries in the 2026-12-07 audit did not provide readable current tables for some selected routes; these claims preserve the historical indexed snapshots and do not claim a fresh live-page read.",
+                "The claim remains EXTERNAL-UNVERIFIED pending independent version-matched in-game evidence.",
+                "MyTower's Berserker spelling differs from SDK's Berzerker spelling; preserve as a label variant for the same slug. The separate Lab Damage Path always-active assumption is not included as a universal mechanic."
+              ],
+              "repository": "gamesloricca-afk/SamanthaTheTower",
+              "branch": "TestAccount",
+              "commit": "ff783d9bdddfc98c0760ad68c7951e8fe75e9a7c",
+              "sourceFile": "MyTower.App/Labs.md",
+              "sourceBlobSha": "685467b1cbc513da7fdb83743fe1022acfb6bb7c"
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "SAME_SUBJECT_REVIEW — preserve the MyTower “Berserker” label against SDK “Berzerker” as a spelling variant, not a new mastery identity. The page's Lab Damage Path assumption that the mastery is always active is not imported as a universal runtime fact.",
+            "canonical": {
+              "claimId": "CLM-D08-MYTOWER-LAB-BERSERKER-MASTERY-INDEXED-001",
+              "domain": "research",
+              "subject": "lab.catalog.berserker_mastery",
+              "claim": "MyTower.app's indexed Berserker Mastery page snapshot records all 9 displayed levels. The table below preserves the displayed columns and values exactly as transcribed in the source.\n\n| Level | Value | Coins | Total Coins | Remaining Coins | Coins/hr | Next Level Coins/hr | Time | Total Time | Remaining Time | Gems | Total Gems | Remaining Gems |\n|---:|---:|---:|---:|---:|---:|---:|---|---|---|---:|---:|---:|\n| 1 | 60.00 | 1.10q | 1.10q | 48.90q | 2.20T | 2.60T | 20 days, 20h | 20 days, 20h | 1 year, 176 days, 16h | 2,534 | 2,534 | 50,576 |\n| 2 | 90.00 | 1.30q | 2.40q | 47.60q | 1.73T | 2.67T | 31 days, 6h | 52 days, 2h | 1 year, 145 days, 10h | 3,643 | 6,177 | 46,933 |\n| 3 | 120.00 | 2.00q | 4.40q | 45.60q | 2.00T | 3.40T | 41 days, 16h | 93 days, 18h | 1 year, 103 days, 18h | 4,416 | 10,593 | 42,517 |\n| 4 | 150.00 | 3.40q | 7.80q | 42.20q | 2.72T | 4.48T | 52 days, 2h | 145 days, 20h | 1 year, 51 days, 16h | 5,188 | 15,781 | 37,329 |\n| 5 | 180.00 | 5.60q | 13.40q | 36.60q | 3.73T | 5.13T | 62 days, 12h | 208 days, 8h | 354 days, 4h | 5,961 | 21,742 | 31,368 |\n| 6 | 210.00 | 7.70q | 21.10q | 28.90q | 4.40T | 5.20T | 72 days, 22h | 281 days, 6h | 281 days, 6h | 6,733 | 28,475 | 24,635 |\n| 7 | 240.00 | 9.10q | 30.20q | 19.80q | 4.55T | 4.90T | 83 days, 8h | 364 days, 14h | 197 days, 22h | 7,506 | 35,981 | 17,129 |\n| 8 | 270.00 | 9.80q | 40.00q | 10.00q | 4.36T | 4.44T | 93 days, 18h | 1 year, 93 days, 8h | 104 days, 4h | 8,237 | 44,218 | 8,892 |\n| 9 | 300.00 | 10.00q | 50.00q | 0 | 4.00T | — | 104 days, 4h | 1 year, 197 days, 12h | 0s | 8,892 | 53,110 | 0 |\n\nThe page labels the capture as default indexed snapshot, total speed 1× and Gold Box bonus 1.000×. MyTower spells the name “Berserker”; the pinned SDK record spells it “Berzerker”. The table includes nine value rows and page-configurable cost/time/gem columns.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower.App/Labs.md lines 317–339; route https://mytower.app/labs/Berserker%20Mastery. Indexed snapshot date 2026-12-05. The page labels the capture as default indexed snapshot, total speed 1× and Gold Box bonus 1.000×. MyTower spells the name “Berserker”; the pinned SDK record spells it “Berzerker”. The table includes nine value rows and page-configurable cost/time/gem columns.",
+              "relatedClaims": [
+                "CLM-D08-SDK-LAB-berserker_mastery"
+              ],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is an independent fan-made community reference, not developer-official and not independent proof of live-game behavior.",
+                "This is a historical indexed page snapshot captured/rechecked 2026-12-05 and transcribed in TestAccount/MyTower.App/Labs.md; the applicable game release version is not stated.",
+                "Displayed coin, time, throughput, and gem outputs are page/calculator snapshots and can depend on Lab Speed, relic bonus, lab discount, Gold Boxes, speedup, and other page inputs. Do not generalize them as universal formulas or per-account costs.",
+                "The source requests visible credit/linkback to mytower.app; no reuse license is inferred (license terms unassessed).",
+                "Direct page retries in the 2026-12-07 audit did not provide readable current tables for some selected routes; these claims preserve the historical indexed snapshots and do not claim a fresh live-page read.",
+                "The claim remains EXTERNAL-UNVERIFIED pending independent version-matched in-game evidence.",
+                "MyTower's Berserker spelling differs from SDK's Berzerker spelling; preserve as a label variant for the same slug. The separate Lab Damage Path always-active assumption is not included as a universal mechanic."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceId": "mytower-app",
+              "sourceName": "MyTower.app",
+              "sourceReference": "https://mytower.app/labs/Range%20Mastery",
+              "sourceVersion": "Indexed lab page snapshot captured/rechecked 2026-12-05; Labs.md audit updated 2026-12-07; applicable game version unknown",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-05",
+              "evidence": "MyTower.App/Labs.md lines 342–363; route https://mytower.app/labs/Range%20Mastery. Indexed snapshot date 2026-12-05. The page labels the capture as default indexed snapshot, total speed 1× and Gold Box bonus 1.000×. The table includes nine Mastery values and page-configurable cost/time/gem columns.",
+              "limitations": [
+                "MyTower.app is an independent fan-made community reference, not developer-official and not independent proof of live-game behavior.",
+                "This is a historical indexed page snapshot captured/rechecked 2026-12-05 and transcribed in TestAccount/MyTower.App/Labs.md; the applicable game release version is not stated.",
+                "Displayed coin, time, throughput, and gem outputs are page/calculator snapshots and can depend on Lab Speed, relic bonus, lab discount, Gold Boxes, speedup, and other page inputs. Do not generalize them as universal formulas or per-account costs.",
+                "The source requests visible credit/linkback to mytower.app; no reuse license is inferred (license terms unassessed).",
+                "Direct page retries in the 2026-12-07 audit did not provide readable current tables for some selected routes; these claims preserve the historical indexed snapshots and do not claim a fresh live-page read.",
+                "The claim remains EXTERNAL-UNVERIFIED pending independent version-matched in-game evidence."
+              ],
+              "repository": "gamesloricca-afk/SamanthaTheTower",
+              "branch": "TestAccount",
+              "commit": "ff783d9bdddfc98c0760ad68c7951e8fe75e9a7c",
+              "sourceFile": "MyTower.App/Labs.md",
+              "sourceBlobSha": "685467b1cbc513da7fdb83743fe1022acfb6bb7c"
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "SAME_SUBJECT_REVIEW — retain Range Mastery's own value progression and the page's configurable cost/time snapshot; do not infer a universal cost formula.",
+            "canonical": {
+              "claimId": "CLM-D08-MYTOWER-LAB-RANGE-MASTERY-INDEXED-001",
+              "domain": "research",
+              "subject": "lab.catalog.range_mastery",
+              "claim": "MyTower.app's indexed Range Mastery page snapshot records all 9 displayed levels. The table below preserves the displayed columns and values exactly as transcribed in the source.\n\n| Level | Value | Coins | Total Coins | Remaining Coins | Coins/hr | Next Level Coins/hr | Time | Total Time | Remaining Time | Gems | Total Gems | Remaining Gems |\n|---:|---:|---:|---:|---:|---:|---:|---|---|---|---:|---:|---:|\n| 1 | 1.40 | 1.10q | 1.10q | 48.90q | 2.20T | 2.60T | 20 days, 20h | 20 days, 20h | 1 year, 176 days, 16h | 2,534 | 2,534 | 50,576 |\n| 2 | 1.60 | 1.30q | 2.40q | 47.60q | 1.73T | 2.67T | 31 days, 6h | 52 days, 2h | 1 year, 145 days, 10h | 3,643 | 6,177 | 46,933 |\n| 3 | 1.80 | 2.00q | 4.40q | 45.60q | 2.00T | 3.40T | 41 days, 16h | 93 days, 18h | 1 year, 103 days, 18h | 4,416 | 10,593 | 42,517 |\n| 4 | 2.00 | 3.40q | 7.80q | 42.20q | 2.72T | 4.48T | 52 days, 2h | 145 days, 20h | 1 year, 51 days, 16h | 5,188 | 15,781 | 37,329 |\n| 5 | 2.20 | 5.60q | 13.40q | 36.60q | 3.73T | 5.13T | 62 days, 12h | 208 days, 8h | 354 days, 4h | 5,961 | 21,742 | 31,368 |\n| 6 | 2.40 | 7.70q | 21.10q | 28.90q | 4.40T | 5.20T | 72 days, 22h | 281 days, 6h | 281 days, 6h | 6,733 | 28,475 | 24,635 |\n| 7 | 2.60 | 9.10q | 30.20q | 19.80q | 4.55T | 4.90T | 83 days, 8h | 364 days, 14h | 197 days, 22h | 7,506 | 35,981 | 17,129 |\n| 8 | 2.80 | 9.80q | 40.00q | 10.00q | 4.36T | 4.44T | 93 days, 18h | 1 year, 93 days, 8h | 104 days, 4h | 8,237 | 44,218 | 8,892 |\n| 9 | 3.00 | 10.00q | 50.00q | 0 | 4.00T | — | 104 days, 4h | 1 year, 197 days, 12h | 0s | 8,892 | 53,110 | 0 |\n\nThe page labels the capture as default indexed snapshot, total speed 1× and Gold Box bonus 1.000×. The table includes nine Mastery values and page-configurable cost/time/gem columns.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower.App/Labs.md lines 342–363; route https://mytower.app/labs/Range%20Mastery. Indexed snapshot date 2026-12-05. The page labels the capture as default indexed snapshot, total speed 1× and Gold Box bonus 1.000×. The table includes nine Mastery values and page-configurable cost/time/gem columns.",
+              "relatedClaims": [
+                "CLM-D08-SDK-LAB-range_mastery"
+              ],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is an independent fan-made community reference, not developer-official and not independent proof of live-game behavior.",
+                "This is a historical indexed page snapshot captured/rechecked 2026-12-05 and transcribed in TestAccount/MyTower.App/Labs.md; the applicable game release version is not stated.",
+                "Displayed coin, time, throughput, and gem outputs are page/calculator snapshots and can depend on Lab Speed, relic bonus, lab discount, Gold Boxes, speedup, and other page inputs. Do not generalize them as universal formulas or per-account costs.",
+                "The source requests visible credit/linkback to mytower.app; no reuse license is inferred (license terms unassessed).",
+                "Direct page retries in the 2026-12-07 audit did not provide readable current tables for some selected routes; these claims preserve the historical indexed snapshots and do not claim a fresh live-page read.",
+                "The claim remains EXTERNAL-UNVERIFIED pending independent version-matched in-game evidence."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceId": "mytower-app",
+              "sourceName": "MyTower.app",
+              "sourceReference": "https://mytower.app/labs/Demon%20Mode%20Mastery",
+              "sourceVersion": "Indexed lab page snapshot captured/rechecked 2026-12-05; Labs.md audit updated 2026-12-07; applicable game version unknown",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-05",
+              "evidence": "MyTower.App/Labs.md lines 365–387; route https://mytower.app/labs/Demon%20Mode%20Mastery. Indexed snapshot date 2026-12-05. The page labels the capture as default indexed snapshot, total speed 1× and Gold Box bonus 1.000×. The table includes nine Mastery values and page-configurable cost/time/gem columns; the excerpt does not show a next-level coins/hour column.",
+              "limitations": [
+                "MyTower.app is an independent fan-made community reference, not developer-official and not independent proof of live-game behavior.",
+                "This is a historical indexed page snapshot captured/rechecked 2026-12-05 and transcribed in TestAccount/MyTower.App/Labs.md; the applicable game release version is not stated.",
+                "Displayed coin, time, throughput, and gem outputs are page/calculator snapshots and can depend on Lab Speed, relic bonus, lab discount, Gold Boxes, speedup, and other page inputs. Do not generalize them as universal formulas or per-account costs.",
+                "The source requests visible credit/linkback to mytower.app; no reuse license is inferred (license terms unassessed).",
+                "Direct page retries in the 2026-12-07 audit did not provide readable current tables for some selected routes; these claims preserve the historical indexed snapshots and do not claim a fresh live-page read.",
+                "The claim remains EXTERNAL-UNVERIFIED pending independent version-matched in-game evidence."
+              ],
+              "repository": "gamesloricca-afk/SamanthaTheTower",
+              "branch": "TestAccount",
+              "commit": "ff783d9bdddfc98c0760ad68c7951e8fe75e9a7c",
+              "sourceFile": "MyTower.App/Labs.md",
+              "sourceBlobSha": "685467b1cbc513da7fdb83743fe1022acfb6bb7c"
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "SAME_SUBJECT_REVIEW — preserve the exact Demon Mode value rows and the columns actually shown; do not synthesize a missing next-level throughput column.",
+            "canonical": {
+              "claimId": "CLM-D08-MYTOWER-LAB-DEMON-MODE-MASTERY-INDEXED-001",
+              "domain": "research",
+              "subject": "lab.catalog.demon_mode_mastery",
+              "claim": "MyTower.app's indexed Demon Mode Mastery page snapshot records all 9 displayed levels. The table below preserves the displayed columns and values exactly as transcribed in the source.\n\n| Level | Value | Coins | Total Coins | Remaining Coins | Coins/hr | Time | Total Time | Remaining Time | Gems | Total Gems | Remaining Gems |\n|---:|---:|---:|---:|---:|---:|---|---|---|---:|---:|---:|\n| 1 | 2.00 | 1.10q | 1.10q | 48.90q | 2.20T | 20 days, 20h | 20 days, 20h | 1 year, 176 days, 16h | 2,534 | 2,534 | 50,576 |\n| 2 | 2.50 | 1.30q | 2.40q | 47.60q | 1.73T | 31 days, 6h | 52 days, 2h | 1 year, 145 days, 10h | 3,643 | 6,177 | 46,933 |\n| 3 | 3.00 | 2.00q | 4.40q | 45.60q | 2.00T | 41 days, 16h | 93 days, 18h | 1 year, 103 days, 18h | 4,416 | 10,593 | 42,517 |\n| 4 | 3.50 | 3.40q | 7.80q | 42.20q | 2.72T | 52 days, 2h | 145 days, 20h | 1 year, 51 days, 16h | 5,188 | 15,781 | 37,329 |\n| 5 | 4.00 | 5.60q | 13.40q | 36.60q | 3.73T | 62 days, 12h | 208 days, 8h | 354 days, 4h | 5,961 | 21,742 | 31,368 |\n| 6 | 4.50 | 7.70q | 21.10q | 28.90q | 4.40T | 72 days, 22h | 281 days, 6h | 281 days, 6h | 6,733 | 28,475 | 24,635 |\n| 7 | 5.00 | 9.10q | 30.20q | 19.80q | 4.55T | 83 days, 8h | 364 days, 14h | 197 days, 22h | 7,506 | 35,981 | 17,129 |\n| 8 | 5.50 | 9.80q | 40.00q | 10.00q | 4.36T | 93 days, 18h | 1 year, 93 days, 8h | 104 days, 4h | 8,237 | 44,218 | 8,892 |\n| 9 | 6.00 | 10.00q | 50.00q | 0 | 4.00T | 104 days, 4h | 1 year, 197 days, 12h | 0s | 8,892 | 53,110 | 0 |\n\nThe page labels the capture as default indexed snapshot, total speed 1× and Gold Box bonus 1.000×. The table includes nine Mastery values and page-configurable cost/time/gem columns; the excerpt does not show a next-level coins/hour column.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower.App/Labs.md lines 365–387; route https://mytower.app/labs/Demon%20Mode%20Mastery. Indexed snapshot date 2026-12-05. The page labels the capture as default indexed snapshot, total speed 1× and Gold Box bonus 1.000×. The table includes nine Mastery values and page-configurable cost/time/gem columns; the excerpt does not show a next-level coins/hour column.",
+              "relatedClaims": [
+                "CLM-D08-SDK-LAB-demon_mode_mastery"
+              ],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is an independent fan-made community reference, not developer-official and not independent proof of live-game behavior.",
+                "This is a historical indexed page snapshot captured/rechecked 2026-12-05 and transcribed in TestAccount/MyTower.App/Labs.md; the applicable game release version is not stated.",
+                "Displayed coin, time, throughput, and gem outputs are page/calculator snapshots and can depend on Lab Speed, relic bonus, lab discount, Gold Boxes, speedup, and other page inputs. Do not generalize them as universal formulas or per-account costs.",
+                "The source requests visible credit/linkback to mytower.app; no reuse license is inferred (license terms unassessed).",
+                "Direct page retries in the 2026-12-07 audit did not provide readable current tables for some selected routes; these claims preserve the historical indexed snapshots and do not claim a fresh live-page read.",
+                "The claim remains EXTERNAL-UNVERIFIED pending independent version-matched in-game evidence."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceId": "mytower-app",
+              "sourceName": "MyTower.app",
+              "sourceReference": "https://mytower.app/labs/Ban%20Perks",
+              "sourceVersion": "Indexed lab page snapshot captured/rechecked 2026-12-05; Labs.md audit updated 2026-12-07; applicable game version unknown",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-05",
+              "evidence": "MyTower.App/Labs.md lines 392–406; route https://mytower.app/labs/Ban%20Perks. Indexed snapshot date 2026-12-05. The source section labels this an indexed default snapshot with total speed 1× and Gold Box bonus 1.000×. All eight displayed levels and their value, coin, cumulative/remaining coin, throughput, time, cumulative/remaining time, and gem fields are preserved.",
+              "limitations": [
+                "MyTower.app is an independent fan-made community reference, not developer-official and not independent proof of live-game behavior.",
+                "This is a historical indexed page snapshot captured/rechecked 2026-12-05 and transcribed in TestAccount/MyTower.App/Labs.md; the applicable game release version is not stated.",
+                "Displayed coin, time, throughput, and gem outputs are page/calculator snapshots and can depend on Lab Speed, relic bonus, lab discount, Gold Boxes, speedup, and other page inputs. Do not generalize them as universal formulas or per-account costs.",
+                "The source requests visible credit/linkback to mytower.app; no reuse license is inferred (license terms unassessed).",
+                "Direct page retries in the 2026-12-07 audit did not provide readable current tables for some selected routes; these claims preserve the historical indexed snapshots and do not claim a fresh live-page read.",
+                "The claim remains EXTERNAL-UNVERIFIED pending independent version-matched in-game evidence."
+              ],
+              "repository": "gamesloricca-afk/SamanthaTheTower",
+              "branch": "TestAccount",
+              "commit": "ff783d9bdddfc98c0760ad68c7951e8fe75e9a7c",
+              "sourceFile": "MyTower.App/Labs.md",
+              "sourceBlobSha": "685467b1cbc513da7fdb83743fe1022acfb6bb7c"
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "SAME_SUBJECT_REVIEW — MyTower's complete eight-row page snapshot is a separate source assertion from the pinned SDK LAB_CATALOG record.",
+            "canonical": {
+              "claimId": "CLM-D08-MYTOWER-LAB-BAN-PERKS-INDEXED-001",
+              "domain": "research",
+              "subject": "lab.catalog.ban_perks",
+              "claim": "MyTower.app's indexed Ban Perks page snapshot records all 8 displayed levels. The table below preserves the displayed columns and values exactly as transcribed in the source.\n\n| Level | Value | Coins | Total Coins | Remaining Coins | Coins/hr | Next Level Coins/hr | Time | Total Time | Remaining Time | Gems | Total Gems | Remaining Gems |\n|---:|---:|---:|---:|---:|---:|---:|---|---|---|---:|---:|---:|\n| 1 | 1.00 | 10.00M | 10.00M | 1.10q | 180.02K | 1.80M | 2 days, 7h, 33m | 2 days, 7h, 33m | 1 year, 294 days, 17h, 17m, 59s | 347 | 347 | 52,526 |\n| 2 | 2.00 | 100.00M | 110.00M | 1.10q | 900.09K | 9.00M | 4 days, 15h, 6m | 6 days, 22h, 39m | 1 year, 290 days, 2h, 11m, 59s | 670 | 1,017 | 51,856 |\n| 3 | 3.00 | 1.00B | 1.11B | 1.10q | 4.50M | 67.50M | 9 days, 6h, 13m | 16 days, 4h, 52m | 1 year, 280 days, 19h, 58m, 59s | 1,251 | 2,268 | 50,605 |\n| 4 | 4.00 | 15.00B | 16.11B | 1.10q | 30.00M | 200.01M | 20 days, 19h, 59m | 37 days, 51m | 1 year, 259 days, 23h, 59m, 59s | 2,534 | 4,802 | 48,071 |\n| 5 | 5.00 | 100.00B | 116.11B | 1.10q | 100.00M | 1.00B | 41 days, 16h | 78 days, 16h, 51m | 1 year, 218 days, 7h, 59m, 59s | 4,416 | 9,218 | 43,655 |\n| 6 | 6.00 | 1.00T | 1.12T | 1.10q | 500.00M | 50.00B | 83 days, 8h | 162 days, 51m | 1 year, 134 days, 23h, 59m, 59s | 7,506 | 16,724 | 36,149 |\n| 7 | 7.00 | 100.00T | 101.12T | 1.00q | 25.00B | 250.00B | 166 days, 15h, 59m, 59s | 328 days, 16h, 50m, 59s | 333 days, 8h | 12,828 | 29,552 | 23,321 |\n| 8 | 8.00 | 1.00q | 1.10q | 0 | 125.00B | — | 333 days, 8h | 1 year, 297 days, 50m, 59s | 0s | 23,321 | 52,873 | 0 |\n\nThe source section labels this an indexed default snapshot with total speed 1× and Gold Box bonus 1.000×. All eight displayed levels and their value, coin, cumulative/remaining coin, throughput, time, cumulative/remaining time, and gem fields are preserved.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower.App/Labs.md lines 392–406; route https://mytower.app/labs/Ban%20Perks. Indexed snapshot date 2026-12-05. The source section labels this an indexed default snapshot with total speed 1× and Gold Box bonus 1.000×. All eight displayed levels and their value, coin, cumulative/remaining coin, throughput, time, cumulative/remaining time, and gem fields are preserved.",
+              "relatedClaims": [
+                "CLM-D08-SDK-LAB-ban_perks"
+              ],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is an independent fan-made community reference, not developer-official and not independent proof of live-game behavior.",
+                "This is a historical indexed page snapshot captured/rechecked 2026-12-05 and transcribed in TestAccount/MyTower.App/Labs.md; the applicable game release version is not stated.",
+                "Displayed coin, time, throughput, and gem outputs are page/calculator snapshots and can depend on Lab Speed, relic bonus, lab discount, Gold Boxes, speedup, and other page inputs. Do not generalize them as universal formulas or per-account costs.",
+                "The source requests visible credit/linkback to mytower.app; no reuse license is inferred (license terms unassessed).",
+                "Direct page retries in the 2026-12-07 audit did not provide readable current tables for some selected routes; these claims preserve the historical indexed snapshots and do not claim a fresh live-page read.",
+                "The claim remains EXTERNAL-UNVERIFIED pending independent version-matched in-game evidence."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceId": "mytower-app",
+              "sourceName": "MyTower.app",
+              "sourceReference": "https://mytower.app/labs/Perk%20Option%20Quantity",
+              "sourceVersion": "Indexed lab page snapshot captured/rechecked 2026-12-05; Labs.md audit updated 2026-12-07; applicable game version unknown",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-05",
+              "evidence": "MyTower.App/Labs.md lines 407–415; route https://mytower.app/labs/Perk%20Option%20Quantity. Indexed snapshot date 2026-12-05. The source section labels this an indexed default snapshot with total speed 1× and Gold Box bonus 1.000×. Both displayed levels and all visible coin, cumulative/remaining, time, and gem fields are preserved.",
+              "limitations": [
+                "MyTower.app is an independent fan-made community reference, not developer-official and not independent proof of live-game behavior.",
+                "This is a historical indexed page snapshot captured/rechecked 2026-12-05 and transcribed in TestAccount/MyTower.App/Labs.md; the applicable game release version is not stated.",
+                "Displayed coin, time, throughput, and gem outputs are page/calculator snapshots and can depend on Lab Speed, relic bonus, lab discount, Gold Boxes, speedup, and other page inputs. Do not generalize them as universal formulas or per-account costs.",
+                "The source requests visible credit/linkback to mytower.app; no reuse license is inferred (license terms unassessed).",
+                "Direct page retries in the 2026-12-07 audit did not provide readable current tables for some selected routes; these claims preserve the historical indexed snapshots and do not claim a fresh live-page read.",
+                "The claim remains EXTERNAL-UNVERIFIED pending independent version-matched in-game evidence."
+              ],
+              "repository": "gamesloricca-afk/SamanthaTheTower",
+              "branch": "TestAccount",
+              "commit": "ff783d9bdddfc98c0760ad68c7951e8fe75e9a7c",
+              "sourceFile": "MyTower.App/Labs.md",
+              "sourceBlobSha": "685467b1cbc513da7fdb83743fe1022acfb6bb7c"
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "SAME_SUBJECT_REVIEW — preserve the complete two-row MyTower page output separately from the SDK record.",
+            "canonical": {
+              "claimId": "CLM-D08-MYTOWER-LAB-PERK-OPTION-QUANTITY-INDEXED-001",
+              "domain": "research",
+              "subject": "lab.catalog.perk_option_quantity",
+              "claim": "MyTower.app's indexed Perk Option Quantity page snapshot records all 2 displayed levels. The table below preserves the displayed columns and values exactly as transcribed in the source.\n\n| Level | Value | Coins | Total Coins | Remaining Coins | Coins/hr | Next Level Coins/hr | Time | Total Time | Remaining Time | Gems | Total Gems | Remaining Gems |\n|---:|---:|---:|---:|---:|---:|---:|---|---|---|---:|---:|---:|\n| 1 | 1.00 | 200.00M | 200.00M | 2.00B | 1.67M | 16.75M | 4 days, 23h, 26m | 4 days, 23h, 26m | 10 days, 4h, 26m | 718 | 718 | 1,354 |\n| 2 | 2.00 | 2.00B | 2.20B | 0 | 8.18M | — | 10 days, 4h, 26m | 15 days, 3h, 52m | 0s | 1,354 | 2,072 | 0 |\n\nThe source section labels this an indexed default snapshot with total speed 1× and Gold Box bonus 1.000×. Both displayed levels and all visible coin, cumulative/remaining, time, and gem fields are preserved.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower.App/Labs.md lines 407–415; route https://mytower.app/labs/Perk%20Option%20Quantity. Indexed snapshot date 2026-12-05. The source section labels this an indexed default snapshot with total speed 1× and Gold Box bonus 1.000×. Both displayed levels and all visible coin, cumulative/remaining, time, and gem fields are preserved.",
+              "relatedClaims": [
+                "CLM-D08-SDK-LAB-perk_option_quantity"
+              ],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is an independent fan-made community reference, not developer-official and not independent proof of live-game behavior.",
+                "This is a historical indexed page snapshot captured/rechecked 2026-12-05 and transcribed in TestAccount/MyTower.App/Labs.md; the applicable game release version is not stated.",
+                "Displayed coin, time, throughput, and gem outputs are page/calculator snapshots and can depend on Lab Speed, relic bonus, lab discount, Gold Boxes, speedup, and other page inputs. Do not generalize them as universal formulas or per-account costs.",
+                "The source requests visible credit/linkback to mytower.app; no reuse license is inferred (license terms unassessed).",
+                "Direct page retries in the 2026-12-07 audit did not provide readable current tables for some selected routes; these claims preserve the historical indexed snapshots and do not claim a fresh live-page read.",
+                "The claim remains EXTERNAL-UNVERIFIED pending independent version-matched in-game evidence."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceId": "mytower-app",
+              "sourceName": "MyTower.app",
+              "sourceReference": "https://mytower.app/labs/Generator%20Effect%20Bans",
+              "sourceVersion": "Indexed lab page snapshot captured/rechecked 2026-12-05; Labs.md audit updated 2026-12-07; applicable game version unknown",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-05",
+              "evidence": "MyTower.App/Labs.md lines 416–425; route https://mytower.app/labs/Generator%20Effect%20Bans. Indexed snapshot date 2026-12-05. The source section labels this an indexed default snapshot with total speed 1× and Gold Box bonus 1.000×. The table shows all three levels; its level-2 time is 162 days 12 hours, matching pinned SDK 0.14.1, while Tower Hub's corresponding level-2 time is 125 days.",
+              "limitations": [
+                "MyTower.app is an independent fan-made community reference, not developer-official and not independent proof of live-game behavior.",
+                "This is a historical indexed page snapshot captured/rechecked 2026-12-05 and transcribed in TestAccount/MyTower.App/Labs.md; the applicable game release version is not stated.",
+                "Displayed coin, time, throughput, and gem outputs are page/calculator snapshots and can depend on Lab Speed, relic bonus, lab discount, Gold Boxes, speedup, and other page inputs. Do not generalize them as universal formulas or per-account costs.",
+                "The source requests visible credit/linkback to mytower.app; no reuse license is inferred (license terms unassessed).",
+                "Direct page retries in the 2026-12-07 audit did not provide readable current tables for some selected routes; these claims preserve the historical indexed snapshots and do not claim a fresh live-page read.",
+                "The claim remains EXTERNAL-UNVERIFIED pending independent version-matched in-game evidence.",
+                "Tower Hub's level-2 time differs from the MyTower/SDK 0.14.1 report; the conflict is unresolved."
+              ],
+              "repository": "gamesloricca-afk/SamanthaTheTower",
+              "branch": "TestAccount",
+              "commit": "ff783d9bdddfc98c0760ad68c7951e8fe75e9a7c",
+              "sourceFile": "MyTower.App/Labs.md",
+              "sourceBlobSha": "685467b1cbc513da7fdb83743fe1022acfb6bb7c"
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "CONFLICT — retain the MyTower/SDK level-2 time and Tower Hub level-2 time as separate source reports; no source is selected as live-game truth.",
+            "canonical": {
+              "claimId": "CLM-D08-MYTOWER-LAB-GENERATOR-EFFECT-BANS-INDEXED-001",
+              "domain": "research",
+              "subject": "lab.catalog.generator_effect_bans",
+              "claim": "MyTower.app's indexed Generator Effect Bans page snapshot records all 3 displayed levels. The table below preserves the displayed columns and values exactly as transcribed in the source.\n\n| Level | Value | Coins | Total Coins | Remaining Coins | Coins/hr | Time | Total Time | Remaining Time | Gems | Total Gems | Remaining Gems |\n|---:|---:|---:|---:|---:|---:|---|---|---|---:|---:|---:|\n| 1 | 1.00 | 5.00T | 5.00T | 50.50q | 3.33B | 62 days, 12h | 62 days, 12h | 1 year, 1 day, 16h | 5,961 | 5,961 | 27,754 |\n| 2 | 2.00 | 500.00T | 505.00T | 50.00q | 128.21B | 162 days, 12h | 225 days | 204 days, 4h | 12,565 | 18,526 | 15,189 |\n| 3 | 3.00 | 50.00q | 50.51q | 0 | 10.20T | 204 days, 4h | 1 year, 64 days, 4h | 0s | 15,189 | 33,715 | 0 |\n\nThe source section labels this an indexed default snapshot with total speed 1× and Gold Box bonus 1.000×. The table shows all three levels; its level-2 time is 162 days 12 hours, matching pinned SDK 0.14.1, while Tower Hub's corresponding level-2 time is 125 days.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower.App/Labs.md lines 416–425; route https://mytower.app/labs/Generator%20Effect%20Bans. Indexed snapshot date 2026-12-05. The source section labels this an indexed default snapshot with total speed 1× and Gold Box bonus 1.000×. The table shows all three levels; its level-2 time is 162 days 12 hours, matching pinned SDK 0.14.1, while Tower Hub's corresponding level-2 time is 125 days.",
+              "relatedClaims": [
+                "CLM-D08-SDK-LAB-generator_effect_bans"
+              ],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is an independent fan-made community reference, not developer-official and not independent proof of live-game behavior.",
+                "This is a historical indexed page snapshot captured/rechecked 2026-12-05 and transcribed in TestAccount/MyTower.App/Labs.md; the applicable game release version is not stated.",
+                "Displayed coin, time, throughput, and gem outputs are page/calculator snapshots and can depend on Lab Speed, relic bonus, lab discount, Gold Boxes, speedup, and other page inputs. Do not generalize them as universal formulas or per-account costs.",
+                "The source requests visible credit/linkback to mytower.app; no reuse license is inferred (license terms unassessed).",
+                "Direct page retries in the 2026-12-07 audit did not provide readable current tables for some selected routes; these claims preserve the historical indexed snapshots and do not claim a fresh live-page read.",
+                "The claim remains EXTERNAL-UNVERIFIED pending independent version-matched in-game evidence.",
+                "Tower Hub's level-2 time differs from the MyTower/SDK 0.14.1 report; the conflict is unresolved."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceId": "mytower-app",
+              "sourceName": "MyTower.app",
+              "sourceReference": "https://mytower.app/labs/More%20Round%20Stats",
+              "sourceVersion": "Indexed lab page snapshot captured/rechecked 2026-12-05; Labs.md audit updated 2026-12-07; applicable game version unknown",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-05",
+              "evidence": "MyTower.App/Labs.md lines 426–436; route https://mytower.app/labs/More%20Round%20Stats. Indexed snapshot date 2026-12-05. The source section labels this an indexed default snapshot with total speed 1× and Gold Box bonus 1.000×. The complete single displayed level is preserved.",
+              "limitations": [
+                "MyTower.app is an independent fan-made community reference, not developer-official and not independent proof of live-game behavior.",
+                "This is a historical indexed page snapshot captured/rechecked 2026-12-05 and transcribed in TestAccount/MyTower.App/Labs.md; the applicable game release version is not stated.",
+                "Displayed coin, time, throughput, and gem outputs are page/calculator snapshots and can depend on Lab Speed, relic bonus, lab discount, Gold Boxes, speedup, and other page inputs. Do not generalize them as universal formulas or per-account costs.",
+                "The source requests visible credit/linkback to mytower.app; no reuse license is inferred (license terms unassessed).",
+                "Direct page retries in the 2026-12-07 audit did not provide readable current tables for some selected routes; these claims preserve the historical indexed snapshots and do not claim a fresh live-page read.",
+                "The claim remains EXTERNAL-UNVERIFIED pending independent version-matched in-game evidence."
+              ],
+              "repository": "gamesloricca-afk/SamanthaTheTower",
+              "branch": "TestAccount",
+              "commit": "ff783d9bdddfc98c0760ad68c7951e8fe75e9a7c",
+              "sourceFile": "MyTower.App/Labs.md",
+              "sourceBlobSha": "685467b1cbc513da7fdb83743fe1022acfb6bb7c"
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "SAME_SUBJECT_REVIEW — MyTower's single-row snapshot is retained separately from the SDK identity/cost/time record.",
+            "canonical": {
+              "claimId": "CLM-D08-MYTOWER-LAB-MORE-ROUND-STATS-INDEXED-001",
+              "domain": "research",
+              "subject": "lab.catalog.more_round_stats",
+              "claim": "MyTower.app's indexed More Round Stats page snapshot records all 1 displayed levels. The table below preserves the displayed columns and values exactly as transcribed in the source.\n\n| Level | Value | Coins | Total Coins | Remaining Coins | Coins/hr | Next Level Coins/hr | Time | Total Time | Remaining Time | Gems | Total Gems | Remaining Gems |\n|---:|---:|---:|---:|---:|---:|---:|---|---|---|---:|---:|---:|\n| 1 | 1 | 250.00K | 250.00K | 0 | 20.86K | — | 11h, 59m | 11h, 59m | 0s | 82 | 82 | 0 |\n\nThe source section labels this an indexed default snapshot with total speed 1× and Gold Box bonus 1.000×. The complete single displayed level is preserved.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower.App/Labs.md lines 426–436; route https://mytower.app/labs/More%20Round%20Stats. Indexed snapshot date 2026-12-05. The source section labels this an indexed default snapshot with total speed 1× and Gold Box bonus 1.000×. The complete single displayed level is preserved.",
+              "relatedClaims": [
+                "CLM-D08-SDK-LAB-more_round_stats"
+              ],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is an independent fan-made community reference, not developer-official and not independent proof of live-game behavior.",
+                "This is a historical indexed page snapshot captured/rechecked 2026-12-05 and transcribed in TestAccount/MyTower.App/Labs.md; the applicable game release version is not stated.",
+                "Displayed coin, time, throughput, and gem outputs are page/calculator snapshots and can depend on Lab Speed, relic bonus, lab discount, Gold Boxes, speedup, and other page inputs. Do not generalize them as universal formulas or per-account costs.",
+                "The source requests visible credit/linkback to mytower.app; no reuse license is inferred (license terms unassessed).",
+                "Direct page retries in the 2026-12-07 audit did not provide readable current tables for some selected routes; these claims preserve the historical indexed snapshots and do not claim a fresh live-page read.",
+                "The claim remains EXTERNAL-UNVERIFIED pending independent version-matched in-game evidence."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceId": "mytower-app",
+              "sourceName": "MyTower.app",
+              "sourceReference": "https://mytower.app/labs/Auto%20Pick%20Perks",
+              "sourceVersion": "Indexed lab page snapshot captured/rechecked 2026-12-05; Labs.md audit updated 2026-12-07; applicable game version unknown",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-05",
+              "evidence": "MyTower.App/Labs.md lines 441–448; route https://mytower.app/labs/Auto%20Pick%20Perks. Indexed snapshot date 2026-12-05. The source section labels this an indexed default snapshot with total speed 1× and Gold Box bonus 1.000×. The complete single displayed level is preserved.",
+              "limitations": [
+                "MyTower.app is an independent fan-made community reference, not developer-official and not independent proof of live-game behavior.",
+                "This is a historical indexed page snapshot captured/rechecked 2026-12-05 and transcribed in TestAccount/MyTower.App/Labs.md; the applicable game release version is not stated.",
+                "Displayed coin, time, throughput, and gem outputs are page/calculator snapshots and can depend on Lab Speed, relic bonus, lab discount, Gold Boxes, speedup, and other page inputs. Do not generalize them as universal formulas or per-account costs.",
+                "The source requests visible credit/linkback to mytower.app; no reuse license is inferred (license terms unassessed).",
+                "Direct page retries in the 2026-12-07 audit did not provide readable current tables for some selected routes; these claims preserve the historical indexed snapshots and do not claim a fresh live-page read.",
+                "The claim remains EXTERNAL-UNVERIFIED pending independent version-matched in-game evidence."
+              ],
+              "repository": "gamesloricca-afk/SamanthaTheTower",
+              "branch": "TestAccount",
+              "commit": "ff783d9bdddfc98c0760ad68c7951e8fe75e9a7c",
+              "sourceFile": "MyTower.App/Labs.md",
+              "sourceBlobSha": "685467b1cbc513da7fdb83743fe1022acfb6bb7c"
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "SAME_SUBJECT_REVIEW — MyTower's complete one-row table is source-specific page output; do not infer unshown settings.",
+            "canonical": {
+              "claimId": "CLM-D08-MYTOWER-LAB-AUTO-PICK-PERKS-INDEXED-001",
+              "domain": "research",
+              "subject": "lab.catalog.auto_pick_perks",
+              "claim": "MyTower.app's indexed Auto Pick Perks page snapshot records all 1 displayed levels. The table below preserves the displayed columns and values exactly as transcribed in the source.\n\n| Level | Value | Coins | Total Coins | Remaining Coins | Coins/hr | Next Level Coins/hr | Time | Total Time | Remaining Time | Gems | Total Gems | Remaining Gems |\n|---:|---:|---:|---:|---:|---:|---:|---|---|---|---:|---:|---:|\n| 1 | 1.00 | 100.00M | 100.00M | 0 | 837.29K | — | 4 days, 23h, 26m | 4 days, 23h, 26m | 0s | 718 | 718 | 0 |\n\nThe source section labels this an indexed default snapshot with total speed 1× and Gold Box bonus 1.000×. The complete single displayed level is preserved.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower.App/Labs.md lines 441–448; route https://mytower.app/labs/Auto%20Pick%20Perks. Indexed snapshot date 2026-12-05. The source section labels this an indexed default snapshot with total speed 1× and Gold Box bonus 1.000×. The complete single displayed level is preserved.",
+              "relatedClaims": [
+                "CLM-D08-SDK-LAB-auto_pick_perks"
+              ],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is an independent fan-made community reference, not developer-official and not independent proof of live-game behavior.",
+                "This is a historical indexed page snapshot captured/rechecked 2026-12-05 and transcribed in TestAccount/MyTower.App/Labs.md; the applicable game release version is not stated.",
+                "Displayed coin, time, throughput, and gem outputs are page/calculator snapshots and can depend on Lab Speed, relic bonus, lab discount, Gold Boxes, speedup, and other page inputs. Do not generalize them as universal formulas or per-account costs.",
+                "The source requests visible credit/linkback to mytower.app; no reuse license is inferred (license terms unassessed).",
+                "Direct page retries in the 2026-12-07 audit did not provide readable current tables for some selected routes; these claims preserve the historical indexed snapshots and do not claim a fresh live-page read.",
+                "The claim remains EXTERNAL-UNVERIFIED pending independent version-matched in-game evidence."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceId": "mytower-app",
+              "sourceName": "MyTower.app",
+              "sourceReference": "https://mytower.app/labs/Energy%20Shield%20Extra%20Hit",
+              "sourceVersion": "Indexed lab page snapshot captured/rechecked 2026-12-05; Labs.md audit updated 2026-12-07; applicable game version unknown",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-05",
+              "evidence": "MyTower.App/Labs.md lines 449–457; route https://mytower.app/labs/Energy%20Shield%20Extra%20Hit. Indexed snapshot date 2026-12-05. The source section labels this an indexed default snapshot with total speed 1× and Gold Box bonus 1.000×. Both displayed levels and all visible cost/time/gem fields are preserved.",
+              "limitations": [
+                "MyTower.app is an independent fan-made community reference, not developer-official and not independent proof of live-game behavior.",
+                "This is a historical indexed page snapshot captured/rechecked 2026-12-05 and transcribed in TestAccount/MyTower.App/Labs.md; the applicable game release version is not stated.",
+                "Displayed coin, time, throughput, and gem outputs are page/calculator snapshots and can depend on Lab Speed, relic bonus, lab discount, Gold Boxes, speedup, and other page inputs. Do not generalize them as universal formulas or per-account costs.",
+                "The source requests visible credit/linkback to mytower.app; no reuse license is inferred (license terms unassessed).",
+                "Direct page retries in the 2026-12-07 audit did not provide readable current tables for some selected routes; these claims preserve the historical indexed snapshots and do not claim a fresh live-page read.",
+                "The claim remains EXTERNAL-UNVERIFIED pending independent version-matched in-game evidence."
+              ],
+              "repository": "gamesloricca-afk/SamanthaTheTower",
+              "branch": "TestAccount",
+              "commit": "ff783d9bdddfc98c0760ad68c7951e8fe75e9a7c",
+              "sourceFile": "MyTower.App/Labs.md",
+              "sourceBlobSha": "685467b1cbc513da7fdb83743fe1022acfb6bb7c"
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "SAME_SUBJECT_REVIEW — the two-row MyTower page table is distinct source evidence for the SDK's Energy Shield Extra Hit catalogue identity.",
+            "canonical": {
+              "claimId": "CLM-D08-MYTOWER-LAB-ENERGY-SHIELD-EXTRA-HIT-INDEXED-001",
+              "domain": "research",
+              "subject": "lab.catalog.energy_shield_extra_hit",
+              "claim": "MyTower.app's indexed Energy Shield Extra Hit page snapshot records all 2 displayed levels. The table below preserves the displayed columns and values exactly as transcribed in the source.\n\n| Level | Value | Coins | Total Coins | Remaining Coins | Coins/hr | Time | Total Time | Remaining Time | Gems | Total Gems | Remaining Gems |\n|---:|---:|---:|---:|---:|---:|---|---|---|---:|---:|---:|\n| 1 | 1.00 | 40.00B | 40.00B | 850.00B | 144.01M | 11 days, 13h, 46m | 11 days, 13h, 46m | 32 days, 9h, 46m | 1,508 | 1,508 | 3,729 |\n| 2 | 2.00 | 850.00B | 890.00B | 0 | 1.09B | 32 days, 9h, 46m | 43 days, 23h, 32m | 0s | 3,729 | 5,237 | 0 |\n\nThe source section labels this an indexed default snapshot with total speed 1× and Gold Box bonus 1.000×. Both displayed levels and all visible cost/time/gem fields are preserved.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower.App/Labs.md lines 449–457; route https://mytower.app/labs/Energy%20Shield%20Extra%20Hit. Indexed snapshot date 2026-12-05. The source section labels this an indexed default snapshot with total speed 1× and Gold Box bonus 1.000×. Both displayed levels and all visible cost/time/gem fields are preserved.",
+              "relatedClaims": [
+                "CLM-D08-SDK-LAB-energy_shield_extra_hit"
+              ],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is an independent fan-made community reference, not developer-official and not independent proof of live-game behavior.",
+                "This is a historical indexed page snapshot captured/rechecked 2026-12-05 and transcribed in TestAccount/MyTower.App/Labs.md; the applicable game release version is not stated.",
+                "Displayed coin, time, throughput, and gem outputs are page/calculator snapshots and can depend on Lab Speed, relic bonus, lab discount, Gold Boxes, speedup, and other page inputs. Do not generalize them as universal formulas or per-account costs.",
+                "The source requests visible credit/linkback to mytower.app; no reuse license is inferred (license terms unassessed).",
+                "Direct page retries in the 2026-12-07 audit did not provide readable current tables for some selected routes; these claims preserve the historical indexed snapshots and do not claim a fresh live-page read.",
+                "The claim remains EXTERNAL-UNVERIFIED pending independent version-matched in-game evidence."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceId": "mytower-app",
+              "sourceName": "MyTower.app",
+              "sourceReference": "https://mytower.app/labs/Flame%20Bot%20-%20Burn%20Stack",
+              "sourceVersion": "Indexed lab page snapshot captured/rechecked 2026-12-05; Labs.md audit updated 2026-12-07; applicable game version unknown",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-05",
+              "evidence": "MyTower.App/Labs.md lines 458–469; route https://mytower.app/labs/Flame%20Bot%20-%20Burn%20Stack. Indexed snapshot date 2026-12-05. The source section labels this an indexed default snapshot with total speed 1× and Gold Box bonus 1.000×. All five displayed levels and their value, per-level/cumulative/remaining coin, throughput, time, and gem fields are preserved.",
+              "limitations": [
+                "MyTower.app is an independent fan-made community reference, not developer-official and not independent proof of live-game behavior.",
+                "This is a historical indexed page snapshot captured/rechecked 2026-12-05 and transcribed in TestAccount/MyTower.App/Labs.md; the applicable game release version is not stated.",
+                "Displayed coin, time, throughput, and gem outputs are page/calculator snapshots and can depend on Lab Speed, relic bonus, lab discount, Gold Boxes, speedup, and other page inputs. Do not generalize them as universal formulas or per-account costs.",
+                "The source requests visible credit/linkback to mytower.app; no reuse license is inferred (license terms unassessed).",
+                "Direct page retries in the 2026-12-07 audit did not provide readable current tables for some selected routes; these claims preserve the historical indexed snapshots and do not claim a fresh live-page read.",
+                "The claim remains EXTERNAL-UNVERIFIED pending independent version-matched in-game evidence."
+              ],
+              "repository": "gamesloricca-afk/SamanthaTheTower",
+              "branch": "TestAccount",
+              "commit": "ff783d9bdddfc98c0760ad68c7951e8fe75e9a7c",
+              "sourceFile": "MyTower.App/Labs.md",
+              "sourceBlobSha": "685467b1cbc513da7fdb83743fe1022acfb6bb7c"
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "SAME_SUBJECT_REVIEW — retain the complete five-row Bot lab table as MyTower source evidence; do not promote its displayed time/cost outputs to universal formulas.",
+            "canonical": {
+              "claimId": "CLM-D08-MYTOWER-LAB-FLAME-BOT-BURN-STACK-INDEXED-001",
+              "domain": "research",
+              "subject": "lab.catalog.flame_bot_burn_stack",
+              "claim": "MyTower.app's indexed Flame Bot - Burn Stack page snapshot records all 5 displayed levels. The table below preserves the displayed columns and values exactly as transcribed in the source.\n\n| Level | Value | Coins | Total Coins | Remaining Coins | Coins/hr | Time | Total Time | Remaining Time | Gems | Total Gems | Remaining Gems |\n|---:|---:|---:|---:|---:|---:|---|---|---|---:|---:|---:|\n| 1 | 3.00 | 43.00T | 43.00T | 524.07T | 39.27B | 45 days, 15h | 45 days, 15h | 261 days, 23h, 54m, 23s | 4,709 | 4,709 | 24,734 |\n| 2 | 4.00 | 64.50T | 107.50T | 459.57T | 51.22B | 52 days, 11h, 15m | 98 days, 2h, 15m | 209 days, 12h, 39m, 23s | 5,217 | 9,926 | 19,517 |\n| 3 | 5.00 | 96.75T | 204.25T | 362.82T | 66.81B | 60 days, 8h, 8m | 158 days, 10h, 23m, 14s | 149 days, 4h, 31m, 9s | 5,801 | 15,727 | 13,716 |\n| 4 | 6.00 | 145.13T | 349.38T | 217.69T | 87.15B | 69 days, 9h, 21m, 28s | 227 days, 19h, 44m, 42s | 79 days, 19h, 9m, 41s | 6,472 | 22,199 | 7,244 |\n| 5 | 7.00 | 217.69T | 567.07T | 0 | 113.67B | 79 days, 19h, 9m, 41s | 307 days, 14h, 54m, 23s | 0s | 7,244 | 29,443 | 0 |\n\nThe source section labels this an indexed default snapshot with total speed 1× and Gold Box bonus 1.000×. All five displayed levels and their value, per-level/cumulative/remaining coin, throughput, time, and gem fields are preserved.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower.App/Labs.md lines 458–469; route https://mytower.app/labs/Flame%20Bot%20-%20Burn%20Stack. Indexed snapshot date 2026-12-05. The source section labels this an indexed default snapshot with total speed 1× and Gold Box bonus 1.000×. All five displayed levels and their value, per-level/cumulative/remaining coin, throughput, time, and gem fields are preserved.",
+              "relatedClaims": [
+                "CLM-D08-SDK-LAB-flame_bot_burn_stack"
+              ],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is an independent fan-made community reference, not developer-official and not independent proof of live-game behavior.",
+                "This is a historical indexed page snapshot captured/rechecked 2026-12-05 and transcribed in TestAccount/MyTower.App/Labs.md; the applicable game release version is not stated.",
+                "Displayed coin, time, throughput, and gem outputs are page/calculator snapshots and can depend on Lab Speed, relic bonus, lab discount, Gold Boxes, speedup, and other page inputs. Do not generalize them as universal formulas or per-account costs.",
+                "The source requests visible credit/linkback to mytower.app; no reuse license is inferred (license terms unassessed).",
+                "Direct page retries in the 2026-12-07 audit did not provide readable current tables for some selected routes; these claims preserve the historical indexed snapshots and do not claim a fresh live-page read.",
+                "The claim remains EXTERNAL-UNVERIFIED pending independent version-matched in-game evidence."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceId": "mytower-app",
+              "sourceName": "MyTower.app",
+              "sourceReference": "https://mytower.app/labs/Light%20Speed%20Shots",
+              "sourceVersion": "Indexed lab page snapshot captured/rechecked 2026-12-05; Labs.md audit updated 2026-12-07; applicable game version unknown",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-05",
+              "evidence": "MyTower.App/Labs.md lines 470–477; route https://mytower.app/labs/Light%20Speed%20Shots. Indexed snapshot date 2026-12-05. The source section labels this an indexed default snapshot with total speed 1× and Gold Box bonus 1.000×. The complete single displayed level is preserved.",
+              "limitations": [
+                "MyTower.app is an independent fan-made community reference, not developer-official and not independent proof of live-game behavior.",
+                "This is a historical indexed page snapshot captured/rechecked 2026-12-05 and transcribed in TestAccount/MyTower.App/Labs.md; the applicable game release version is not stated.",
+                "Displayed coin, time, throughput, and gem outputs are page/calculator snapshots and can depend on Lab Speed, relic bonus, lab discount, Gold Boxes, speedup, and other page inputs. Do not generalize them as universal formulas or per-account costs.",
+                "The source requests visible credit/linkback to mytower.app; no reuse license is inferred (license terms unassessed).",
+                "Direct page retries in the 2026-12-07 audit did not provide readable current tables for some selected routes; these claims preserve the historical indexed snapshots and do not claim a fresh live-page read.",
+                "The claim remains EXTERNAL-UNVERIFIED pending independent version-matched in-game evidence."
+              ],
+              "repository": "gamesloricca-afk/SamanthaTheTower",
+              "branch": "TestAccount",
+              "commit": "ff783d9bdddfc98c0760ad68c7951e8fe75e9a7c",
+              "sourceFile": "MyTower.App/Labs.md",
+              "sourceBlobSha": "685467b1cbc513da7fdb83743fe1022acfb6bb7c"
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "SAME_SUBJECT_REVIEW — preserve the page's one-level table separately from SDK data; it does not by itself establish the full Light Speed Shots mechanic.",
+            "canonical": {
+              "claimId": "CLM-D08-MYTOWER-LAB-LIGHT-SPEED-SHOTS-INDEXED-001",
+              "domain": "research",
+              "subject": "lab.catalog.light_speed_shots",
+              "claim": "MyTower.app's indexed Light Speed Shots page snapshot records all 1 displayed levels. The table below preserves the displayed columns and values exactly as transcribed in the source.\n\n| Level | Value | Coins | Total Coins | Remaining Coins | Coins/hr | Time | Total Time | Remaining Time | Gems | Total Gems | Remaining Gems |\n|---:|---:|---:|---:|---:|---:|---|---|---|---:|---:|---:|\n| 1 | 1.00 | 3.00M | 3.00M | 0 | 150.13K | 19h, 59m | 19h, 59m | 0s | 136 | 136 | 0 |\n\nThe source section labels this an indexed default snapshot with total speed 1× and Gold Box bonus 1.000×. The complete single displayed level is preserved.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower.App/Labs.md lines 470–477; route https://mytower.app/labs/Light%20Speed%20Shots. Indexed snapshot date 2026-12-05. The source section labels this an indexed default snapshot with total speed 1× and Gold Box bonus 1.000×. The complete single displayed level is preserved.",
+              "relatedClaims": [
+                "CLM-D08-SDK-LAB-light_speed_shots"
+              ],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is an independent fan-made community reference, not developer-official and not independent proof of live-game behavior.",
+                "This is a historical indexed page snapshot captured/rechecked 2026-12-05 and transcribed in TestAccount/MyTower.App/Labs.md; the applicable game release version is not stated.",
+                "Displayed coin, time, throughput, and gem outputs are page/calculator snapshots and can depend on Lab Speed, relic bonus, lab discount, Gold Boxes, speedup, and other page inputs. Do not generalize them as universal formulas or per-account costs.",
+                "The source requests visible credit/linkback to mytower.app; no reuse license is inferred (license terms unassessed).",
+                "Direct page retries in the 2026-12-07 audit did not provide readable current tables for some selected routes; these claims preserve the historical indexed snapshots and do not claim a fresh live-page read.",
+                "The claim remains EXTERNAL-UNVERIFIED pending independent version-matched in-game evidence."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceId": "mytower-app",
+              "sourceName": "MyTower.app",
+              "sourceReference": "https://mytower.app/labs/Swamp%20Stun",
+              "sourceVersion": "Indexed lab page snapshot captured/rechecked 2026-12-05; Labs.md audit updated 2026-12-07; applicable game version unknown",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-05",
+              "evidence": "MyTower.App/Labs.md lines 478–485; route https://mytower.app/labs/Swamp%20Stun. Indexed snapshot date 2026-12-05. The source section labels this an indexed default snapshot with total speed 1× and Gold Box bonus 1.000×. The complete single displayed level is preserved.",
+              "limitations": [
+                "MyTower.app is an independent fan-made community reference, not developer-official and not independent proof of live-game behavior.",
+                "This is a historical indexed page snapshot captured/rechecked 2026-12-05 and transcribed in TestAccount/MyTower.App/Labs.md; the applicable game release version is not stated.",
+                "Displayed coin, time, throughput, and gem outputs are page/calculator snapshots and can depend on Lab Speed, relic bonus, lab discount, Gold Boxes, speedup, and other page inputs. Do not generalize them as universal formulas or per-account costs.",
+                "The source requests visible credit/linkback to mytower.app; no reuse license is inferred (license terms unassessed).",
+                "Direct page retries in the 2026-12-07 audit did not provide readable current tables for some selected routes; these claims preserve the historical indexed snapshots and do not claim a fresh live-page read.",
+                "The claim remains EXTERNAL-UNVERIFIED pending independent version-matched in-game evidence."
+              ],
+              "repository": "gamesloricca-afk/SamanthaTheTower",
+              "branch": "TestAccount",
+              "commit": "ff783d9bdddfc98c0760ad68c7951e8fe75e9a7c",
+              "sourceFile": "MyTower.App/Labs.md",
+              "sourceBlobSha": "685467b1cbc513da7fdb83743fe1022acfb6bb7c"
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "SAME_SUBJECT_REVIEW — retain MyTower's one-level page table as source-specific output; no additional level is inferred.",
+            "canonical": {
+              "claimId": "CLM-D08-MYTOWER-LAB-SWAMP-STUN-INDEXED-001",
+              "domain": "research",
+              "subject": "lab.catalog.swamp_stun",
+              "claim": "MyTower.app's indexed Swamp Stun page snapshot records all 1 displayed levels. The table below preserves the displayed columns and values exactly as transcribed in the source.\n\n| Level | Value | Coins | Total Coins | Remaining Coins | Coins/hr | Time | Total Time | Remaining Time | Gems | Total Gems | Remaining Gems |\n|---:|---:|---:|---:|---:|---:|---|---|---|---:|---:|---:|\n| 1 | 1.00 | 700.00K | 700.00K | 0 | 35.03K | 19h, 59m | 19h, 59m | 0s | 136 | 136 | 0 |\n\nThe source section labels this an indexed default snapshot with total speed 1× and Gold Box bonus 1.000×. The complete single displayed level is preserved.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower.App/Labs.md lines 478–485; route https://mytower.app/labs/Swamp%20Stun. Indexed snapshot date 2026-12-05. The source section labels this an indexed default snapshot with total speed 1× and Gold Box bonus 1.000×. The complete single displayed level is preserved.",
+              "relatedClaims": [
+                "CLM-D08-SDK-LAB-swamp_stun"
+              ],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is an independent fan-made community reference, not developer-official and not independent proof of live-game behavior.",
+                "This is a historical indexed page snapshot captured/rechecked 2026-12-05 and transcribed in TestAccount/MyTower.App/Labs.md; the applicable game release version is not stated.",
+                "Displayed coin, time, throughput, and gem outputs are page/calculator snapshots and can depend on Lab Speed, relic bonus, lab discount, Gold Boxes, speedup, and other page inputs. Do not generalize them as universal formulas or per-account costs.",
+                "The source requests visible credit/linkback to mytower.app; no reuse license is inferred (license terms unassessed).",
+                "Direct page retries in the 2026-12-07 audit did not provide readable current tables for some selected routes; these claims preserve the historical indexed snapshots and do not claim a fresh live-page read.",
+                "The claim remains EXTERNAL-UNVERIFIED pending independent version-matched in-game evidence."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceId": "mytower-app",
+              "sourceName": "MyTower.app",
+              "sourceReference": "https://mytower.app/labs/Shatter%20Shards",
+              "sourceVersion": "Indexed lab page snapshot captured/rechecked 2026-12-05; Labs.md audit updated 2026-12-07; applicable game version unknown",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-05",
+              "evidence": "MyTower.App/Labs.md lines 486–497; route https://mytower.app/labs/Shatter%20Shards. Indexed snapshot date 2026-12-05. The source section labels this an indexed default snapshot with total speed 1× and Gold Box bonus 1.000×. All five displayed levels and their value, coin, cumulative/remaining, throughput, time, and gem fields are preserved.",
+              "limitations": [
+                "MyTower.app is an independent fan-made community reference, not developer-official and not independent proof of live-game behavior.",
+                "This is a historical indexed page snapshot captured/rechecked 2026-12-05 and transcribed in TestAccount/MyTower.App/Labs.md; the applicable game release version is not stated.",
+                "Displayed coin, time, throughput, and gem outputs are page/calculator snapshots and can depend on Lab Speed, relic bonus, lab discount, Gold Boxes, speedup, and other page inputs. Do not generalize them as universal formulas or per-account costs.",
+                "The source requests visible credit/linkback to mytower.app; no reuse license is inferred (license terms unassessed).",
+                "Direct page retries in the 2026-12-07 audit did not provide readable current tables for some selected routes; these claims preserve the historical indexed snapshots and do not claim a fresh live-page read.",
+                "The claim remains EXTERNAL-UNVERIFIED pending independent version-matched in-game evidence."
+              ],
+              "repository": "gamesloricca-afk/SamanthaTheTower",
+              "branch": "TestAccount",
+              "commit": "ff783d9bdddfc98c0760ad68c7951e8fe75e9a7c",
+              "sourceFile": "MyTower.App/Labs.md",
+              "sourceBlobSha": "685467b1cbc513da7fdb83743fe1022acfb6bb7c"
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "SAME_SUBJECT_REVIEW — preserve the five-row MyTower table separately from SDK; dashes are retained as source-rendered missing next-level values, not zero.",
+            "canonical": {
+              "claimId": "CLM-D08-MYTOWER-LAB-SHATTER-SHARDS-INDEXED-001",
+              "domain": "research",
+              "subject": "lab.catalog.shatter_shards",
+              "claim": "MyTower.app's indexed Shatter Shards page snapshot records all 5 displayed levels. The table below preserves the displayed columns and values exactly as transcribed in the source.\n\n| Level | Value | Coins | Total Coins | Remaining Coins | Coins/hr | Next Level Coins/hr | Time | Total Time | Remaining Time | Gems | Total Gems | Remaining Gems |\n|---:|---:|---:|---:|---:|---:|---:|---|---|---|---:|---:|---:|\n| 1 | 0.20 | 10.00T | 10.00T | 2.05q | 2.92B | 25.42B | 142 days, 14h, 13m, 19s | 142 days, 14h, 13m, 19s | 3 years, 235 days, 6h, 16m, 4s | 11,312 | 11,312 | 82,813 |\n| 2 | 0.40 | 87.00T | 97.00T | 1.97q | 18.96B | 49.95B | 191 days, 4h, 53m, 19s | 333 days, 19h, 6m, 38s | 3 years, 44 days, 1h, 22m, 45s | 14,373 | 25,685 | 68,440 |\n| 3 | 0.60 | 229.20T | 326.20T | 1.74q | 37.24B | 88.93B | 256 days, 10h, 58m, 35s | 1 year, 225 days, 6h, 5m, 13s | 2 years, 152 days, 14h, 24m, 10s | 18,481 | 44,166 | 49,959 |\n| 4 | 0.80 | 547.36T | 873.56T | 1.19q | 63.47B | 137.98B | 359 days, 8h, 9m, 7s | 2 years, 219 days, 14h, 14m, 20s | 1 year, 158 days, 6h, 15m, 3s | 24,959 | 69,125 | 25,000 |\n| 5 | 1.00 | 1.19q | 2.06q | 0 | 94.76B | — | 1 year, 158 days, 6h, 15m, 3s | 4 years, 12 days, 20h, 29m, 23s | 0s | 25,000 | 94,125 | 0 |\n\nThe source section labels this an indexed default snapshot with total speed 1× and Gold Box bonus 1.000×. All five displayed levels and their value, coin, cumulative/remaining, throughput, time, and gem fields are preserved.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower.App/Labs.md lines 486–497; route https://mytower.app/labs/Shatter%20Shards. Indexed snapshot date 2026-12-05. The source section labels this an indexed default snapshot with total speed 1× and Gold Box bonus 1.000×. All five displayed levels and their value, coin, cumulative/remaining, throughput, time, and gem fields are preserved.",
+              "relatedClaims": [
+                "CLM-D08-SDK-LAB-shatter_shards"
+              ],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is an independent fan-made community reference, not developer-official and not independent proof of live-game behavior.",
+                "This is a historical indexed page snapshot captured/rechecked 2026-12-05 and transcribed in TestAccount/MyTower.App/Labs.md; the applicable game release version is not stated.",
+                "Displayed coin, time, throughput, and gem outputs are page/calculator snapshots and can depend on Lab Speed, relic bonus, lab discount, Gold Boxes, speedup, and other page inputs. Do not generalize them as universal formulas or per-account costs.",
+                "The source requests visible credit/linkback to mytower.app; no reuse license is inferred (license terms unassessed).",
+                "Direct page retries in the 2026-12-07 audit did not provide readable current tables for some selected routes; these claims preserve the historical indexed snapshots and do not claim a fresh live-page read.",
+                "The claim remains EXTERNAL-UNVERIFIED pending independent version-matched in-game evidence."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceId": "mytower-app",
+              "sourceName": "MyTower.app",
+              "sourceReference": "https://mytower.app/labs/Thunder%20Bot%20-%20Linger%20Time",
+              "sourceVersion": "Indexed lab page snapshot captured/rechecked 2026-12-05; Labs.md audit updated 2026-12-07; applicable game version unknown",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-05",
+              "evidence": "MyTower.App/Labs.md lines 498–529; route https://mytower.app/labs/Thunder%20Bot%20-%20Linger%20Time. Indexed snapshot date 2026-12-05. The source section labels this an indexed default snapshot with total speed 1× and Gold Box bonus 1.000×. All 20 displayed levels and value, per-level/cumulative/remaining coin, throughput, time, cumulative/remaining time, and gem fields are preserved. The source notes that the final value is shown as 13.00 without a time unit; do not restate it as seconds.",
+              "limitations": [
+                "MyTower.app is an independent fan-made community reference, not developer-official and not independent proof of live-game behavior.",
+                "This is a historical indexed page snapshot captured/rechecked 2026-12-05 and transcribed in TestAccount/MyTower.App/Labs.md; the applicable game release version is not stated.",
+                "Displayed coin, time, throughput, and gem outputs are page/calculator snapshots and can depend on Lab Speed, relic bonus, lab discount, Gold Boxes, speedup, and other page inputs. Do not generalize them as universal formulas or per-account costs.",
+                "The source requests visible credit/linkback to mytower.app; no reuse license is inferred (license terms unassessed).",
+                "Direct page retries in the 2026-12-07 audit did not provide readable current tables for some selected routes; these claims preserve the historical indexed snapshots and do not claim a fresh live-page read.",
+                "The claim remains EXTERNAL-UNVERIFIED pending independent version-matched in-game evidence.",
+                "The source displays the final value as 13.00 without a unit; no unit is inferred."
+              ],
+              "repository": "gamesloricca-afk/SamanthaTheTower",
+              "branch": "TestAccount",
+              "commit": "ff783d9bdddfc98c0760ad68c7951e8fe75e9a7c",
+              "sourceFile": "MyTower.App/Labs.md",
+              "sourceBlobSha": "685467b1cbc513da7fdb83743fe1022acfb6bb7c"
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "SAME_SUBJECT_REVIEW — preserve the 20-row MyTower table and its unlabeled final 13.00 value; do not infer a time unit.",
+            "canonical": {
+              "claimId": "CLM-D08-MYTOWER-LAB-THUNDER-BOT-LINGER-TIME-INDEXED-001",
+              "domain": "research",
+              "subject": "lab.catalog.thunder_bot_linger_time",
+              "claim": "MyTower.app's indexed Thunder Bot - Linger Time page snapshot records all 20 displayed levels. The table below preserves the displayed columns and values exactly as transcribed in the source.\n\n| Level | Value | Coins | Total Coins | Remaining Coins | Coins/hr | Time | Total Time | Remaining Time | Gems | Total Gems | Remaining Gems |\n|---:|---:|---:|---:|---:|---:|---|---|---|---:|---:|---:|\n| 1 | 3.50 | 100.00B | 100.00B | 664.74T | 500.00M | 8 days, 8h | 8 days, 8h | 2 years, 115 days, 8h, 42m, 25s | 1,148 | 1,148 | 83,410 |\n| 2 | 4.00 | 150.00B | 250.00B | 664.59T | 652.17M | 9 days, 14h | 17 days, 22h | 2 years, 105 days, 18h, 42m, 25s | 1,287 | 2,435 | 82,123 |\n| 3 | 4.50 | 225.00B | 475.00B | 664.36T | 850.66M | 11 days, 29m, 59s | 28 days, 22h, 29m, 59s | 2 years, 94 days, 18h, 12m, 26s | 1,446 | 3,881 | 80,677 |\n| 4 | 5.00 | 337.50B | 812.50B | 664.03T | 1.11B | 12 days, 16h, 10m, 29s | 41 days, 14h, 40m, 28s | 2 years, 82 days, 2h, 1m, 57s | 1,630 | 5,511 | 79,047 |\n| 5 | 5.50 | 506.25B | 1.32T | 663.52T | 1.45B | 14 days, 13h, 48m, 4s | 56 days, 4h, 28m, 32s | 2 years, 67 days, 12h, 13m, 53s | 1,840 | 7,351 | 77,207 |\n| 6 | 6.00 | 759.38B | 2.08T | 662.76T | 1.89B | 16 days, 18h, 16m, 16s | 72 days, 22h, 44m, 48s | 2 years, 50 days, 17h, 57m, 37s | 2,083 | 9,434 | 75,124 |\n| 7 | 6.50 | 1.14T | 3.22T | 661.62T | 2.46B | 19 days, 6h, 36m, 43s | 92 days, 5h, 21m, 31s | 2 years, 31 days, 11h, 20m, 54s | 2,361 | 11,795 | 72,763 |\n| 8 | 7.00 | 1.71T | 4.93T | 659.91T | 3.21B | 22 days, 4h, 13s | 114 days, 9h, 21m, 44s | 2 years, 9 days, 7h, 20m, 41s | 2,682 | 14,477 | 70,081 |\n| 9 | 7.50 | 2.56T | 7.49T | 657.35T | 4.18B | 25 days, 11h, 48m, 16s | 139 days, 21h, 10m | 1 year, 348 days, 19h, 32m, 25s | 3,051 | 17,528 | 67,030 |\n| 10 | 8.00 | 3.84T | 11.33T | 653.51T | 5.46B | 29 days, 7h, 34m, 30s | 169 days, 4h, 44m, 30s | 1 year, 319 days, 11h, 57m, 55s | 3,475 | 21,003 | 63,555 |\n| 11 | 8.50 | 5.77T | 17.10T | 647.74T | 7.13B | 33 days, 17h, 6m, 40s | 202 days, 21h, 51m, 10s | 1 year, 285 days, 18h, 51m, 15s | 3,826 | 24,829 | 59,729 |\n| 12 | 9.00 | 8.65T | 25.75T | 639.09T | 9.30B | 38 days, 18h, 28m, 41s | 241 days, 16h, 19m, 51s | 1 year, 247 days, 22m, 34s | 4,201 | 29,030 | 55,528 |\n| 13 | 9.50 | 12.97T | 38.72T | 626.12T | 12.12B | 44 days, 14h, 2m, 59s | 286 days, 6h, 22m, 50s | 1 year, 202 days, 10h, 19m, 35s | 4,632 | 33,662 | 50,896 |\n| 14 | 10.00 | 19.46T | 58.18T | 606.66T | 15.81B | 51 days, 6h, 33m, 25s | 337 days, 12h, 56m, 15s | 1 year, 151 days, 3h, 46m, 10s | 5,128 | 38,790 | 45,768 |\n| 15 | 10.50 | 29.19T | 87.37T | 577.47T | 20.63B | 58 days, 23h, 8m, 26s | 1 year, 31 days, 12h, 4m, 41s | 1 year, 92 days, 4h, 37m, 44s | 5,699 | 44,489 | 40,069 |\n| 16 | 11.00 | 43.79T | 131.16T | 533.68T | 26.91B | 67 days, 19h, 24m, 42s | 1 year, 99 days, 7h, 29m, 23s | 1 year, 24 days, 9h, 13m, 2s | 6,355 | 50,844 | 33,714 |\n| 17 | 11.50 | 65.68T | 196.84T | 468.00T | 35.09B | 77 days, 23h, 31m, 24s | 1 year, 177 days, 7h, 47s | 311 days, 9h, 41m, 38s | 7,109 | 57,953 | 26,605 |\n| 18 | 12.00 | 98.53T | 295.37T | 369.47T | 45.78B | 89 days, 16h, 15m, 6s | 1 year, 266 days, 23h, 15m, 53s | 221 days, 17h, 26m, 32s | 7,977 | 65,930 | 18,628 |\n| 19 | 12.50 | 147.79T | 443.16T | 221.68T | 59.71B | 103 days, 3h, 5m, 22s | 2 years, 5 days, 2h, 21m, 15s | 118 days, 14h, 21m, 10s | 8,827 | 74,757 | 9,801 |\n| 20 | 13.00 | 221.68T | 664.84T | 0 | 77.88B | 118 days, 14h, 21m, 10s | 2 years, 123 days, 16h, 42m, 25s | 0s | 9,801 | 84,558 | 0 |\n\nThe source section labels this an indexed default snapshot with total speed 1× and Gold Box bonus 1.000×. All 20 displayed levels and value, per-level/cumulative/remaining coin, throughput, time, cumulative/remaining time, and gem fields are preserved. The source notes that the final value is shown as 13.00 without a time unit; do not restate it as seconds.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower.App/Labs.md lines 498–529; route https://mytower.app/labs/Thunder%20Bot%20-%20Linger%20Time. Indexed snapshot date 2026-12-05. The source section labels this an indexed default snapshot with total speed 1× and Gold Box bonus 1.000×. All 20 displayed levels and value, per-level/cumulative/remaining coin, throughput, time, cumulative/remaining time, and gem fields are preserved. The source notes that the final value is shown as 13.00 without a time unit; do not restate it as seconds.",
+              "relatedClaims": [
+                "CLM-D08-SDK-LAB-thunder_bot_linger_time"
+              ],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is an independent fan-made community reference, not developer-official and not independent proof of live-game behavior.",
+                "This is a historical indexed page snapshot captured/rechecked 2026-12-05 and transcribed in TestAccount/MyTower.App/Labs.md; the applicable game release version is not stated.",
+                "Displayed coin, time, throughput, and gem outputs are page/calculator snapshots and can depend on Lab Speed, relic bonus, lab discount, Gold Boxes, speedup, and other page inputs. Do not generalize them as universal formulas or per-account costs.",
+                "The source requests visible credit/linkback to mytower.app; no reuse license is inferred (license terms unassessed).",
+                "Direct page retries in the 2026-12-07 audit did not provide readable current tables for some selected routes; these claims preserve the historical indexed snapshots and do not claim a fresh live-page read.",
+                "The claim remains EXTERNAL-UNVERIFIED pending independent version-matched in-game evidence.",
+                "The source displays the final value as 13.00 without a unit; no unit is inferred."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceId": "mytower-app",
+              "sourceName": "MyTower.app",
+              "sourceReference": "https://mytower.app/labs/Enemy%20Health%20Level%20Skip",
+              "sourceVersion": "Indexed lab page snapshot captured/rechecked 2026-12-05; Labs.md audit updated 2026-12-07; applicable game version unknown",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-05",
+              "evidence": "MyTower.App/Labs.md lines 541–555; route https://mytower.app/labs/Enemy%20Health%20Level%20Skip. Indexed snapshot date 2026-12-05. The indexed page state is recorded as C 0 T 20 M 20. Only levels 1–5 of a 20-level lab are visible in the current readable extract; levels 6–20 are not included and are not inferred.",
+              "limitations": [
+                "MyTower.app is an independent fan-made community reference, not developer-official and not independent proof of live-game behavior.",
+                "This is a historical indexed page snapshot captured/rechecked 2026-12-05 and transcribed in TestAccount/MyTower.App/Labs.md; the applicable game release version is not stated.",
+                "Displayed coin, time, throughput, and gem outputs are page/calculator snapshots and can depend on Lab Speed, relic bonus, lab discount, Gold Boxes, speedup, and other page inputs. Do not generalize them as universal formulas or per-account costs.",
+                "The source requests visible credit/linkback to mytower.app; no reuse license is inferred (license terms unassessed).",
+                "Direct page retries in the 2026-12-07 audit did not provide readable current tables for some selected routes; these claims preserve the historical indexed snapshots and do not claim a fresh live-page read.",
+                "The claim remains EXTERNAL-UNVERIFIED pending independent version-matched in-game evidence.",
+                "Only 5/20 levels are present in the MyTower indexed extract; the absent 15 levels remain unknown in this source claim."
+              ],
+              "repository": "gamesloricca-afk/SamanthaTheTower",
+              "branch": "TestAccount",
+              "commit": "ff783d9bdddfc98c0760ad68c7951e8fe75e9a7c",
+              "sourceFile": "MyTower.App/Labs.md",
+              "sourceBlobSha": "685467b1cbc513da7fdb83743fe1022acfb6bb7c"
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "SAME_SUBJECT_REVIEW — partial MyTower evidence (5/20 rows) is retained as partial; the remaining 15 rows must not be copied from SDK into the MyTower claim.",
+            "canonical": {
+              "claimId": "CLM-D08-MYTOWER-LAB-ENEMY-HEALTH-LEVEL-SKIP-PARTIAL-001",
+              "domain": "research",
+              "subject": "lab.catalog.enemy_health_level_skip",
+              "claim": "MyTower.app's indexed Enemy Health Level Skip page snapshot records 5 of 20 levels (partial). The table below preserves the displayed columns and values exactly as transcribed in the source.\n\n| Level | Value | Coins | Total Coins | Remaining Coins | Coins/hr | Time | Total Time | Remaining Time | Gems | Total Gems | Remaining Gems |\n|---:|---:|---:|---:|---:|---:|---|---|---|---:|---:|---:|\n| 1 | 0.10 | 900.00M | 900.00M | 744.33B | 54.05M | 16h, 39m | 16h, 39m | 129 days, 14h, 35m | 114 | 114 | 17,460 |\n| 2 | 0.20 | 1.01B | 1.91B | 743.32B | 40.37M | 1 day, 1h, 1m | 1 day, 17h, 40m | 128 days, 13h, 34m | 169 | 283 | 17,291 |\n| 3 | 0.30 | 1.16B | 3.07B | 742.16B | 34.63M | 1 day, 9h, 30m | 3 days, 3h, 10m | 127 days, 4h, 4m | 219 | 502 | 17,072 |\n| 4 | 0.40 | 1.43B | 4.50B | 740.73B | 33.79M | 1 day, 18h, 19m | 4 days, 21h, 29m | 125 days, 9h, 45m | 270 | 772 | 16,802 |\n| 5 | 0.50 | 1.94B | 6.44B | 738.79B | 37.57M | 2 days, 3h, 38m | 7 days, 1h, 7m | 123 days, 6h, 7m | 324 | 1,096 | 16,478 |\n\nThe indexed page state is recorded as C 0 T 20 M 20. Only levels 1–5 of a 20-level lab are visible in the current readable extract; levels 6–20 are not included and are not inferred.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower.App/Labs.md lines 541–555; route https://mytower.app/labs/Enemy%20Health%20Level%20Skip. Indexed snapshot date 2026-12-05. The indexed page state is recorded as C 0 T 20 M 20. Only levels 1–5 of a 20-level lab are visible in the current readable extract; levels 6–20 are not included and are not inferred.",
+              "relatedClaims": [
+                "CLM-D08-SDK-LAB-enemy_health_level_skip"
+              ],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is an independent fan-made community reference, not developer-official and not independent proof of live-game behavior.",
+                "This is a historical indexed page snapshot captured/rechecked 2026-12-05 and transcribed in TestAccount/MyTower.App/Labs.md; the applicable game release version is not stated.",
+                "Displayed coin, time, throughput, and gem outputs are page/calculator snapshots and can depend on Lab Speed, relic bonus, lab discount, Gold Boxes, speedup, and other page inputs. Do not generalize them as universal formulas or per-account costs.",
+                "The source requests visible credit/linkback to mytower.app; no reuse license is inferred (license terms unassessed).",
+                "Direct page retries in the 2026-12-07 audit did not provide readable current tables for some selected routes; these claims preserve the historical indexed snapshots and do not claim a fresh live-page read.",
+                "The claim remains EXTERNAL-UNVERIFIED pending independent version-matched in-game evidence.",
+                "Only 5/20 levels are present in the MyTower indexed extract; the absent 15 levels remain unknown in this source claim."
+              ]
+            }
+          }
+        }
+      ],
+      "publishAuthorization": {
+        "format": "SAMANTHA_GKB_EXPLICIT_PUBLISH_AUTHORIZATION",
+        "formatVersion": 1,
+        "repository": "gamesloricca-afk/SamanthaTheTower",
+        "branch": "GKB",
+        "batchKey": "d08-mytower-indexed-lab-tables-2026-12-08",
+        "claimCount": 19,
+        "claimIds": [
+          "CLM-D08-MYTOWER-LAB-DEATH-WAVE-CELLS-BONUS-INDEXED-001",
+          "CLM-D08-MYTOWER-LAB-SPOTLIGHT-COIN-BONUS-INDEXED-001",
+          "CLM-D08-MYTOWER-LAB-FREE-UPGRADES-MASTERY-INDEXED-001",
+          "CLM-D08-MYTOWER-LAB-ENERGY-NET-MASTERY-INDEXED-001",
+          "CLM-D08-MYTOWER-LAB-BERSERKER-MASTERY-INDEXED-001",
+          "CLM-D08-MYTOWER-LAB-RANGE-MASTERY-INDEXED-001",
+          "CLM-D08-MYTOWER-LAB-DEMON-MODE-MASTERY-INDEXED-001",
+          "CLM-D08-MYTOWER-LAB-BAN-PERKS-INDEXED-001",
+          "CLM-D08-MYTOWER-LAB-PERK-OPTION-QUANTITY-INDEXED-001",
+          "CLM-D08-MYTOWER-LAB-GENERATOR-EFFECT-BANS-INDEXED-001",
+          "CLM-D08-MYTOWER-LAB-MORE-ROUND-STATS-INDEXED-001",
+          "CLM-D08-MYTOWER-LAB-AUTO-PICK-PERKS-INDEXED-001",
+          "CLM-D08-MYTOWER-LAB-ENERGY-SHIELD-EXTRA-HIT-INDEXED-001",
+          "CLM-D08-MYTOWER-LAB-FLAME-BOT-BURN-STACK-INDEXED-001",
+          "CLM-D08-MYTOWER-LAB-LIGHT-SPEED-SHOTS-INDEXED-001",
+          "CLM-D08-MYTOWER-LAB-SWAMP-STUN-INDEXED-001",
+          "CLM-D08-MYTOWER-LAB-SHATTER-SHARDS-INDEXED-001",
+          "CLM-D08-MYTOWER-LAB-THUNDER-BOT-LINGER-TIME-INDEXED-001",
+          "CLM-D08-MYTOWER-LAB-ENEMY-HEALTH-LEVEL-SKIP-PARTIAL-001"
+        ],
+        "authorizedBy": "Repository owner via explicit integration instruction",
+        "authorizedAt": "2026-12-08"
+      }
     }
   ],
   "authorizationRevision": 24,
-  "activePublishBatchKey": null
+  "activePublishBatchKey": "d08-mytower-indexed-lab-tables-2026-12-08"
 }
