@@ -192,3 +192,19 @@ No canonical claim JSON was changed. No missing metadata was inferred or backfil
 ## Final disposition
 
 **The legacy claim audit continuation is complete.** Remaining work is owner/semantic disposition of the explicitly listed open items, not further mechanical recalculation of claims 1641–2340.
+
+## Final manual semantic review — Milestones claims 0101–0484 — 2026-12-09
+
+- Revalidated all 382 rows previously marked PENDING_MANUAL against the complete current Tower Hub Milestones source text (Tiers 1–24 tables and description).
+- 381/382 claim texts match the current source.
+- Claim 0216 is a source-drift exception: its claim says Tier 4 Wave 40 Standard = 25 Gems; current English Tower Hub Milestones says Card: Cells. The current Elite Cells page independently identifies the Cells card unlock at Tier 4 Wave 40. The older Japanese Milestones translation still shows 25 Gems and is marked last verified 2026-07-29. Owner disposition required; canonical claim not changed.
+- Claims 0322–0330 and 0317–0321 match current source descriptions/categories.
+- Claims 0367–0370 match current reward values but still lack canonical sourceRecord envelopes.
+- CSV semantic status: 381 SOURCE_TEXT_MATCHED_CURRENT_RETRIEVAL; 1 SOURCE_DRIFT_REQUIRES_OWNER_REVIEW; PENDING_MANUAL = 0.
+- Audit status: 377 STRUCTURAL_AND_SOURCE_REVALIDATED; 4 SOURCE_RECORD_MISSING (0367–0370); 1 new SOURCE_DRIFT_REVALIDATION_REQUIRED (0216).
+- Re-fetched canonical JSON spot checks 0101, 0216, 0367–0370, 0484; blob SHAs match the ledger. All 2,340 claims remain EXTERNAL-UNVERIFIED.
+- No canonical JSON changed or promoted. No new folder or branch created.
+
+## Remaining Owner dispositions
+
+The mechanical and semantic review queues are closed. Owner/source issues remain: source drift 0062, 0914–0915 and 0216; source-scope 0026/0061; duplicate candidate 0230/0231; unconfirmed version-introduction detail 0970; and missing sourceRecord envelopes 0367–0370. Cash Bonus cap/source attribution discrepancy remains documented for Owner review.
