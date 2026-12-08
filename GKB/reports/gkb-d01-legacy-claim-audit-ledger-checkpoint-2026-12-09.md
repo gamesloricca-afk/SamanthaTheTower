@@ -102,3 +102,13 @@ No canonical claim JSON was changed. No missing metadata was inferred or backfil
 - All 60 CSV rows were already FORMULA_RECALC_VERIFIED / STRUCTURAL_REVIEWED. Canonical endpoint blob SHAs for claims 1161 and 1220 match.
 - No CSV or canonical claim JSON change was required. All claims remain EXTERNAL-UNVERIFIED.
 - Manual semantic-review pending count remains 382.
+
+
+## Additional source review — 2026-12-09 — Coin Bonus multipliers 1221–1280
+
+- Compared claims 1221–1280 (levels 231–290) with the current Tower Hub Coin Bonus rule.
+- Recalculated all 60 values using x1 on unlock plus 0.01x per level; all matched.
+- Source page reports Last verified 2026-11-01; retrieval date was 2026-12-09.
+- All 60 CSV rows were already FORMULA_RECALC_VERIFIED / STRUCTURAL_REVIEWED. Canonical endpoint blob SHAs for claims 1221 and 1280 match.
+- No CSV or canonical claim JSON change was needed. All claims remain EXTERNAL-UNVERIFIED.
+- Manual semantic-review pending count remains 382.
