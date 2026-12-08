@@ -76,6 +76,7 @@ Missing `sourceVersion`, `publicationDate`, and `applicableGameVersion` are dist
 | Daily Missions, Tiers, Gameplay, and Guilds claims 0681–0730 | 50 | All 50 claim texts match current source pages; Tier 16–21 statement retained as a narrower subset of the current Tier 16–24 range |
 | Dissonance, Events, Guilds, and Tournaments claims 0731–0800 | 70 | All 70 claim texts match current source pages and tables |
 | Dissonance and Events detail claims 0801–0860 | 60 | All 60 claim texts match current Dissonance and Events pages, including exceptions, formulas, tables, shop, and relic rules |
+| Event, Gems, Cash, Coins, and Power Stones claims 0861–0920 | 60 | 58 claim texts match current sources; claims 0914–0915 are contradicted by the current Coin Bonus cap and require owner disposition |
 | Coin Bonus table costs, levels 1–10 (1291–1300) | 10 | Values and cumulative totals match the cited Tower Hub table |
 | Formula-derived enhancement multipliers | 1,040 | All recalculated values match the stated 1.00x base plus 0.01x per level |
 | SDK Coin Bonus costs, levels 11–300 (2051–2340) | 290 | Every per-level cost and cumulative sum matches the pinned SDK data file |
@@ -147,6 +148,12 @@ Sixty claims were compared individually with current Tower Hub source text. Clai
 
 Sources: Dissonance https://www.tower-hub.com/wiki/system/dissonance (last verified 2026-11-01; lines 40–70); Events https://www.tower-hub.com/wiki/system/events (last verified 2026-11-01; lines 81–108).
 
+### 4.9 Current-source review — claims 0861–0920
+
+Sixty claims were compared against current Events, Currency, Cash, and Coin source text. Claims 0861–0865 match Bot respec and Bot+ rules; 0866–0880 match Gem values, spawn cadence, listed sources and spending uses; 0881–0895 match Cash persistence, sources, enemy value scaling, payout order, Interest, and cash-flow improvements; 0896–0913 and 0916–0920 match Coin income/spending and Power Stone rules. Claims 0914 and 0915 are the two exceptions: they preserve the old level-200 / 3x Coin Bonus cap, while the current Currency page states level 300 / 4x. These are recorded as source drift, not silently rewritten.
+
+Sources: Events https://www.tower-hub.com/wiki/system/events (last verified 2026-11-01; lines 125–131); Currency https://www.tower-hub.com/wiki/currency/currency (last verified 2026-11-01; lines 90–98 and 67–73); Cash https://www.tower-hub.com/wiki/currency/currency-cash (last verified 2026-11-01; lines 25–70).
+
 ## 5. Source drift and record-level exceptions
 
 ### 5.1 Milestones snapshot freshness
@@ -184,16 +191,20 @@ Current source: https://www.tower-hub.com/wiki/system/tiers
 
 Claim 0062's evidence describes the Currency page as last verified 2026-07-29 and states a level-200 / 3x cap. The currently retrieved page is marked last verified 2026-11-01 and states a level-300 / 4x cap; the 50-billion unlock threshold and 0.01x increment remain unchanged. Treat this as a source-version drift requiring owner disposition. No claim JSON was edited.
 
+### 5.6 Repeated Coin Bonus cap drift — 0914 and 0915
+
+Claims 0914 and 0915 separately assert the old Coin Bonus cap of level 200 and 3x. The current Currency page, last verified 2026-11-01, states level 300 and 4x. This is the same current-source drift already noted in claim 0062, now represented in two additional atomic claims. All three remain untouched pending owner disposition.
+
 ## 6. Audit disposition and remaining work
 
 All 2,340 canonical records have now received structural and provenance-field inspection. The remaining statuses are dispositions or follow-up work, not unread canonical records.
 
 | Follow-up | Count |
 |---|---:|
-| Manual semantic review still pending | 522 |
+| Manual semantic review still pending | 464 |
 | Milestones source-snapshot revalidation required | 384 |
 | Missing `sourceRecord` envelope | 4 |
-| Current-source drift owner review (claim 0062) | 1 |
+| Current-source drift owner review (claims 0062, 0914, 0915) | 3 |
 | Exact duplicate owner disposition | 2 |
 | Same-subject source-scope disposition | 2 |
 | Formula-derived multiplier checks completed | 1,040 |
