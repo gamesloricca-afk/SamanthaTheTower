@@ -288,3 +288,10 @@ The reservation and costs are synthetic test data, not player facts or approved 
 ### GKB branch-head note at audit closure
 
 After the three GKB validation workflows passed on code commit `57a701bf033b2415392667cbcad79c7e48f5ffd1`, GKB advanced through two documentation-only commits: `cc58fe0b48da2ec5e0ce499de3a47a4be7b05fa4` (Tournament reward review changelog) and current HEAD `d0a7e3b9bdf1d5987508ac4fc81153320f434a98` (source review progress for claims 0681–0730). Neither commit changes the CF claims or adapter code. GKB subsequently advanced again to `a104b86c2568eb31917de1e1107fade19bab7f19` with a single CSV evidence-review ledger update (currency/Event claims 0861–0920); no CF claim or adapter code changed. The last checked workflows on prior documentation-only HEAD `d0a7e3b` had Origin/SDK Compatibility and GRE Structural Metadata Inventory SUCCESS and PR Regression cancelled. The three-workflow SUCCESS set remains on validated code head `57a701b`.
+
+
+## 13. 2026-12-09 — TowerSDK duration-reader parity
+
+SJI adapter duration normalization has been aligned to pinned TowerSDK 0.14.1 `src/save/battle/duration.ts`, including milliseconds, TimeSpan ticks, and BigInt ticks. SJI CI run `48129323010` passed **13/13** on `c17187c7b42dc58b8b2a4ff4653cfac1cdb6a621`.
+
+This is synthetic adapter validation, not a live player import. The SDE cross-branch workflow is being rerun to consume this latest SJI HEAD; until that rerun passes, record the new duration adapter as SJI-tested, not yet revalidated through SDE.
