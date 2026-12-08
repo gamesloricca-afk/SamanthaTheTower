@@ -174,3 +174,12 @@
 - Confirmed all 60 CSV rows were already FORMULA_RECALC_VERIFIED / STRUCTURAL_REVIEWED; canonical endpoint blob SHA values for claims 1401 and 1460 match.
 - No CSV or canonical claim JSON change was needed. The previously recorded 600 / 7x versus 400 / 5x cap source divergence remains open for Owner review; these claims assert only levels 101–160.
 - All claims remain EXTERNAL-UNVERIFIED.
+
+
+## 2026-12-09 — Source review block 1461–1520
+
+- Recalculated 60 Cash Bonus enhancement multiplier claims (levels 161–220) against the current Tower Hub Cash page's x1 unlock plus 0.01x-per-level rule; all matched.
+- Recorded source freshness: page last verified 2026-11-01; retrieved 2026-12-09.
+- Confirmed all 60 CSV rows were already FORMULA_RECALC_VERIFIED / STRUCTURAL_REVIEWED; canonical endpoint blob SHA values for claims 1461 and 1520 match.
+- No CSV or canonical claim JSON change was needed. The previously recorded 600 / 7x versus 400 / 5x cap source divergence remains open for Owner review; these claims assert only levels 161–220.
+- All claims remain EXTERNAL-UNVERIFIED.
