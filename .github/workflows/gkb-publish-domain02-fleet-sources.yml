@@ -212,4 +212,6 @@ jobs:
           DOMAIN_ID=$(node --input-type=module -e "import fs from 'node:fs'; const d=JSON.parse(fs.readFileSync('GKB/staging/reviewed-source-evidence/followup-batch.json','utf8')); const b=d.batches.find(x=>x.key===d.activePublishBatchKey); process.stdout.write(b.domainId)")
           git add "GKB/domains/$DOMAIN_ID/claims"
           git commit -m "data(GKB): publish reviewed MyTower source batch"
+          git fetch origin GKB
+          git rebase origin/GKB
           git push origin HEAD:GKB
