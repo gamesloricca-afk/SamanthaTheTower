@@ -14916,8 +14916,559 @@
           }
         }
       ]
+    },
+    {
+      "domainNumber": 16,
+      "domainId": "economy-and-progression",
+      "key": "d16-mytower-economy-help-2026-12-09",
+      "publishAuthorization": {
+        "format": "SAMANTHA_GKB_EXPLICIT_PUBLISH_AUTHORIZATION",
+        "formatVersion": 1,
+        "repository": "gamesloricca-afk/SamanthaTheTower",
+        "branch": "GKB",
+        "baseCommit": "fe69a7a33b6405c2c0a0b3e925aba8b9ca4e96ee",
+        "batchKey": "d16-mytower-economy-help-2026-12-09",
+        "claimCount": 12,
+        "claimIds": [
+          "CLM-D16-MYTOWER-ENEMY-COIN-VALUES-001",
+          "CLM-D16-MYTOWER-BASIC-ENEMY-COINS-001",
+          "CLM-D16-MYTOWER-LATE-KILL-COINS-001",
+          "CLM-D16-MYTOWER-COIN-BONUS-PLUS-DOUBLE-COUNT-001",
+          "CLM-D16-MYTOWER-WAVE-SKIP-REWARD-CHANNELS-001",
+          "CLM-D16-MYTOWER-CASH-BASE-WAVE-SCALING-001",
+          "CLM-D16-MYTOWER-CASH-ENEMY-TYPE-MULTIPLIERS-001",
+          "CLM-D16-MYTOWER-CASH-BONUS-FACTOR-CHAIN-001",
+          "CLM-D16-MYTOWER-CASH-PER-WAVE-TRADEOFF-001",
+          "CLM-D16-MYTOWER-CASH-INTEREST-RATE-CAP-001",
+          "CLM-D16-MYTOWER-CELL-DROP-ECONOMY-001",
+          "CLM-D16-MYTOWER-INTRO-SPRINT-ECONOMY-001"
+        ],
+        "authorizationNote": "One-time owner-authorized publication of reviewed MyTower.app Economy Help claims. Claims remain COMMUNITY / EXTERNAL-UNVERIFIED; applicable game version is unspecified. Publication is conditional on existing reviewed-source normalizer, pre-ingestion duplicate guard, canonical publisher and complete GKB validator."
+      },
+      "records": [
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "MyTower.app — Economy Help",
+              "sourceReference": "https://mytower.app/help/economy; https://github.com/gamesloricca-afk/SamanthaTheTower/blob/45c4992d5e696796e239b744304cb8472d8afba2/MyTower.App/Files/Economy.md",
+              "sourceVersion": "MyTower.App/Files/Economy.md at TestAccount commit 45c4992d5e696796e239b744304cb8472d8afba2; blob 9b74a41fe6b68b6e4f1812a1edac33dc79fc3f43; page publication date and applicable game version not stated.",
+              "retrievedAt": "2026-12-09",
+              "publicationDate": null,
+              "evidence": "MyTower.App/Files/Economy.md, section “Enemy coin values”: MyTower.App/Files/Economy.md, section “Enemy coin values”: Fast 2; Ranged 2; Protector 3; Tank 4; Boss 5; every elite and fleet enemy 4; page states these values do not grow with wave or tier.",
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official; this claim records the page's report and is not independent verification of live-game behavior.",
+                "The Help page does not state an applicable game release or publication date; do not infer either from the SDK package version.",
+                "The source is a community-authored explanatory reference; preserve its wording and scope rather than treating it as official implementation evidence."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-09",
+            "note": "NEW_CANDIDATE — fixed enemy coin award values reported by MyTower Economy Help.",
+            "canonical": {
+              "claimId": "CLM-D16-MYTOWER-ENEMY-COIN-VALUES-001",
+              "domain": "economy-and-progression",
+              "subject": "economy.enemyCoinValue.byType",
+              "claim": "The MyTower.app Economy Help page reports fixed per-enemy coin values that do not increase with wave or tier: Fast 2, Ranged 2, Protector 3, Tank 4, Boss 5, and each Elite and Fleet enemy 4.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower.App/Files/Economy.md, section “Enemy coin values”: MyTower.App/Files/Economy.md, section “Enemy coin values”: Fast 2; Ranged 2; Protector 3; Tank 4; Boss 5; every elite and fleet enemy 4; page states these values do not grow with wave or tier.",
+              "relatedClaims": [],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official; this claim records the page's report and is not independent verification of live-game behavior.",
+                "The Help page does not state an applicable game release or publication date; do not infer either from the SDK package version.",
+                "The source is a community-authored explanatory reference; preserve its wording and scope rather than treating it as official implementation evidence."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "MyTower.app — Economy Help",
+              "sourceReference": "https://mytower.app/help/economy; https://github.com/gamesloricca-afk/SamanthaTheTower/blob/45c4992d5e696796e239b744304cb8472d8afba2/MyTower.App/Files/Economy.md",
+              "sourceVersion": "MyTower.App/Files/Economy.md at TestAccount commit 45c4992d5e696796e239b744304cb8472d8afba2; blob 9b74a41fe6b68b6e4f1812a1edac33dc79fc3f43; page publication date and applicable game version not stated.",
+              "retrievedAt": "2026-12-09",
+              "publicationDate": null,
+              "evidence": "MyTower.App/Files/Economy.md, section “Enemy coin values”: MyTower.App/Files/Economy.md, section “Enemy coin values”: “A Basic enemy is worth 0 coins unless you have the Vault’s Enemy Basic Coin Bonus node or the Critical Coin card.” The following bullets describe Critical Coin adding value on a successful roll.",
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official; this claim records the page's report and is not independent verification of live-game behavior.",
+                "The Help page does not state an applicable game release or publication date; do not infer either from the SDK package version.",
+                "The source is a community-authored explanatory reference; preserve its wording and scope rather than treating it as official implementation evidence."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-09",
+            "note": "NEW_CANDIDATE — source-specific Basic enemy coin exception; Critical Coin roll details remain in the source text.",
+            "canonical": {
+              "claimId": "CLM-D16-MYTOWER-BASIC-ENEMY-COINS-001",
+              "domain": "economy-and-progression",
+              "subject": "economy.enemyCoinValue.basicEnemyBase",
+              "claim": "The MyTower.app Economy Help page reports that a Basic enemy has a base coin value of 0 unless the Vault's Enemy Basic Coin Bonus node or the Critical Coin card applies.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower.App/Files/Economy.md, section “Enemy coin values”: MyTower.App/Files/Economy.md, section “Enemy coin values”: “A Basic enemy is worth 0 coins unless you have the Vault’s Enemy Basic Coin Bonus node or the Critical Coin card.” The following bullets describe Critical Coin adding value on a successful roll.",
+              "relatedClaims": [],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official; this claim records the page's report and is not independent verification of live-game behavior.",
+                "The Help page does not state an applicable game release or publication date; do not infer either from the SDK package version.",
+                "The source is a community-authored explanatory reference; preserve its wording and scope rather than treating it as official implementation evidence."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "MyTower.app — Economy Help",
+              "sourceReference": "https://mytower.app/help/economy; https://github.com/gamesloricca-afk/SamanthaTheTower/blob/45c4992d5e696796e239b744304cb8472d8afba2/MyTower.App/Files/Economy.md",
+              "sourceVersion": "MyTower.App/Files/Economy.md at TestAccount commit 45c4992d5e696796e239b744304cb8472d8afba2; blob 9b74a41fe6b68b6e4f1812a1edac33dc79fc3f43; page publication date and applicable game version not stated.",
+              "retrievedAt": "2026-12-09",
+              "publicationDate": null,
+              "evidence": "MyTower.App/Files/Economy.md, section “Enemy coin values”: MyTower.App/Files/Economy.md, section “Enemy coin values”: enemies surviving more than two waves (including skipped waves) are worth half their coins; the page names these as Late Kills in the Simulator Run Report.",
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official; this claim records the page's report and is not independent verification of live-game behavior.",
+                "The Help page does not state an applicable game release or publication date; do not infer either from the SDK package version.",
+                "The source is a community-authored explanatory reference; preserve its wording and scope rather than treating it as official implementation evidence."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-09",
+            "note": "NEW_CANDIDATE — late-kill coin penalty and skipped-wave context.",
+            "canonical": {
+              "claimId": "CLM-D16-MYTOWER-LATE-KILL-COINS-001",
+              "domain": "economy-and-progression",
+              "subject": "economy.killCoin.lateKillMultiplier",
+              "claim": "The MyTower.app Economy Help page reports that an enemy surviving more than two waves pays half its coins when killed; waves skipped count toward this survival interval.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower.App/Files/Economy.md, section “Enemy coin values”: MyTower.App/Files/Economy.md, section “Enemy coin values”: enemies surviving more than two waves (including skipped waves) are worth half their coins; the page names these as Late Kills in the Simulator Run Report.",
+              "relatedClaims": [],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official; this claim records the page's report and is not independent verification of live-game behavior.",
+                "The Help page does not state an applicable game release or publication date; do not infer either from the SDK package version.",
+                "The source is a community-authored explanatory reference; preserve its wording and scope rather than treating it as official implementation evidence."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "MyTower.app — Economy Help",
+              "sourceReference": "https://mytower.app/help/economy; https://github.com/gamesloricca-afk/SamanthaTheTower/blob/45c4992d5e696796e239b744304cb8472d8afba2/MyTower.App/Files/Economy.md",
+              "sourceVersion": "MyTower.App/Files/Economy.md at TestAccount commit 45c4992d5e696796e239b744304cb8472d8afba2; blob 9b74a41fe6b68b6e4f1812a1edac33dc79fc3f43; page publication date and applicable game version not stated.",
+              "retrievedAt": "2026-12-09",
+              "publicationDate": null,
+              "evidence": "MyTower.App/Files/Economy.md, section “Coins per kill”: MyTower.App/Files/Economy.md, section “Coins per kill”: Coin Bonus + appears in the upgrade factor and in the All Coins Bonuses panel; page explicitly says it counts squared on kill coins and once on Coins / Wave.",
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official; this claim records the page's report and is not independent verification of live-game behavior.",
+                "The Help page does not state an applicable game release or publication date; do not infer either from the SDK package version.",
+                "The source is a community-authored explanatory reference; preserve its wording and scope rather than treating it as official implementation evidence.",
+                "The source's statement that Coin Bonus + counts twice for kill coins is retained as a MyTower-reported rule; do not silently reconcile it with broader SDK multiplicative-factor statements."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-09",
+            "note": "NEW_CANDIDATE — detailed application count; retain separately from the SDK's general multiplicative-factor claims.",
+            "canonical": {
+              "claimId": "CLM-D16-MYTOWER-COIN-BONUS-PLUS-DOUBLE-COUNT-001",
+              "domain": "economy-and-progression",
+              "subject": "economy.coinBonusPlus.applicationCountByAward",
+              "claim": "The MyTower.app Economy Help page reports that Coin Bonus + contributes once within the Coins per Kill upgrade factor and again in the All Coins Bonuses panel, so it is counted twice for kill coins; for Coins per Wave it is counted once.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower.App/Files/Economy.md, section “Coins per kill”: MyTower.App/Files/Economy.md, section “Coins per kill”: Coin Bonus + appears in the upgrade factor and in the All Coins Bonuses panel; page explicitly says it counts squared on kill coins and once on Coins / Wave.",
+              "relatedClaims": [],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official; this claim records the page's report and is not independent verification of live-game behavior.",
+                "The Help page does not state an applicable game release or publication date; do not infer either from the SDK package version.",
+                "The source is a community-authored explanatory reference; preserve its wording and scope rather than treating it as official implementation evidence.",
+                "The source's statement that Coin Bonus + counts twice for kill coins is retained as a MyTower-reported rule; do not silently reconcile it with broader SDK multiplicative-factor statements."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "MyTower.app — Economy Help",
+              "sourceReference": "https://mytower.app/help/economy; https://github.com/gamesloricca-afk/SamanthaTheTower/blob/45c4992d5e696796e239b744304cb8472d8afba2/MyTower.App/Files/Economy.md",
+              "sourceVersion": "MyTower.App/Files/Economy.md at TestAccount commit 45c4992d5e696796e239b744304cb8472d8afba2; blob 9b74a41fe6b68b6e4f1812a1edac33dc79fc3f43; page publication date and applicable game version not stated.",
+              "retrievedAt": "2026-12-09",
+              "publicationDate": null,
+              "evidence": "MyTower.App/Files/Economy.md, section “Wave skip payouts”: MyTower.App/Files/Economy.md, section “Wave skip payouts”: per skipped wave, Coins / Wave plus 1.1× last finished wave kill coins, Golden Combo and Fetch (not Coins / Wave); cash interest, Cash / Wave and 1.1× last finished kill cash; 1.1× last finished cells; an extra free-upgrade roll set; skipped boss waves still roll boss module and reroll-shard drops.",
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official; this claim records the page's report and is not independent verification of live-game behavior.",
+                "The Help page does not state an applicable game release or publication date; do not infer either from the SDK package version.",
+                "The source is a community-authored explanatory reference; preserve its wording and scope rather than treating it as official implementation evidence.",
+                "The 1.1 previous-wave carry-forward is also represented by a narrower existing SDK claim; this claim preserves MyTower's additional reward-channel description and does not replace the SDK claim."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-09",
+            "note": "NEW_CANDIDATE — source describes multiple reward channels; existing SDK 1.1 multiplier claim is retained as a separate narrower assertion.",
+            "canonical": {
+              "claimId": "CLM-D16-MYTOWER-WAVE-SKIP-REWARD-CHANNELS-001",
+              "domain": "economy-and-progression",
+              "subject": "economy.waveSkip.rewardComponents",
+              "claim": "The MyTower.app Economy Help page reports that each skipped wave pays Coins per Wave plus 1.1 times the previous finished wave's kill coins, Golden Combo lumps and Fetch coins (excluding Coins per Wave from the copied amount); it also pays cash interest, Cash per Wave, 1.1 times previous-wave kill cash, 1.1 times previous-wave cells, one extra set of free-upgrade rolls, and still rolls boss drops for a skipped boss wave.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower.App/Files/Economy.md, section “Wave skip payouts”: MyTower.App/Files/Economy.md, section “Wave skip payouts”: per skipped wave, Coins / Wave plus 1.1× last finished wave kill coins, Golden Combo and Fetch (not Coins / Wave); cash interest, Cash / Wave and 1.1× last finished kill cash; 1.1× last finished cells; an extra free-upgrade roll set; skipped boss waves still roll boss module and reroll-shard drops.",
+              "relatedClaims": [],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official; this claim records the page's report and is not independent verification of live-game behavior.",
+                "The Help page does not state an applicable game release or publication date; do not infer either from the SDK package version.",
+                "The source is a community-authored explanatory reference; preserve its wording and scope rather than treating it as official implementation evidence.",
+                "The 1.1 previous-wave carry-forward is also represented by a narrower existing SDK claim; this claim preserves MyTower's additional reward-channel description and does not replace the SDK claim."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "MyTower.app — Economy Help",
+              "sourceReference": "https://mytower.app/help/economy; https://github.com/gamesloricca-afk/SamanthaTheTower/blob/45c4992d5e696796e239b744304cb8472d8afba2/MyTower.App/Files/Economy.md",
+              "sourceVersion": "MyTower.App/Files/Economy.md at TestAccount commit 45c4992d5e696796e239b744304cb8472d8afba2; blob 9b74a41fe6b68b6e4f1812a1edac33dc79fc3f43; page publication date and applicable game version not stated.",
+              "retrievedAt": "2026-12-09",
+              "publicationDate": null,
+              "evidence": "MyTower.App/Files/Economy.md, section “Cash”: MyTower.App/Files/Economy.md, section “Cash”, item 1: base for the wave the enemy spawned on is 1 + one per 10 waves up to wave 199, then 10 + one per 20 waves; examples are 20 at wave 199 and 335 at wave 6500.",
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official; this claim records the page's report and is not independent verification of live-game behavior.",
+                "The Help page does not state an applicable game release or publication date; do not infer either from the SDK package version.",
+                "The source is a community-authored explanatory reference; preserve its wording and scope rather than treating it as official implementation evidence."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-09",
+            "note": "NEW_CANDIDATE — cash base scaling is keyed to enemy spawn wave, not tier.",
+            "canonical": {
+              "claimId": "CLM-D16-MYTOWER-CASH-BASE-WAVE-SCALING-001",
+              "domain": "economy-and-progression",
+              "subject": "economy.cashPerKill.baseBySpawnWave",
+              "claim": "The MyTower.app Economy Help page reports a base cash-per-kill value based on the wave on which the enemy spawned: 1 plus one per 10 waves through wave 199, then 10 plus one per 20 waves; it gives 20 at wave 199 and 335 at wave 6,500 as examples.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower.App/Files/Economy.md, section “Cash”: MyTower.App/Files/Economy.md, section “Cash”, item 1: base for the wave the enemy spawned on is 1 + one per 10 waves up to wave 199, then 10 + one per 20 waves; examples are 20 at wave 199 and 335 at wave 6500.",
+              "relatedClaims": [],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official; this claim records the page's report and is not independent verification of live-game behavior.",
+                "The Help page does not state an applicable game release or publication date; do not infer either from the SDK package version.",
+                "The source is a community-authored explanatory reference; preserve its wording and scope rather than treating it as official implementation evidence."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "MyTower.app — Economy Help",
+              "sourceReference": "https://mytower.app/help/economy; https://github.com/gamesloricca-afk/SamanthaTheTower/blob/45c4992d5e696796e239b744304cb8472d8afba2/MyTower.App/Files/Economy.md",
+              "sourceVersion": "MyTower.App/Files/Economy.md at TestAccount commit 45c4992d5e696796e239b744304cb8472d8afba2; blob 9b74a41fe6b68b6e4f1812a1edac33dc79fc3f43; page publication date and applicable game version not stated.",
+              "retrievedAt": "2026-12-09",
+              "publicationDate": null,
+              "evidence": "MyTower.App/Files/Economy.md, section “Cash”: MyTower.App/Files/Economy.md, section “Cash”, item 2: ×1 Basic; ×1.5 Fast, Ranged and Protector; ×5 Boss; ×3 Tank and every elite and fleet enemy.",
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official; this claim records the page's report and is not independent verification of live-game behavior.",
+                "The Help page does not state an applicable game release or publication date; do not infer either from the SDK package version.",
+                "The source is a community-authored explanatory reference; preserve its wording and scope rather than treating it as official implementation evidence."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-09",
+            "note": "NEW_CANDIDATE — enemy-type cash award multipliers reported by MyTower.",
+            "canonical": {
+              "claimId": "CLM-D16-MYTOWER-CASH-ENEMY-TYPE-MULTIPLIERS-001",
+              "domain": "economy-and-progression",
+              "subject": "economy.cashPerKill.enemyTypeMultipliers",
+              "claim": "The MyTower.app Economy Help page reports cash-per-kill type multipliers of Basic 1; Fast, Ranged and Protector 1.5; Boss 5; and Tank, Elite and Fleet enemies 3.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower.App/Files/Economy.md, section “Cash”: MyTower.App/Files/Economy.md, section “Cash”, item 2: ×1 Basic; ×1.5 Fast, Ranged and Protector; ×5 Boss; ×3 Tank and every elite and fleet enemy.",
+              "relatedClaims": [],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official; this claim records the page's report and is not independent verification of live-game behavior.",
+                "The Help page does not state an applicable game release or publication date; do not infer either from the SDK package version.",
+                "The source is a community-authored explanatory reference; preserve its wording and scope rather than treating it as official implementation evidence."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "MyTower.app — Economy Help",
+              "sourceReference": "https://mytower.app/help/economy; https://github.com/gamesloricca-afk/SamanthaTheTower/blob/45c4992d5e696796e239b744304cb8472d8afba2/MyTower.App/Files/Economy.md",
+              "sourceVersion": "MyTower.App/Files/Economy.md at TestAccount commit 45c4992d5e696796e239b744304cb8472d8afba2; blob 9b74a41fe6b68b6e4f1812a1edac33dc79fc3f43; page publication date and applicable game version not stated.",
+              "retrievedAt": "2026-12-09",
+              "publicationDate": null,
+              "evidence": "MyTower.App/Files/Economy.md, section “Cash”: MyTower.App/Files/Economy.md, section “Cash”, paragraph after the kill-cash base and type factors: Cash Bonus is (Workshop row + Generator module substats) × relics × lab × card × Cash Bonus + enhancement × Vault Cash node × perk.",
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official; this claim records the page's report and is not independent verification of live-game behavior.",
+                "The Help page does not state an applicable game release or publication date; do not infer either from the SDK package version.",
+                "The source is a community-authored explanatory reference; preserve its wording and scope rather than treating it as official implementation evidence."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-09",
+            "note": "NEW_CANDIDATE — component chain for Cash Bonus, attributed to MyTower Help.",
+            "canonical": {
+              "claimId": "CLM-D16-MYTOWER-CASH-BONUS-FACTOR-CHAIN-001",
+              "domain": "economy-and-progression",
+              "subject": "economy.cashBonus.factorChain",
+              "claim": "The MyTower.app Economy Help page reports Cash Bonus as the product of the Cash Bonus Workshop row plus Generator module Cash Bonus substats, multiplied by Cash Bonus relics, lab, card, Cash Bonus + enhancement, Vault Cash node and Cash Bonus perk.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower.App/Files/Economy.md, section “Cash”: MyTower.App/Files/Economy.md, section “Cash”, paragraph after the kill-cash base and type factors: Cash Bonus is (Workshop row + Generator module substats) × relics × lab × card × Cash Bonus + enhancement × Vault Cash node × perk.",
+              "relatedClaims": [],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official; this claim records the page's report and is not independent verification of live-game behavior.",
+                "The Help page does not state an applicable game release or publication date; do not infer either from the SDK package version.",
+                "The source is a community-authored explanatory reference; preserve its wording and scope rather than treating it as official implementation evidence."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "MyTower.app — Economy Help",
+              "sourceReference": "https://mytower.app/help/economy; https://github.com/gamesloricca-afk/SamanthaTheTower/blob/45c4992d5e696796e239b744304cb8472d8afba2/MyTower.App/Files/Economy.md",
+              "sourceVersion": "MyTower.App/Files/Economy.md at TestAccount commit 45c4992d5e696796e239b744304cb8472d8afba2; blob 9b74a41fe6b68b6e4f1812a1edac33dc79fc3f43; page publication date and applicable game version not stated.",
+              "retrievedAt": "2026-12-09",
+              "publicationDate": null,
+              "evidence": "MyTower.App/Files/Economy.md, section “Cash”: MyTower.App/Files/Economy.md, section “Cash”: each new wave after the first pays Cash / Wave × Cash Bonus; Cash / Wave is the Workshop row × lab plus Generator substats, multiplied by the Vault node and Cash / Wave (no kill cash) trade-off perk; that perk multiplies Cash / Wave by 12 and stops all kill cash.",
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official; this claim records the page's report and is not independent verification of live-game behavior.",
+                "The Help page does not state an applicable game release or publication date; do not infer either from the SDK package version.",
+                "The source is a community-authored explanatory reference; preserve its wording and scope rather than treating it as official implementation evidence."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-09",
+            "note": "NEW_CANDIDATE — distinguish the Cash per Wave trade-off effect from the SDK's general cash bonus assertions.",
+            "canonical": {
+              "claimId": "CLM-D16-MYTOWER-CASH-PER-WAVE-TRADEOFF-001",
+              "domain": "economy-and-progression",
+              "subject": "economy.cashPerWave.tradeOffBehavior",
+              "claim": "The MyTower.app Economy Help page reports that each wave after the first pays Cash per Wave multiplied by Cash Bonus; the Cash / Wave (no kill cash) trade-off perk multiplies Cash per Wave by 12 and stops all kill cash.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower.App/Files/Economy.md, section “Cash”: MyTower.App/Files/Economy.md, section “Cash”: each new wave after the first pays Cash / Wave × Cash Bonus; Cash / Wave is the Workshop row × lab plus Generator substats, multiplied by the Vault node and Cash / Wave (no kill cash) trade-off perk; that perk multiplies Cash / Wave by 12 and stops all kill cash.",
+              "relatedClaims": [],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official; this claim records the page's report and is not independent verification of live-game behavior.",
+                "The Help page does not state an applicable game release or publication date; do not infer either from the SDK package version.",
+                "The source is a community-authored explanatory reference; preserve its wording and scope rather than treating it as official implementation evidence."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "MyTower.app — Economy Help",
+              "sourceReference": "https://mytower.app/help/economy; https://github.com/gamesloricca-afk/SamanthaTheTower/blob/45c4992d5e696796e239b744304cb8472d8afba2/MyTower.App/Files/Economy.md",
+              "sourceVersion": "MyTower.App/Files/Economy.md at TestAccount commit 45c4992d5e696796e239b744304cb8472d8afba2; blob 9b74a41fe6b68b6e4f1812a1edac33dc79fc3f43; page publication date and applicable game version not stated.",
+              "retrievedAt": "2026-12-09",
+              "publicationDate": null,
+              "evidence": "MyTower.App/Files/Economy.md, section “Interest”: MyTower.App/Files/Economy.md, section “Interest”: each new wave after the first pays cash held × interest percentage, capped; percentage = (Interest / Wave row × Interest lab + Generator substats) × Vault node × Interest perk × Cash Bonus + enhancement; cap = Max Interest lab × Cash Bonus + enhancement.",
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official; this claim records the page's report and is not independent verification of live-game behavior.",
+                "The Help page does not state an applicable game release or publication date; do not infer either from the SDK package version.",
+                "The source is a community-authored explanatory reference; preserve its wording and scope rather than treating it as official implementation evidence."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-09",
+            "note": "NEW_CANDIDATE — detailed interest-rate and cap expression; Cash Bonus and Cash Bonus + remain distinct terms.",
+            "canonical": {
+              "claimId": "CLM-D16-MYTOWER-CASH-INTEREST-RATE-CAP-001",
+              "domain": "economy-and-progression",
+              "subject": "economy.cashInterest.rateAndCap",
+              "claim": "The MyTower.app Economy Help page reports that each wave after the first pays interest on held cash at the lesser of the configured cap or the calculated percentage; the percentage is (Interest / Wave Workshop row × Interest lab + Generator substats) × Vault Interest node × Interest perk × Cash Bonus + enhancement, and the cap is the Max Interest lab × Cash Bonus + enhancement.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower.App/Files/Economy.md, section “Interest”: MyTower.App/Files/Economy.md, section “Interest”: each new wave after the first pays cash held × interest percentage, capped; percentage = (Interest / Wave row × Interest lab + Generator substats) × Vault node × Interest perk × Cash Bonus + enhancement; cap = Max Interest lab × Cash Bonus + enhancement.",
+              "relatedClaims": [],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official; this claim records the page's report and is not independent verification of live-game behavior.",
+                "The Help page does not state an applicable game release or publication date; do not infer either from the SDK package version.",
+                "The source is a community-authored explanatory reference; preserve its wording and scope rather than treating it as official implementation evidence."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "MyTower.app — Economy Help",
+              "sourceReference": "https://mytower.app/help/economy; https://github.com/gamesloricca-afk/SamanthaTheTower/blob/45c4992d5e696796e239b744304cb8472d8afba2/MyTower.App/Files/Economy.md",
+              "sourceVersion": "MyTower.App/Files/Economy.md at TestAccount commit 45c4992d5e696796e239b744304cb8472d8afba2; blob 9b74a41fe6b68b6e4f1812a1edac33dc79fc3f43; page publication date and applicable game version not stated.",
+              "retrievedAt": "2026-12-09",
+              "publicationDate": null,
+              "evidence": "MyTower.App/Files/Economy.md, section “Cells”: MyTower.App/Files/Economy.md, section “Cells”: only Vampire, Scatter parent (not its children) and Ray drop Cells; whole-number roll from tier range; then Cells / Kill Bonus enhancement; Death Wave Cells Bonus lab if tagged; ×0.2 during Intro Sprint; Golden Bot+ and Bot Bot+ bonuses under stated range/unlock conditions; add Cells card flat amount, then multiply by Cells Mastery.",
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official; this claim records the page's report and is not independent verification of live-game behavior.",
+                "The Help page does not state an applicable game release or publication date; do not infer either from the SDK package version.",
+                "The source is a community-authored explanatory reference; preserve its wording and scope rather than treating it as official implementation evidence."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-09",
+            "note": "NEW_CANDIDATE — source-specific eligible enemy types and cell reward modifier sequence.",
+            "canonical": {
+              "claimId": "CLM-D16-MYTOWER-CELL-DROP-ECONOMY-001",
+              "domain": "economy-and-progression",
+              "subject": "economy.cells.eligibleEliteSourcesAndModifiers",
+              "claim": "The MyTower.app Economy Help page reports that only Vampire, Scatter (the parent, not its children) and Ray drop Cells; the tier-range roll is then modified by Cells / Kill Bonus enhancement, Death Wave Cells Bonus lab when tagged, a 0.2 factor during Intro Sprint, applicable Golden Bot+ and Bot Bot+ effects, and the Cells card's flat amount followed by Cells Mastery.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower.App/Files/Economy.md, section “Cells”: MyTower.App/Files/Economy.md, section “Cells”: only Vampire, Scatter parent (not its children) and Ray drop Cells; whole-number roll from tier range; then Cells / Kill Bonus enhancement; Death Wave Cells Bonus lab if tagged; ×0.2 during Intro Sprint; Golden Bot+ and Bot Bot+ bonuses under stated range/unlock conditions; add Cells card flat amount, then multiply by Cells Mastery.",
+              "relatedClaims": [],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official; this claim records the page's report and is not independent verification of live-game behavior.",
+                "The Help page does not state an applicable game release or publication date; do not infer either from the SDK package version.",
+                "The source is a community-authored explanatory reference; preserve its wording and scope rather than treating it as official implementation evidence."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "MyTower.app — Economy Help",
+              "sourceReference": "https://mytower.app/help/economy; https://github.com/gamesloricca-afk/SamanthaTheTower/blob/45c4992d5e696796e239b744304cb8472d8afba2/MyTower.App/Files/Economy.md",
+              "sourceVersion": "MyTower.App/Files/Economy.md at TestAccount commit 45c4992d5e696796e239b744304cb8472d8afba2; blob 9b74a41fe6b68b6e4f1812a1edac33dc79fc3f43; page publication date and applicable game version not stated.",
+              "retrievedAt": "2026-12-09",
+              "publicationDate": null,
+              "evidence": "MyTower.App/Files/Economy.md, section “Intro Sprint”: MyTower.App/Files/Economy.md, sections “Intro Sprint”, “Cells”, and “Reroll shards and modules”: no coins of any kind (kills, Coins / Wave, skips, Golden Combo, Fetch); elite cells ×0.2; bosses/elites/fleets drop no modules or reroll shards; cash is paid as usual.",
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official; this claim records the page's report and is not independent verification of live-game behavior.",
+                "The Help page does not state an applicable game release or publication date; do not infer either from the SDK package version.",
+                "The source is a community-authored explanatory reference; preserve its wording and scope rather than treating it as official implementation evidence."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-09",
+            "note": "NEW_CANDIDATE — cross-channel economy effect of Intro Sprint, as reported by MyTower.",
+            "canonical": {
+              "claimId": "CLM-D16-MYTOWER-INTRO-SPRINT-ECONOMY-001",
+              "domain": "economy-and-progression",
+              "subject": "economy.introSprint.rewardSuppression",
+              "claim": "The MyTower.app Economy Help page reports that while Intro Sprint runs, no coins are earned from kills, Coins per Wave, wave skips, Golden Combo or Fetch; elite Cells are reduced to 20%, bosses, elites and fleets drop no modules or reroll shards, while Cash continues to be paid.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower.App/Files/Economy.md, section “Intro Sprint”: MyTower.App/Files/Economy.md, sections “Intro Sprint”, “Cells”, and “Reroll shards and modules”: no coins of any kind (kills, Coins / Wave, skips, Golden Combo, Fetch); elite cells ×0.2; bosses/elites/fleets drop no modules or reroll shards; cash is paid as usual.",
+              "relatedClaims": [],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official; this claim records the page's report and is not independent verification of live-game behavior.",
+                "The Help page does not state an applicable game release or publication date; do not infer either from the SDK package version.",
+                "The source is a community-authored explanatory reference; preserve its wording and scope rather than treating it as official implementation evidence."
+              ]
+            }
+          }
+        }
+      ]
     }
   ],
-  "authorizationRevision": 33,
+  "authorizationRevision": 34,
   "activePublishBatchKey": null
 }
