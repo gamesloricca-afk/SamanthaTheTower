@@ -957,3 +957,14 @@ The Owner declared the remaining 211 route checks complete and not requiring fur
 - The full text was supplied by the repository owner. The live page was not independently retrieved in this update; status is **USER-PROVIDED / EXTERNAL-UNVERIFIED**, not a direct MyTower capture or independent gameplay verification.
 - Preserve the supplied 80-copy count, schedule thresholds, probability values, copy caps, 98% Defense % cutoff, lab effects and examples as source-attributed statements. Do not infer missing perk values from other sources.
 - No SDK/Tower Hub values were substituted, no game-version applicability was independently inferred, no new files were created, and no canonical GKB claims were created or published.
+
+
+## Owner-provided Help additions — Enemies and Waves / Tower Stats — 2026-12-08
+
+- Added owner-provided article content for https://mytower.app/help/enemies-and-waves and https://mytower.app/help/tower-stats to Help.md; Data.md indexes both.
+- Enemies and Waves covers tier/tournament curves, wave clock, enemy health/damage/speed/mass, attacks, enemy types, spawn caps/rolls, Boss/Protector/Elite/Fleet schedules, Wave Skip, Intro Sprint, Enemy Level Skip, Battle Conditions, knockback/stuns and Simulator workflow.
+- Tower Stats covers attack formulas, projectile/crit behavior, range/Damage per Meter, Rend, orbs/mines/thorns/knockback/shockwave, frame-rate effects, health/regen, damage-reduction order, Defense %, Defense Absolute, wall, lifesteal, packages, life savers and eHP/eRec.
+- Preserve all numbers/caveats as supplied; this is not a live page capture or independent gameplay verification.
+- Reconciliation flags: Tower Stats says Protector/shielded enemies take 70% thorns (30% reduction), a third source occurrence relevant to open CNF-D04-TH-001 (SDK implementation 30% penalty vs wiki-cited 60% penalty). It also provides a Damage Taken order relevant to open CNF-D04-DR-001. Neither conflict is resolved.
+- Domain routing: Enemies and Waves is primarily Domain 02 with Domain 03 cross-links; it is added to the source corpus but does not reopen closed Domain 02. Tower Stats is primarily Domain 04, with cross-domain details routed only when those domains are active.
+- Provenance: USER-PROVIDED / EXTERNAL-UNVERIFIED; 2026-12-08 is owner-submission date, not live-site retrieval. Page publication date/game version unknown. No canonical GKB claims are implied by this source-corpus update.
