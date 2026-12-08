@@ -13,11 +13,14 @@ const staging = { source: { sdkVersion: '0.14.1' }, catalogs: [
   { domain: 'Perks', sourceRef: 'sdk/data#ALL_PERKS', recordCount: 2, observedRecordKeys: ['perk','pool'], records: [
     { sourceIndex: 0, rawRecord: { perk: 'Health', pool: 'standard' } },
     { sourceIndex: 1, rawRecord: { perk: 'Health', pool: 'tradeoff' } }
+  ]},
+  { domain: 'Vault', exportName: 'VAULT_V29_POWER', sourceRef: 'sdk/data#VAULT_V29_POWER', recordCount: 1, observedRecordKeys: ['categories','upgrades'], records: [
+    { sourceIndex: 0, rawRecord: { categories: [{ name: 'Attack', unlockCost: 25 }], upgrades: [{ category: 'Attack', name: 'Damage', vaultId: 1, levelCosts: [10,20] }] } }
   ]}
 ]};
 const report = buildSdkDomainCatalogAudit(staging);
 assert.equal(report.status, 'PASSED');
-assert.equal(report.scope.totalRecords, 6);
+assert.equal(report.scope.totalRecords, 7);
 const research = report.summary.catalogReports[0];
 assert.equal(research.duplicateSourceIdGroups, 1);
 assert.equal(research.repeatedLabelGroups, 1);
@@ -31,6 +34,13 @@ assert.deepEqual(levelValues.numericObservation, { count: 3, min: 0.02, max: 0.0
 assert.equal(levelValues.presentRecordCount, 2);
 assert.equal(report.policy.rawRecordsModified, false);
 assert.equal(report.policy.canonicalImportPerformed, false);
+const vault = report.summary.catalogReports[3];
+assert.equal(vault.idField, null);
+assert.equal(vault.labelField, null);
+assert.equal(vault.missingId, 0);
+assert.equal(vault.missingLabel, 0);
+assert.equal(vault.recordCount, 1);
+assert.ok(vault.nestedFields.some(item => item.path === 'upgrades[].levelCosts'));
 const perks = report.summary.catalogReports[2];
 assert.equal(perks.idField, null);
 assert.equal(perks.missingId, 0);
