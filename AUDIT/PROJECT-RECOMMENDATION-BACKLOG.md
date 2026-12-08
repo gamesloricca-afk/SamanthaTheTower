@@ -946,3 +946,18 @@ The follow-up source trace in `TestAccount/SJI-staging/SJI-STATIC-FIELD-CATALOG-
 | SOP stop conditions | SOP | DOCUMENTED | Verify runtime enforcement |
 | Integrated SJI → GKB/REL → SDE → SOP | AUDIT | OPEN | One full trace with live/minimized input and source citations |
 | Samantha operational readiness | AUDIT | NOT OPERATIONAL | Full end-to-end acceptance; no inference from module tests |
+
+
+## 2026-12-09 — CF numeric integration regression status
+
+| Item | Owner | Status | Closure condition |
+|---|---|---|---|
+| SDK wrapper coercion and explicit snapshot identity | SJI | IMPLEMENTED / 12-TEST PASS | Authorized official-export sample |
+| BattleHistory → CPH → SJI accountContext handoff | SJI | SYNTHETIC MODULE PASS | Representative real farming history |
+| Independent spendable-coin calculation | SDE | IMPLEMENTED / 59-TEST PASS | Actual verified coins and reservation observations |
+| Duration/Range/DR/Save same-snapshot comparison | SDE | COMPARATIVE-ONLY PASS | Version-eligible costs and evidenced marginal effects |
+| CF Lab cost source divergence | GKB | OPEN / EXTERNAL-UNVERIFIED | Resolve source/game version or independently validate |
+| CF survival/dependency graph | GKB/REL | OPEN | Account, enemy, module, UW and Battle Condition evidence |
+| SOP decision gates | SOP | DOCUMENTED | Runtime enforcement and trace capture |
+| Full account-analysis acceptance | AUDIT | OPEN | Real/minimized export + reservation + eligible GKB/REL evidence |
+| Samantha operational readiness | AUDIT | NOT OPERATIONAL | Complete end-to-end runtime acceptance |
