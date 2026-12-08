@@ -27,3 +27,14 @@
 - Revalidated Milestones claims 0047–0050 against the page last verified 2026-11-19.
 - Reduced manual semantic review pending from 984 to 945 and Milestones snapshot revalidation queue from 419 to 415.
 - No canonical claim JSON was changed; all verification statuses remain `EXTERNAL-UNVERIFIED`.
+
+
+## 2026-12-09 — Semantic source review block 0053–0100
+
+- Compared all 48 claim texts individually with current Tower Hub Game Speed, Currency, Shards, Cash, Milestones, and Tournaments pages.
+- Recorded claim 0061 as source-text matched while retaining its open source-scope review against claim 0026.
+- Flagged claim 0062 for source drift: its evidence snapshot states Coin Bonus level 200 / 3x; the currently retrieved Currency page states level 300 / 4x. The canonical claim was not changed.
+- Revalidated Milestones claims 0076–0090 against the page last verified 2026-11-19.
+- Recorded claim 0100 with a wording qualification around the source's protected-tier description.
+- Reduced manual semantic review pending from 945 to 898 and Milestones snapshot revalidation queue from 415 to 400.
+- No canonical claim JSON was changed; verification statuses remain `EXTERNAL-UNVERIFIED`.
