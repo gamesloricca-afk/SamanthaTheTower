@@ -1,0 +1,84 @@
+{
+  "claimId": "CLM-D14-TOWERHUB-STACKING-2026-11-27",
+  "domain": "relics",
+  "subject": "relic.bonusStacking.towerhub-v29.2.1",
+  "claim": "Tower Hub's Relics page reports that bonuses from similar relics add together, while relic bonuses multiply against other types of bonuses.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-12-09",
+  "provenance": [
+    {
+      "sourceType": "COMMUNITY",
+      "sourceName": "Tower Hub — Relics",
+      "sourceReference": "https://www.tower-hub.com/wiki/system/relics",
+      "sourceVersion": "Page last verified 2026-11-27; version v29.2.1.",
+      "sdkPackage": null,
+      "sdkVersion": null,
+      "publicationDate": null,
+      "retrievedAt": "2026-12-09",
+      "evidence": "The page's Using Relics section states that similar relic bonuses add together and multiply against other types of bonuses.",
+      "limitations": [
+        "Tower Hub is a community reference, not developer-official; the claim records what the cited page reports.",
+        "Page-version and last-verified dates are preserved as displayed; later game behavior is not inferred.",
+        "No independent live-game verification is claimed."
+      ]
+    }
+  ],
+  "relatedClaims": [
+    "CLM-D14-SDK-014"
+  ],
+  "relationships": [],
+  "limitations": [
+    "Created from an explicitly reviewed external source evidence envelope.",
+    "Verification is scoped to the source and applicable version recorded here; later versions are not inferred.",
+    "Tower Hub is a community reference, not developer-official; the claim records what the cited page reports.",
+    "Page-version and last-verified dates are preserved as displayed; later game behavior is not inferred.",
+    "No independent live-game verification is claimed."
+  ],
+  "sourceRecord": {
+    "sourceEvidenceEnvelope": {
+      "formatVersion": 1,
+      "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+      "source": {
+        "sourceType": "COMMUNITY",
+        "sourceName": "Tower Hub — Relics",
+        "sourceReference": "https://www.tower-hub.com/wiki/system/relics",
+        "sourceVersion": "Page last verified 2026-11-27; version v29.2.1.",
+        "publicationDate": null,
+        "retrievedAt": "2026-12-09",
+        "evidence": "The page's Using Relics section states that similar relic bonuses add together and multiply against other types of bonuses.",
+        "limitations": [
+          "Tower Hub is a community reference, not developer-official; the claim records what the cited page reports.",
+          "Page-version and last-verified dates are preserved as displayed; later game behavior is not inferred.",
+          "No independent live-game verification is claimed."
+        ]
+      }
+    },
+    "reviewDecision": {
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-09",
+      "note": "NEW_CANDIDATE — source-scoped stacking rule that complements the SDK claim that relic bonuses are additive with one another.",
+      "canonical": {
+        "claimId": "CLM-D14-TOWERHUB-STACKING-2026-11-27",
+        "domain": "relics",
+        "subject": "relic.bonusStacking.towerhub-v29.2.1",
+        "claim": "Tower Hub's Relics page reports that bonuses from similar relics add together, while relic bonuses multiply against other types of bonuses.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "The page's Using Relics section states that similar relic bonuses add together and multiply against other types of bonuses.",
+        "relatedClaims": [
+          "CLM-D14-SDK-014"
+        ],
+        "relationships": [],
+        "limitations": [
+          "Tower Hub is a community reference, not developer-official; the claim records what the cited page reports.",
+          "Page-version and last-verified dates are preserved as displayed; later game behavior is not inferred.",
+          "No independent live-game verification is claimed."
+        ]
+      }
+    }
+  }
+}

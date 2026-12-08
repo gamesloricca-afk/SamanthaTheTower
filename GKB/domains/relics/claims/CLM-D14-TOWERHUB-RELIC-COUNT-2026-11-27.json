@@ -1,0 +1,84 @@
+{
+  "claimId": "CLM-D14-TOWERHUB-RELIC-COUNT-2026-11-27",
+  "domain": "relics",
+  "subject": "relic.catalog.totalCount.towerhub-v29.2.1",
+  "claim": "Tower Hub's Relics system page, last verified 2026-11-27 and labeled v29.2.1, reports 332 total relics across its listed acquisition sources.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-12-09",
+  "provenance": [
+    {
+      "sourceType": "COMMUNITY",
+      "sourceName": "Tower Hub — Relics",
+      "sourceReference": "https://www.tower-hub.com/wiki/system/relics",
+      "sourceVersion": "Page last verified 2026-11-27; version v29.2.1.",
+      "sdkPackage": null,
+      "sdkVersion": null,
+      "publicationDate": null,
+      "retrievedAt": "2026-12-09",
+      "evidence": "The page states that its Total Bonuses table sums every relic as of v29.2.1 and identifies the collection as 332 relics.",
+      "limitations": [
+        "Tower Hub is a community reference, not developer-official; the claim records what the cited page reports.",
+        "Page-version and last-verified dates are preserved as displayed; later game behavior is not inferred.",
+        "No independent live-game verification is claimed.",
+        "The MyTower audit notes 11 Tower Hub-only rows but does not provide a complete row-level join or enumerate their values."
+      ]
+    }
+  ],
+  "relatedClaims": [],
+  "relationships": [],
+  "limitations": [
+    "Created from an explicitly reviewed external source evidence envelope.",
+    "Verification is scoped to the source and applicable version recorded here; later versions are not inferred.",
+    "Tower Hub is a community reference, not developer-official; the claim records what the cited page reports.",
+    "Page-version and last-verified dates are preserved as displayed; later game behavior is not inferred.",
+    "No independent live-game verification is claimed.",
+    "The MyTower audit notes 11 Tower Hub-only rows but does not provide a complete row-level join or enumerate their values."
+  ],
+  "sourceRecord": {
+    "sourceEvidenceEnvelope": {
+      "formatVersion": 1,
+      "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+      "source": {
+        "sourceType": "COMMUNITY",
+        "sourceName": "Tower Hub — Relics",
+        "sourceReference": "https://www.tower-hub.com/wiki/system/relics",
+        "sourceVersion": "Page last verified 2026-11-27; version v29.2.1.",
+        "publicationDate": null,
+        "retrievedAt": "2026-12-09",
+        "evidence": "The page states that its Total Bonuses table sums every relic as of v29.2.1 and identifies the collection as 332 relics.",
+        "limitations": [
+          "Tower Hub is a community reference, not developer-official; the claim records what the cited page reports.",
+          "Page-version and last-verified dates are preserved as displayed; later game behavior is not inferred.",
+          "No independent live-game verification is claimed.",
+          "The MyTower audit notes 11 Tower Hub-only rows but does not provide a complete row-level join or enumerate their values."
+        ]
+      }
+    },
+    "reviewDecision": {
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-09",
+      "note": "NEW_CANDIDATE — records the current community page's aggregate catalogue count; it does not assert that all 332 are present in the pinned SDK catalog.",
+      "canonical": {
+        "claimId": "CLM-D14-TOWERHUB-RELIC-COUNT-2026-11-27",
+        "domain": "relics",
+        "subject": "relic.catalog.totalCount.towerhub-v29.2.1",
+        "claim": "Tower Hub's Relics system page, last verified 2026-11-27 and labeled v29.2.1, reports 332 total relics across its listed acquisition sources.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "The page states that its Total Bonuses table sums every relic as of v29.2.1 and identifies the collection as 332 relics.",
+        "relatedClaims": [],
+        "relationships": [],
+        "limitations": [
+          "Tower Hub is a community reference, not developer-official; the claim records what the cited page reports.",
+          "Page-version and last-verified dates are preserved as displayed; later game behavior is not inferred.",
+          "No independent live-game verification is claimed.",
+          "The MyTower audit notes 11 Tower Hub-only rows but does not provide a complete row-level join or enumerate their values."
+        ]
+      }
+    }
+  }
+}
