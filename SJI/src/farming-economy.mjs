@@ -19,7 +19,7 @@ function summarize(values) {
   };
 }
 
-export function calculateFarmingEconomy(history, { forecast = null } = {}) {
+export function calculateFarmingEconomy(history, { forecast = null, evidenceSources = [] } = {}) {
   const runs = Array.isArray(history) ? history : [];
   const eligibleRuns = [];
   const excludedRuns = [];
@@ -36,6 +36,11 @@ export function calculateFarmingEconomy(history, { forecast = null } = {}) {
       excludedRuns.push({ runId, reason: "run_type_missing_or_unclassified" });
       continue;
     }
+    const runSource = evidenceSources.find(source => source?.ref === run?.provenanceRef);
+    if (!runSource || runSource.owner !== "SJI" || !["verified", "supported"].includes(runSource.status)) {
+      excludedRuns.push({ runId, reason: "battle_history_provenance_unresolved" });
+      continue;
+    }
     if (typeof run.coinsEarned !== "number" || !Number.isFinite(run.coinsEarned) || run.coinsEarned < 0) {
       excludedRuns.push({ runId, reason: "coins_earned_missing_or_invalid" });
       continue;
@@ -49,6 +54,7 @@ export function calculateFarmingEconomy(history, { forecast = null } = {}) {
       runId,
       tier: run.tier ?? null,
       observedAt: run.observedAt ?? null,
+      evidenceRef: run.provenanceRef,
       coinsEarned: run.coinsEarned,
       realTimeSeconds: run.realTimeSeconds,
       coinsPerHour: run.coinsEarned / run.realTimeSeconds * 3600
