@@ -689,3 +689,18 @@ Domain 09 — Modules has now been re-reviewed, populated where evidence permits
 - **Persistence:** all 11 claim files fetched from branch `GKB`; D10 claim count now `182`. Publisher branch HEAD at verification: `b54b34c16e352e7a8a5b4d523e65c91fc98b74a0`.
 - **Selector cleanup:** completed batch remains in append-only history; active selector reset to null. Cleanup commit: `9584b5ba4db654c05fb06d5a751161d99613bf18`.
 - **Open source discrepancies:** Critical Chance mastery label (MyTower “Super Critical Chance” vs SDK/Tower Hub “Slow Attack”); Intro Sprint and Wave Accelerator cumulative copy/Gem progression differs from SDK/Tower Hub reference progression. Preserve both sources pending version-matched evidence.
+
+
+### Domain 10 batch — Tower Hub card reference data — 2026-12-08
+
+- **Batch:** `d10-towerhub-card-reference-2026-12-08`; four claims approved and published:
+  - `CLM-D10-TOWERHUB-CARD-MASTERY-COSTS-001` — 32 card mastery-stone costs.
+  - `CLM-D10-TOWERHUB-MASTERY-LAB-COSTS-001` — nine shared Mastery Lab time/coin rows.
+  - `CLM-D10-TOWERHUB-CELLS-CARD-DETAIL-001` — Cells card unlock and effect/mastery values.
+  - `CLM-D10-TOWERHUB-CARD-SLOT-ECONOMICS-001` — card pull and slot economics.
+- **Verification status:** all four remain `EXTERNAL-UNVERIFIED`; the source is an unofficial community reference. The older 31-card HTML snapshot and newer 32-card indexed result are preserved as separate source versions.
+- **Pipeline:** publisher run `48102726357` SUCCESS; created 4, skipped 0, rejected 0, exact semantic duplicates rejected 0. Pre-ingestion duplicate guard, reviewed-source normalizer, canonical publisher, persisted-claim checks and `npm run validate:gkb` passed.
+- **Canonical integrity audit:** `PASSED_WITH_WARNINGS`, errors 0, warnings 7,676, info 5,200; repository audit source count 5,459.
+- **Persistence:** all four claim files fetched from branch `GKB`; D10 claim count now `186`; total canonical claim files `5459`. Publisher commit: `be8c5d0493465e6a011f764913ff3793315e1221`.
+- **Selector cleanup:** completed batch remains in append-only history; active selector reset to null. Cleanup commit: `050185dc3d328bca48e235ea1f42a84c54e2087b`.
+- **Cross-source reconciliation:** all 32 Tower Hub mastery-stone costs match the pinned SDK cost map (including the Package Chance / Recovery Package Chance alias); the nine Tower Hub lab-time rows match the SDK's day values, while coin costs are not present in the pinned SDK source; Cells card data matches the SDK template and adds the Tier 4 Wave 40 unlock statement.
