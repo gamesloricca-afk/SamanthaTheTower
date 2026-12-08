@@ -26,8 +26,8 @@
 | Tower Hub Coin Bonus level 1–10 cost transcription (10) | COMPLETE |
 | Formula-derived enhancement multiplier recalculation (1,040) | COMPLETE |
 | SDK Coin Bonus costs and cumulative totals, levels 11–300 (290) | COMPLETE |
-| Manual semantic review | OPEN — 384 pending; 602 additional claims source-text checked or qualified |
-| Milestones evidence snapshot revalidation | OPEN — 377 flagged; claims 0047–0050, 0076–0090, 0485–0500, and 0956–0962 revalidated |
+| Manual semantic review | OPEN — 382 pending; 604 current-source match / qualification / drift dispositions recorded |
+| Milestones evidence snapshot revalidation | OPEN — 384 flagged; claims 0047–0050, 0076–0090, and 0485–0500 revalidated; 0956–0962 already used the current snapshot |
 | Exact duplicate owner disposition (0230/0231) | OPEN |
 | Same-subject source-scope disposition (0026/0061) | OPEN |
 | Missing sourceRecord envelope follow-up (0367–0370) | OPEN — 4 records |
@@ -40,7 +40,7 @@ Twenty claims were compared with current Currency and Cash pages. Elite Cell enh
 
 ## Latest review block — 0921–0980
 
-Sixty claims were checked against current Currency, Milestones, and Profile pages. Fifty-nine matched current source text; claim 0970's v26.0 introduction detail is not confirmed by the current Profile page. Milestones claims 0956–0962 were revalidated against the current page.
+Sixty claims were checked against current Currency, Milestones, and Profile pages. Fifty-nine matched current source text; claim 0970's v26.0 introduction detail is not confirmed by the current Profile page. Milestones claims 0956–0962 already cited the current 2026-11-19 snapshot, so they were not counted as stale-snapshot revalidations.
 
 ## Latest review block — 0861–0920
 
