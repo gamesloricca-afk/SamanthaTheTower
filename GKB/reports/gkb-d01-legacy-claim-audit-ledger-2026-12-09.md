@@ -78,6 +78,7 @@ Missing `sourceVersion`, `publicationDate`, and `applicableGameVersion` are dist
 | Dissonance and Events detail claims 0801–0860 | 60 | All 60 claim texts match current Dissonance and Events pages, including exceptions, formulas, tables, shop, and relic rules |
 | Event, Gems, Cash, Coins, and Power Stones claims 0861–0920 | 60 | 58 claim texts match current sources; claims 0914–0915 are contradicted by the current Coin Bonus cap and require owner disposition |
 | Power Stones, Medals, Elite Cells, Bits, Milestones, and Profile claims 0921–0980 | 60 | 59 current-source matches; claim 0970 retains an unconfirmed v26.0 introduction detail; Milestones claims 0956–0962 revalidated |
+| Elite Cell, Coin Bonus level 1–10, and Cash enemy-value claims 0981–1000 | 20 | All 20 values/claims match the current Currency and Cash tables |
 | Coin Bonus table costs, levels 1–10 (1291–1300) | 10 | Values and cumulative totals match the cited Tower Hub table |
 | Formula-derived enhancement multipliers | 1,040 | All recalculated values match the stated 1.00x base plus 0.01x per level |
 | SDK Coin Bonus costs, levels 11–300 (2051–2340) | 290 | Every per-level cost and cumulative sum matches the pinned SDK data file |
@@ -161,6 +162,12 @@ Sixty claims were checked against current Currency, Milestones, and Profile page
 
 Sources: Currency https://www.tower-hub.com/wiki/currency/currency (last verified 2026-11-01; lines 94–125 and 126–156); Milestones https://www.tower-hub.com/wiki/guide/milestones (last verified 2026-11-19; lines 9–13, 26–32, 155–160); Profile https://www.tower-hub.com/wiki/system/profile (last verified 2026-07-29; lines 10–30).
 
+### 4.11 Current-source review — claims 0981–1000
+
+Twenty claims were compared with the current Currency and Cash pages. Claims 0981–0985 match the Tier 21 Elite Cell average and Cells/Kill enhancement unlock/increment statements. Claims 0986–0995 match the current Coin Bonus level 1–10 table (1.01x through 1.10x). Claims 0996–1000 match the current enemy base Cash value table for waves 1–9 through wave 40.
+
+Sources: Currency https://www.tower-hub.com/wiki/currency/currency (last verified 2026-11-01; lines 106–125 and 73–85); Cash https://www.tower-hub.com/wiki/currency/currency-cash (last verified 2026-11-01; lines 30–45).
+
 ## 5. Source drift and record-level exceptions
 
 ### 5.1 Milestones snapshot freshness
@@ -208,7 +215,7 @@ All 2,340 canonical records have now received structural and provenance-field in
 
 | Follow-up | Count |
 |---|---:|
-| Manual semantic review still pending | 404 |
+| Manual semantic review still pending | 384 |
 | Milestones source-snapshot revalidation required | 377 |
 | Missing `sourceRecord` envelope | 4 |
 | Current-source drift owner review (claims 0062, 0914, 0915) | 3 |
