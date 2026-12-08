@@ -15467,8 +15467,272 @@
           }
         }
       ]
+    },
+    {
+      "domainNumber": 16,
+      "domainId": "economy-and-progression",
+      "key": "d16-mytower-economy-reconciliation-2026-12-09",
+      "publishAuthorization": {
+        "format": "SAMANTHA_GKB_EXPLICIT_PUBLISH_AUTHORIZATION",
+        "formatVersion": 1,
+        "repository": "gamesloricca-afk/SamanthaTheTower",
+        "branch": "GKB",
+        "baseCommit": "49a46eaef3c927fd2b8c6d2a266de1c75bb7a71b",
+        "batchKey": "d16-mytower-economy-reconciliation-2026-12-09",
+        "claimCount": 5,
+        "claimIds": [
+          "CLM-D16-MYTOWER-AD-GEM-REWARDS-001",
+          "CLM-D16-MYTOWER-DAILY-MISSION-COIN-REWARDS-001",
+          "CLM-D16-MYTOWER-MYTHIC-KEY-SOURCE-001",
+          "CLM-D16-MYTOWER-GUILD-STORE-CURRENCY-OFFERS-001",
+          "CLM-D16-MYTOWER-FETCH-COIN-FIND-001"
+        ],
+        "authorizationNote": "User-directed continuation of Domain 16 reconciliation. Publish only these five subject-level MyTower.app Economy Help source reports through the existing reviewed-source normalizer, duplicate guard, canonical publisher and complete GKB validator. All remain COMMUNITY / EXTERNAL-UNVERIFIED. Explicit ad-gem, Daily Mission coin and Mythic-key discrepancies are retained without selecting a winning source. Exact duplicates and cross-domain material are not re-imported."
+      },
+      "records": [
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "MyTower.app — Economy Help",
+              "sourceReference": "https://mytower.app/help/economy; https://github.com/gamesloricca-afk/SamanthaTheTower/blob/45c4992d5e696796e239b744304cb8472d8afba2/MyTower.App/Files/Economy.md",
+              "sourceVersion": "MyTower.App/Files/Economy.md at TestAccount commit 45c4992d5e696796e239b744304cb8472d8afba2; blob 9b74a41fe6b68b6e4f1812a1edac33dc79fc3f43; page publication date and applicable game version not stated.",
+              "retrievedAt": "2026-12-09",
+              "publicationDate": null,
+              "evidence": "MyTower.App/Files/Economy.md, section “Gems”: 6 gems per ad claim, at most 60 claims/day, plus a once-a-day 20-gem ad; Disable Ads makes claims instant; Ad Gem Stacking banks claims between check-ins and does not raise claim value.",
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official; this claim records the page's report and is not independent verification of live-game behavior.",
+                "The Help page does not state an applicable game release or publication date; do not infer either from the SDK package version.",
+                "The source is a community-authored explanatory reference; preserve its wording and scope rather than treating it as official implementation evidence.",
+                "The SDK claims are pinned to thetowersdk@0.14.1, commit 9a95672578fa064d71ddd54fad2ce5027a310b3a. Their source context does not establish current live-game behavior."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-09",
+            "note": "CONFLICT — preserve the MyTower report separately. Canonical SDK claims CLM-D16-SDK-043/044 report 2 gems per advert and a 15-minute cooldown; D01 claim GKB-GAME-FUNDAMENTALS-0064 reports 5 Gems approximately every 10 minutes. These differing values and schedules remain unresolved; no source is selected.",
+            "canonical": {
+              "claimId": "CLM-D16-MYTOWER-AD-GEM-REWARDS-001",
+              "domain": "economy-and-progression",
+              "subject": "currency.gems.ad-reward.mytower",
+              "claim": "The MyTower.app Economy Help page reports that ad claims award 6 Gems each, up to 60 claims per day, plus a separate once-daily 20-Gem ad. It reports that Disable Ads makes claims instant and that the Vault's Ad Gem Stacking banks claims between check-ins without increasing their value.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower.App/Files/Economy.md, section “Gems”: 6 gems per ad claim, at most 60 claims/day, plus a once-a-day 20-gem ad; Disable Ads makes claims instant; Ad Gem Stacking banks claims between check-ins and does not raise claim value.",
+              "relatedClaims": [
+                "CLM-D16-SDK-043",
+                "CLM-D16-SDK-044",
+                "GKB-GAME-FUNDAMENTALS-0064"
+              ],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official; this claim records the page's report and is not independent verification of live-game behavior.",
+                "The Help page does not state an applicable game release or publication date; do not infer either from the SDK package version.",
+                "The source is a community-authored explanatory reference; preserve its wording and scope rather than treating it as official implementation evidence.",
+                "The SDK claims are pinned to thetowersdk@0.14.1, commit 9a95672578fa064d71ddd54fad2ce5027a310b3a. Their source context does not establish current live-game behavior."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "MyTower.app — Economy Help",
+              "sourceReference": "https://mytower.app/help/economy; https://github.com/gamesloricca-afk/SamanthaTheTower/blob/45c4992d5e696796e239b744304cb8472d8afba2/MyTower.App/Files/Economy.md",
+              "sourceVersion": "MyTower.App/Files/Economy.md at TestAccount commit 45c4992d5e696796e239b744304cb8472d8afba2; blob 9b74a41fe6b68b6e4f1812a1edac33dc79fc3f43; page publication date and applicable game version not stated.",
+              "retrievedAt": "2026-12-09",
+              "publicationDate": null,
+              "evidence": "MyTower.App/Files/Economy.md, section “Daily missions and guilds”: mission coins follow the highest tier reached, with no multiplier; 10 billion at T22, 50 billion at T23 and 100 billion at T24.",
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official; this claim records the page's report and is not independent verification of live-game behavior.",
+                "The Help page does not state an applicable game release or publication date; do not infer either from the SDK package version.",
+                "The source is a community-authored explanatory reference; preserve its wording and scope rather than treating it as official implementation evidence.",
+                "The SDK comparison is a third-party catalog table at commit 9a95672578fa064d71ddd54fad2ce5027a310b3a, not independent verification of live-game behavior. The current D01 per-mission canonical table only covers T1–T10."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-09",
+            "note": "CONFLICT — retain this MyTower source report separately. The pinned TheTowerSDK 0.14.1 daily-mission reward table in src/data/daily-missions/data.ts records 3.25B / 5B / 7.5B at T22 / T23 / T24. The reward values and their unit/context are unresolved; no source winner is selected.",
+            "canonical": {
+              "claimId": "CLM-D16-MYTOWER-DAILY-MISSION-COIN-REWARDS-001",
+              "domain": "economy-and-progression",
+              "subject": "economy.dailyMission.coinsByHighestTier.mytower",
+              "claim": "The MyTower.app Economy Help page reports that Daily Mission coin rewards use the highest tier reached, not the tier currently played, and are not multiplied: 10 billion coins at T22, 50 billion at T23 and 100 billion at T24.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower.App/Files/Economy.md, section “Daily missions and guilds”: mission coins follow the highest tier reached, with no multiplier; 10 billion at T22, 50 billion at T23 and 100 billion at T24.",
+              "relatedClaims": [],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official; this claim records the page's report and is not independent verification of live-game behavior.",
+                "The Help page does not state an applicable game release or publication date; do not infer either from the SDK package version.",
+                "The source is a community-authored explanatory reference; preserve its wording and scope rather than treating it as official implementation evidence.",
+                "The SDK comparison is a third-party catalog table at commit 9a95672578fa064d71ddd54fad2ce5027a310b3a, not independent verification of live-game behavior. The current D01 per-mission canonical table only covers T1–T10."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "MyTower.app — Economy Help",
+              "sourceReference": "https://mytower.app/help/economy; https://github.com/gamesloricca-afk/SamanthaTheTower/blob/45c4992d5e696796e239b744304cb8472d8afba2/MyTower.App/Files/Economy.md",
+              "sourceVersion": "MyTower.App/Files/Economy.md at TestAccount commit 45c4992d5e696796e239b744304cb8472d8afba2; blob 9b74a41fe6b68b6e4f1812a1edac33dc79fc3f43; page publication date and applicable game version not stated.",
+              "retrievedAt": "2026-12-09",
+              "publicationDate": null,
+              "evidence": "MyTower.App/Files/Economy.md, section “Medals, stones, keys and bits”: Keys are reported as coming from Legend and Mythic tournaments and being spent on the Vault.",
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official; this claim records the page's report and is not independent verification of live-game behavior.",
+                "The Help page does not state an applicable game release or publication date; do not infer either from the SDK package version.",
+                "The source is a community-authored explanatory reference; preserve its wording and scope rather than treating it as official implementation evidence.",
+                "This claim does not assert that Mythic awards are currently active or that either source is authoritative."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-09",
+            "note": "CONFLICT / SAME_SUBJECT_REVIEW — preserve the MyTower source statement as a separate report. TheTowerSDK 0.14.1 currency model and existing Tower Hub canonical claims describe keys as tournament/Legend-only; the additional Mythic route is not reconciled.",
+            "canonical": {
+              "claimId": "CLM-D16-MYTOWER-MYTHIC-KEY-SOURCE-001",
+              "domain": "economy-and-progression",
+              "subject": "currency.keys.mythicTournamentSource.mytower",
+              "claim": "The MyTower.app Economy Help page reports that Keys are earned from Legend and Mythic tournaments only and are spent in the Vault.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower.App/Files/Economy.md, section “Medals, stones, keys and bits”: Keys are reported as coming from Legend and Mythic tournaments and being spent on the Vault.",
+              "relatedClaims": [
+                "GKB-ECONOMY-PROGRESSION-0004",
+                "GKB-GAME-FUNDAMENTALS-0034",
+                "GKB-GAME-FUNDAMENTALS-0093"
+              ],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official; this claim records the page's report and is not independent verification of live-game behavior.",
+                "The Help page does not state an applicable game release or publication date; do not infer either from the SDK package version.",
+                "The source is a community-authored explanatory reference; preserve its wording and scope rather than treating it as official implementation evidence.",
+                "This claim does not assert that Mythic awards are currently active or that either source is authoritative."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "MyTower.app — Economy Help",
+              "sourceReference": "https://mytower.app/help/economy; https://github.com/gamesloricca-afk/SamanthaTheTower/blob/45c4992d5e696796e239b744304cb8472d8afba2/MyTower.App/Files/Economy.md",
+              "sourceVersion": "MyTower.App/Files/Economy.md at TestAccount commit 45c4992d5e696796e239b744304cb8472d8afba2; blob 9b74a41fe6b68b6e4f1812a1edac33dc79fc3f43; page publication date and applicable game version not stated.",
+              "retrievedAt": "2026-12-09",
+              "publicationDate": null,
+              "evidence": "MyTower.App/Files/Economy.md, section “Daily missions and guilds”: the guild store sells gems, module shards, cells and bits for tokens.",
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official; this claim records the page's report and is not independent verification of live-game behavior.",
+                "The Help page does not state an applicable game release or publication date; do not infer either from the SDK package version.",
+                "The source is a community-authored explanatory reference; preserve its wording and scope rather than treating it as official implementation evidence.",
+                "The page does not provide item prices, purchase limits or a full store rotation; none are inferred."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-09",
+            "note": "SAME_SUBJECT_REVIEW — the existing canonical D01 claims already record Guild Tokens being spent in the Guild Shop and Bits being available there; this MyTower claim preserves the additional source-reported purchase categories without duplicating the weekly chest thresholds, eight-week season duration or 5:1 leftover-token conversion.",
+            "canonical": {
+              "claimId": "CLM-D16-MYTOWER-GUILD-STORE-CURRENCY-OFFERS-001",
+              "domain": "economy-and-progression",
+              "subject": "guild.store.currencyOffers.mytower",
+              "claim": "The MyTower.app Economy Help page reports that the Guild Store spends Guild Tokens on Gems, Module Shards, Cells and Bits.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower.App/Files/Economy.md, section “Daily missions and guilds”: the guild store sells gems, module shards, cells and bits for tokens.",
+              "relatedClaims": [
+                "GKB-GAME-FUNDAMENTALS-0075",
+                "GKB-GAME-FUNDAMENTALS-0943"
+              ],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official; this claim records the page's report and is not independent verification of live-game behavior.",
+                "The Help page does not state an applicable game release or publication date; do not infer either from the SDK package version.",
+                "The source is a community-authored explanatory reference; preserve its wording and scope rather than treating it as official implementation evidence.",
+                "The page does not provide item prices, purchase limits or a full store rotation; none are inferred."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "MyTower.app — Economy Help",
+              "sourceReference": "https://mytower.app/help/economy; https://github.com/gamesloricca-afk/SamanthaTheTower/blob/45c4992d5e696796e239b744304cb8472d8afba2/MyTower.App/Files/Economy.md",
+              "sourceVersion": "MyTower.App/Files/Economy.md at TestAccount commit 45c4992d5e696796e239b744304cb8472d8afba2; blob 9b74a41fe6b68b6e4f1812a1edac33dc79fc3f43; page publication date and applicable game version not stated.",
+              "retrievedAt": "2026-12-09",
+              "publicationDate": null,
+              "evidence": "MyTower.App/Files/Economy.md, section “Guardian income”: Fetch coin finds use the lesser of run coins so far per real second and 0.2% of coins per minute over the previous five real minutes (excluding Fetch's own coins), at least 1; no bonus applies; no payout during Intro Sprint.",
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official; this claim records the page's report and is not independent verification of live-game behavior.",
+                "The Help page does not state an applicable game release or publication date; do not infer either from the SDK package version.",
+                "The source is a community-authored explanatory reference; preserve its wording and scope rather than treating it as official implementation evidence.",
+                "The SDK comparison is src/mechanics/resource-drops/coin-fetch.ts at pinned commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; it estimates using run coin total divided by run duration and expected coin procs, rather than the rolling five-minute expression."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-09",
+            "note": "NEW_CANDIDATE — D16 coin-income effect of Fetch. Fetch reward odds, daily caps and chip mechanics remain routed to Guardians (D12). The SDK coin-fetch estimator uses a 0.2% run-CPM approximation; it is not treated as the same exact formula.",
+            "canonical": {
+              "claimId": "CLM-D16-MYTOWER-FETCH-COIN-FIND-001",
+              "domain": "economy-and-progression",
+              "subject": "economy.fetch.coinFindPayout.mytower",
+              "claim": "The MyTower.app Economy Help page reports that a Fetch coin find pays the lesser of (a) the run's coins earned so far per real second and (b) 0.2% of the coins per minute earned over the last five real minutes, excluding Fetch's own coins; the payout is at least 1 coin, is not multiplied by bonuses, and is zero during Intro Sprint.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower.App/Files/Economy.md, section “Guardian income”: Fetch coin finds use the lesser of run coins so far per real second and 0.2% of coins per minute over the previous five real minutes (excluding Fetch's own coins), at least 1; no bonus applies; no payout during Intro Sprint.",
+              "relatedClaims": [
+                "CLM-D16-SDK-035",
+                "GKB-GAME-FUNDAMENTALS-0804",
+                "GKB-GAME-FUNDAMENTALS-0805"
+              ],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official; this claim records the page's report and is not independent verification of live-game behavior.",
+                "The Help page does not state an applicable game release or publication date; do not infer either from the SDK package version.",
+                "The source is a community-authored explanatory reference; preserve its wording and scope rather than treating it as official implementation evidence.",
+                "The SDK comparison is src/mechanics/resource-drops/coin-fetch.ts at pinned commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; it estimates using run coin total divided by run duration and expected coin procs, rather than the rolling five-minute expression."
+              ]
+            }
+          }
+        }
+      ]
     }
   ],
-  "authorizationRevision": 34,
-  "activePublishBatchKey": null
+  "authorizationRevision": 35,
+  "activePublishBatchKey": "d16-mytower-economy-reconciliation-2026-12-09"
 }
