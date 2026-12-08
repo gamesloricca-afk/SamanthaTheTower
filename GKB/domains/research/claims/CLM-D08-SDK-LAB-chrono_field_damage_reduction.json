@@ -32,7 +32,22 @@
     }
   ],
   "relatedClaims": [],
-  "relationships": [],
+  "relationships": [
+    {
+      "type": "GATES",
+      "targetClaimId": "CLM-D08-SDK-LAB-chrono_field_reduction",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "sourceName": "Tower Hub — Chrono Field",
+      "sourceReference": "https://www.tower-hub.com/wiki/uw/chrono-field",
+      "sourceVersion": "Page last verified 2026-11-01; applicable game version not stated",
+      "retrievedAt": "2026-12-09",
+      "evidence": "Tower Hub states that finishing Chrono Field Damage Reduction unlocks Chrono Field Reduction %.",
+      "limitations": [
+        "Source-reported dependency only; no independent live-game test was inspected.",
+        "The relationship is scoped to the cited page and its stated context."
+      ]
+    }
+  ],
   "limitations": [
     "This claim records a pinned third-party SDK data-catalog entry; it is not independent proof of live-game behavior.",
     "The complete raw catalog record and source index are preserved in sourceRecord.",
