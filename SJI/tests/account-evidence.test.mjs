@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { extractMappedFacts, reconcileDeclaredValue, reconcileCfDuration } from "../src/account-evidence.mjs";
+import { extractMappedFacts, reconcileDeclaredValue, reconcileCfDuration, adaptTheTowerSdkOfficialExport } from "../src/account-evidence.mjs";
 import { calculateFarmingEconomy } from "../src/farming-economy.mjs";
 
 test("mapped extraction preserves zero, null, missing, and original unknown fields", () => {
@@ -93,4 +93,56 @@ test("tier comparison is explicit and forecast remains separate from measured hi
   assert.equal(result.historical.median,150);
   assert.equal(result.forecast.status,"separate_forecast_input");
   assert.equal(result.forecast.value.coinsPerHour,500);
+});
+
+test("official TowerSDK export adapter maps exact BattleHistory fields and excludes stale list capacity", () => {
+  const adapted = adaptTheTowerSdkOfficialExport({
+    versionNumber:39,
+    coins:900,
+    battleHistory:{
+      _size:3,
+      _items:[
+        {tier:10,isTournament:false,coinsEarnedThisRound:1000,realTimeThisRound:3600,battleDate:"2026-12-01T00:00:00Z"},
+        {tier:10,isTournament:false,coinsEarned:3000,realTime:7200,battleDate:"2026-12-02T00:00:00Z"},
+        {tier:11,isTournament:true,coinsEarnedThisRound:9000,realTimeThisRound:3600},
+        {tier:99,isTournament:false,coinsEarnedThisRound:999999,realTimeThisRound:3600}
+      ]
+    }
+  },{snapshotRef:"SJI:fixture:official-export"});
+  assert.equal(adapted.status,"adapted");
+  assert.equal(adapted.saveFormatVersion,"39");
+  assert.equal(adapted.battleRunCount,3);
+  assert.deepEqual(adapted.history.map(x=>x.runType),["FARMING","FARMING","TOURNAMENT"]);
+  assert.equal(adapted.history[0].coinsEarned,1000);
+  assert.equal(adapted.history[0].realTimeSeconds,3600);
+  assert.equal(adapted.history[1].coinsEarned,3000);
+  assert.equal(adapted.history[1].realTimeSeconds,7200);
+  assert.equal(adapted.accountFacts[0].value,900);
+  assert.equal(adapted.accountFacts[1].state,"missing");
+  assert.equal(adapted.rawPreserved,true);
+  const economy = calculateFarmingEconomy(adapted.history,{evidenceSources:adapted.evidenceSources});
+  assert.equal(economy.historical.sampleCount,2);
+  assert.equal(economy.historical.median,1250);
+  assert.equal(economy.historical.excludedRunCount,1);
+});
+
+test("official export adapter fails closed when serialized BattleHistory size is absent", () => {
+  const adapted = adaptTheTowerSdkOfficialExport({
+    versionNumber:39,
+    battleHistory:{_items:[{tier:10,isTournament:false,coinsEarned:100,realTime:3600}]}
+  });
+  assert.equal(adapted.status,"indeterminate");
+  assert.equal(adapted.reason,"battle_history_live_size_missing_or_invalid");
+  assert.equal(adapted.history.length,0);
+});
+
+test("official export adapter does not assume an unclassified run is farming", () => {
+  const adapted = adaptTheTowerSdkOfficialExport({
+    versionNumber:39,
+    battleHistory:[{tier:10,coinsEarned:100,realTime:3600}]
+  });
+  assert.equal(adapted.history[0].runType,"UNKNOWN");
+  const economy = calculateFarmingEconomy(adapted.history,{evidenceSources:adapted.evidenceSources});
+  assert.equal(economy.historical.sampleCount,0);
+  assert.equal(economy.historical.excludedRuns[0].reason,"run_type_missing_or_unclassified");
 });
