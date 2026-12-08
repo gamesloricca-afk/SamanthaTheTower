@@ -71,6 +71,7 @@ Missing `sourceVersion`, `publicationDate`, and `applicableGameVersion` are dist
 | Gameplay, Game Speed, Tiers, and Milestones claims 0013–0052 | 40 | All 40 claim texts checked against current retrieved source text; qualifications retained for 0026 and 0046; Milestones snapshot revalidated for 0047–0050 |
 | Game Speed, Currency, Shards, Cash, Milestones, and Tournaments claims 0053–0100 | 48 | 46 source-text matches including one scope-qualified match; 0061 remains a source-scope review item; 0062 is contradicted by the current page and requires owner disposition; Milestones snapshot revalidated for 0076–0090 |
 | Milestones totals/reward patterns and Copper tournament rewards, claims 0485–0520 | 36 | All 36 claim texts match current source tables and descriptions; 16 Milestones records revalidated against the current page |
+| Silver, Gold, Platinum, Champion, and Legend tournament reward claims 0521–0620 | 100 | All 100 values match the current Tower Hub tournament reward tables |
 | Coin Bonus table costs, levels 1–10 (1291–1300) | 10 | Values and cumulative totals match the cited Tower Hub table |
 | Formula-derived enhancement multipliers | 1,040 | All recalculated values match the stated 1.00x base plus 0.01x per level |
 | SDK Coin Bonus costs, levels 11–300 (2051–2340) | 290 | Every per-level cost and cumulative sum matches the pinned SDK data file |
@@ -111,6 +112,12 @@ Thirty-six claims were compared with current source content. Claims 0485–0500 
 Claims 0501–0520 match the current Copper tournament reward table for ranks 1–30, including the Gems and Power Stones values for each rank band. The Tournaments page currently identifies itself as last verified 2026-11-01.
 
 Sources: Milestones https://www.tower-hub.com/wiki/guide/milestones (last verified 2026-11-19; totals lines 34–40, Tier 1–3 lines 41–55, Tier 19–24 tables lines 137–172); Tournaments https://www.tower-hub.com/wiki/system/tournaments (last verified 2026-11-01; Copper reward table lines 77–95).
+
+### 4.4 Current-source review — claims 0521–0620
+
+One hundred claim records were checked against the current Silver, Gold, Platinum, Champion, and Legend tournament reward tables. Gems and Power Stones matched for all 80 claims covering Silver through Champion. The 20 Legend claims checked also match the current Gems, Power Stones, and Keys rows, including the key payouts for ranks 1 through 10 and the partial rank 11–12 row represented in this ID block.
+
+Source: https://www.tower-hub.com/wiki/system/tournaments (page last verified 2026-11-01; Silver through Legend reward tables lines 96–173).
 
 ## 5. Source drift and record-level exceptions
 
@@ -155,7 +162,7 @@ All 2,340 canonical records have now received structural and provenance-field in
 
 | Follow-up | Count |
 |---|---:|
-| Manual semantic review still pending | 862 |
+| Manual semantic review still pending | 762 |
 | Milestones source-snapshot revalidation required | 384 |
 | Missing `sourceRecord` envelope | 4 |
 | Current-source drift owner review (claim 0062) | 1 |
