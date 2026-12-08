@@ -108,7 +108,7 @@ D09 has been reviewed, populated where supported, validated, and its remaining g
 
 ## Closure refresh — 2026-12-08
 
-<badge> CLOSED WITH DOCUMENTED GAPS </badge>
+**Status: CLOSED WITH DOCUMENTED GAPS**
 
 The Domain 09 re-review is complete. The domain is closed with unresolved source positions preserved; no conflict has been silently resolved and no unsupported value has been marked VERIFIED.
 
