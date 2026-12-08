@@ -6254,8 +6254,497 @@
         "authorizedBy": "Repository owner via explicit integration instruction",
         "authorizedAt": "2026-12-08"
       }
+    },
+    {
+      "domainNumber": 9,
+      "domainId": "modules",
+      "key": "d09-mytower-help-module-interactions-2026-12-08",
+      "records": [
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "MyTower.app — Help: Ultimate Weapons",
+              "sourceReference": "https://mytower.app/help/ultimate-weapons",
+              "sourceVersion": "Indexed Help content rechecked 2026-12-05; applicable game version not stated",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-05",
+              "evidence": "MyTower Help lines 241 and 243, https://mytower.app/help/ultimate-weapons. The article says the initially hit enemy is not itself damaged by Chain Lightning unless Dimension Core is equipped; it also notes that if this is the only enemy present, the cast does nothing even with Dimension Core.",
+              "limitations": [
+                "The Help article's 60% and 5–20 stack range are third-party indexed descriptions, not independent game-code verification. The source does not provide the complete rarity-to-stack mapping in this excerpt. Do not infer other Chain Lightning behavior from this module statement.",
+                "MyTower.app is an independent fan-made reference, not developer-official; preserve visible linkback attribution."
+              ],
+              "repository": "gamesloricca-afk/SamanthaTheTower",
+              "branch": "TestAccount",
+              "commit": "ff783d9bdddfc98c0760ad68c7951e8fe75e9a7c",
+              "sourceFile": "MyTower.App/Help.md",
+              "sourceBlobSha": "89e951460ffbaa628633924de0a33d5799bb735d"
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "SAME_SUBJECT_REVIEW where the SDK or existing canonical record covers the same module concept: preserve this independent MyTower Help statement as a separate source assertion; do not merge or select a winning source. Source-specific detail and limitations are retained.",
+            "canonical": {
+              "claimId": "CLM-D09-MYTOWER-DIMENSION-CORE-HELP-001",
+              "domain": "modules",
+              "subject": "module.uniqueEffect.dimensionCore.chainLightningInteraction.mytower-help-2026-12-05",
+              "claim": "MyTower Help describes Dimension Core as giving each Chain Lightning cast a 60% chance to also strike the enemy hit by the triggering projectile. It doubles the Shock Chance and Shock Multiplier bonus and allows Shock stacks, with the stated stack range varying from 5 to 20 by rarity.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower Help lines 241 and 243, https://mytower.app/help/ultimate-weapons. The article says the initially hit enemy is not itself damaged by Chain Lightning unless Dimension Core is equipped; it also notes that if this is the only enemy present, the cast does nothing even with Dimension Core.",
+              "relatedClaims": [],
+              "relationships": [],
+              "limitations": [
+                "The Help article's 60% and 5–20 stack range are third-party indexed descriptions, not independent game-code verification. The source does not provide the complete rarity-to-stack mapping in this excerpt. Do not infer other Chain Lightning behavior from this module statement.",
+                "No live-game verification or applicable game version is established."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "MyTower.app — Help: Ultimate Weapons",
+              "sourceReference": "https://mytower.app/help/ultimate-weapons",
+              "sourceVersion": "Indexed Help content rechecked 2026-12-05; applicable game version not stated",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-05",
+              "evidence": "MyTower Help line 253, https://mytower.app/help/ultimate-weapons. The same Help article describes the module's targeting and in-flight missile redirection.",
+              "limitations": [
+                "The statement is an indexed third-party Help description, not independent game-code verification. The excerpt does not establish the complete rarity-to-timing table or every Smart Missile interaction.",
+                "MyTower.app is an independent fan-made reference, not developer-official; preserve visible linkback attribution."
+              ],
+              "repository": "gamesloricca-afk/SamanthaTheTower",
+              "branch": "TestAccount",
+              "commit": "ff783d9bdddfc98c0760ad68c7951e8fe75e9a7c",
+              "sourceFile": "MyTower.App/Help.md",
+              "sourceBlobSha": "89e951460ffbaa628633924de0a33d5799bb735d"
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "SAME_SUBJECT_REVIEW where the SDK or existing canonical record covers the same module concept: preserve this independent MyTower Help statement as a separate source assertion; do not merge or select a winning source. Source-specific detail and limitations are retained.",
+            "canonical": {
+              "claimId": "CLM-D09-MYTOWER-TACTICAL-BARRAGE-HELP-001",
+              "domain": "modules",
+              "subject": "module.uniqueEffect.tacticalBarrage.smartMissileHoming.mytower-help-2026-12-05",
+              "claim": "MyTower Help states that Tactical Barrage doubles the Smart Missile Radius and Missile Amplifier bonuses. Its periodic homing missile targets the enemy with the most Smart Missile hits; ties are resolved by target priority and then nearest distance. On impact, Smart Missiles already in flight switch to that target.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower Help line 253, https://mytower.app/help/ultimate-weapons. The same Help article describes the module's targeting and in-flight missile redirection.",
+              "relatedClaims": [],
+              "relationships": [],
+              "limitations": [
+                "The statement is an indexed third-party Help description, not independent game-code verification. The excerpt does not establish the complete rarity-to-timing table or every Smart Missile interaction.",
+                "No live-game verification or applicable game version is established."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "MyTower.app — Help: Ultimate Weapons",
+              "sourceReference": "https://mytower.app/help/ultimate-weapons",
+              "sourceVersion": "Indexed Help content rechecked 2026-12-05; applicable game version not stated",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-05",
+              "evidence": "MyTower Help lines 373 and 991, https://mytower.app/help/ultimate-weapons; the miss-resolution order is also shown at line 974.",
+              "limitations": [
+                "The Help article does not state the base miss probability, duration, or full trigger conditions in these excerpts. This is a third-party indexed description, not independent game-code verification.",
+                "MyTower.app is an independent fan-made reference, not developer-official; preserve visible linkback attribution."
+              ],
+              "repository": "gamesloricca-afk/SamanthaTheTower",
+              "branch": "TestAccount",
+              "commit": "ff783d9bdddfc98c0760ad68c7951e8fe75e9a7c",
+              "sourceFile": "MyTower.App/Help.md",
+              "sourceBlobSha": "89e951460ffbaa628633924de0a33d5799bb735d"
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "SAME_SUBJECT_REVIEW where the SDK or existing canonical record covers the same module concept: preserve this independent MyTower Help statement as a separate source assertion; do not merge or select a winning source. Source-specific detail and limitations are retained.",
+            "canonical": {
+              "claimId": "CLM-D09-MYTOWER-HARMONY-CONDUCTOR-HELP-001",
+              "domain": "modules",
+              "subject": "module.uniqueEffect.harmonyConductor.poisonedEnemyMiss.mytower-help-2026-12-05",
+              "claim": "MyTower Help states that Harmony Conductor can cause poisoned enemies to sometimes miss their attacks; the same Help article's defense summary says its chance is halved against Bosses.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower Help lines 373 and 991, https://mytower.app/help/ultimate-weapons; the miss-resolution order is also shown at line 974.",
+              "relatedClaims": [],
+              "relationships": [],
+              "limitations": [
+                "The Help article does not state the base miss probability, duration, or full trigger conditions in these excerpts. This is a third-party indexed description, not independent game-code verification.",
+                "No live-game verification or applicable game version is established."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "MyTower.app — Help: Ultimate Weapons",
+              "sourceReference": "https://mytower.app/help/ultimate-weapons",
+              "sourceVersion": "Indexed Help content rechecked 2026-12-05; applicable game version not stated",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-05",
+              "evidence": "MyTower Help lines 180 and 316, https://mytower.app/help/ultimate-weapons.",
+              "limitations": [
+                "The ×2–×15 range is preserved as the Help article's rarity-dependent display; the excerpt does not map each value to a specific rarity. This is not independent game-code verification.",
+                "MyTower.app is an independent fan-made reference, not developer-official; preserve visible linkback attribution."
+              ],
+              "repository": "gamesloricca-afk/SamanthaTheTower",
+              "branch": "TestAccount",
+              "commit": "ff783d9bdddfc98c0760ad68c7951e8fe75e9a7c",
+              "sourceFile": "MyTower.App/Help.md",
+              "sourceBlobSha": "89e951460ffbaa628633924de0a33d5799bb735d"
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "SAME_SUBJECT_REVIEW where the SDK or existing canonical record covers the same module concept: preserve this independent MyTower Help statement as a separate source assertion; do not merge or select a winning source. Source-specific detail and limitations are retained.",
+            "canonical": {
+              "claimId": "CLM-D09-MYTOWER-OM-CHIP-HELP-001",
+              "domain": "modules",
+              "subject": "module.uniqueEffect.omChip.spotlightBossLock.mytower-help-2026-12-05",
+              "claim": "MyTower Help states that Om Chip locks a Spotlight beam onto a spawned Boss until the Boss dies; nearby enemies receive additional damage, listed as ×2–×15 according to rarity.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower Help lines 180 and 316, https://mytower.app/help/ultimate-weapons.",
+              "relatedClaims": [],
+              "relationships": [],
+              "limitations": [
+                "The ×2–×15 range is preserved as the Help article's rarity-dependent display; the excerpt does not map each value to a specific rarity. This is not independent game-code verification.",
+                "No live-game verification or applicable game version is established."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "MyTower.app — Help: Ultimate Weapons",
+              "sourceReference": "https://mytower.app/help/ultimate-weapons",
+              "sourceVersion": "Indexed Help content rechecked 2026-12-05; applicable game version not stated",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-05",
+              "evidence": "MyTower Help lines 63, 299, and 1349, https://mytower.app/help/ultimate-weapons.",
+              "limitations": [
+                "The source excerpt does not provide a complete mapping from the four reduction amounts to rarity labels. The Poison Swamp exclusion is explicit; do not generalize the reduction to every timer. Third-party Help statement, not independent game-code verification.",
+                "MyTower.app is an independent fan-made reference, not developer-official; preserve visible linkback attribution."
+              ],
+              "repository": "gamesloricca-afk/SamanthaTheTower",
+              "branch": "TestAccount",
+              "commit": "ff783d9bdddfc98c0760ad68c7951e8fe75e9a7c",
+              "sourceFile": "MyTower.App/Help.md",
+              "sourceBlobSha": "89e951460ffbaa628633924de0a33d5799bb735d"
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "SAME_SUBJECT_REVIEW where the SDK or existing canonical record covers the same module concept: preserve this independent MyTower Help statement as a separate source assertion; do not merge or select a winning source. Source-specific detail and limitations are retained.",
+            "canonical": {
+              "claimId": "CLM-D09-MYTOWER-GALAXY-COMPRESSOR-HELP-001",
+              "domain": "modules",
+              "subject": "module.uniqueEffect.galaxyCompressor.recoveryPackageCooldownReduction.mytower-help-2026-12-05",
+              "claim": "MyTower Help states that collecting a Recovery Package reduces applicable cooldown timers by 10, 13, 17, or 20 seconds according to rarity. Poison Swamp is explicitly excluded. The Help article also states that The Dome timer is affected by Galaxy Compressor.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower Help lines 63, 299, and 1349, https://mytower.app/help/ultimate-weapons.",
+              "relatedClaims": [],
+              "relationships": [],
+              "limitations": [
+                "The source excerpt does not provide a complete mapping from the four reduction amounts to rarity labels. The Poison Swamp exclusion is explicit; do not generalize the reduction to every timer. Third-party Help statement, not independent game-code verification.",
+                "No live-game verification or applicable game version is established."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "MyTower.app — Help: Ultimate Weapons",
+              "sourceReference": "https://mytower.app/help/ultimate-weapons",
+              "sourceVersion": "Indexed Help content rechecked 2026-12-05; applicable game version not stated",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-05",
+              "evidence": "MyTower Help lines 185–187, 299, and 338, https://mytower.app/help/ultimate-weapons.",
+              "limitations": [
+                "This records the Help article's stated shared-timer model. The excerpt does not provide the full rarity-offset table or all state-transition edge cases. Third-party indexed description, not independent game-code verification.",
+                "MyTower.app is an independent fan-made reference, not developer-official; preserve visible linkback attribution."
+              ],
+              "repository": "gamesloricca-afk/SamanthaTheTower",
+              "branch": "TestAccount",
+              "commit": "ff783d9bdddfc98c0760ad68c7951e8fe75e9a7c",
+              "sourceFile": "MyTower.App/Help.md",
+              "sourceBlobSha": "89e951460ffbaa628633924de0a33d5799bb735d"
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "SAME_SUBJECT_REVIEW where the SDK or existing canonical record covers the same module concept: preserve this independent MyTower Help statement as a separate source assertion; do not merge or select a winning source. Source-specific detail and limitations are retained.",
+            "canonical": {
+              "claimId": "CLM-D09-MYTOWER-MULTIVERSE-NEXUS-HELP-001",
+              "domain": "modules",
+              "subject": "module.uniqueEffect.multiverseNexus.sharedCooldown.mytower-help-2026-12-05",
+              "claim": "MyTower Help states that Multiverse Nexus places Death Wave, Golden Tower, and Black Hole on a shared cooldown. Only unlocked and switched-on members are included. The shared cooldown is the rounded average of the active members' cooldowns plus a rarity offset. Turning one of the three on during a run recalculates and resets the shared timers for all three. Poison Swamp is not synchronized.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower Help lines 185–187, 299, and 338, https://mytower.app/help/ultimate-weapons.",
+              "relatedClaims": [],
+              "relationships": [],
+              "limitations": [
+                "This records the Help article's stated shared-timer model. The excerpt does not provide the full rarity-offset table or all state-transition edge cases. Third-party indexed description, not independent game-code verification.",
+                "No live-game verification or applicable game version is established."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "MyTower.app — Help: Ultimate Weapons",
+              "sourceReference": "https://mytower.app/help/ultimate-weapons",
+              "sourceVersion": "Indexed Help content rechecked 2026-12-05; applicable game version not stated",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-05",
+              "evidence": "MyTower Help line 282, https://mytower.app/help/ultimate-weapons.",
+              "limitations": [
+                "The excerpt does not state a spawn chance, mine count, rarity scaling, or placement timing. Preserve this statement separately from Magnetic Hook; no shared implementation is inferred.",
+                "MyTower.app is an independent fan-made reference, not developer-official; preserve visible linkback attribution."
+              ],
+              "repository": "gamesloricca-afk/SamanthaTheTower",
+              "branch": "TestAccount",
+              "commit": "ff783d9bdddfc98c0760ad68c7951e8fe75e9a7c",
+              "sourceFile": "MyTower.App/Help.md",
+              "sourceBlobSha": "89e951460ffbaa628633924de0a33d5799bb735d"
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "SAME_SUBJECT_REVIEW where the SDK or existing canonical record covers the same module concept: preserve this independent MyTower Help statement as a separate source assertion; do not merge or select a winning source. Source-specific detail and limitations are retained.",
+            "canonical": {
+              "claimId": "CLM-D09-MYTOWER-SPACE-DISPLACER-HELP-001",
+              "domain": "modules",
+              "subject": "module.uniqueEffect.spaceDisplacer.additionalInnerMines.mytower-help-2026-12-05",
+              "claim": "MyTower Help states that Space Displacer can place additional Inner Land Mines that use Inner Land Mines damage, even when the Inner Land Mines Ultimate Weapon is not unlocked.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower Help line 282, https://mytower.app/help/ultimate-weapons.",
+              "relatedClaims": [],
+              "relationships": [],
+              "limitations": [
+                "The excerpt does not state a spawn chance, mine count, rarity scaling, or placement timing. Preserve this statement separately from Magnetic Hook; no shared implementation is inferred.",
+                "No live-game verification or applicable game version is established."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "MyTower.app — Help: Ultimate Weapons",
+              "sourceReference": "https://mytower.app/help/ultimate-weapons",
+              "sourceVersion": "Indexed Help content rechecked 2026-12-05; applicable game version not stated",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-05",
+              "evidence": "MyTower Help line 282, https://mytower.app/help/ultimate-weapons.",
+              "limitations": [
+                "The excerpt does not state a spawn chance, mine count, rarity scaling, or placement timing. Preserve this statement separately from Space Displacer; no shared implementation is inferred.",
+                "MyTower.app is an independent fan-made reference, not developer-official; preserve visible linkback attribution."
+              ],
+              "repository": "gamesloricca-afk/SamanthaTheTower",
+              "branch": "TestAccount",
+              "commit": "ff783d9bdddfc98c0760ad68c7951e8fe75e9a7c",
+              "sourceFile": "MyTower.App/Help.md",
+              "sourceBlobSha": "89e951460ffbaa628633924de0a33d5799bb735d"
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "SAME_SUBJECT_REVIEW where the SDK or existing canonical record covers the same module concept: preserve this independent MyTower Help statement as a separate source assertion; do not merge or select a winning source. Source-specific detail and limitations are retained.",
+            "canonical": {
+              "claimId": "CLM-D09-MYTOWER-MAGNETIC-HOOK-HELP-001",
+              "domain": "modules",
+              "subject": "module.uniqueEffect.magneticHook.additionalInnerMines.mytower-help-2026-12-05",
+              "claim": "MyTower Help states that Magnetic Hook can place additional Inner Land Mines that use Inner Land Mines damage, even when the Inner Land Mines Ultimate Weapon is not unlocked.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower Help line 282, https://mytower.app/help/ultimate-weapons.",
+              "relatedClaims": [],
+              "relationships": [],
+              "limitations": [
+                "The excerpt does not state a spawn chance, mine count, rarity scaling, or placement timing. Preserve this statement separately from Space Displacer; no shared implementation is inferred.",
+                "No live-game verification or applicable game version is established."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "MyTower.app — Help: Ultimate Weapons",
+              "sourceReference": "https://mytower.app/help/ultimate-weapons",
+              "sourceVersion": "Indexed Help content rechecked 2026-12-05; applicable game version not stated",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-05",
+              "evidence": "MyTower Help line 777, https://mytower.app/help/ultimate-weapons.",
+              "limitations": [
+                "The claim is scoped to the Overcharge bolt described in that section. It is not a general claim about every projectile or enemy level. Third-party indexed Help description, not independent game-code verification.",
+                "MyTower.app is an independent fan-made reference, not developer-official; preserve visible linkback attribution."
+              ],
+              "repository": "gamesloricca-afk/SamanthaTheTower",
+              "branch": "TestAccount",
+              "commit": "ff783d9bdddfc98c0760ad68c7951e8fe75e9a7c",
+              "sourceFile": "MyTower.App/Help.md",
+              "sourceBlobSha": "89e951460ffbaa628633924de0a33d5799bb735d"
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "SAME_SUBJECT_REVIEW where the SDK or existing canonical record covers the same module concept: preserve this independent MyTower Help statement as a separate source assertion; do not merge or select a winning source. Source-specific detail and limitations are retained.",
+            "canonical": {
+              "claimId": "CLM-D09-MYTOWER-PULSAR-HARVESTER-HELP-001",
+              "domain": "modules",
+              "subject": "module.uniqueEffect.pulsarHarvester.overchargeBoltLeveldown.mytower-help-2026-12-05",
+              "claim": "In its Overcharge section, MyTower Help states that Pulsar Harvester is the only effect that lowers the Overcharge bolt itself; the bolt can fall below its wave-1 value, and later bolts grow from that lowered value. The same passage separately says Chain Thunder also reduces each bolt.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower Help line 777, https://mytower.app/help/ultimate-weapons.",
+              "relatedClaims": [],
+              "relationships": [],
+              "limitations": [
+                "The claim is scoped to the Overcharge bolt described in that section. It is not a general claim about every projectile or enemy level. Third-party indexed Help description, not independent game-code verification.",
+                "No live-game verification or applicable game version is established."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "MyTower.app — Help: Ultimate Weapons",
+              "sourceReference": "https://mytower.app/help/ultimate-weapons",
+              "sourceVersion": "Indexed Help content rechecked 2026-12-05; applicable game version not stated",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-05",
+              "evidence": "MyTower Help lines 15–21, https://mytower.app/help/ultimate-weapons. MyTower.App/Modules.md lines 60–64 summarizes the same Help ordering.",
+              "limitations": [
+                "This is the ordering stated by MyTower Help for the listed Ultimate Weapon upgrade calculations. It is not a complete Core substat catalogue or a universal ordering for unrelated stats. Third-party Help description, not independent game-code verification.",
+                "MyTower.app is an independent fan-made reference, not developer-official; preserve visible linkback attribution."
+              ],
+              "repository": "gamesloricca-afk/SamanthaTheTower",
+              "branch": "TestAccount",
+              "commit": "ff783d9bdddfc98c0760ad68c7951e8fe75e9a7c",
+              "sourceFile": "MyTower.App/Help.md",
+              "sourceBlobSha": "89e951460ffbaa628633924de0a33d5799bb735d"
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "SAME_SUBJECT_REVIEW where the SDK or existing canonical record covers the same module concept: preserve this independent MyTower Help statement as a separate source assertion; do not merge or select a winning source. Source-specific detail and limitations are retained.",
+            "canonical": {
+              "claimId": "CLM-D09-MYTOWER-CORE-SUBSTAT-ORDER-HELP-001",
+              "domain": "modules",
+              "subject": "module.coreSubstat.ultimateWeaponCalculationOrder.mytower-help-2026-12-05",
+              "claim": "MyTower Help places Core module substats after the applicable lab and selected early modifiers in its Ultimate Weapon stat calculation order, and before the Golden Tower Bonus Vault multiplier. Its listed sequence then applies damage-stat relic/Vault/Dissonance/weapon-perk multipliers, flat perks, and the applicable stat clamp.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower Help lines 15–21, https://mytower.app/help/ultimate-weapons. MyTower.App/Modules.md lines 60–64 summarizes the same Help ordering.",
+              "relatedClaims": [],
+              "relationships": [],
+              "limitations": [
+                "This is the ordering stated by MyTower Help for the listed Ultimate Weapon upgrade calculations. It is not a complete Core substat catalogue or a universal ordering for unrelated stats. Third-party Help description, not independent game-code verification.",
+                "No live-game verification or applicable game version is established."
+              ]
+            }
+          }
+        }
+      ],
+      "publishAuthorization": {
+        "format": "SAMANTHA_GKB_EXPLICIT_PUBLISH_AUTHORIZATION",
+        "formatVersion": 1,
+        "repository": "gamesloricca-afk/SamanthaTheTower",
+        "branch": "GKB",
+        "batchKey": "d09-mytower-help-module-interactions-2026-12-08",
+        "claimCount": 10,
+        "claimIds": [
+          "CLM-D09-MYTOWER-DIMENSION-CORE-HELP-001",
+          "CLM-D09-MYTOWER-TACTICAL-BARRAGE-HELP-001",
+          "CLM-D09-MYTOWER-HARMONY-CONDUCTOR-HELP-001",
+          "CLM-D09-MYTOWER-OM-CHIP-HELP-001",
+          "CLM-D09-MYTOWER-GALAXY-COMPRESSOR-HELP-001",
+          "CLM-D09-MYTOWER-MULTIVERSE-NEXUS-HELP-001",
+          "CLM-D09-MYTOWER-SPACE-DISPLACER-HELP-001",
+          "CLM-D09-MYTOWER-MAGNETIC-HOOK-HELP-001",
+          "CLM-D09-MYTOWER-PULSAR-HARVESTER-HELP-001",
+          "CLM-D09-MYTOWER-CORE-SUBSTAT-ORDER-HELP-001"
+        ],
+        "authorizedBy": "Repository owner via explicit integration instruction",
+        "authorizedAt": "2026-12-08"
+      }
     }
   ],
-  "authorizationRevision": 24,
-  "activePublishBatchKey": null
+  "authorizationRevision": 25,
+  "activePublishBatchKey": "d09-mytower-help-module-interactions-2026-12-08"
 }
