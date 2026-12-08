@@ -486,3 +486,38 @@ The SDE regression now compares CF Duration, CF Range, CF Damage Reduction, and 
 ### Decision
 
 Synthetic module acceptance PASS; complete integrated runtime acceptance NOT PASSED. No live player export was supplied or parsed. Reserved coin observations, eligible CF costs, game-version resolution, and evidenced CF survival effects remain blockers.
+
+
+## 16. Follow-up implementation verification — 2026-12-09
+
+### SJI adapter hardening
+
+- Numeric save values now accept the wrapper forms used by the pinned SDK's parsed-save readers (`__value`, `value__`, mantissa/exponent, and BigInt-compatible values).
+- Tournament flags are normalized conservatively from boolean or numeric 0/1 values; all other forms remain UNKNOWN.
+- Source-field attribution now records the actual alias selected, not merely the first possible alias.
+- Successful adaptation carries the explicit `snapshotRef`; missing/blank snapshot identity is rejected rather than fabricating an SJI evidence reference.
+- The adapter remains pinned to TheTowerSDK 0.14.1 / commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`. It accepts an already-decoded official-export root; it is not a private-save decoder.
+- SJI intentionally rejects serialized BattleHistory lists with missing/invalid `_size`, stricter than the SDK helper's fallback to the backing array. This is a fail-closed safety choice to avoid treating unused capacity as played runs.
+
+### Same-snapshot CF affordability regression
+
+The cross-branch SDE test now uses the actual SJI adapter and CPH calculator, then sends the resulting account context into the SDE v3 evaluator. Synthetic-only reservation and candidate costs exercise the calculation:
+
+| Alternative | Synthetic cost | Spendable coins | Independent result |
+|---|---:|---:|---|
+| CF Duration | 850,000,000 | 800,000,000 | INFEASIBLE |
+| CF Range | 750,000,000 | 800,000,000 | FEASIBLE |
+| CF Damage Reduction | 1,200,000,000 | 800,000,000 | INFEASIBLE |
+| Save / Defer | 0 immediate | 800,000,000 | FEASIBLE |
+
+The caller marks the paid alternatives PASS deliberately; SDE's independent calculation still rejects Duration and DR and accepts Range only for affordability. The test ends as `comparative_only` with no recommendation because survival effects and decision criteria remain UNKNOWN. The synthetic costs are test values only and are not claims about actual game costs.
+
+### Current validation
+
+- SJI: **12/12 PASS**, run `48124661902`, commit `ce10fa1969cf986f28e01fa101cc504e7c7e2fb2`.
+- SDE: **59/59 PASS**, run `48124427955`, commit `7bff03b6ea2abde3be244d2200fecb8ca736632c`.
+- GKB PR Regression, GRE Structural Metadata Inventory, and Origin/SDK Compatibility: **all SUCCESS** on GKB commit `57a701bf033b2415392667cbcad79c7e48f5ffd1`.
+
+### Audit disposition
+
+The SJI → SDE module handoff and same-snapshot synthetic affordability comparison are now exercised by CI. This is stronger than the prior uncertainty-only comparison, but it remains a synthetic module integration test. Actual GKB CF costs are still ineligible, the real account's reserved coin amount is not present in the pinned SDK field catalog, and CF survival effects remain unproven. No live account decision is authorized by this regression.
