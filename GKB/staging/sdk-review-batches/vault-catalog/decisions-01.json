@@ -1,0 +1,122 @@
+[
+  {
+    "stagingRecordId": "sdk-catalog-vault-vault-v29-power-0001",
+    "decision": "APPROVE",
+    "reviewer": "Samantha GKB ingestion assistant",
+    "reviewedAt": "2026-12-09",
+    "note": "NEW_CANDIDATE — reviewed raw SDK generated v29.0.0 Vault tree export. Preserve the full raw tree record, package/game version distinction, and EXTERNAL-UNVERIFIED status; do not infer live-game verification.",
+    "canonical": {
+      "claimId": "CLM-D15-SDK-V29-POWER-001",
+      "domain": "vault",
+      "subject": "vault.v29.powerTree.catalog",
+      "claim": "The pinned TheTowerSDK v0.14.1 generated v29.0.0 Vault reference exports a Power tree with 4 categories and 47 upgrades containing 223 per-level key-cost entries. Each upgrade retains its Vault ID and level-cost array; the full raw tree record is preserved in sourceRecord.",
+      "classification": "OBJECTIVE",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "evidence": "The raw VAULT_V29_POWER export contains 4 categories and 47 upgrade records; summing each upgrade's levelCosts array yields 223 entries. The pinned tests/data/vault-v29.test.ts asserts 47 Power upgrades, positive integer per-level costs, and inclusion in the 80-node Harmony+Power MyTower cross-check. VAULT_V29_PROVENANCE states that in-game spot-checks remain pending and VAULT_V29_VERIFIED is false.",
+      "sourceName": "TheTowerSDK 0.14.1 — generated Vault v29 catalog",
+      "sourceType": "OTHER",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/generated/vault-v29.generated.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/vault-v29.test.ts",
+      "sourceVersion": "thetowersdk@0.14.1; SDK commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; generated data version v29.0.0; package-level CURRENT_GAME_VERSION marker v28.3.0 (separate); VAULT_V29_VERIFIED=false.",
+      "publicationDate": null,
+      "provenanceLimitations": [
+        "TheTowerSDK is a third-party reference implementation, not an official developer source; this claim records its generated data representation and is not independent proof of live-game behavior.",
+        "The generated dataset is labeled v29.0.0 while the SDK package-level CURRENT_GAME_VERSION marker is v28.3.0; these version labels are distinct and no applicableGameVersion is assigned.",
+        "The SDK source explicitly sets VAULT_V29_VERIFIED=false and says in-game spot-checks remain pending.",
+        "The SDK test reports that 80 Harmony and Power nodes were cross-confirmed against MyTower.app; that fan-made cross-check is not independent official verification.",
+        "The Enemy tree's test includes a limited Basic Attack level 1–3 spot-check; this does not verify every Enemy tree cost."
+      ],
+      "limitations": [
+        "The complete raw catalog record, source index, export name, and SDK commit are preserved in sourceRecord.",
+        "The claim describes a third-party SDK data export only; it does not establish current in-game availability, unlock behavior, or live-game costs.",
+        "Legacy v28.3.0 SDK knowledge-graph claims remain separate; these v29.0.0 generated catalogs are not treated as replacements or silent corrections."
+      ],
+      "relatedClaims": [
+        "CLM-D15-SDK-001",
+        "CLM-D15-SDK-008",
+        "CLM-D15-SDK-009",
+        "CLM-D15-SDK-010",
+        "CLM-D15-SDK-011",
+        "CLM-D15-SDK-012"
+      ],
+      "relationships": []
+    }
+  },
+  {
+    "stagingRecordId": "sdk-catalog-vault-vault-v29-harmony-0001",
+    "decision": "APPROVE",
+    "reviewer": "Samantha GKB ingestion assistant",
+    "reviewedAt": "2026-12-09",
+    "note": "NEW_CANDIDATE — reviewed raw SDK generated v29.0.0 Vault tree export. Preserve the full raw tree record, package/game version distinction, and EXTERNAL-UNVERIFIED status; do not infer live-game verification.",
+    "canonical": {
+      "claimId": "CLM-D15-SDK-V29-HARMONY-001",
+      "domain": "vault",
+      "subject": "vault.v29.harmonyTree.catalog",
+      "claim": "The pinned TheTowerSDK v0.14.1 generated v29.0.0 Vault reference exports a Harmony tree with 7 categories and 33 upgrades containing 65 per-level key-cost entries. Each upgrade retains its Vault ID, optional dependency, and level-cost array; the full raw tree record is preserved in sourceRecord.",
+      "classification": "OBJECTIVE",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "evidence": "The raw VAULT_V29_HARMONY export contains 7 categories and 33 upgrade records; summing each upgrade's levelCosts array yields 65 entries. The pinned tests/data/vault-v29.test.ts asserts 33 Harmony upgrades, category membership, parent-dependency integrity, positive integer per-level costs, and inclusion in the 80-node Harmony+Power MyTower cross-check. VAULT_V29_PROVENANCE states that in-game spot-checks remain pending and VAULT_V29_VERIFIED is false.",
+      "sourceName": "TheTowerSDK 0.14.1 — generated Vault v29 catalog",
+      "sourceType": "OTHER",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/generated/vault-v29.generated.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/vault-v29.test.ts",
+      "sourceVersion": "thetowersdk@0.14.1; SDK commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; generated data version v29.0.0; package-level CURRENT_GAME_VERSION marker v28.3.0 (separate); VAULT_V29_VERIFIED=false.",
+      "publicationDate": null,
+      "provenanceLimitations": [
+        "TheTowerSDK is a third-party reference implementation, not an official developer source; this claim records its generated data representation and is not independent proof of live-game behavior.",
+        "The generated dataset is labeled v29.0.0 while the SDK package-level CURRENT_GAME_VERSION marker is v28.3.0; these version labels are distinct and no applicableGameVersion is assigned.",
+        "The SDK source explicitly sets VAULT_V29_VERIFIED=false and says in-game spot-checks remain pending.",
+        "The SDK test reports that 80 Harmony and Power nodes were cross-confirmed against MyTower.app; that fan-made cross-check is not independent official verification.",
+        "The Enemy tree's test includes a limited Basic Attack level 1–3 spot-check; this does not verify every Enemy tree cost."
+      ],
+      "limitations": [
+        "The complete raw catalog record, source index, export name, and SDK commit are preserved in sourceRecord.",
+        "The claim describes a third-party SDK data export only; it does not establish current in-game availability, unlock behavior, or live-game costs.",
+        "Legacy v28.3.0 SDK knowledge-graph claims remain separate; these v29.0.0 generated catalogs are not treated as replacements or silent corrections."
+      ],
+      "relatedClaims": [
+        "CLM-D15-SDK-013",
+        "CLM-D15-SDK-014",
+        "CLM-D15-SDK-015",
+        "CLM-D15-SDK-016"
+      ],
+      "relationships": []
+    }
+  },
+  {
+    "stagingRecordId": "sdk-catalog-vault-vault-v29-enemy-0001",
+    "decision": "APPROVE",
+    "reviewer": "Samantha GKB ingestion assistant",
+    "reviewedAt": "2026-12-09",
+    "note": "NEW_CANDIDATE — reviewed raw SDK generated v29.0.0 Vault tree export. Preserve the full raw tree record, package/game version distinction, and EXTERNAL-UNVERIFIED status; do not infer live-game verification.",
+    "canonical": {
+      "claimId": "CLM-D15-SDK-V29-ENEMY-001",
+      "domain": "vault",
+      "subject": "vault.v29.enemyTree.catalog",
+      "claim": "The pinned TheTowerSDK v0.14.1 generated v29.0.0 Vault reference exports an Enemy tree with 4 categories and 36 enemy-stat upgrades containing 1,080 per-level key-cost entries. Each upgrade record retains its category, Vault ID, enemy, stat label, and level-cost array; the full raw tree record is preserved in sourceRecord.",
+      "classification": "OBJECTIVE",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "applicableGameVersion": null,
+      "evidence": "The raw VAULT_V29_ENEMY export contains 4 categories and 36 upgrade records; summing each upgrade's levelCosts array yields 1,080 entries. The pinned tests/data/vault-v29.test.ts checks the shared 30-level Basic Attack curve, integer costs, and a limited in-game Basic Attack level 1–3 spot-check of 25/26/28 Keys. This partial spot-check does not verify the complete Enemy tree.",
+      "sourceName": "TheTowerSDK 0.14.1 — generated Vault v29 catalog",
+      "sourceType": "OTHER",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/generated/vault-v29.generated.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/vault-v29.test.ts",
+      "sourceVersion": "thetowersdk@0.14.1; SDK commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; generated data version v29.0.0; package-level CURRENT_GAME_VERSION marker v28.3.0 (separate); VAULT_V29_VERIFIED=false.",
+      "publicationDate": null,
+      "provenanceLimitations": [
+        "TheTowerSDK is a third-party reference implementation, not an official developer source; this claim records its generated data representation and is not independent proof of live-game behavior.",
+        "The generated dataset is labeled v29.0.0 while the SDK package-level CURRENT_GAME_VERSION marker is v28.3.0; these version labels are distinct and no applicableGameVersion is assigned.",
+        "The SDK source explicitly sets VAULT_V29_VERIFIED=false and says in-game spot-checks remain pending.",
+        "The SDK test reports that 80 Harmony and Power nodes were cross-confirmed against MyTower.app; that fan-made cross-check is not independent official verification.",
+        "The Enemy tree's test includes a limited Basic Attack level 1–3 spot-check; this does not verify every Enemy tree cost."
+      ],
+      "limitations": [
+        "The complete raw catalog record, source index, export name, and SDK commit are preserved in sourceRecord.",
+        "The claim describes a third-party SDK data export only; it does not establish current in-game availability, unlock behavior, or live-game costs.",
+        "Legacy v28.3.0 SDK knowledge-graph claims remain separate; these v29.0.0 generated catalogs are not treated as replacements or silent corrections."
+      ],
+      "relatedClaims": [],
+      "relationships": []
+    }
+  }
+]
