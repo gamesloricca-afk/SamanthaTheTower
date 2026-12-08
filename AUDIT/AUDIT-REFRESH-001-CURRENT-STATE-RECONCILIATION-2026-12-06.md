@@ -231,3 +231,25 @@ No non-AUDIT branch was changed. No tests were executed in this task. Samantha r
 The two document updates were committed to the AUDIT branch. This update did not execute Node.js, Python, schema validation, CI, account parsing, TowerSDK, or any regression assertion. No assertion in `CF-ECON-REGRESSION-001` is marked PASS. No non-AUDIT branch was changed.
 
 The CF/CPH work is therefore recorded as a P0 cross-module requirement and a proposed regression case, not as implementation or operational acceptance.
+
+
+## 10. Implementation status overlay — 2026-12-09
+
+The previously recorded **NOT OPERATIONAL** disposition remains in force. Owner-branch code and documentation were improved, but no player-facing runtime or end-to-end integration has been demonstrated.
+
+| Branch | Current head | Work recorded | Test / validation |
+|---|---|---|---|
+| SJI | `8b69271d218878b97260b34112bc8931d3525ffa` | Account evidence, CF duration reconciliation, provenance-backed farming CPH utilities | 7/7 synthetic tests PASS on code commit `0013a0b3ec7e1429529ad423c9ad9b5a7fe34fca` |
+| SDE | `6820fcc594a6277cc23a5eadf615f0843ee99317` | Independent coin affordability, distinct measured CPH provenance, separate recovery metrics | 56/56 standalone tests PASS |
+| GKB | `99df354be90ead49801720d9e22983255cb6ca59` | CF Lab source comparison, typed CF prerequisite relationship, farming-economy/REL evidence contract | GKB PR Regression, Origin/SDK Compatibility, and GRE Structural Metadata Inventory SUCCESS |
+| SOP | `2c793b68cf2b148a7d2ef29af7bcf5208f8b9cbb` | Operational account-economy and CF decision addendum in existing v1.8 document | Documentation review only |
+
+### Verified limits
+
+- The first ten exposed Tower Hub rows for CF Duration and Range were compared with pinned TheTowerSDK 0.14.1 catalog rows. Differences are preserved as source divergence, not resolved live-game values.
+- The SJI CPH utility accepts normalized, provenance-backed BattleHistory rows; exact raw SDK/save field mapping is still open.
+- REL remains a logical capability, not a separate branch.
+- No new branch was created. `main` was not changed by this work. No TestAccount implementation or player-data fixture was changed by this work.
+- No live player attachment, full account report, end-to-end Samantha runtime, or production readiness test was executed.
+
+**Disposition:** Module-level improvements PARTIALLY VERIFIED; integrated account-analysis acceptance OPEN; Samantha remains **NOT OPERATIONAL**.
