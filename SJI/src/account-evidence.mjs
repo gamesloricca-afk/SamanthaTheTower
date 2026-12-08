@@ -316,7 +316,7 @@ export function adaptTheTowerSdkOfficialExport(parsedRoot, {
     saveFormatVersion,
     sdkVersion,
     sdkCommit,
-    sourceUrl: TOWER_SDK_SOURCE,
+    sourceUrls: TOWER_SDK_SOURCE_URLS,\n    raw: structuredClone(parsedRoot),
     battleHistoryStatus: "present",
     battleRunCount: history.length,
     history,
