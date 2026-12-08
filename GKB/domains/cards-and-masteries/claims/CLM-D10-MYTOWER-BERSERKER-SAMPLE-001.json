@@ -1,0 +1,98 @@
+{
+  "claimId": "CLM-D10-MYTOWER-BERSERKER-SAMPLE-001",
+  "domain": "cards-and-masteries",
+  "subject": "card.detailSnapshot.mytower.berserker.2026-12-05",
+  "claim": "MyTower.app's Berserker detail page reports an Epic card with a 750-stone Mastery cost, a damage effect based on total damage absorbed during the round with a displayed cap of ×8 Tower damage, and the Viking Funeral Mastery. Mastery levels 0–9 display 30/60/90/120/150/180/210/240/270/300; the Mastery raises the Berserker damage cap to ×500 for a limited time after Death Defy.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "USER-PROVIDED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-12-08",
+  "provenance": [
+    {
+      "sourceType": "COMMUNITY",
+      "sourceName": "MyTower.app",
+      "sourceReference": "https://mytower.app/cards/berserker",
+      "sourceVersion": "MyTower Cards page snapshot inspected 2026-12-05; Cards.md cross-checks updated through 2026-12-07.",
+      "sdkPackage": null,
+      "sdkVersion": null,
+      "publicationDate": null,
+      "retrievedAt": "2026-12-08",
+      "evidence": "MyTower Cards.md records the Berserker detail page's rarity, cost, effect cap, Mastery name and all ten Mastery values. It explicitly states that the post-Death-Defy window duration is not established in the excerpt. Source route: https://mytower.app/cards/berserker.",
+      "limitations": [
+        "MyTower.app is a fan-made reference and is not developer-official.",
+        "This is a user-provided source snapshot, not independent verification of current live-game behavior.",
+        "The full MyTower card catalogue/index and all card detail routes were not recovered; this claim only preserves the specific sampled page.",
+        "No applicable game version is stated.",
+        "The duration of the post-Death-Defy ×500 window is not stated; no duration is inferred."
+      ]
+    }
+  ],
+  "relatedClaims": [
+    "CLM-D10-SDK-029"
+  ],
+  "relationships": [],
+  "limitations": [
+    "Created from an explicitly reviewed external source evidence envelope.",
+    "Verification is scoped to the source and applicable version recorded here; later versions are not inferred.",
+    "MyTower.app is a fan-made reference and is not developer-official.",
+    "This is a user-provided source snapshot, not independent verification of current live-game behavior.",
+    "The full MyTower card catalogue/index and all card detail routes were not recovered; this claim only preserves the specific sampled page.",
+    "No applicable game version is stated.",
+    "The duration of the post-Death-Defy ×500 window is not stated; no duration is inferred."
+  ],
+  "sourceRecord": {
+    "sourceEvidenceEnvelope": {
+      "formatVersion": 1,
+      "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+      "source": {
+        "sourceType": "COMMUNITY",
+        "sourceId": "mytower-app",
+        "sourceName": "MyTower.app",
+        "sourceReference": "https://mytower.app/cards/berserker",
+        "sourceVersion": "MyTower Cards page snapshot inspected 2026-12-05; Cards.md cross-checks updated through 2026-12-07.",
+        "publicationDate": null,
+        "retrievedAt": "2026-12-08",
+        "repository": "gamesloricca-afk/SamanthaTheTower",
+        "branch": "TestAccount",
+        "commit": "85df9cfea6fe6c8233b9a84358be2ed8602095b1",
+        "sourceFile": "MyTower.App/Cards.md",
+        "sourceBlobSha": "227bd787df58aeaf088cb7cd69ffd2d17defe73f",
+        "evidence": "MyTower Cards.md records the Berserker detail page's rarity, cost, effect cap, Mastery name and all ten Mastery values. It explicitly states that the post-Death-Defy window duration is not established in the excerpt. Source route: https://mytower.app/cards/berserker.",
+        "limitations": [
+          "MyTower.app is a fan-made reference and is not developer-official.",
+          "This is a user-provided source snapshot, not independent verification of current live-game behavior.",
+          "The full MyTower card catalogue/index and all card detail routes were not recovered; this claim only preserves the specific sampled page.",
+          "No applicable game version is stated.",
+          "The duration of the post-Death-Defy ×500 window is not stated; no duration is inferred."
+        ]
+      }
+    },
+    "reviewDecision": {
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-08",
+      "note": "APPROVE — keep the Mastery values separate from ordinary card-star values and retain the missing-duration limitation.",
+      "canonical": {
+        "claimId": "CLM-D10-MYTOWER-BERSERKER-SAMPLE-001",
+        "domain": "cards-and-masteries",
+        "subject": "card.detailSnapshot.mytower.berserker.2026-12-05",
+        "claim": "MyTower.app's Berserker detail page reports an Epic card with a 750-stone Mastery cost, a damage effect based on total damage absorbed during the round with a displayed cap of ×8 Tower damage, and the Viking Funeral Mastery. Mastery levels 0–9 display 30/60/90/120/150/180/210/240/270/300; the Mastery raises the Berserker damage cap to ×500 for a limited time after Death Defy.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "USER-PROVIDED",
+        "applicableGameVersion": null,
+        "evidence": "MyTower Cards.md records the Berserker detail page's rarity, cost, effect cap, Mastery name and all ten Mastery values. It explicitly states that the post-Death-Defy window duration is not established in the excerpt. Source route: https://mytower.app/cards/berserker.",
+        "relatedClaims": [
+          "CLM-D10-SDK-029"
+        ],
+        "relationships": [],
+        "limitations": [
+          "MyTower.app is a fan-made reference and is not developer-official.",
+          "This is a user-provided source snapshot, not independent verification of current live-game behavior.",
+          "The full MyTower card catalogue/index and all card detail routes were not recovered; this claim only preserves the specific sampled page.",
+          "No applicable game version is stated.",
+          "The duration of the post-Death-Defy ×500 window is not stated; no duration is inferred."
+        ]
+      }
+    }
+  }
+}

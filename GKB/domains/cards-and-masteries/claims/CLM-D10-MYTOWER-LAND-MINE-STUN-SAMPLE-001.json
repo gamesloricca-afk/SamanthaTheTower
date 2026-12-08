@@ -1,0 +1,98 @@
+{
+  "claimId": "CLM-D10-MYTOWER-LAND-MINE-STUN-SAMPLE-001",
+  "domain": "cards-and-masteries",
+  "subject": "card.detailSnapshot.mytower.land-mine-stun.2026-12-05",
+  "claim": "MyTower.app's Land Mine Stun detail-page sample reports a Rare card with a 1,000-stone Mastery cost, a 40% chance to stun non-Boss enemies, and a Mastery named Flashbang; the captured sample does not include a complete Mastery level table.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "USER-PROVIDED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-12-08",
+  "provenance": [
+    {
+      "sourceType": "COMMUNITY",
+      "sourceName": "MyTower.app",
+      "sourceReference": "https://mytower.app/cards/land-mine-stun",
+      "sourceVersion": "MyTower Cards page snapshot inspected 2026-12-05; Cards.md cross-checks updated through 2026-12-07.",
+      "sdkPackage": null,
+      "sdkVersion": null,
+      "publicationDate": null,
+      "retrievedAt": "2026-12-08",
+      "evidence": "MyTower Cards.md lists Land Mine Stun as Rare, with a 40% chance to stun non-Boss enemies, a 1,000-stone Mastery cost and Flashbang Mastery. Source route: https://mytower.app/cards/land-mine-stun.",
+      "limitations": [
+        "MyTower.app is a fan-made reference and is not developer-official.",
+        "This is a user-provided source snapshot, not independent verification of current live-game behavior.",
+        "The full MyTower card catalogue/index and all card detail routes were not recovered; this claim only preserves the specific sampled page.",
+        "No applicable game version is stated.",
+        "This is a partial sample only; no unobserved Mastery values are filled from SDK data."
+      ]
+    }
+  ],
+  "relatedClaims": [
+    "CLM-D10-SDK-019"
+  ],
+  "relationships": [],
+  "limitations": [
+    "Created from an explicitly reviewed external source evidence envelope.",
+    "Verification is scoped to the source and applicable version recorded here; later versions are not inferred.",
+    "MyTower.app is a fan-made reference and is not developer-official.",
+    "This is a user-provided source snapshot, not independent verification of current live-game behavior.",
+    "The full MyTower card catalogue/index and all card detail routes were not recovered; this claim only preserves the specific sampled page.",
+    "No applicable game version is stated.",
+    "This is a partial sample only; no unobserved Mastery values are filled from SDK data."
+  ],
+  "sourceRecord": {
+    "sourceEvidenceEnvelope": {
+      "formatVersion": 1,
+      "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+      "source": {
+        "sourceType": "COMMUNITY",
+        "sourceId": "mytower-app",
+        "sourceName": "MyTower.app",
+        "sourceReference": "https://mytower.app/cards/land-mine-stun",
+        "sourceVersion": "MyTower Cards page snapshot inspected 2026-12-05; Cards.md cross-checks updated through 2026-12-07.",
+        "publicationDate": null,
+        "retrievedAt": "2026-12-08",
+        "repository": "gamesloricca-afk/SamanthaTheTower",
+        "branch": "TestAccount",
+        "commit": "85df9cfea6fe6c8233b9a84358be2ed8602095b1",
+        "sourceFile": "MyTower.App/Cards.md",
+        "sourceBlobSha": "227bd787df58aeaf088cb7cd69ffd2d17defe73f",
+        "evidence": "MyTower Cards.md lists Land Mine Stun as Rare, with a 40% chance to stun non-Boss enemies, a 1,000-stone Mastery cost and Flashbang Mastery. Source route: https://mytower.app/cards/land-mine-stun.",
+        "limitations": [
+          "MyTower.app is a fan-made reference and is not developer-official.",
+          "This is a user-provided source snapshot, not independent verification of current live-game behavior.",
+          "The full MyTower card catalogue/index and all card detail routes were not recovered; this claim only preserves the specific sampled page.",
+          "No applicable game version is stated.",
+          "This is a partial sample only; no unobserved Mastery values are filled from SDK data."
+        ]
+      }
+    },
+    "reviewDecision": {
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-08",
+      "note": "APPROVE — preserve the 40% source statement and partial-capture boundary.",
+      "canonical": {
+        "claimId": "CLM-D10-MYTOWER-LAND-MINE-STUN-SAMPLE-001",
+        "domain": "cards-and-masteries",
+        "subject": "card.detailSnapshot.mytower.land-mine-stun.2026-12-05",
+        "claim": "MyTower.app's Land Mine Stun detail-page sample reports a Rare card with a 1,000-stone Mastery cost, a 40% chance to stun non-Boss enemies, and a Mastery named Flashbang; the captured sample does not include a complete Mastery level table.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "USER-PROVIDED",
+        "applicableGameVersion": null,
+        "evidence": "MyTower Cards.md lists Land Mine Stun as Rare, with a 40% chance to stun non-Boss enemies, a 1,000-stone Mastery cost and Flashbang Mastery. Source route: https://mytower.app/cards/land-mine-stun.",
+        "relatedClaims": [
+          "CLM-D10-SDK-019"
+        ],
+        "relationships": [],
+        "limitations": [
+          "MyTower.app is a fan-made reference and is not developer-official.",
+          "This is a user-provided source snapshot, not independent verification of current live-game behavior.",
+          "The full MyTower card catalogue/index and all card detail routes were not recovered; this claim only preserves the specific sampled page.",
+          "No applicable game version is stated.",
+          "This is a partial sample only; no unobserved Mastery values are filled from SDK data."
+        ]
+      }
+    }
+  }
+}

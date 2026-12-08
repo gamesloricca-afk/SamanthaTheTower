@@ -1,0 +1,98 @@
+{
+  "claimId": "CLM-D10-MYTOWER-AREA-OF-EFFECT-UW-HELP-001",
+  "domain": "cards-and-masteries",
+  "subject": "card.helpInteraction.mytower.area-of-effect-ultimate-weapons.2026-12-05",
+  "claim": "MyTower Help reports that the Area of Effect card multiplies Smart Missile, Inner Land Mine, and Poison Swamp damage; Area of Effect Mastery also widens Smart Missile blast radius and Inner Mine blast radius.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "USER-PROVIDED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-12-08",
+  "provenance": [
+    {
+      "sourceType": "COMMUNITY",
+      "sourceName": "MyTower.app",
+      "sourceReference": "https://mytower.app/help/ultimate-weapons",
+      "sourceVersion": "MyTower Help page inspected 2026-12-05; repository snapshot updated 2026-12-08.",
+      "sdkPackage": null,
+      "sdkVersion": null,
+      "publicationDate": null,
+      "retrievedAt": "2026-12-08",
+      "evidence": "MyTower Help's Ultimate Weapons article lists the three affected Ultimate Weapons; its Inner Land Mines section states that Area of Effect Mastery affects blast radius. Source article: https://mytower.app/help/ultimate-weapons.",
+      "limitations": [
+        "MyTower.app is a fan-made reference and is not developer-official.",
+        "This is a user-provided source snapshot, not independent verification of current live-game behavior.",
+        "The full MyTower card catalogue/index and all card detail routes were not recovered; this claim only preserves the specific sampled page.",
+        "No applicable game version is stated.",
+        "Do not generalize the card's damage multiplier to all Ultimate Weapons; the source names these three."
+      ]
+    }
+  ],
+  "relatedClaims": [
+    "CLM-D10-SDK-032"
+  ],
+  "relationships": [],
+  "limitations": [
+    "Created from an explicitly reviewed external source evidence envelope.",
+    "Verification is scoped to the source and applicable version recorded here; later versions are not inferred.",
+    "MyTower.app is a fan-made reference and is not developer-official.",
+    "This is a user-provided source snapshot, not independent verification of current live-game behavior.",
+    "The full MyTower card catalogue/index and all card detail routes were not recovered; this claim only preserves the specific sampled page.",
+    "No applicable game version is stated.",
+    "Do not generalize the card's damage multiplier to all Ultimate Weapons; the source names these three."
+  ],
+  "sourceRecord": {
+    "sourceEvidenceEnvelope": {
+      "formatVersion": 1,
+      "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+      "source": {
+        "sourceType": "COMMUNITY",
+        "sourceId": "mytower-app",
+        "sourceName": "MyTower.app",
+        "sourceReference": "https://mytower.app/help/ultimate-weapons",
+        "sourceVersion": "MyTower Help page inspected 2026-12-05; repository snapshot updated 2026-12-08.",
+        "publicationDate": null,
+        "retrievedAt": "2026-12-08",
+        "repository": "gamesloricca-afk/SamanthaTheTower",
+        "branch": "TestAccount",
+        "commit": "ff783d9bdddfc98c0760ad68c7951e8fe75e9a7c",
+        "sourceFile": "MyTower.App/Help.md",
+        "sourceBlobSha": "89e951460ffbaa628633924de0a33d5799bb735d",
+        "evidence": "MyTower Help's Ultimate Weapons article lists the three affected Ultimate Weapons; its Inner Land Mines section states that Area of Effect Mastery affects blast radius. Source article: https://mytower.app/help/ultimate-weapons.",
+        "limitations": [
+          "MyTower.app is a fan-made reference and is not developer-official.",
+          "This is a user-provided source snapshot, not independent verification of current live-game behavior.",
+          "The full MyTower card catalogue/index and all card detail routes were not recovered; this claim only preserves the specific sampled page.",
+          "No applicable game version is stated.",
+          "Do not generalize the card's damage multiplier to all Ultimate Weapons; the source names these three."
+        ]
+      }
+    },
+    "reviewDecision": {
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-08",
+      "note": "APPROVE — preserve the explicitly named Ultimate Weapons and Mastery radius scope.",
+      "canonical": {
+        "claimId": "CLM-D10-MYTOWER-AREA-OF-EFFECT-UW-HELP-001",
+        "domain": "cards-and-masteries",
+        "subject": "card.helpInteraction.mytower.area-of-effect-ultimate-weapons.2026-12-05",
+        "claim": "MyTower Help reports that the Area of Effect card multiplies Smart Missile, Inner Land Mine, and Poison Swamp damage; Area of Effect Mastery also widens Smart Missile blast radius and Inner Mine blast radius.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "USER-PROVIDED",
+        "applicableGameVersion": null,
+        "evidence": "MyTower Help's Ultimate Weapons article lists the three affected Ultimate Weapons; its Inner Land Mines section states that Area of Effect Mastery affects blast radius. Source article: https://mytower.app/help/ultimate-weapons.",
+        "relatedClaims": [
+          "CLM-D10-SDK-032"
+        ],
+        "relationships": [],
+        "limitations": [
+          "MyTower.app is a fan-made reference and is not developer-official.",
+          "This is a user-provided source snapshot, not independent verification of current live-game behavior.",
+          "The full MyTower card catalogue/index and all card detail routes were not recovered; this claim only preserves the specific sampled page.",
+          "No applicable game version is stated.",
+          "Do not generalize the card's damage multiplier to all Ultimate Weapons; the source names these three."
+        ]
+      }
+    }
+  }
+}

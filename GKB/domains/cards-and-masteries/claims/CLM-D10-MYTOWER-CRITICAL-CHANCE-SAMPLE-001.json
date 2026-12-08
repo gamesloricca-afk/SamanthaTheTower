@@ -1,0 +1,98 @@
+{
+  "claimId": "CLM-D10-MYTOWER-CRITICAL-CHANCE-SAMPLE-001",
+  "domain": "cards-and-masteries",
+  "subject": "card.detailSnapshot.mytower.critical-chance.2026-12-05",
+  "claim": "MyTower.app's Critical Chance detail page reports a Common card with a 750-stone Mastery cost, star values 5, 6, 7, 8, 9, 10, and 11 across 1★–7★, and a Mastery named “Super Critical Chance” with values 1–10 at levels 0–9.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "USER-PROVIDED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-12-08",
+  "provenance": [
+    {
+      "sourceType": "COMMUNITY",
+      "sourceName": "MyTower.app",
+      "sourceReference": "https://mytower.app/cards/critical-chance",
+      "sourceVersion": "MyTower Cards page snapshot inspected 2026-12-05; Cards.md cross-checks updated through 2026-12-07.",
+      "sdkPackage": null,
+      "sdkVersion": null,
+      "publicationDate": null,
+      "retrievedAt": "2026-12-08",
+      "evidence": "MyTower Cards.md records Critical Chance rarity Common, Mastery cost 750 stones, flat-percentage effect, card values 5–11, and Mastery name Super Critical Chance with values 1–10. Source route: https://mytower.app/cards/critical-chance.",
+      "limitations": [
+        "MyTower.app is a fan-made reference and is not developer-official.",
+        "This is a user-provided source snapshot, not independent verification of current live-game behavior.",
+        "The full MyTower card catalogue/index and all card detail routes were not recovered; this claim only preserves the specific sampled page.",
+        "No applicable game version is stated.",
+        "The MyTower mastery label differs from the pinned SDK label “Slow Attack” and the Tower Hub reference-table label; preserve this as an open source discrepancy."
+      ]
+    }
+  ],
+  "relatedClaims": [
+    "CLM-D10-SDK-009"
+  ],
+  "relationships": [],
+  "limitations": [
+    "Created from an explicitly reviewed external source evidence envelope.",
+    "Verification is scoped to the source and applicable version recorded here; later versions are not inferred.",
+    "MyTower.app is a fan-made reference and is not developer-official.",
+    "This is a user-provided source snapshot, not independent verification of current live-game behavior.",
+    "The full MyTower card catalogue/index and all card detail routes were not recovered; this claim only preserves the specific sampled page.",
+    "No applicable game version is stated.",
+    "The MyTower mastery label differs from the pinned SDK label “Slow Attack” and the Tower Hub reference-table label; preserve this as an open source discrepancy."
+  ],
+  "sourceRecord": {
+    "sourceEvidenceEnvelope": {
+      "formatVersion": 1,
+      "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+      "source": {
+        "sourceType": "COMMUNITY",
+        "sourceId": "mytower-app",
+        "sourceName": "MyTower.app",
+        "sourceReference": "https://mytower.app/cards/critical-chance",
+        "sourceVersion": "MyTower Cards page snapshot inspected 2026-12-05; Cards.md cross-checks updated through 2026-12-07.",
+        "publicationDate": null,
+        "retrievedAt": "2026-12-08",
+        "repository": "gamesloricca-afk/SamanthaTheTower",
+        "branch": "TestAccount",
+        "commit": "85df9cfea6fe6c8233b9a84358be2ed8602095b1",
+        "sourceFile": "MyTower.App/Cards.md",
+        "sourceBlobSha": "227bd787df58aeaf088cb7cd69ffd2d17defe73f",
+        "evidence": "MyTower Cards.md records Critical Chance rarity Common, Mastery cost 750 stones, flat-percentage effect, card values 5–11, and Mastery name Super Critical Chance with values 1–10. Source route: https://mytower.app/cards/critical-chance.",
+        "limitations": [
+          "MyTower.app is a fan-made reference and is not developer-official.",
+          "This is a user-provided source snapshot, not independent verification of current live-game behavior.",
+          "The full MyTower card catalogue/index and all card detail routes were not recovered; this claim only preserves the specific sampled page.",
+          "No applicable game version is stated.",
+          "The MyTower mastery label differs from the pinned SDK label “Slow Attack” and the Tower Hub reference-table label; preserve this as an open source discrepancy."
+        ]
+      }
+    },
+    "reviewDecision": {
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-08",
+      "note": "APPROVE — preserve the MyTower page's “Super Critical Chance” label and values as USER-PROVIDED; do not replace the SDK label.",
+      "canonical": {
+        "claimId": "CLM-D10-MYTOWER-CRITICAL-CHANCE-SAMPLE-001",
+        "domain": "cards-and-masteries",
+        "subject": "card.detailSnapshot.mytower.critical-chance.2026-12-05",
+        "claim": "MyTower.app's Critical Chance detail page reports a Common card with a 750-stone Mastery cost, star values 5, 6, 7, 8, 9, 10, and 11 across 1★–7★, and a Mastery named “Super Critical Chance” with values 1–10 at levels 0–9.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "USER-PROVIDED",
+        "applicableGameVersion": null,
+        "evidence": "MyTower Cards.md records Critical Chance rarity Common, Mastery cost 750 stones, flat-percentage effect, card values 5–11, and Mastery name Super Critical Chance with values 1–10. Source route: https://mytower.app/cards/critical-chance.",
+        "relatedClaims": [
+          "CLM-D10-SDK-009"
+        ],
+        "relationships": [],
+        "limitations": [
+          "MyTower.app is a fan-made reference and is not developer-official.",
+          "This is a user-provided source snapshot, not independent verification of current live-game behavior.",
+          "The full MyTower card catalogue/index and all card detail routes were not recovered; this claim only preserves the specific sampled page.",
+          "No applicable game version is stated.",
+          "The MyTower mastery label differs from the pinned SDK label “Slow Attack” and the Tower Hub reference-table label; preserve this as an open source discrepancy."
+        ]
+      }
+    }
+  }
+}
