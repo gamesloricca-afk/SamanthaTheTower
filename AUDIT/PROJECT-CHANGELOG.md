@@ -939,3 +939,6 @@ No live account JSON was used or committed. No main/TestAccount implementation c
 - GKB current head `57a701bf033b2415392667cbcad79c7e48f5ffd1`; PR Regression, GRE Structural Metadata Inventory, and Origin/SDK Compatibility workflows all SUCCESS.
 - SDE regression proves that caller PASS does not override computed affordability. Synthetic spendable balance is 800M; synthetic Duration/Range/DR costs are 850M/750M/1.2B. The result is comparative_only, not a recommendation, because survival effects remain UNKNOWN.
 - Actual CF GKB claims remain EXTERNAL-UNVERIFIED; no live player export or verified reservation observation was used. No new files or branches were created. Full Samantha runtime remains NOT OPERATIONAL.
+
+
+- GKB head subsequently advanced to `cc58fe0b48da2ec5e0ce499de3a47a4be7b05fa4` with a changelog-only Tournament reward review ledger entry. The three recorded GKB SUCCESS validations apply to prior code head `57a701bf033b2415392667cbcad79c7e48f5ffd1`; CI on the newer documentation-only head had not fully completed at audit closure.
