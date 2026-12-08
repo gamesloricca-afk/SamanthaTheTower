@@ -1313,3 +1313,23 @@ No player data or runtime change. Samantha remains NOT OPERATIONAL.
 | SJI → SDE purchase-rate handoff | SYNTHETIC CROSS-BRANCH PASS | Asserted in SDE test suite | Authorized live export |
 | Provisional GKB hypothesis costs | IMPLEMENTED / TESTED | Unverified status retained; wallet affordability remains indeterminate | UI must disclose source status |
 | Samantha operational readiness | NOT OPERATIONAL | No production trace | Full live account acceptance |
+
+
+## 2026-12-09 — GKB-D01 Legacy Claim Audit Ledger closeout
+
+**Workstream:** GKB-D01 Legacy Claim Audit Ledger  
+**Owner branch:** GKB  
+**Disposition:** COMPLETED WITH OPEN OWNER DISPOSITIONS
+
+- Reviewed the complete legacy claim population: 2,340 canonical claims (IDs 0001–2340).
+- Closed the Milestones manual semantic-review queue: 382 previously pending claims reviewed; 0 pending remain.
+- Applied Project Owner dispositions to existing canonical claims: Coin Bonus claims 0062, 0914, 0915; Cells Card claim 0216; separate-source Flame Bot Cooldown Lab claims 0230 (Tower Hub) and 0231 (Fandom); and profile claim 0970.
+- Kept claims 0230 and 0231 as separate records with one distinct source each. No deduplication or deletion.
+- Claims 0026 and 0061 remain separate due to differing source scopes. Claims 0367–0370 remain unchanged because their existing provenance does not provide enough information to fabricate a missing sourceRecord envelope.
+- Cash Bonus source discrepancy remains documented separately: current Tower Hub references report Level 600 / 7x, while older secondary references report Level 400 / 5x.
+- Final CSV ledger contains 2,340 rows: 1,915 STRUCTURAL_REVIEWED; 419 STRUCTURAL_AND_SOURCE_REVALIDATED; 2 SOURCE_SCOPE_REVIEW_REQUIRED; 4 SOURCE_RECORD_MISSING. Semantic review has 0 PENDING_MANUAL. All 2,340 canonical verification statuses remain EXTERNAL-UNVERIFIED, consistent with the Owner decision that no independent game-truth verifier exists and this is not a closure prerequisite.
+- Existing GKB audit ledger, checkpoint, project-progress, project-changelog, CSV, and seven existing canonical claim JSON files were updated. No branch or folder was created.
+- **GKB HEAD at closeout:** `49a46eaef3c927fd2b8c6d2a266de1c75bb7a71b`.
+- **Remaining Owner dispositions:** scope qualification for 0026/0061; whether to leave missing sourceRecord envelopes 0367–0370 as-is; and separate Cash Bonus source attribution. These do not block closure of this audit task.
+
+**Boundary:** This closes GKB-D01 only. It does not mean the Samantha project is operational or that other branch workstreams are complete. Existing AUDIT records continue to show end-to-end acceptance and Samantha operational readiness as OPEN / NOT OPERATIONAL.
