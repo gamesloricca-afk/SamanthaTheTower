@@ -62,7 +62,8 @@ jobs:
           assert.ok(approved.every(x=>{
             const s=x.envelope.source,c=x.review.canonical;
             return (s.sourceType==='COMMUNITY'&&s.sourceName.startsWith('MyTower.app')&&c.claimId.startsWith(prefix+'MYTOWER-')&&['USER-PROVIDED','EXTERNAL-UNVERIFIED','CONFLICTING'].includes(c.verificationStatus))
-              || (s.sourceType==='OFFICIAL'&&s.sourceName.startsWith('Tech Tree Games')&&c.claimId.startsWith(prefix+'OFFICIAL-')&&c.verificationStatus==='VERIFIED');
+              || (s.sourceType==='OFFICIAL'&&s.sourceName.startsWith('Tech Tree Games')&&c.claimId.startsWith(prefix+'OFFICIAL-')&&c.verificationStatus==='VERIFIED')
+              || (s.sourceType==='PLAYER_TESTING'&&s.sourceName==='Owner-reported gameplay observation'&&c.claimId.startsWith(prefix+'PLAYERTEST-')&&c.verificationStatus==='USER-PROVIDED');
           }));
           assert.ok(approved.every(x=>x.review.decision==='APPROVE'&&x.review.reviewer==='Samantha GKB ingestion assistant'));
           console.log(JSON.stringify({status:'AUTHORIZED_BATCH_VALID',batchKey:key,approved:a.claimCount,claimIds:a.claimIds,baseCommit:a.baseCommit}));
