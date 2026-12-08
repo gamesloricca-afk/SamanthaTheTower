@@ -275,6 +275,7 @@ test("CF Lab cost with EXTERNAL-UNVERIFIED GKB provenance remains usable as a pr
   assert.equal(accountContext.facts.find(x=>x.field==="coins").value,900000000);
   assert.equal(accountContext.facts.find(x=>x.field==="reservedCoins").state,"missing");
   assert.equal(accountContext.facts.find(x=>x.field==="coins_per_hour").value,1500);
+  assert.equal(accountContext.facts.find(x=>x.field==="coins_per_hour_10_run").value,4300/3);
 
   // Synthetic-only reservation observation: this is deliberately not attributed
   // to the TowerSDK save schema, which has no reservedCoins field.
@@ -305,9 +306,9 @@ test("CF Lab cost with EXTERNAL-UNVERIFIED GKB provenance remains usable as a pr
     hard:true
   }];
   const alternatives = [
-    ["CF-DURATION","Chrono Field Duration",850000000],
-    ["CF-RANGE","Chrono Field Range",750000000],
-    ["CF-DR","Chrono Field Damage Reduction",1200000000],
+    ["CF-DURATION","Lab - Chrono Field Duration",850000000],
+    ["CF-RANGE","Lab - Chrono Field Range",750000000],
+    ["CF-DR","Lab - Chrono Field Damage Reduction",1200000000],
     ["SAVE","Save / Defer",null]
   ];
   request.alternatives = alternatives.map(([id,label,amount])=>({
@@ -352,6 +353,10 @@ test("CF Lab cost with EXTERNAL-UNVERIFIED GKB provenance remains usable as a pr
   assert.ok(result.alternatives.slice(0,3).every(x=>x.benefits.find(b=>b.metric==="survival_effect").state==="unknown"));
   assert.ok(result.alternatives.slice(0,3).every(x=>x.economicRecovery.economicPayback.status==="not_calculated"));
   assert.equal(result.alternatives[3].feasibility.status,"feasible");
+  assert.equal(result.labPurchaseAssessment.status,"alternative_suggested");
+  assert.equal(result.labPurchaseAssessment.cph,4300/3);
+  assert.equal(result.labPurchaseAssessment.targetLab.alternativeId,"CF-DR");
+  assert.equal(result.labPurchaseAssessment.suggestedAlternative.alternativeId,"CF-RANGE");
 });
 
 
