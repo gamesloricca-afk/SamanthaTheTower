@@ -620,3 +620,18 @@
 - **Canonical counts:** overall `5441`; Modules `325`; net new persisted claims in this batch: +1. No claims were added to or modified on `main`.
 - **Current preflight:** GKB HEAD before these documentation updates: `f3a4f517b30093c2633c1942a4bc33677aeb1533`. Conflict-register update commit: `3131fd38e9b2f4e8f3e6557c26726a730c8cb14d`. Source batch cleanup commit: `228aeff6b5994898851f3890d1ad6d16a80fcc8a`.
 - **Remaining Domain 09 gaps:** Tower Hub 33 substat rows remain unobserved; substat value/availability/unit differences remain OPEN; the SDK 241/242 slot-8 disagreement remains OPEN; merge-model conflict, unique-effect coverage gap, Orbital Augment damage-basis conflict, and Galaxy Compressor Poison Swamp exclusion remain OPEN; original unique-catalog retrieval commit/date remains unproven. Do not advance to Domain 10.
+
+
+## Domain 09 — Modules — 2026-12-08 continuation 19 — Tower Hub merge semantics claims persisted
+
+- **Batch:** `d09-towerhub-module-merge-semantics-2026-12-08`; two claims approved and published through the existing reviewed-source normalizer, duplicate guard, and canonical publisher:
+  - `CLM-D09-TOWERHUB-MODULE-MERGE-RARITY-CEILINGS-001` — Tower Hub's source statement about Common/Rare/Epic merge ceilings and Ancestral stars.
+  - `CLM-D09-TOWERHUB-MODULE-MERGE-MATERIAL-ICONS-001` — Tower Hub's source explanation of the primary-module position and same-name versus wildcard/orb material icons.
+- **Source/status:** Tower Hub Modules page, page last verified 2026-10-28, retrieved 2026-12-08. Both claims remain `EXTERNAL-UNVERIFIED`; no game version or live-game verification is inferred.
+- **Pipeline counts:** extracted 2; staged 2; reviewed/APPROVE 2; preview validated 2; duplicate guard NEW_CANDIDATE 2 / EXACT_DUPLICATE 0 / SAME_SUBJECT_REVIEW 0 / POTENTIAL_TEXT_MATCH 0; publisher created 2 / skipped 0 / rejected 0; persisted 2.
+- **Workflow:** publisher run `48098756796` SUCCESS. The reviewed-source normalizer and preview identity checks passed; duplicate guard passed; publisher created both claims; canonical schema/integrity checks passed with 0 errors and 7,660 warnings; the complete GKB test suite passed (49/49).
+- **Conflict impact:** `CNF-D09-MODULE-MERGE-MODEL` now includes the two Tower Hub source positions. They corroborate rarity ceilings and explain the UI's material icons, but Tower Hub does not provide the full cumulative duplicates-plus-rares cost schedule. The SDK nine-recipe code model versus six-row community-guide schedule remains OPEN; no source winner is selected.
+- **Selector cleanup:** the completed batch remains in append-only `followup-batch.json` history; `activePublishBatchKey` reset to null. Cleanup commit: `686c80ede895d645346baf3a138c116a0131d7f9`.
+- **Canonical counts:** overall `5443`; Modules `327`; net new persisted claims in this batch: +2. All writes remain on `GKB`; `main` was not modified.
+- **Preflight:** GKB HEAD before documentation updates: `9b269e4651ef27f6e7afe13c920e86f8187ad7b3`; conflict-register update commit: `6d81f2d20693da7798bf4d65f67304c250b6f5a4`; batch-selector cleanup commit: `686c80ede895d645346baf3a138c116a0131d7f9`.
+- **Remaining gaps:** merge cost schedule conflict remains OPEN; other Domain 09 substat, slot-8, unique-effect, Orbital Augment, Galaxy Compressor, Tower Hub 33-row visibility, and provenance gaps remain as documented. Do not advance to Domain 10.
