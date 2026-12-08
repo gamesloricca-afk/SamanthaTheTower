@@ -319,3 +319,10 @@ SJI run 48132082594 passed **14/14** on HEAD 5a7e4323ad72b9824a5c505ec5a42cd71e3
 The pinned TowerSDK BattleHistory reader exposes the live list but does not document its ordering. The SJI purchase CPH window now sorts by actual per-run battleDate when complete; it does not use import time as a substitute. Without complete run dates, the output marks ordering as source_order_unverified.
 
 Latest validation: SJI HEAD 320675bd8e167c38f10211a5ebaf5013e7cb7146 — run 48134058668 **14/14 PASS**. SDE HEAD 819ae48c55554b23c907ba6f7fd0fb28bb244f39 — rerun 48133792482 **62/62 PASS**; log confirms exact SJI HEAD checkout 320675bd8e167c38f10211a5ebaf5013e7cb7146. Synthetic module acceptance only; live account and full runtime remain open.
+
+
+### 14.3 Objective-driven Lab decision and GKB handoff boundary
+
+SDE now uses the request objective to recognize a Lab-purchase task and compares the GKB-sourced direct Coin prices supplied in its alternatives against SJI ten-run CPH. Latest SDE HEAD cd954587cef9f20461df8aa7d09ddb27b64aa4f3 passed **62/62** in run 48134713574; job log confirms SJI checkout 320675bd8e167c38f10211a5ebaf5013e7cb7146.
+
+The standalone SDE does not fetch the GKB branch itself. The Samantha request builder/runtime must still retrieve applicable GKB Lab records and pass their cost/provenance/status into SDE. This direct runtime handoff is not yet demonstrated. Samantha remains NOT OPERATIONAL.
