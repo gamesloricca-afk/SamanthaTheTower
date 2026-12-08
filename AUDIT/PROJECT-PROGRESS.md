@@ -1288,6 +1288,6 @@ No player data or runtime change. Samantha remains NOT OPERATIONAL.
 | Workstream | Status | Evidence | Remaining |
 |---|---|---|---|
 | SJI duration reader parity | IMPLEMENTED / 13-TEST PASS | Pinned SDK duration.ts algorithm; milliseconds, seconds, TimeSpan ticks, BigInt ticks covered | Real official export |
-| SJI → SDE latest-head handoff | PENDING RERUN | SDE workflow rerun requested after SJI HEAD update | Verify completed run and log summary |
+| SJI → SDE latest-head handoff | SYNTHETIC MODULE PASS | SDE run `48124427955`, attempt 2; 59/59; log confirms checkout of SJI HEAD `c17187c7b42dc58b8b2a4ff4653cfac1cdb6a621` | Live account acceptance |
 | Full account acceptance | OPEN | Synthetic-only tests | Real export, reservation evidence, eligible CF costs and survival effects |
 | Samantha operational readiness | NOT OPERATIONAL | No production trace | Full end-to-end acceptance |
