@@ -148,7 +148,39 @@
         ],
         "multiverseNexusMatchesCanonicalAndPinnedSdk": true
       },
-      "note": "Towerstats' Multiverse Nexus rarity array (20, 10, 1, -10) matches both the canonical catalog and the pinned SDK 0.14.1 templates. The prior reconciliation report incorrectly stated that the SDK template lacked an Ancestral row; direct inspection of the pinned source shows Ancestral = -10."
+      "note": "Towerstats' Multiverse Nexus rarity array (20, 10, 1, -10) matches both the canonical catalog and the pinned SDK 0.14.1 templates. The prior reconciliation report incorrectly stated that the SDK template lacked an Ancestral row; direct inspection of the pinned source shows Ancestral = -10.",
+      "rarityArrayCrosswalk": {
+        "rowsCompared": 27,
+        "canonicalExactMatches": 27,
+        "canonicalMismatches": 0,
+        "sdkRawExactMatches": 26,
+        "sdkRawMismatches": 1,
+        "representationDifference": [
+          {
+            "moduleId": "gilded-sniper",
+            "towerstats": [
+              10,
+              20,
+              30,
+              40
+            ],
+            "canonical": [
+              10,
+              20,
+              30,
+              40
+            ],
+            "sdk": [
+              0.1,
+              0.2,
+              0.3,
+              0.4
+            ],
+            "interpretation": "The SDK stores probability fractions and multiplies by 100 in its display description. Towerstats and canonical store the percentage-scale values. No source values are rewritten or normalized."
+          }
+        ],
+        "method": "Matched all 27 Towerstats table module names to canonical modules-unique.json and the pinned SDK 0.14.1 templates.ts rarityBonuses arrays by Epic, Legendary, Mythic, Ancestral order."
+      }
     }
   },
   "reconciliation": {
@@ -160,9 +192,9 @@
     "conflict": 0,
     "versionVariant": 0,
     "newCandidate": 0,
-    "note": "Identity fields match. Rarity arrays now match for 27/28 modules; Gilded Sniper remains SAME_SUBJECT_REVIEW due to canonical percentages versus SDK fractional probabilities. The previous Multiverse Nexus INSUFFICIENT_EVIDENCE classification is removed: canonical, pinned SDK, and Towerstats all contain Epic 20, Legendary 10, Mythic 1, Ancestral -10. Towerstats' 27-entry page coverage versus 28 canonical/SDK templates remains a separate OPEN coverage discrepancy. Effect-template wording differences remain potential text matches, not automatic conflicts."
+    "note": "Identity fields match. Canonical versus pinned SDK rarity arrays match for 27/28 modules; Gilded Sniper remains SAME_SUBJECT_REVIEW due percentage-scale canonical/Towerstats values versus SDK fractional storage. The complete Towerstats rarity-array crosswalk finds 27/27 exact matches to canonical and 26/27 raw-value matches to SDK, with Gilded Sniper the sole representation difference. Multiverse Nexus 20/10/1/-10 matches canonical, pinned SDK, and Towerstats. Towerstats' 27-entry page coverage versus 28 canonical/SDK templates remains a separate OPEN coverage discrepancy. Effect-template wording differences remain potential text matches, not automatic conflicts."
   },
-  "decision": "No canonical catalog data or original source metadata is changed. The pinned SDK and canonical Multiverse Nexus rarity arrays are an exact match, and Towerstats independently displays the same Ancestral -10. Gilded Sniper remains a unit-scale SAME_SUBJECT_REVIEW; the Towerstats 27-entry versus SDK/canonical 28-entry coverage gap remains open because Tactical Barrage is omitted from the Towerstats page. Complete the effectTemplate/baseEffect semantic crosswalk and obtain version-matched evidence before changing canonical catalog values.",
+  "decision": "No canonical catalog data or original source metadata is changed. The 27 Towerstats rarity arrays match the canonical catalog exactly; 26 also match the pinned SDK raw arrays, while Gilded Sniper uses percentage-scale values in Towerstats/canonical and fractional storage in the SDK with a documented display conversion. Multiverse Nexus Ancestral -10 matches all three sources. The Towerstats 27-entry versus SDK/canonical 28-entry coverage gap (Tactical Barrage omitted) remains open. Complete the effectTemplate/baseEffect semantic crosswalk and obtain version-matched evidence before changing canonical catalog values.",
   "corrections": [
     {
       "correctionId": "CORR-D09-MODULES-MVN-ANCESTRAL-001",
