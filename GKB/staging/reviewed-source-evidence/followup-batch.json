@@ -12962,8 +12962,956 @@
         "authorizedBy": "Repository owner via explicit integration instruction",
         "authorizedAt": "2026-12-08"
       }
+    },
+    {
+      "domainNumber": 13,
+      "domainId": "perks",
+      "key": "d13-mytower-perks-help-2026-12-08",
+      "publishAuthorization": {
+        "format": "SAMANTHA_GKB_EXPLICIT_PUBLISH_AUTHORIZATION",
+        "formatVersion": 1,
+        "repository": "gamesloricca-afk/SamanthaTheTower",
+        "branch": "GKB",
+        "baseCommit": "b7da08d6783787a486e176d42b4d9b99f239d080",
+        "batchKey": "d13-mytower-perks-help-2026-12-08",
+        "claimCount": 17,
+        "claimIds": [
+          "CLM-D13-MYTOWER-PWR-STACKING-001",
+          "CLM-D13-MYTOWER-POOL-DRAW-SEQUENCE-001",
+          "CLM-D13-MYTOWER-UW-PERK-COUNT-001",
+          "CLM-D13-MYTOWER-FIRST-PERK-CHOICE-LEVELS-001",
+          "CLM-D13-MYTOWER-PWR-SCHEDULE-RESET-001",
+          "CLM-D13-MYTOWER-BASE-PICK-SCHEDULE-001",
+          "CLM-D13-MYTOWER-PICK-WAVE-LANDING-001",
+          "CLM-D13-MYTOWER-PICK-QUEUE-001",
+          "CLM-D13-MYTOWER-OFFER-SEEDING-001",
+          "CLM-D13-MYTOWER-AUTO-PICK-WINDOW-001",
+          "CLM-D13-MYTOWER-BANS-FIRST-CHOICE-INTERACTION-001",
+          "CLM-D13-MYTOWER-DEFENSE-PERCENT-OFFER-CAP-001",
+          "CLM-D13-MYTOWER-RANGED-TRADEOFF-001",
+          "CLM-D13-MYTOWER-TOURNAMENTS-NO-PERKS-001",
+          "CLM-D13-MYTOWER-LABS-ONLY-OFFER-RULES-001",
+          "CLM-D13-MYTOWER-PERKS-RUN-ONLY-001",
+          "CLM-D13-MYTOWER-BAN-PERKS-MAX-COUNT-001"
+        ],
+        "authorizationNote": "One-time owner-authorized publication of reviewed MyTower.app Help Perks source claims. All records preserve COMMUNITY provenance and EXTERNAL-UNVERIFIED or CONFLICTING status. The four explicit source disagreements (PWR stacking, pool draw rates, UW perk count, First Perk Choice lab levels) remain OPEN; no source winner is selected. Publication is conditional on the existing generalized reviewed-source normalizer, duplicate guard, canonical publisher, integrity audit, and full GKB validator."
+      },
+      "records": [
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "MyTower.app Help — Perks",
+              "sourceReference": "https://mytower.app/help/perks",
+              "sourceVersion": "MyTower.App TestAccount snapshot at commit 45c4992d5e696796e239b744304cb8472d8afba2; file blob 57bf1c2b7861efbb618a41a9a9b81625f58c4a1f; page publication date and game version not stated.",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "evidence": "MyTower Help, Pick schedule: Perk Wave Requirement cuts each step by 20% per copy, raised to 25% per copy with Standard Perks Bonus maxed; all three copies are described as 75%; each step is rounded down to whole waves.",
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official; this claim records its page statement, not independently verified game behavior.",
+                "The page publication date and applicable game version are not stated in the inspected snapshot.",
+                "The source snapshot is MyTower.App/Files/Perks.md on TestAccount; later page revisions are not inferred.",
+                "This source report supports an additive per-copy reduction reading but does not prove how the live game applies the resulting benefit to the interval.",
+                "The existing PWR conflict remains OPEN; exact floating-point behavior and recalculation order are not independently verified."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "CONFLICT — add the distinct MyTower source report to the existing Perk Wave Requirement conflict group. Preserve the SDK code/wiki assertions and the owner-reported run; do not select a winner.",
+            "canonical": {
+              "claimId": "CLM-D13-MYTOWER-PWR-STACKING-001",
+              "domain": "perks",
+              "subject": "perk.waveRequirement.perCopyReduction (MyTower Help source report)",
+              "claim": "The MyTower.app Perks Help page reports that Perk Wave Requirement reduces each pick interval by 20% per copy; Standard Perks Bonus raises this to 25% per copy at maximum, and three copies therefore reduce the interval by 75%. The page says each resulting step is rounded down to whole waves.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "CONFLICTING",
+              "applicableGameVersion": null,
+              "evidence": "MyTower Help, Pick schedule: Perk Wave Requirement cuts each step by 20% per copy, raised to 25% per copy with Standard Perks Bonus maxed; all three copies are described as 75%; each step is rounded down to whole waves.",
+              "relatedClaims": [
+                "GKB-PERKS-0001",
+                "GKB-PERKS-0002",
+                "CLM-D13-SDK-019",
+                "CLM-D13-SDK-WAVE-060",
+                "CLM-D13-SDK-CAT-049"
+              ],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official; this claim records its page statement, not independently verified game behavior.",
+                "The page publication date and applicable game version are not stated in the inspected snapshot.",
+                "The source snapshot is MyTower.App/Files/Perks.md on TestAccount; later page revisions are not inferred.",
+                "This source report supports an additive per-copy reduction reading but does not prove how the live game applies the resulting benefit to the interval.",
+                "The existing PWR conflict remains OPEN; exact floating-point behavior and recalculation order are not independently verified."
+              ],
+              "conflict": {
+                "conflictId": "GKB-CONFLICT-PERKS-WAVE-REQUIREMENT-001",
+                "relatedClaimIds": [
+                  "GKB-PERKS-0001",
+                  "GKB-PERKS-0002",
+                  "CLM-D13-SDK-019",
+                  "CLM-D13-SDK-WAVE-060",
+                  "CLM-D13-SDK-CAT-049"
+                ],
+                "status": "OPEN",
+                "note": "The MyTower page describes a 20% per-copy reduction, increased to 25% per copy by maximum Standard Perks Bonus, which supports the additive-per-copy interpretation. The pinned SDK preserves multiply/add classifications and competing formula exports. This source report does not settle the exact runtime application order; retain all source assertions and keep the conflict OPEN."
+              }
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "MyTower.app Help — Perks",
+              "sourceReference": "https://mytower.app/help/perks",
+              "sourceVersion": "MyTower.App TestAccount snapshot at commit 45c4992d5e696796e239b744304cb8472d8afba2; file blob 57bf1c2b7861efbb618a41a9a9b81625f58c4a1f; page publication date and game version not stated.",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "evidence": "MyTower Help, Offers: 20% chance for an Ultimate Weapon perk; if that misses or no UW perk is left, 15% chance for a trade-off perk; otherwise standard; empty options are retried from remaining UW and trade-off perks if no standard remains.",
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official; this claim records its page statement, not independently verified game behavior.",
+                "The page publication date and applicable game version are not stated in the inspected snapshot.",
+                "The source snapshot is MyTower.App/Files/Perks.md on TestAccount; later page revisions are not inferred.",
+                "The 12% trade-off and 68% standard shares are mathematical implications of a conditional 15% roll after an 80% UW miss; they are not quoted MyTower percentages.",
+                "The source page does not state an applicable game version or expose the game's random-selection implementation."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "CONFLICT — preserve the MyTower sequential draw description alongside the SDK direct 65/20/15 catalog model. Effective 20/12/68 shares are derived only under the stated conditional interpretation.",
+            "canonical": {
+              "claimId": "CLM-D13-MYTOWER-POOL-DRAW-SEQUENCE-001",
+              "domain": "perks",
+              "subject": "perk.pool.drawSequence (MyTower Help source report)",
+              "claim": "The MyTower.app Perks Help page describes a sequential offer-group draw: an option first has a 20% chance to be an Ultimate Weapon perk; if that misses, a 15% chance selects a trade-off perk; otherwise the option is standard. If no standard perk remains, the page says empty options receive another pass from remaining Ultimate Weapon and trade-off perks.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "CONFLICTING",
+              "applicableGameVersion": null,
+              "evidence": "MyTower Help, Offers: 20% chance for an Ultimate Weapon perk; if that misses or no UW perk is left, 15% chance for a trade-off perk; otherwise standard; empty options are retried from remaining UW and trade-off perks if no standard remains.",
+              "relatedClaims": [
+                "CLM-D13-SDK-016",
+                "CLM-D13-SDK-017",
+                "CLM-D13-SDK-018",
+                "CLM-D13-SDK-032",
+                "CLM-D13-SDK-033"
+              ],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official; this claim records its page statement, not independently verified game behavior.",
+                "The page publication date and applicable game version are not stated in the inspected snapshot.",
+                "The source snapshot is MyTower.App/Files/Perks.md on TestAccount; later page revisions are not inferred.",
+                "The 12% trade-off and 68% standard shares are mathematical implications of a conditional 15% roll after an 80% UW miss; they are not quoted MyTower percentages.",
+                "The source page does not state an applicable game version or expose the game's random-selection implementation."
+              ],
+              "conflict": {
+                "conflictId": "GKB-CONFLICT-PERKS-POOL-RATES-001",
+                "relatedClaimIds": [
+                  "CLM-D13-SDK-016",
+                  "CLM-D13-SDK-017",
+                  "CLM-D13-SDK-018",
+                  "CLM-D13-SDK-032",
+                  "CLM-D13-SDK-033"
+                ],
+                "status": "OPEN",
+                "note": "The MyTower page describes a sequential conditional draw, while SDK 0.14.1 records direct pool shares of 65% Standard, 20% Ultimate Weapon, and 15% Trade-off. Under a literal conditional reading with all pools available, the MyTower sequence implies 20% Ultimate Weapon, 12% Trade-off, and 68% Standard; 12/68 are arithmetic implications, not percentages quoted by the page. No source is selected as correct."
+              }
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "MyTower.app Help — Perks",
+              "sourceReference": "https://mytower.app/help/perks",
+              "sourceVersion": "MyTower.App TestAccount snapshot at commit 45c4992d5e696796e239b744304cb8472d8afba2; file blob 57bf1c2b7861efbb618a41a9a9b81625f58c4a1f; page publication date and game version not stated.",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "evidence": "MyTower Help, Perk kinds: ten Ultimate Weapon perks are listed, including The Dome Cooldown; the page states there are 80 copies total (60 standard, 10 UW, 10 trade-off).",
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official; this claim records its page statement, not independently verified game behavior.",
+                "The page publication date and applicable game version are not stated in the inspected snapshot.",
+                "The source snapshot is MyTower.App/Files/Perks.md on TestAccount; later page revisions are not inferred.",
+                "The page does not state its publication date or game version.",
+                "The SDK 0.14.1 package has a v28.3.0 marker; it is not treated as the applicable game version for this MyTower page.",
+                "No inference is made about whether The Dome was added after the SDK's modeled game-version context."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "CONFLICT — preserve the MyTower list and 80-copy total alongside the pinned SDK nine-entry UW catalog; version alignment is unknown.",
+            "canonical": {
+              "claimId": "CLM-D13-MYTOWER-UW-PERK-COUNT-001",
+              "domain": "perks",
+              "subject": "perk.ultimateWeapon.perkCount (MyTower Help source report)",
+              "claim": "The MyTower.app Perks Help page lists ten Ultimate Weapon perk types, including The Dome Cooldown, and states that the total perk pool contains 80 copies: 60 standard, 10 Ultimate Weapon, and 10 trade-off.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "CONFLICTING",
+              "applicableGameVersion": null,
+              "evidence": "MyTower Help, Perk kinds: ten Ultimate Weapon perks are listed, including The Dome Cooldown; the page states there are 80 copies total (60 standard, 10 UW, 10 trade-off).",
+              "relatedClaims": [
+                "CLM-D13-SDK-006",
+                "CLM-D13-SDK-008",
+                "CLM-D13-SDK-CAT-016",
+                "CLM-D13-SDK-CAT-017",
+                "CLM-D13-SDK-CAT-018",
+                "CLM-D13-SDK-CAT-019",
+                "CLM-D13-SDK-CAT-020",
+                "CLM-D13-SDK-CAT-021",
+                "CLM-D13-SDK-CAT-022",
+                "CLM-D13-SDK-CAT-023",
+                "CLM-D13-SDK-CAT-024"
+              ],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official; this claim records its page statement, not independently verified game behavior.",
+                "The page publication date and applicable game version are not stated in the inspected snapshot.",
+                "The source snapshot is MyTower.App/Files/Perks.md on TestAccount; later page revisions are not inferred.",
+                "The page does not state its publication date or game version.",
+                "The SDK 0.14.1 package has a v28.3.0 marker; it is not treated as the applicable game version for this MyTower page.",
+                "No inference is made about whether The Dome was added after the SDK's modeled game-version context."
+              ],
+              "conflict": {
+                "conflictId": "GKB-CONFLICT-PERKS-UW-PERK-COUNT-001",
+                "relatedClaimIds": [
+                  "CLM-D13-SDK-006",
+                  "CLM-D13-SDK-008",
+                  "CLM-D13-SDK-CAT-016",
+                  "CLM-D13-SDK-CAT-017",
+                  "CLM-D13-SDK-CAT-018",
+                  "CLM-D13-SDK-CAT-019",
+                  "CLM-D13-SDK-CAT-020",
+                  "CLM-D13-SDK-CAT-021",
+                  "CLM-D13-SDK-CAT-022",
+                  "CLM-D13-SDK-CAT-023",
+                  "CLM-D13-SDK-CAT-024"
+                ],
+                "status": "OPEN",
+                "note": "MyTower lists ten Ultimate Weapon perks and 80 total copies, including The Dome Cooldown. SDK 0.14.1 lists nine UW entries; with its 60 standard and 10 trade-off copies this yields 79. MyTower's page version is not stated, while the SDK package game-version marker is v28.3.0. This may be a version or catalog-coverage difference; retain both source records and do not choose a winner."
+              }
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "MyTower.app Help — Perks",
+              "sourceReference": "https://mytower.app/help/perks",
+              "sourceVersion": "MyTower.App TestAccount snapshot at commit 45c4992d5e696796e239b744304cb8472d8afba2; file blob 57bf1c2b7861efbb618a41a9a9b81625f58c4a1f; page publication date and game version not stated.",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "evidence": "MyTower Help, First Perk Choice: the lab has three levels; level 2 adds the second offer slot and level 3 adds the third.",
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official; this claim records its page statement, not independently verified game behavior.",
+                "The page publication date and applicable game version are not stated in the inspected snapshot.",
+                "The source snapshot is MyTower.App/Files/Perks.md on TestAccount; later page revisions are not inferred.",
+                "MyTower does not state the page publication date or applicable game version.",
+                "SDK PERK_LABS is a third-party data catalog and does not independently prove live lab levels."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "CONFLICT — preserve the three-level MyTower description alongside the one-level SDK PERK_LABS catalog record.",
+            "canonical": {
+              "claimId": "CLM-D13-MYTOWER-FIRST-PERK-CHOICE-LEVELS-001",
+              "domain": "perks",
+              "subject": "perk.lab.firstPerkChoice.levelCount (MyTower Help source report)",
+              "claim": "The MyTower.app Perks Help page describes First Perk Choice as a three-level lab: level 1 sets the first offer's first option, level 2 adds a slot for the second offer, and level 3 adds a slot for the third offer.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "CONFLICTING",
+              "applicableGameVersion": null,
+              "evidence": "MyTower Help, First Perk Choice: the lab has three levels; level 2 adds the second offer slot and level 3 adds the third.",
+              "relatedClaims": [
+                "CLM-D13-SDK-CAT-038",
+                "CLM-D13-SDK-CAT-045",
+                "CLM-D13-SDK-CAT-047"
+              ],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official; this claim records its page statement, not independently verified game behavior.",
+                "The page publication date and applicable game version are not stated in the inspected snapshot.",
+                "The source snapshot is MyTower.App/Files/Perks.md on TestAccount; later page revisions are not inferred.",
+                "MyTower does not state the page publication date or applicable game version.",
+                "SDK PERK_LABS is a third-party data catalog and does not independently prove live lab levels."
+              ],
+              "conflict": {
+                "conflictId": "GKB-CONFLICT-PERKS-FIRST-PERK-CHOICE-LEVELS-001",
+                "relatedClaimIds": [
+                  "CLM-D13-SDK-CAT-038",
+                  "CLM-D13-SDK-CAT-045",
+                  "CLM-D13-SDK-CAT-047"
+                ],
+                "status": "OPEN",
+                "note": "The MyTower page describes three lab levels and three offer slots. SDK 0.14.1 PERK_LABS records one level and describes only the first offering. The page version is unstated and the SDK package carries a v28.3.0 marker; retain the source difference without assuming which version is current."
+              }
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "MyTower.app Help — Perks",
+              "sourceReference": "https://mytower.app/help/perks",
+              "sourceVersion": "MyTower.App TestAccount snapshot at commit 45c4992d5e696796e239b744304cb8472d8afba2; file blob 57bf1c2b7861efbb618a41a9a9b81625f58c4a1f; page publication date and game version not stated.",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "evidence": "MyTower Help, Pick schedule: the whole schedule is worked out again from pick 1 each time a Perk Wave Requirement copy is taken, pulling forward every pick still to come.",
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official; this claim records its page statement, not independently verified game behavior.",
+                "The page publication date and applicable game version are not stated in the inspected snapshot.",
+                "The source snapshot is MyTower.App/Files/Perks.md on TestAccount; later page revisions are not inferred.",
+                "The source does not provide a version-matched run log or exact pick-by-pick trace."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "NEW_CANDIDATE — distinct schedule-recalculation statement not separately represented by the existing SDK bracket and formula claims.",
+            "canonical": {
+              "claimId": "CLM-D13-MYTOWER-PWR-SCHEDULE-RESET-001",
+              "domain": "perks",
+              "subject": "perk.waveRequirement.scheduleRecalculation (MyTower Help source report)",
+              "claim": "The MyTower.app Perks Help page reports that the pick schedule is recalculated from pick 1 whenever a Perk Wave Requirement copy is taken, moving forward every pick that is still due later in the run.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower Help, Pick schedule: the whole schedule is worked out again from pick 1 each time a Perk Wave Requirement copy is taken, pulling forward every pick still to come.",
+              "relatedClaims": [
+                "CLM-D13-SDK-WAVE-060",
+                "CLM-D13-SDK-WAVE-061",
+                "CLM-D13-SDK-WAVE-062",
+                "GKB-PERKS-0001",
+                "GKB-PERKS-0002"
+              ],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official; this claim records its page statement, not independently verified game behavior.",
+                "The page publication date and applicable game version are not stated in the inspected snapshot.",
+                "The source snapshot is MyTower.App/Files/Perks.md on TestAccount; later page revisions are not inferred.",
+                "The source does not provide a version-matched run log or exact pick-by-pick trace."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "MyTower.app Help — Perks",
+              "sourceReference": "https://mytower.app/help/perks",
+              "sourceVersion": "MyTower.App TestAccount snapshot at commit 45c4992d5e696796e239b744304cb8472d8afba2; file blob 57bf1c2b7861efbb618a41a9a9b81625f58c4a1f; page publication date and game version not stated.",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "evidence": "MyTower Help, Pick schedule: 200-wave steps for picks 1–20, 250 for 21–30, 300 for 31–40, 350 from 41 onward; cumulative examples 200, 4,000, 6,500, and 9,500.",
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official; this claim records its page statement, not independently verified game behavior.",
+                "The page publication date and applicable game version are not stated in the inspected snapshot.",
+                "The source snapshot is MyTower.App/Files/Perks.md on TestAccount; later page revisions are not inferred.",
+                "These are MyTower page statements, not independent live-game observations.",
+                "The cumulative positions assume no Waves Required lab or Perk Wave Requirement effect, as stated by the page."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "NEW_CANDIDATE — preserves the source's cumulative pick-wave examples in addition to the existing SDK bracket values.",
+            "canonical": {
+              "claimId": "CLM-D13-MYTOWER-BASE-PICK-SCHEDULE-001",
+              "domain": "perks",
+              "subject": "perk.waveRequirement.basePickSchedule (MyTower Help source report)",
+              "claim": "The MyTower.app Perks Help page reports the no-lab/no-perk base schedule as 200 waves per pick for picks 1–20, 250 for picks 21–30, 300 for picks 31–40, and 350 from pick 41 onward; its cumulative examples place picks 1, 20, 30, and 40 at waves 200, 4,000, 6,500, and 9,500 respectively.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower Help, Pick schedule: 200-wave steps for picks 1–20, 250 for 21–30, 300 for 31–40, 350 from 41 onward; cumulative examples 200, 4,000, 6,500, and 9,500.",
+              "relatedClaims": [
+                "CLM-D13-SDK-012",
+                "CLM-D13-SDK-013",
+                "CLM-D13-SDK-014",
+                "CLM-D13-SDK-WAVE-061",
+                "CLM-D13-SDK-WAVE-062"
+              ],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official; this claim records its page statement, not independently verified game behavior.",
+                "The page publication date and applicable game version are not stated in the inspected snapshot.",
+                "The source snapshot is MyTower.App/Files/Perks.md on TestAccount; later page revisions are not inferred.",
+                "These are MyTower page statements, not independent live-game observations.",
+                "The cumulative positions assume no Waves Required lab or Perk Wave Requirement effect, as stated by the page."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "MyTower.app Help — Perks",
+              "sourceReference": "https://mytower.app/help/perks",
+              "sourceVersion": "MyTower.App TestAccount snapshot at commit 45c4992d5e696796e239b744304cb8472d8afba2; file blob 57bf1c2b7861efbb618a41a9a9b81625f58c4a1f; page publication date and game version not stated.",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "evidence": "MyTower Help, Pick schedule: a pick lands on the first wave at or beyond its target; Wave Skip cannot hold it; Intro Sprint lands on multiples of ten and can deliver multiple due picks together.",
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official; this claim records its page statement, not independently verified game behavior.",
+                "The page publication date and applicable game version are not stated in the inspected snapshot.",
+                "The source snapshot is MyTower.App/Files/Perks.md on TestAccount; later page revisions are not inferred.",
+                "The page does not supply a matching save or run trace for these timing cases."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "NEW_CANDIDATE — distinct pick-landing and skipped-wave timing rules not stated in the existing D13 SDK claims.",
+            "canonical": {
+              "claimId": "CLM-D13-MYTOWER-PICK-WAVE-LANDING-001",
+              "domain": "perks",
+              "subject": "perk.pick.waveLanding (MyTower Help source report)",
+              "claim": "The MyTower.app Perks Help page reports that a due perk pick occurs on the first wave reached at or beyond its target. A Wave Skip jump cannot hold a pick, so it arrives on the next wave played; during Intro Sprint, picks due inside a jump arrive on the next multiple-of-10 landing, and several picks can arrive together.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower Help, Pick schedule: a pick lands on the first wave at or beyond its target; Wave Skip cannot hold it; Intro Sprint lands on multiples of ten and can deliver multiple due picks together.",
+              "relatedClaims": [
+                "CLM-D13-SDK-WAVE-060",
+                "CLM-D13-SDK-CAT-044"
+              ],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official; this claim records its page statement, not independently verified game behavior.",
+                "The page publication date and applicable game version are not stated in the inspected snapshot.",
+                "The source snapshot is MyTower.App/Files/Perks.md on TestAccount; later page revisions are not inferred.",
+                "The page does not supply a matching save or run trace for these timing cases."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "MyTower.app Help — Perks",
+              "sourceReference": "https://mytower.app/help/perks",
+              "sourceVersion": "MyTower.App TestAccount snapshot at commit 45c4992d5e696796e239b744304cb8472d8afba2; file blob 57bf1c2b7861efbb618a41a9a9b81625f58c4a1f; page publication date and game version not stated.",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "evidence": "MyTower Help, Pick schedule: a due pick is never lost; pending picks wait behind the current offer, and switching auto-pick on takes every waiting pick on the spot.",
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official; this claim records its page statement, not independently verified game behavior.",
+                "The page publication date and applicable game version are not stated in the inspected snapshot.",
+                "The source snapshot is MyTower.App/Files/Perks.md on TestAccount; later page revisions are not inferred.",
+                "The page does not provide a version-matched save or run log for the queue behavior."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "NEW_CANDIDATE — source-specific pending-pick queue behavior.",
+            "canonical": {
+              "claimId": "CLM-D13-MYTOWER-PICK-QUEUE-001",
+              "domain": "perks",
+              "subject": "perk.pick.pendingQueue (MyTower Help source report)",
+              "claim": "The MyTower.app Perks Help page reports that due perk picks are not lost while an offer is waiting: with auto-pick off, later due picks wait behind the current offer; taking one immediately opens the next offer if already due; enabling auto-pick partway through a run takes all waiting picks at once.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower Help, Pick schedule: a due pick is never lost; pending picks wait behind the current offer, and switching auto-pick on takes every waiting pick on the spot.",
+              "relatedClaims": [
+                "CLM-D13-SDK-CAT-040",
+                "CLM-D13-SDK-CAT-046"
+              ],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official; this claim records its page statement, not independently verified game behavior.",
+                "The page publication date and applicable game version are not stated in the inspected snapshot.",
+                "The source snapshot is MyTower.App/Files/Perks.md on TestAccount; later page revisions are not inferred.",
+                "The page does not provide a version-matched save or run log for the queue behavior."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "MyTower.app Help — Perks",
+              "sourceReference": "https://mytower.app/help/perks",
+              "sourceVersion": "MyTower.App TestAccount snapshot at commit 45c4992d5e696796e239b744304cb8472d8afba2; file blob 57bf1c2b7861efbb618a41a9a9b81625f58c4a1f; page publication date and game version not stated.",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "evidence": "MyTower Help, Offers: offers come from the run seed and number of picks made; waiting does not reroll an offer; taking a perk changes later offers because it changes what remains in the pool.",
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official; this claim records its page statement, not independently verified game behavior.",
+                "The page publication date and applicable game version are not stated in the inspected snapshot.",
+                "The source snapshot is MyTower.App/Files/Perks.md on TestAccount; later page revisions are not inferred.",
+                "The page does not provide the seed algorithm or a reproducible seed-to-offer fixture."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "NEW_CANDIDATE — seeded-offer and no-reroll behavior is not separately represented by the existing D13 catalog claims.",
+            "canonical": {
+              "claimId": "CLM-D13-MYTOWER-OFFER-SEEDING-001",
+              "domain": "perks",
+              "subject": "perk.offer.seedAndReroll (MyTower Help source report)",
+              "claim": "The MyTower.app Perks Help page reports that offers are determined by the run seed and number of picks already made, so waiting does not reroll an offer; perks already taken change later offers by changing what remains in the draw pool.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower Help, Offers: offers come from the run seed and number of picks made; waiting does not reroll an offer; taking a perk changes later offers because it changes what remains in the pool.",
+              "relatedClaims": [
+                "CLM-D13-SDK-016",
+                "CLM-D13-SDK-017",
+                "CLM-D13-SDK-018",
+                "CLM-D13-SDK-CAT-048"
+              ],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official; this claim records its page statement, not independently verified game behavior.",
+                "The page publication date and applicable game version are not stated in the inspected snapshot.",
+                "The source snapshot is MyTower.App/Files/Perks.md on TestAccount; later page revisions are not inferred.",
+                "The page does not provide the seed algorithm or a reproducible seed-to-offer fixture."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "MyTower.app Help — Perks",
+              "sourceReference": "https://mytower.app/help/perks",
+              "sourceVersion": "MyTower.App TestAccount snapshot at commit 45c4992d5e696796e239b744304cb8472d8afba2; file blob 57bf1c2b7861efbb618a41a9a9b81625f58c4a1f; page publication date and game version not stated.",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "evidence": "MyTower Help, Auto-pick: it reads only the top of the priority list up to Auto Pick Ranking levels, takes the highest-ranked offered perk, otherwise takes the first option; ranking a perk last does not keep it out.",
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official; this claim records its page statement, not independently verified game behavior.",
+                "The page publication date and applicable game version are not stated in the inspected snapshot.",
+                "The source snapshot is MyTower.App/Files/Perks.md on TestAccount; later page revisions are not inferred.",
+                "The page does not provide an independent runtime trace of the priority-window behavior."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "NEW_CANDIDATE — adds the exact ranking-window and first-option fallback behavior to the existing SDK lab and choice claims.",
+            "canonical": {
+              "claimId": "CLM-D13-MYTOWER-AUTO-PICK-WINDOW-001",
+              "domain": "perks",
+              "subject": "perk.autoPick.priorityWindow (MyTower Help source report)",
+              "claim": "The MyTower.app Perks Help page reports that auto-pick compares only the top entries in the priority list, with the window size set by Auto Pick Ranking levels, and takes the highest-ranked perk within that window that is offered. If none in the window is offered or there are no ranking levels, it takes the first option; entries below the window are not compared, and ranking a perk last does not prevent it from being selected as the first option.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower Help, Auto-pick: it reads only the top of the priority list up to Auto Pick Ranking levels, takes the highest-ranked offered perk, otherwise takes the first option; ranking a perk last does not keep it out.",
+              "relatedClaims": [
+                "CLM-D13-SDK-CAT-040",
+                "CLM-D13-SDK-CAT-043",
+                "CLM-D13-SDK-CAT-046",
+                "CLM-D13-SDK-CAT-047"
+              ],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official; this claim records its page statement, not independently verified game behavior.",
+                "The page publication date and applicable game version are not stated in the inspected snapshot.",
+                "The source snapshot is MyTower.App/Files/Perks.md on TestAccount; later page revisions are not inferred.",
+                "The page does not provide an independent runtime trace of the priority-window behavior."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "MyTower.app Help — Perks",
+              "sourceReference": "https://mytower.app/help/perks",
+              "sourceVersion": "MyTower.App TestAccount snapshot at commit 45c4992d5e696796e239b744304cb8472d8afba2; file blob 57bf1c2b7861efbb618a41a9a9b81625f58c4a1f; page publication date and game version not stated.",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "evidence": "MyTower Help, Bans and First Perk Choice: banned perks are never offered or placed by First Perk Choice; bans shrink their pool; slots skip banned/maxed perks; one perk can fill multiple slots up to its maximum copies.",
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official; this claim records its page statement, not independently verified game behavior.",
+                "The page publication date and applicable game version are not stated in the inspected snapshot.",
+                "The source snapshot is MyTower.App/Files/Perks.md on TestAccount; later page revisions are not inferred.",
+                "The page does not provide a version-matched run trace for the interaction rules."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "NEW_CANDIDATE — distinct ban-pool and First Perk Choice interactions not separately captured by existing catalog records.",
+            "canonical": {
+              "claimId": "CLM-D13-MYTOWER-BANS-FIRST-CHOICE-INTERACTION-001",
+              "domain": "perks",
+              "subject": "perk.bans.firstPerkChoiceInteraction (MyTower Help source report)",
+              "claim": "The MyTower.app Perks Help page reports that banned perks are never offered and cannot be placed by First Perk Choice; banning a perk also shrinks its group so remaining perks in that group occur more often. A First Perk Choice slot is skipped when its perk is banned or already at maximum quantity, and the same perk may fill multiple slots up to its copy limit.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower Help, Bans and First Perk Choice: banned perks are never offered or placed by First Perk Choice; bans shrink their pool; slots skip banned/maxed perks; one perk can fill multiple slots up to its maximum copies.",
+              "relatedClaims": [
+                "CLM-D13-SDK-CAT-038",
+                "CLM-D13-SDK-CAT-042",
+                "CLM-D13-SDK-CAT-045",
+                "CLM-D13-SDK-CAT-048"
+              ],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official; this claim records its page statement, not independently verified game behavior.",
+                "The page publication date and applicable game version are not stated in the inspected snapshot.",
+                "The source snapshot is MyTower.App/Files/Perks.md on TestAccount; later page revisions are not inferred.",
+                "The page does not provide a version-matched run trace for the interaction rules."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "MyTower.app Help — Perks",
+              "sourceReference": "https://mytower.app/help/perks",
+              "sourceVersion": "MyTower.App TestAccount snapshot at commit 45c4992d5e696796e239b744304cb8472d8afba2; file blob 57bf1c2b7861efbb618a41a9a9b81625f58c4a1f; page publication date and game version not stated.",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "evidence": "MyTower Help, Offers and Perk effects: Defense Percent is excluded when total Defense Percent from workshop, labs, cards, relics and held copies is at least 98%.",
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official; this claim records its page statement, not independently verified game behavior.",
+                "The page publication date and applicable game version are not stated in the inspected snapshot.",
+                "The source snapshot is MyTower.App/Files/Perks.md on TestAccount; later page revisions are not inferred.",
+                "The page does not provide an independent runtime capture at the 98% threshold."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "NEW_CANDIDATE — source-specific Defense Percent offer gate and all-source aggregation.",
+            "canonical": {
+              "claimId": "CLM-D13-MYTOWER-DEFENSE-PERCENT-OFFER-CAP-001",
+              "domain": "perks",
+              "subject": "perk.defensePercent.offerCap (MyTower Help source report)",
+              "claim": "The MyTower.app Perks Help page reports that Defense Percent is no longer offered when total Defense Percent reaches 98% or more, counting all sources together: workshop, labs, cards, relics, and copies already held.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower Help, Offers and Perk effects: Defense Percent is excluded when total Defense Percent from workshop, labs, cards, relics and held copies is at least 98%.",
+              "relatedClaims": [
+                "CLM-D13-SDK-CAT-010",
+                "CLM-D13-SDK-029"
+              ],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official; this claim records its page statement, not independently verified game behavior.",
+                "The page publication date and applicable game version are not stated in the inspected snapshot.",
+                "The source snapshot is MyTower.App/Files/Perks.md on TestAccount; later page revisions are not inferred.",
+                "The page does not provide an independent runtime capture at the 98% threshold."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "MyTower.app Help — Perks",
+              "sourceReference": "https://mytower.app/help/perks",
+              "sourceVersion": "MyTower.App TestAccount snapshot at commit 45c4992d5e696796e239b744304cb8472d8afba2; file blob 57bf1c2b7861efbb618a41a9a9b81625f58c4a1f; page publication date and game version not stated.",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "evidence": "MyTower Help, Perk effects: Ranged Distance / Ranged Damage moves ranged enemies to the inner ranged ring and triples their damage; no numeric distance is stated.",
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official; this claim records its page statement, not independently verified game behavior.",
+                "The page publication date and applicable game version are not stated in the inspected snapshot.",
+                "The source snapshot is MyTower.App/Files/Perks.md on TestAccount; later page revisions are not inferred.",
+                "The page's Range Visualizer link is not treated as a measured numeric distance."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "NEW_CANDIDATE — preserves the source's qualitative effect and explicit absence of a numeric distance.",
+            "canonical": {
+              "claimId": "CLM-D13-MYTOWER-RANGED-TRADEOFF-001",
+              "domain": "perks",
+              "subject": "perk.tradeOff.rangedDistanceEffect (MyTower Help source report)",
+              "claim": "The MyTower.app Perks Help page reports that the Ranged Distance / Ranged Damage trade-off makes ranged enemies attack from the inner ranged ring, closer to the tower, and triples their damage; the page gives no numeric distance.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower Help, Perk effects: Ranged Distance / Ranged Damage moves ranged enemies to the inner ranged ring and triples their damage; no numeric distance is stated.",
+              "relatedClaims": [
+                "CLM-D13-SDK-CAT-029",
+                "CLM-D13-SDK-030",
+                "CLM-D13-SDK-031"
+              ],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official; this claim records its page statement, not independently verified game behavior.",
+                "The page publication date and applicable game version are not stated in the inspected snapshot.",
+                "The source snapshot is MyTower.App/Files/Perks.md on TestAccount; later page revisions are not inferred.",
+                "The page's Range Visualizer link is not treated as a measured numeric distance."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "MyTower.app Help — Perks",
+              "sourceReference": "https://mytower.app/help/perks",
+              "sourceVersion": "MyTower.App TestAccount snapshot at commit 45c4992d5e696796e239b744304cb8472d8afba2; file blob 57bf1c2b7861efbb618a41a9a9b81625f58c4a1f; page publication date and game version not stated.",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "evidence": "MyTower Help, Tournaments: the perk button does not show in tournaments and nothing is picked; tournament rules come from Battle Conditions.",
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official; this claim records its page statement, not independently verified game behavior.",
+                "The page publication date and applicable game version are not stated in the inspected snapshot.",
+                "The source snapshot is MyTower.App/Files/Perks.md on TestAccount; later page revisions are not inferred.",
+                "The page does not provide a tournament build/version or a direct runtime capture."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "NEW_CANDIDATE — distinct tournament-mode restriction on Perks.",
+            "canonical": {
+              "claimId": "CLM-D13-MYTOWER-TOURNAMENTS-NO-PERKS-001",
+              "domain": "perks",
+              "subject": "perk.tournament.perksDisabled (MyTower Help source report)",
+              "claim": "The MyTower.app Perks Help page reports that tournaments have no perk picks: the perk button does not appear and no perks are selected; tournament rules instead come from Battle Conditions.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower Help, Tournaments: the perk button does not show in tournaments and nothing is picked; tournament rules come from Battle Conditions.",
+              "relatedClaims": [
+                "CLM-D13-SDK-NOTE-001"
+              ],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official; this claim records its page statement, not independently verified game behavior.",
+                "The page publication date and applicable game version are not stated in the inspected snapshot.",
+                "The source snapshot is MyTower.App/Files/Perks.md on TestAccount; later page revisions are not inferred.",
+                "The page does not provide a tournament build/version or a direct runtime capture."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "MyTower.app Help — Perks",
+              "sourceReference": "https://mytower.app/help/perks",
+              "sourceVersion": "MyTower.App TestAccount snapshot at commit 45c4992d5e696796e239b744304cb8472d8afba2; file blob 57bf1c2b7861efbb618a41a9a9b81625f58c4a1f; page publication date and game version not stated.",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "evidence": "MyTower Help, Perk labs: only the listed Perk labs change offers, pick frequency and bans; no relic, card, module or vault node changes them; Perk Presets only save settings and change no odds.",
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official; this claim records its page statement, not independently verified game behavior.",
+                "The page publication date and applicable game version are not stated in the inspected snapshot.",
+                "The source snapshot is MyTower.App/Files/Perks.md on TestAccount; later page revisions are not inferred.",
+                "This is a negative scope statement from the MyTower page; it is not independently verified across all game versions."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "NEW_CANDIDATE — source-scoped statement delimiting which upgrade systems affect offer mechanics.",
+            "canonical": {
+              "claimId": "CLM-D13-MYTOWER-LABS-ONLY-OFFER-RULES-001",
+              "domain": "perks",
+              "subject": "perk.offer.labOnlyInfluence (MyTower Help source report)",
+              "claim": "The MyTower.app Perks Help page reports that only Perk labs change perk offers, pick frequency, and bans; cards, modules, relics, and vault nodes do not change those rules. It identifies Defense Percent's 98% total-defense exclusion as the indirect interaction, and says Perk Presets only save settings rather than changing offer odds.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower Help, Perk labs: only the listed Perk labs change offers, pick frequency and bans; no relic, card, module or vault node changes them; Perk Presets only save settings and change no odds.",
+              "relatedClaims": [
+                "CLM-D13-SDK-CAT-035",
+                "CLM-D13-SDK-CAT-036",
+                "CLM-D13-SDK-CAT-037",
+                "CLM-D13-SDK-CAT-039",
+                "CLM-D13-SDK-CAT-040",
+                "CLM-D13-SDK-CAT-041",
+                "CLM-D13-SDK-CAT-042",
+                "CLM-D13-SDK-CAT-043"
+              ],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official; this claim records its page statement, not independently verified game behavior.",
+                "The page publication date and applicable game version are not stated in the inspected snapshot.",
+                "The source snapshot is MyTower.App/Files/Perks.md on TestAccount; later page revisions are not inferred.",
+                "This is a negative scope statement from the MyTower page; it is not independently verified across all game versions."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "MyTower.app Help — Perks",
+              "sourceReference": "https://mytower.app/help/perks",
+              "sourceVersion": "MyTower.App TestAccount snapshot at commit 45c4992d5e696796e239b744304cb8472d8afba2; file blob 57bf1c2b7861efbb618a41a9a9b81625f58c4a1f; page publication date and game version not stated.",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "evidence": "MyTower Help, opening overview and Perk effects: perks are run-only bonuses and every perk lasts until the run ends.",
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official; this claim records its page statement, not independently verified game behavior.",
+                "The page publication date and applicable game version are not stated in the inspected snapshot.",
+                "The source snapshot is MyTower.App/Files/Perks.md on TestAccount; later page revisions are not inferred.",
+                "The page does not provide an independent save-state comparison before and after a run."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "NEW_CANDIDATE — explicitly records the source's run-end duration statement.",
+            "canonical": {
+              "claimId": "CLM-D13-MYTOWER-PERKS-RUN-ONLY-001",
+              "domain": "perks",
+              "subject": "perk.duration.runBound (MyTower Help source report)",
+              "claim": "The MyTower.app Perks Help page reports that every perk lasts until the run ends and is gone when that run ends.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower Help, opening overview and Perk effects: perks are run-only bonuses and every perk lasts until the run ends.",
+              "relatedClaims": [
+                "CLM-D13-SDK-NOTE-001"
+              ],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official; this claim records its page statement, not independently verified game behavior.",
+                "The page publication date and applicable game version are not stated in the inspected snapshot.",
+                "The source snapshot is MyTower.App/Files/Perks.md on TestAccount; later page revisions are not inferred.",
+                "The page does not provide an independent save-state comparison before and after a run."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "MyTower.app Help — Perks",
+              "sourceReference": "https://mytower.app/help/perks",
+              "sourceVersion": "MyTower.App TestAccount snapshot at commit 45c4992d5e696796e239b744304cb8472d8afba2; file blob 57bf1c2b7861efbb618a41a9a9b81625f58c4a1f; page publication date and game version not stated.",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "evidence": "MyTower Help, Perk labs and Bans: Ban Perks sets how many perks can be banned, up to nine.",
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official; this claim records its page statement, not independently verified game behavior.",
+                "The page publication date and applicable game version are not stated in the inspected snapshot.",
+                "The source snapshot is MyTower.App/Files/Perks.md on TestAccount; later page revisions are not inferred.",
+                "The SDK PERK_LABS catalog's eight lab levels are a different field and are not silently equated with maximum ban slots."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "NEW_CANDIDATE — records the maximum ban count separately from the SDK catalog's count of Ban Perks lab levels.",
+            "canonical": {
+              "claimId": "CLM-D13-MYTOWER-BAN-PERKS-MAX-COUNT-001",
+              "domain": "perks",
+              "subject": "perk.ban.maximumCount (MyTower Help source report)",
+              "claim": "The MyTower.app Perks Help page reports that the Ban Perks lab allows up to nine perks to be banned.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower Help, Perk labs and Bans: Ban Perks sets how many perks can be banned, up to nine.",
+              "relatedClaims": [
+                "CLM-D13-SDK-CAT-042"
+              ],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official; this claim records its page statement, not independently verified game behavior.",
+                "The page publication date and applicable game version are not stated in the inspected snapshot.",
+                "The source snapshot is MyTower.App/Files/Perks.md on TestAccount; later page revisions are not inferred.",
+                "The SDK PERK_LABS catalog's eight lab levels are a different field and are not silently equated with maximum ban slots."
+              ]
+            }
+          }
+        }
+      ]
     }
   ],
   "authorizationRevision": 32,
-  "activePublishBatchKey": null
+  "activePublishBatchKey": "d13-mytower-perks-help-2026-12-08"
 }
