@@ -1,0 +1,84 @@
+{
+  "claimId": "CLM-D16-MYTOWER-COIN-BONUS-PLUS-DOUBLE-COUNT-001",
+  "domain": "economy-and-progression",
+  "subject": "economy.coinBonusPlus.applicationCountByAward",
+  "claim": "The MyTower.app Economy Help page reports that Coin Bonus + contributes once within the Coins per Kill upgrade factor and again in the All Coins Bonuses panel, so it is counted twice for kill coins; for Coins per Wave it is counted once.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-12-09",
+  "provenance": [
+    {
+      "sourceType": "COMMUNITY",
+      "sourceName": "MyTower.app — Economy Help",
+      "sourceReference": "https://mytower.app/help/economy; https://github.com/gamesloricca-afk/SamanthaTheTower/blob/45c4992d5e696796e239b744304cb8472d8afba2/MyTower.App/Files/Economy.md",
+      "sourceVersion": "MyTower.App/Files/Economy.md at TestAccount commit 45c4992d5e696796e239b744304cb8472d8afba2; blob 9b74a41fe6b68b6e4f1812a1edac33dc79fc3f43; page publication date and applicable game version not stated.",
+      "sdkPackage": null,
+      "sdkVersion": null,
+      "publicationDate": null,
+      "retrievedAt": "2026-12-09",
+      "evidence": "MyTower.App/Files/Economy.md, section “Coins per kill”: MyTower.App/Files/Economy.md, section “Coins per kill”: Coin Bonus + appears in the upgrade factor and in the All Coins Bonuses panel; page explicitly says it counts squared on kill coins and once on Coins / Wave.",
+      "limitations": [
+        "MyTower.app is an independent fan-made reference, not developer-official; this claim records the page's report and is not independent verification of live-game behavior.",
+        "The Help page does not state an applicable game release or publication date; do not infer either from the SDK package version.",
+        "The source is a community-authored explanatory reference; preserve its wording and scope rather than treating it as official implementation evidence.",
+        "The source's statement that Coin Bonus + counts twice for kill coins is retained as a MyTower-reported rule; do not silently reconcile it with broader SDK multiplicative-factor statements."
+      ]
+    }
+  ],
+  "relatedClaims": [],
+  "relationships": [],
+  "limitations": [
+    "Created from an explicitly reviewed external source evidence envelope.",
+    "Verification is scoped to the source and applicable version recorded here; later versions are not inferred.",
+    "MyTower.app is an independent fan-made reference, not developer-official; this claim records the page's report and is not independent verification of live-game behavior.",
+    "The Help page does not state an applicable game release or publication date; do not infer either from the SDK package version.",
+    "The source is a community-authored explanatory reference; preserve its wording and scope rather than treating it as official implementation evidence.",
+    "The source's statement that Coin Bonus + counts twice for kill coins is retained as a MyTower-reported rule; do not silently reconcile it with broader SDK multiplicative-factor statements."
+  ],
+  "sourceRecord": {
+    "sourceEvidenceEnvelope": {
+      "formatVersion": 1,
+      "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+      "source": {
+        "sourceType": "COMMUNITY",
+        "sourceName": "MyTower.app — Economy Help",
+        "sourceReference": "https://mytower.app/help/economy; https://github.com/gamesloricca-afk/SamanthaTheTower/blob/45c4992d5e696796e239b744304cb8472d8afba2/MyTower.App/Files/Economy.md",
+        "sourceVersion": "MyTower.App/Files/Economy.md at TestAccount commit 45c4992d5e696796e239b744304cb8472d8afba2; blob 9b74a41fe6b68b6e4f1812a1edac33dc79fc3f43; page publication date and applicable game version not stated.",
+        "retrievedAt": "2026-12-09",
+        "publicationDate": null,
+        "evidence": "MyTower.App/Files/Economy.md, section “Coins per kill”: MyTower.App/Files/Economy.md, section “Coins per kill”: Coin Bonus + appears in the upgrade factor and in the All Coins Bonuses panel; page explicitly says it counts squared on kill coins and once on Coins / Wave.",
+        "limitations": [
+          "MyTower.app is an independent fan-made reference, not developer-official; this claim records the page's report and is not independent verification of live-game behavior.",
+          "The Help page does not state an applicable game release or publication date; do not infer either from the SDK package version.",
+          "The source is a community-authored explanatory reference; preserve its wording and scope rather than treating it as official implementation evidence.",
+          "The source's statement that Coin Bonus + counts twice for kill coins is retained as a MyTower-reported rule; do not silently reconcile it with broader SDK multiplicative-factor statements."
+        ]
+      }
+    },
+    "reviewDecision": {
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-09",
+      "note": "NEW_CANDIDATE — detailed application count; retain separately from the SDK's general multiplicative-factor claims.",
+      "canonical": {
+        "claimId": "CLM-D16-MYTOWER-COIN-BONUS-PLUS-DOUBLE-COUNT-001",
+        "domain": "economy-and-progression",
+        "subject": "economy.coinBonusPlus.applicationCountByAward",
+        "claim": "The MyTower.app Economy Help page reports that Coin Bonus + contributes once within the Coins per Kill upgrade factor and again in the All Coins Bonuses panel, so it is counted twice for kill coins; for Coins per Wave it is counted once.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "MyTower.App/Files/Economy.md, section “Coins per kill”: MyTower.App/Files/Economy.md, section “Coins per kill”: Coin Bonus + appears in the upgrade factor and in the All Coins Bonuses panel; page explicitly says it counts squared on kill coins and once on Coins / Wave.",
+        "relatedClaims": [],
+        "relationships": [],
+        "limitations": [
+          "MyTower.app is an independent fan-made reference, not developer-official; this claim records the page's report and is not independent verification of live-game behavior.",
+          "The Help page does not state an applicable game release or publication date; do not infer either from the SDK package version.",
+          "The source is a community-authored explanatory reference; preserve its wording and scope rather than treating it as official implementation evidence.",
+          "The source's statement that Coin Bonus + counts twice for kill coins is retained as a MyTower-reported rule; do not silently reconcile it with broader SDK multiplicative-factor statements."
+        ]
+      }
+    }
+  }
+}
