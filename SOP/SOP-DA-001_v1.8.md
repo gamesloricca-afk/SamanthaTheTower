@@ -1439,3 +1439,75 @@ It does not replace the project's authoritative terminology repository or the ap
 End of SOP-DA-001 V1.8 — Approved
 
 Status: APPROVED — Project Owner approval recorded 2026-12-04
+
+
+---
+
+## Operational enforcement addendum — account economy and upgrade decisions
+
+**Date:** 2026-12-09  
+**Authority:** Project Owner instruction to correct the CF/CPH evidence and decision failures.  
+**Relationship to base SOP:** This addendum operationalizes the existing Evidence Before Recommendations, G0–G12, and Five Cross-Gate Controls requirements. It does not relax or replace them.
+
+### A. Account evidence gate
+
+Before any account-specific economic or upgrade recommendation:
+
+1. Identify the exact account snapshot and observation time.
+2. Separate raw JSON observations, player declarations, SDK-derived values, calculated values, and strategic inferences.
+3. Preserve the original value, normalized value, source path, unit, save/SDK version, and evidence status.
+4. Reconcile declared and observed values. A mismatch is a conflict until a version-applicable mapping resolves it; never silently choose one.
+5. Distinguish missing, null, zero, unsupported, stale, and conflicting values.
+6. Derived values must show the formula and inputs. A derived CF Duration contribution does not by itself establish a Lab level unless a verified, version-applicable level mapping supports that inference.
+
+### B. Farming economy gate
+
+For every historical farming estimate:
+
+- Calculate each eligible run as `CoinsEarned / RealTimeSeconds * 3600`.
+- Exclude Tournament and runs with invalid duration, missing/malformed coin earnings, or unknown run type. List every exclusion and reason.
+- Report sample count, observation window, median, mean, and dispersion. Use median as the primary descriptive baseline; do not select the best run.
+- Group by tier only when the tier is known and comparable.
+- Keep historical measured CPH separate from forecast CPH and disclose forecast assumptions.
+- If raw field mapping, run classification, or real-time duration is unresolved, report CPH as UNKNOWN/INDETERMINATE; do not fill the gap with a guessed value.
+
+### C. Independent affordability gate
+
+For each direct coin expenditure, SDE must independently calculate:
+
+`SpendableCoins = ObservedCoins - ReservedCoins`
+
+`Affordable = SpendableCoins >= VerifiedUpgradeCost`
+
+Both balance and reservation must be current, numeric, nonnegative, unit-compatible, and backed by eligible SJI evidence. Upgrade cost must be numeric, unit-compatible, level-specific, and backed by eligible GKB evidence. If any input is missing, stale, conflicting, unsupported, or unit-incompatible, affordability is INDETERMINATE.
+
+A caller-supplied `constraintChecks.status = pass` is not proof of affordability and must never override the independent calculation. A negative spendable balance is not a valid spendable amount; it is an unresolved account-data condition.
+
+### D. Keep economic dimensions separate
+
+The analysis must not conflate:
+
+- **Affordability:** whether the upgrade can be purchased now from spendable balance.
+- **Farm-time equivalent:** `UpgradeCost / BaselineNetCPH`, the time needed to earn an amount equal to the cost at the observed baseline rate.
+- **Economic payback:** `UpgradeCost / IncrementalCPH), valid only when a positive, evidenced incremental CPH exists.
+- **Lab-slot opportunity cost:** time displaced from another research; keep it separate from coin expenditure unless a supported conversion model exists.
+- **Strategic/survival benefit:** a distinct outcome that must be evidenced or explicitly marked UNKNOWN.
+
+Farm-time equivalent is not investment payback. If incremental CPH is unknown, non-positive, or unsupported, economic payback must remain NOT CALCULATED.
+
+### E. CF alternative comparison gate
+
+When evaluating CF Duration, CF Range, DR, or saving/defer:
+
+1. Compare alternatives against the same validated account snapshot, objective, farming baseline, and applicable game/source version.
+2. Show each candidate's next-level cost, prerequisites, level transition, direct resource expenditure, and separate time/opportunity costs.
+3. Calculate affordability independently for every candidate.
+4. Assess the expected marginal effect on the stated survival objective. Do not claim a survival improvement without the required account configuration, enemy/threat, and Battle Condition evidence.
+5. If a material mechanic or dependency is unresolved, preserve the alternative as UNKNOWN/INDETERMINATE rather than assigning it a favorable or unfavorable score.
+6. Include Save/Defer as a real alternative; do not presume that spending immediately is superior to retaining resources.
+
+### F. Recommendation stop conditions
+
+No recommendation may be issued when a material input needed for feasibility or the claimed benefit is missing, stale, conflicting, unsupported, or unit-incompatible. Present the comparison, state what is unknown, request only the missing evidence that can change the decision, and abstain from a winner.
+
+A complete decision trace must identify the account facts, GKB claims, formulas, cost records, exclusions, derived values, constraint results, alternative comparisons, uncertainty, and the reason for recommending or abstaining.
