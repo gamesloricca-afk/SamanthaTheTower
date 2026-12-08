@@ -43,12 +43,12 @@ function evaluateCoinAffordability(alternative, accountContext, evidenceIndex) {
     });
     return Boolean(resolved.source && !resolved.reason);
   });
-  if (units.size !== 1 || !amountsValid || !costSourcesValid) {
+  if (evidenceIndex.errors.length || units.size !== 1 || !amountsValid || !costSourcesValid) {
     return {
       constraintId: "__affordability__:coins",
       status: "indeterminate",
       evidenceRef: null,
-      note: units.size !== 1 ? "coin_cost_units_conflict" : !amountsValid ? "coin_cost_must_be_a_nonnegative_finite_number" : "coin_cost_provenance_must_resolve_to_eligible_GKB_evidence"
+      note: evidenceIndex.errors.length ? "evidence_manifest_invalid_or_duplicated" : units.size !== 1 ? "coin_cost_units_conflict" : !amountsValid ? "coin_cost_must_be_a_nonnegative_finite_number" : "coin_cost_provenance_must_resolve_to_eligible_GKB_evidence"
     };
   }
 
@@ -64,7 +64,7 @@ function evaluateCoinAffordability(alternative, accountContext, evidenceIndex) {
   }
 
   const unit = [...units][0];
-  if ((balance.unit && balance.unit !== unit) || (reserved.unit && reserved.unit !== unit)) {
+  if (balance.unit !== unit || reserved.unit !== unit) {
     return {
       constraintId: "__affordability__:coins",
       status: "indeterminate",
