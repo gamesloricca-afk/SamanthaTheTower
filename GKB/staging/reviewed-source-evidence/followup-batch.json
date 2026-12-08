@@ -11870,8 +11870,644 @@
         "authorizedBy": "Repository owner via explicit integration instruction",
         "authorizedAt": "2026-12-08"
       }
+    },
+    {
+      "domainNumber": 10,
+      "domainId": "cards-and-masteries",
+      "key": "d10-mytower-card-samples-2026-12-08",
+      "records": [
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceId": "mytower-app",
+              "sourceName": "MyTower.app",
+              "sourceReference": "https://mytower.app/cards/critical-chance",
+              "sourceVersion": "MyTower Cards page snapshot inspected 2026-12-05; Cards.md cross-checks updated through 2026-12-07.",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "repository": "gamesloricca-afk/SamanthaTheTower",
+              "branch": "TestAccount",
+              "commit": "85df9cfea6fe6c8233b9a84358be2ed8602095b1",
+              "sourceFile": "MyTower.App/Cards.md",
+              "sourceBlobSha": "227bd787df58aeaf088cb7cd69ffd2d17defe73f",
+              "evidence": "MyTower Cards.md records Critical Chance rarity Common, Mastery cost 750 stones, flat-percentage effect, card values 5–11, and Mastery name Super Critical Chance with values 1–10. Source route: https://mytower.app/cards/critical-chance.",
+              "limitations": [
+                "MyTower.app is a fan-made reference and is not developer-official.",
+                "This is a user-provided source snapshot, not independent verification of current live-game behavior.",
+                "The full MyTower card catalogue/index and all card detail routes were not recovered; this claim only preserves the specific sampled page.",
+                "No applicable game version is stated.",
+                "The MyTower mastery label differs from the pinned SDK label “Slow Attack” and the Tower Hub reference-table label; preserve this as an open source discrepancy."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "APPROVE — preserve the MyTower page's “Super Critical Chance” label and values as USER-PROVIDED; do not replace the SDK label.",
+            "canonical": {
+              "claimId": "CLM-D10-MYTOWER-CRITICAL-CHANCE-SAMPLE-001",
+              "domain": "cards-and-masteries",
+              "subject": "card.detailSnapshot.mytower.critical-chance.2026-12-05",
+              "claim": "MyTower.app's Critical Chance detail page reports a Common card with a 750-stone Mastery cost, star values 5, 6, 7, 8, 9, 10, and 11 across 1★–7★, and a Mastery named “Super Critical Chance” with values 1–10 at levels 0–9.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "USER-PROVIDED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower Cards.md records Critical Chance rarity Common, Mastery cost 750 stones, flat-percentage effect, card values 5–11, and Mastery name Super Critical Chance with values 1–10. Source route: https://mytower.app/cards/critical-chance.",
+              "relatedClaims": [
+                "CLM-D10-SDK-009"
+              ],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is a fan-made reference and is not developer-official.",
+                "This is a user-provided source snapshot, not independent verification of current live-game behavior.",
+                "The full MyTower card catalogue/index and all card detail routes were not recovered; this claim only preserves the specific sampled page.",
+                "No applicable game version is stated.",
+                "The MyTower mastery label differs from the pinned SDK label “Slow Attack” and the Tower Hub reference-table label; preserve this as an open source discrepancy."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceId": "mytower-app",
+              "sourceName": "MyTower.app",
+              "sourceReference": "https://mytower.app/cards/intro-sprint",
+              "sourceVersion": "MyTower Cards page snapshot inspected 2026-12-05; Cards.md cross-checks updated through 2026-12-07.",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "repository": "gamesloricca-afk/SamanthaTheTower",
+              "branch": "TestAccount",
+              "commit": "85df9cfea6fe6c8233b9a84358be2ed8602095b1",
+              "sourceFile": "MyTower.App/Cards.md",
+              "sourceBlobSha": "227bd787df58aeaf088cb7cd69ffd2d17defe73f",
+              "evidence": "MyTower Cards.md transcribes the Intro Sprint route's rarity, cost, behavior, seven card values, ten Mastery values, and the displayed copy/Gem progression. Source route: https://mytower.app/cards/intro-sprint.",
+              "limitations": [
+                "MyTower.app is a fan-made reference and is not developer-official.",
+                "This is a user-provided source snapshot, not independent verification of current live-game behavior.",
+                "The full MyTower card catalogue/index and all card detail routes were not recovered; this claim only preserves the specific sampled page.",
+                "No applicable game version is stated.",
+                "The recorded cumulative copy/Gem progression differs from the SDK and Tower Hub reference sequence 1/3/8/16/28/48/80 and 20/60/160/320/560/960/1,600; retain both positions without selecting a winner."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "APPROVE — preserve the route-specific progression exactly as captured; do not normalize it to the SDK reference.",
+            "canonical": {
+              "claimId": "CLM-D10-MYTOWER-INTRO-SPRINT-SAMPLE-001",
+              "domain": "cards-and-masteries",
+              "subject": "card.detailSnapshot.mytower.intro-sprint.2026-12-05",
+              "claim": "MyTower.app's Intro Sprint detail page reports a Rare card with a 1,250-stone Mastery cost; it skips 10 waves at a time during its configured window, spawns a Boss on every affected wave, suppresses coins and module/shard drops, prevents Guardian fetch, gives Elites 20% of their Cells, and still awards Cash. It records card values 20–100, Warp Speed Mastery values 1.8–18, cumulative copies 1/4/9/17/29/49/81, and cumulative Gems 20/80/180/340/580/980/1,620.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "USER-PROVIDED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower Cards.md transcribes the Intro Sprint route's rarity, cost, behavior, seven card values, ten Mastery values, and the displayed copy/Gem progression. Source route: https://mytower.app/cards/intro-sprint.",
+              "relatedClaims": [
+                "CLM-D10-SDK-018"
+              ],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is a fan-made reference and is not developer-official.",
+                "This is a user-provided source snapshot, not independent verification of current live-game behavior.",
+                "The full MyTower card catalogue/index and all card detail routes were not recovered; this claim only preserves the specific sampled page.",
+                "No applicable game version is stated.",
+                "The recorded cumulative copy/Gem progression differs from the SDK and Tower Hub reference sequence 1/3/8/16/28/48/80 and 20/60/160/320/560/960/1,600; retain both positions without selecting a winner."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceId": "mytower-app",
+              "sourceName": "MyTower.app",
+              "sourceReference": "https://mytower.app/cards/berserker",
+              "sourceVersion": "MyTower Cards page snapshot inspected 2026-12-05; Cards.md cross-checks updated through 2026-12-07.",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "repository": "gamesloricca-afk/SamanthaTheTower",
+              "branch": "TestAccount",
+              "commit": "85df9cfea6fe6c8233b9a84358be2ed8602095b1",
+              "sourceFile": "MyTower.App/Cards.md",
+              "sourceBlobSha": "227bd787df58aeaf088cb7cd69ffd2d17defe73f",
+              "evidence": "MyTower Cards.md records the Berserker detail page's rarity, cost, effect cap, Mastery name and all ten Mastery values. It explicitly states that the post-Death-Defy window duration is not established in the excerpt. Source route: https://mytower.app/cards/berserker.",
+              "limitations": [
+                "MyTower.app is a fan-made reference and is not developer-official.",
+                "This is a user-provided source snapshot, not independent verification of current live-game behavior.",
+                "The full MyTower card catalogue/index and all card detail routes were not recovered; this claim only preserves the specific sampled page.",
+                "No applicable game version is stated.",
+                "The duration of the post-Death-Defy ×500 window is not stated; no duration is inferred."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "APPROVE — keep the Mastery values separate from ordinary card-star values and retain the missing-duration limitation.",
+            "canonical": {
+              "claimId": "CLM-D10-MYTOWER-BERSERKER-SAMPLE-001",
+              "domain": "cards-and-masteries",
+              "subject": "card.detailSnapshot.mytower.berserker.2026-12-05",
+              "claim": "MyTower.app's Berserker detail page reports an Epic card with a 750-stone Mastery cost, a damage effect based on total damage absorbed during the round with a displayed cap of ×8 Tower damage, and the Viking Funeral Mastery. Mastery levels 0–9 display 30/60/90/120/150/180/210/240/270/300; the Mastery raises the Berserker damage cap to ×500 for a limited time after Death Defy.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "USER-PROVIDED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower Cards.md records the Berserker detail page's rarity, cost, effect cap, Mastery name and all ten Mastery values. It explicitly states that the post-Death-Defy window duration is not established in the excerpt. Source route: https://mytower.app/cards/berserker.",
+              "relatedClaims": [
+                "CLM-D10-SDK-029"
+              ],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is a fan-made reference and is not developer-official.",
+                "This is a user-provided source snapshot, not independent verification of current live-game behavior.",
+                "The full MyTower card catalogue/index and all card detail routes were not recovered; this claim only preserves the specific sampled page.",
+                "No applicable game version is stated.",
+                "The duration of the post-Death-Defy ×500 window is not stated; no duration is inferred."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceId": "mytower-app",
+              "sourceName": "MyTower.app",
+              "sourceReference": "https://mytower.app/cards/health-regen",
+              "sourceVersion": "MyTower Cards page snapshot inspected 2026-12-05; Cards.md cross-checks updated through 2026-12-07.",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "repository": "gamesloricca-afk/SamanthaTheTower",
+              "branch": "TestAccount",
+              "commit": "85df9cfea6fe6c8233b9a84358be2ed8602095b1",
+              "sourceFile": "MyTower.App/Cards.md",
+              "sourceBlobSha": "227bd787df58aeaf088cb7cd69ffd2d17defe73f",
+              "evidence": "MyTower Cards.md lists Health Regen as Common, with a 750-stone Mastery cost and Health Regen+ Mastery. Source route: https://mytower.app/cards/health-regen.",
+              "limitations": [
+                "MyTower.app is a fan-made reference and is not developer-official.",
+                "This is a user-provided source snapshot, not independent verification of current live-game behavior.",
+                "The full MyTower card catalogue/index and all card detail routes were not recovered; this claim only preserves the specific sampled page.",
+                "No applicable game version is stated.",
+                "This is a partial sample only; no unobserved level values are filled from SDK data."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "APPROVE — preserve only the fields actually recorded by the MyTower sample.",
+            "canonical": {
+              "claimId": "CLM-D10-MYTOWER-HEALTH-REGEN-SAMPLE-001",
+              "domain": "cards-and-masteries",
+              "subject": "card.detailSnapshot.mytower.health-regen.2026-12-05",
+              "claim": "MyTower.app's Health Regen detail-page sample reports a Common card, a 750-stone Mastery cost, and a Mastery named Health Regen+; the captured sample does not include a complete card-star or Mastery level table.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "USER-PROVIDED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower Cards.md lists Health Regen as Common, with a 750-stone Mastery cost and Health Regen+ Mastery. Source route: https://mytower.app/cards/health-regen.",
+              "relatedClaims": [
+                "CLM-D10-SDK-004"
+              ],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is a fan-made reference and is not developer-official.",
+                "This is a user-provided source snapshot, not independent verification of current live-game behavior.",
+                "The full MyTower card catalogue/index and all card detail routes were not recovered; this claim only preserves the specific sampled page.",
+                "No applicable game version is stated.",
+                "This is a partial sample only; no unobserved level values are filled from SDK data."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceId": "mytower-app",
+              "sourceName": "MyTower.app",
+              "sourceReference": "https://mytower.app/cards/land-mine-stun",
+              "sourceVersion": "MyTower Cards page snapshot inspected 2026-12-05; Cards.md cross-checks updated through 2026-12-07.",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "repository": "gamesloricca-afk/SamanthaTheTower",
+              "branch": "TestAccount",
+              "commit": "85df9cfea6fe6c8233b9a84358be2ed8602095b1",
+              "sourceFile": "MyTower.App/Cards.md",
+              "sourceBlobSha": "227bd787df58aeaf088cb7cd69ffd2d17defe73f",
+              "evidence": "MyTower Cards.md lists Land Mine Stun as Rare, with a 40% chance to stun non-Boss enemies, a 1,000-stone Mastery cost and Flashbang Mastery. Source route: https://mytower.app/cards/land-mine-stun.",
+              "limitations": [
+                "MyTower.app is a fan-made reference and is not developer-official.",
+                "This is a user-provided source snapshot, not independent verification of current live-game behavior.",
+                "The full MyTower card catalogue/index and all card detail routes were not recovered; this claim only preserves the specific sampled page.",
+                "No applicable game version is stated.",
+                "This is a partial sample only; no unobserved Mastery values are filled from SDK data."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "APPROVE — preserve the 40% source statement and partial-capture boundary.",
+            "canonical": {
+              "claimId": "CLM-D10-MYTOWER-LAND-MINE-STUN-SAMPLE-001",
+              "domain": "cards-and-masteries",
+              "subject": "card.detailSnapshot.mytower.land-mine-stun.2026-12-05",
+              "claim": "MyTower.app's Land Mine Stun detail-page sample reports a Rare card with a 1,000-stone Mastery cost, a 40% chance to stun non-Boss enemies, and a Mastery named Flashbang; the captured sample does not include a complete Mastery level table.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "USER-PROVIDED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower Cards.md lists Land Mine Stun as Rare, with a 40% chance to stun non-Boss enemies, a 1,000-stone Mastery cost and Flashbang Mastery. Source route: https://mytower.app/cards/land-mine-stun.",
+              "relatedClaims": [
+                "CLM-D10-SDK-019"
+              ],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is a fan-made reference and is not developer-official.",
+                "This is a user-provided source snapshot, not independent verification of current live-game behavior.",
+                "The full MyTower card catalogue/index and all card detail routes were not recovered; this claim only preserves the specific sampled page.",
+                "No applicable game version is stated.",
+                "This is a partial sample only; no unobserved Mastery values are filled from SDK data."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceId": "mytower-app",
+              "sourceName": "MyTower.app",
+              "sourceReference": "https://mytower.app/cards/wave-accelerator",
+              "sourceVersion": "MyTower Cards page snapshot inspected 2026-12-05; Cards.md cross-checks updated through 2026-12-07.",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "repository": "gamesloricca-afk/SamanthaTheTower",
+              "branch": "TestAccount",
+              "commit": "85df9cfea6fe6c8233b9a84358be2ed8602095b1",
+              "sourceFile": "MyTower.App/Cards.md",
+              "sourceBlobSha": "227bd787df58aeaf088cb7cd69ffd2d17defe73f",
+              "evidence": "MyTower Cards.md records the Wave Accelerator page's rarity, cost, effect, seven card values, ten Mastery values and the same copy/Gem progression shown on Intro Sprint. Source route: https://mytower.app/cards/wave-accelerator.",
+              "limitations": [
+                "MyTower.app is a fan-made reference and is not developer-official.",
+                "This is a user-provided source snapshot, not independent verification of current live-game behavior.",
+                "The full MyTower card catalogue/index and all card detail routes were not recovered; this claim only preserves the specific sampled page.",
+                "No applicable game version is stated.",
+                "The copy/Gem progression differs from the SDK and Tower Hub reference sequence; the MyTower source note says it matches the Intro Sprint sample. Preserve both source positions."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "APPROVE — preserve the Wave Accelerator page's own table and do not generalize its progression to all cards.",
+            "canonical": {
+              "claimId": "CLM-D10-MYTOWER-WAVE-ACCELERATOR-SAMPLE-001",
+              "domain": "cards-and-masteries",
+              "subject": "card.detailSnapshot.mytower.wave-accelerator.2026-12-05",
+              "claim": "MyTower.app's Wave Accelerator detail page reports an Epic card with a 1,000-stone Mastery cost, a wave-cooldown reduction effect, card values 30/34/38/42/46/50/54, and Spawn Accelerator Mastery values 110/120/130/140/150/160/170/180/190/200. It records cumulative copies 1/4/9/17/29/49/81 and cumulative Gems 20/80/180/340/580/980/1,620.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "USER-PROVIDED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower Cards.md records the Wave Accelerator page's rarity, cost, effect, seven card values, ten Mastery values and the same copy/Gem progression shown on Intro Sprint. Source route: https://mytower.app/cards/wave-accelerator.",
+              "relatedClaims": [
+                "CLM-D10-SDK-028"
+              ],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is a fan-made reference and is not developer-official.",
+                "This is a user-provided source snapshot, not independent verification of current live-game behavior.",
+                "The full MyTower card catalogue/index and all card detail routes were not recovered; this claim only preserves the specific sampled page.",
+                "No applicable game version is stated.",
+                "The copy/Gem progression differs from the SDK and Tower Hub reference sequence; the MyTower source note says it matches the Intro Sprint sample. Preserve both source positions."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceId": "mytower-app",
+              "sourceName": "MyTower.app",
+              "sourceReference": "https://mytower.app/cards/critical-chance",
+              "sourceVersion": "MyTower Cards page snapshot inspected 2026-12-05; Cards.md cross-checks updated through 2026-12-07.",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "repository": "gamesloricca-afk/SamanthaTheTower",
+              "branch": "TestAccount",
+              "commit": "85df9cfea6fe6c8233b9a84358be2ed8602095b1",
+              "sourceFile": "MyTower.App/Cards.md",
+              "sourceBlobSha": "227bd787df58aeaf088cb7cd69ffd2d17defe73f",
+              "evidence": "MyTower Cards.md's Star progression observed table attributes the 1/3/8/16/28/48/80 copy sequence and 20/60/160/320/560/960/1,600 Gem sequence to the Critical Chance page; it notes that other MyTower samples corroborate this progression except Intro Sprint and Wave Accelerator.",
+              "limitations": [
+                "MyTower.app is a fan-made reference and is not developer-official.",
+                "This is a user-provided source snapshot, not independent verification of current live-game behavior.",
+                "The full MyTower card catalogue/index and all card detail routes were not recovered; this claim only preserves the specific sampled page.",
+                "No applicable game version is stated.",
+                "This is a page-specific MyTower observation, not a universal claim for every card; Intro Sprint and Wave Accelerator samples record a different progression."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "APPROVE — preserve as the standard sequence observed on Critical Chance, with explicit exceptions.",
+            "canonical": {
+              "claimId": "CLM-D10-MYTOWER-CARD-COPY-PROGRESSION-001",
+              "domain": "cards-and-masteries",
+              "subject": "card.copyProgression.mytower.critical-chance-page.2026-12-05",
+              "claim": "MyTower.app's Critical Chance page records the cumulative card-copy progression as 1/3/8/16/28/48/80 copies at 1★–7★ and cumulative Gem values 20/60/160/320/560/960/1,600.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "USER-PROVIDED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower Cards.md's Star progression observed table attributes the 1/3/8/16/28/48/80 copy sequence and 20/60/160/320/560/960/1,600 Gem sequence to the Critical Chance page; it notes that other MyTower samples corroborate this progression except Intro Sprint and Wave Accelerator.",
+              "relatedClaims": [
+                "CLM-D10-SDK-018",
+                "CLM-D10-SDK-028"
+              ],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is a fan-made reference and is not developer-official.",
+                "This is a user-provided source snapshot, not independent verification of current live-game behavior.",
+                "The full MyTower card catalogue/index and all card detail routes were not recovered; this claim only preserves the specific sampled page.",
+                "No applicable game version is stated.",
+                "This is a page-specific MyTower observation, not a universal claim for every card; Intro Sprint and Wave Accelerator samples record a different progression."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceId": "mytower-app",
+              "sourceName": "MyTower.app",
+              "sourceReference": "https://mytower.app/help/ultimate-weapons",
+              "sourceVersion": "MyTower Help page inspected 2026-12-05; repository snapshot updated 2026-12-08.",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "repository": "gamesloricca-afk/SamanthaTheTower",
+              "branch": "TestAccount",
+              "commit": "ff783d9bdddfc98c0760ad68c7951e8fe75e9a7c",
+              "sourceFile": "MyTower.App/Help.md",
+              "sourceBlobSha": "89e951460ffbaa628633924de0a33d5799bb735d",
+              "evidence": "MyTower Help lines 83–85 state the Chain Lightning once-per-cast roll and all-bolt application. MyTower Cards.md records the 1%–3% chance and the Tower Crit Factor multiplier. Source article: https://mytower.app/help/ultimate-weapons.",
+              "limitations": [
+                "MyTower.app is a fan-made reference and is not developer-official.",
+                "This is a user-provided source snapshot, not independent verification of current live-game behavior.",
+                "The full MyTower card catalogue/index and all card detail routes were not recovered; this claim only preserves the specific sampled page.",
+                "No applicable game version is stated.",
+                "The Help article flags a Known Bugs note for Chain Lightning Ultimate Crit Mastery; the current bug status is not established by this capture."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "APPROVE — preserve the once-per-cast scope and the Known Bugs uncertainty; do not infer current bug status.",
+            "canonical": {
+              "claimId": "CLM-D10-MYTOWER-ULTIMATE-CRIT-CHAIN-LIGHTNING-HELP-001",
+              "domain": "cards-and-masteries",
+              "subject": "card.helpInteraction.mytower.ultimate-crit-chain-lightning.2026-12-05",
+              "claim": "MyTower Help reports that Ultimate Crit can multiply an eligible hit by Tower Crit Factor; the MyTower Cards cross-reference records a 1%–3% card chance. For Chain Lightning, the roll occurs once per cast and applies to every bolt in that cast.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "USER-PROVIDED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower Help lines 83–85 state the Chain Lightning once-per-cast roll and all-bolt application. MyTower Cards.md records the 1%–3% chance and the Tower Crit Factor multiplier. Source article: https://mytower.app/help/ultimate-weapons.",
+              "relatedClaims": [
+                "CLM-D10-SDK-030"
+              ],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is a fan-made reference and is not developer-official.",
+                "This is a user-provided source snapshot, not independent verification of current live-game behavior.",
+                "The full MyTower card catalogue/index and all card detail routes were not recovered; this claim only preserves the specific sampled page.",
+                "No applicable game version is stated.",
+                "The Help article flags a Known Bugs note for Chain Lightning Ultimate Crit Mastery; the current bug status is not established by this capture."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceId": "mytower-app",
+              "sourceName": "MyTower.app",
+              "sourceReference": "https://mytower.app/help/ultimate-weapons",
+              "sourceVersion": "MyTower Cards page snapshot inspected 2026-12-05; Cards.md cross-checks updated through 2026-12-07.",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "repository": "gamesloricca-afk/SamanthaTheTower",
+              "branch": "TestAccount",
+              "commit": "85df9cfea6fe6c8233b9a84358be2ed8602095b1",
+              "sourceFile": "MyTower.App/Cards.md",
+              "sourceBlobSha": "227bd787df58aeaf088cb7cd69ffd2d17defe73f",
+              "evidence": "MyTower Cards.md cross-reference table records the 35% plus 3%-per-lab-level formula. MyTower Help's Spotlight section states that Spotlight Bonus receives shared Super Tower multipliers, so they can apply both to the Ultimate Weapon hit and again through Spotlight Bonus. Source article: https://mytower.app/help/ultimate-weapons.",
+              "limitations": [
+                "MyTower.app is a fan-made reference and is not developer-official.",
+                "This is a user-provided source snapshot, not independent verification of current live-game behavior.",
+                "The full MyTower card catalogue/index and all card detail routes were not recovered; this claim only preserves the specific sampled page.",
+                "No applicable game version is stated.",
+                "The inspected Help.md text supports the general Super Tower/Spotlight multiplier interaction but does not expose the exact 35% plus 3%-per-lab-level formula; that exact formula is retained from the MyTower Cards.md source note as USER-PROVIDED."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "APPROVE — preserve the source-note formula with an explicit limitation about the captured Help text.",
+            "canonical": {
+              "claimId": "CLM-D10-MYTOWER-SUPER-TOWER-SPOTLIGHT-HELP-001",
+              "domain": "cards-and-masteries",
+              "subject": "card.helpInteraction.mytower.super-tower-spotlight.2026-12-05",
+              "claim": "MyTower Cards.md records that while Super Tower is active it multiplies five Ultimate Weapon Damage stats and Spotlight Bonus by 35% of the card value, increased by 3% per Super Tower Bonus lab level. MyTower Help separately states that shared Super Tower multipliers can apply both to the Ultimate Weapon hit and again through Spotlight Bonus.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "USER-PROVIDED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower Cards.md cross-reference table records the 35% plus 3%-per-lab-level formula. MyTower Help's Spotlight section states that Spotlight Bonus receives shared Super Tower multipliers, so they can apply both to the Ultimate Weapon hit and again through Spotlight Bonus. Source article: https://mytower.app/help/ultimate-weapons.",
+              "relatedClaims": [
+                "CLM-D10-SDK-024"
+              ],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is a fan-made reference and is not developer-official.",
+                "This is a user-provided source snapshot, not independent verification of current live-game behavior.",
+                "The full MyTower card catalogue/index and all card detail routes were not recovered; this claim only preserves the specific sampled page.",
+                "No applicable game version is stated.",
+                "The inspected Help.md text supports the general Super Tower/Spotlight multiplier interaction but does not expose the exact 35% plus 3%-per-lab-level formula; that exact formula is retained from the MyTower Cards.md source note as USER-PROVIDED."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceId": "mytower-app",
+              "sourceName": "MyTower.app",
+              "sourceReference": "https://mytower.app/help/ultimate-weapons",
+              "sourceVersion": "MyTower Help page inspected 2026-12-05; repository snapshot updated 2026-12-08.",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "repository": "gamesloricca-afk/SamanthaTheTower",
+              "branch": "TestAccount",
+              "commit": "ff783d9bdddfc98c0760ad68c7951e8fe75e9a7c",
+              "sourceFile": "MyTower.App/Help.md",
+              "sourceBlobSha": "89e951460ffbaa628633924de0a33d5799bb735d",
+              "evidence": "MyTower Help's Ultimate Weapons article lists the three affected Ultimate Weapons; its Inner Land Mines section states that Area of Effect Mastery affects blast radius. Source article: https://mytower.app/help/ultimate-weapons.",
+              "limitations": [
+                "MyTower.app is a fan-made reference and is not developer-official.",
+                "This is a user-provided source snapshot, not independent verification of current live-game behavior.",
+                "The full MyTower card catalogue/index and all card detail routes were not recovered; this claim only preserves the specific sampled page.",
+                "No applicable game version is stated.",
+                "Do not generalize the card's damage multiplier to all Ultimate Weapons; the source names these three."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "APPROVE — preserve the explicitly named Ultimate Weapons and Mastery radius scope.",
+            "canonical": {
+              "claimId": "CLM-D10-MYTOWER-AREA-OF-EFFECT-UW-HELP-001",
+              "domain": "cards-and-masteries",
+              "subject": "card.helpInteraction.mytower.area-of-effect-ultimate-weapons.2026-12-05",
+              "claim": "MyTower Help reports that the Area of Effect card multiplies Smart Missile, Inner Land Mine, and Poison Swamp damage; Area of Effect Mastery also widens Smart Missile blast radius and Inner Mine blast radius.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "USER-PROVIDED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower Help's Ultimate Weapons article lists the three affected Ultimate Weapons; its Inner Land Mines section states that Area of Effect Mastery affects blast radius. Source article: https://mytower.app/help/ultimate-weapons.",
+              "relatedClaims": [
+                "CLM-D10-SDK-032"
+              ],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is a fan-made reference and is not developer-official.",
+                "This is a user-provided source snapshot, not independent verification of current live-game behavior.",
+                "The full MyTower card catalogue/index and all card detail routes were not recovered; this claim only preserves the specific sampled page.",
+                "No applicable game version is stated.",
+                "Do not generalize the card's damage multiplier to all Ultimate Weapons; the source names these three."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceId": "mytower-app",
+              "sourceName": "MyTower.app",
+              "sourceReference": "https://mytower.app/help/ultimate-weapons",
+              "sourceVersion": "MyTower Help page inspected 2026-12-05; repository snapshot updated 2026-12-08.",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "repository": "gamesloricca-afk/SamanthaTheTower",
+              "branch": "TestAccount",
+              "commit": "ff783d9bdddfc98c0760ad68c7951e8fe75e9a7c",
+              "sourceFile": "MyTower.App/Help.md",
+              "sourceBlobSha": "89e951460ffbaa628633924de0a33d5799bb735d",
+              "evidence": "MyTower Help's Golden Tower/Golden Combo section explicitly states the Intro Sprint coin/cash difference and the no-lump outcome when a run ends during the window. Source article: https://mytower.app/help/ultimate-weapons.",
+              "limitations": [
+                "MyTower.app is a fan-made reference and is not developer-official.",
+                "This is a user-provided source snapshot, not independent verification of current live-game behavior.",
+                "The full MyTower card catalogue/index and all card detail routes were not recovered; this claim only preserves the specific sampled page.",
+                "No applicable game version is stated.",
+                "This is a specific Golden Combo Plus interaction, not a complete Intro Sprint specification."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "APPROVE — preserve the specific payout boundary only.",
+            "canonical": {
+              "claimId": "CLM-D10-MYTOWER-INTRO-SPRINT-GOLDEN-COMBO-HELP-001",
+              "domain": "cards-and-masteries",
+              "subject": "card.helpInteraction.mytower.intro-sprint-golden-combo.2026-12-05",
+              "claim": "MyTower Help reports that during Intro Sprint, Golden Combo's coin lump is not paid while its cash lump is paid; if the run ends during the active window, no lump is paid for that window.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "USER-PROVIDED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower Help's Golden Tower/Golden Combo section explicitly states the Intro Sprint coin/cash difference and the no-lump outcome when a run ends during the window. Source article: https://mytower.app/help/ultimate-weapons.",
+              "relatedClaims": [
+                "CLM-D10-SDK-018"
+              ],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is a fan-made reference and is not developer-official.",
+                "This is a user-provided source snapshot, not independent verification of current live-game behavior.",
+                "The full MyTower card catalogue/index and all card detail routes were not recovered; this claim only preserves the specific sampled page.",
+                "No applicable game version is stated.",
+                "This is a specific Golden Combo Plus interaction, not a complete Intro Sprint specification."
+              ]
+            }
+          }
+        }
+      ],
+      "publishAuthorization": {
+        "format": "SAMANTHA_GKB_EXPLICIT_PUBLISH_AUTHORIZATION",
+        "formatVersion": 1,
+        "repository": "gamesloricca-afk/SamanthaTheTower",
+        "branch": "GKB",
+        "batchKey": "d10-mytower-card-samples-2026-12-08",
+        "claimCount": 11,
+        "claimIds": [
+          "CLM-D10-MYTOWER-CRITICAL-CHANCE-SAMPLE-001",
+          "CLM-D10-MYTOWER-INTRO-SPRINT-SAMPLE-001",
+          "CLM-D10-MYTOWER-BERSERKER-SAMPLE-001",
+          "CLM-D10-MYTOWER-HEALTH-REGEN-SAMPLE-001",
+          "CLM-D10-MYTOWER-LAND-MINE-STUN-SAMPLE-001",
+          "CLM-D10-MYTOWER-WAVE-ACCELERATOR-SAMPLE-001",
+          "CLM-D10-MYTOWER-CARD-COPY-PROGRESSION-001",
+          "CLM-D10-MYTOWER-ULTIMATE-CRIT-CHAIN-LIGHTNING-HELP-001",
+          "CLM-D10-MYTOWER-SUPER-TOWER-SPOTLIGHT-HELP-001",
+          "CLM-D10-MYTOWER-AREA-OF-EFFECT-UW-HELP-001",
+          "CLM-D10-MYTOWER-INTRO-SPRINT-GOLDEN-COMBO-HELP-001"
+        ],
+        "authorizedBy": "Repository owner via explicit integration instruction",
+        "authorizedAt": "2026-12-08"
+      }
     }
   ],
-  "authorizationRevision": 30,
-  "activePublishBatchKey": null
+  "authorizationRevision": 31,
+  "activePublishBatchKey": "d10-mytower-card-samples-2026-12-08"
 }
