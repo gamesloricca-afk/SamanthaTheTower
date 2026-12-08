@@ -1,0 +1,103 @@
+{
+  "claimId": "CLM-D06-MYTOWER-ENEMY-HEALTH-LEVEL-SKIP-CAP-INTERPRETATION-001",
+  "domain": "workshop",
+  "subject": "workshop.enemyHealthLevelSkip.capInterpretation.mytower-reconciliation-2026-12-06",
+  "claim": "MyTower.app's Workshop reconciliation explicitly cautions that the “Levels above 6000” control on the Enemy Health Level Skip route must not be interpreted as proof that EHLS itself has a 6,000-purchase cap. The same reconciliation distinguishes the explicit 6,000-purchase cap on the Health page and records 699 purchases for the ELS tracks; the direct EHLS route recheck produced only a page shell without a readable numeric table.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-12-08",
+  "provenance": [
+    {
+      "sourceType": "COMMUNITY",
+      "sourceName": "MyTower.app — Workshop source reconciliation (EHLS cap interpretation)",
+      "sourceReference": "https://mytower.app/workshop/upgrade/utility/Enemy%20Health%20Level%20Skip",
+      "sourceVersion": "Workshop reconciliation dated 2026-12-06; direct MyTower route recheck 2026-12-07 returned page shell only; applicable game version unknown",
+      "sdkPackage": null,
+      "sdkVersion": null,
+      "publicationDate": null,
+      "retrievedAt": "2026-12-08",
+      "evidence": "MyTower.App/Workshop.md lines 146–151 record the EHLS route controls and the note about levels above 6000; lines 161–163 explicitly scope the 6000-purchase cap to the Health page; line 690 states that the EHLS 'Levels above 6000' control must not be interpreted as proof of a 6000-level EHLS cap and that the SDK/Tower Hub catalogue records 699 purchases for ELS tracks; lines 833 and 1140–1145 record EHLS at 699 purchases and note that the direct route yielded only a page shell with no readable table. The pinned SDK raw table has 700 EHLS rows including level 0.",
+      "limitations": [
+        "This claim records the interpretation and limitations stated in MyTower.App's own Workshop reconciliation; it is not independent proof of the current live-game EHLS cap.",
+        "The direct MyTower EHLS page recheck returned only a page shell without a readable numeric table.",
+        "The MyTower reconciliation's 699-purchase figure is a crosswalk/reference-side catalogue statement; no full MyTower EHLS row schedule was captured.",
+        "The SDK's 700 raw rows include the level-0 starting row and are supporting software evidence, not independent proof of live-game behavior.",
+        "Applicable game version and MyTower page publication date are unknown."
+      ]
+    }
+  ],
+  "relatedClaims": [
+    "CLM-D06-MYTOWER-ENEMY-HEALTH-LEVEL-SKIP-CAP-001",
+    "CLM-D06-MYTOWER-HEALTH-CAP-OPENING-001",
+    "CLM-D06-SDK-004",
+    "CLM-D06-SDK-005"
+  ],
+  "relationships": [],
+  "limitations": [
+    "Created from an explicitly reviewed external source evidence envelope.",
+    "Verification is scoped to the source and applicable version recorded here; later versions are not inferred.",
+    "This claim records a source-specific interpretation and limitation, not independent verification of the live-game EHLS cap.",
+    "The MyTower direct EHLS page was not readable during the 2026-12-07 recheck.",
+    "The 699-purchase ELS crosswalk figure is not independently established by a full MyTower table capture.",
+    "The SDK's 700 raw rows include level 0; SDK declarations and data do not automatically prove current in-game behavior.",
+    "Applicable game version is unknown."
+  ],
+  "sourceRecord": {
+    "sourceEvidenceEnvelope": {
+      "formatVersion": 1,
+      "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+      "source": {
+        "sourceType": "COMMUNITY",
+        "sourceName": "MyTower.app — Workshop source reconciliation (EHLS cap interpretation)",
+        "sourceReference": "https://mytower.app/workshop/upgrade/utility/Enemy%20Health%20Level%20Skip",
+        "sourceVersion": "Workshop reconciliation dated 2026-12-06; direct MyTower route recheck 2026-12-07 returned page shell only; applicable game version unknown",
+        "publicationDate": null,
+        "retrievedAt": "2026-12-08",
+        "evidence": "MyTower.App/Workshop.md lines 146–151 record the EHLS route controls and the note about levels above 6000; lines 161–163 explicitly scope the 6000-purchase cap to the Health page; line 690 states that the EHLS 'Levels above 6000' control must not be interpreted as proof of a 6000-level EHLS cap and that the SDK/Tower Hub catalogue records 699 purchases for ELS tracks; lines 833 and 1140–1145 record EHLS at 699 purchases and note that the direct route yielded only a page shell with no readable table. The pinned SDK raw table has 700 EHLS rows including level 0.",
+        "limitations": [
+          "This claim records the interpretation and limitations stated in MyTower.App's own Workshop reconciliation; it is not independent proof of the current live-game EHLS cap.",
+          "The direct MyTower EHLS page recheck returned only a page shell without a readable numeric table.",
+          "The MyTower reconciliation's 699-purchase figure is a crosswalk/reference-side catalogue statement; no full MyTower EHLS row schedule was captured.",
+          "The SDK's 700 raw rows include the level-0 starting row and are supporting software evidence, not independent proof of live-game behavior.",
+          "Applicable game version and MyTower page publication date are unknown."
+        ],
+        "repository": "gamesloricca-afk/SamanthaTheTower",
+        "branch": "TestAccount",
+        "commit": "ff783d9bdddfc98c0760ad68c7951e8fe75e9a7c",
+        "sourceFile": "MyTower.App/Workshop.md",
+        "sourceBlobSha": "86814b6af179e9cf8fcd27573078cd960372d962"
+      }
+    },
+    "reviewDecision": {
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-08",
+      "note": "SAME_SUBJECT_REVIEW — this is a source-scope clarification, not a duplicate of the earlier literal page-note claim. Preserve the distinction: Health has an explicit 6,000-purchase cap; the EHLS control is not proof of an EHLS 6,000-purchase cap. Do not promote the 699-purchase crosswalk figure to live-game VERIFIED.",
+      "canonical": {
+        "claimId": "CLM-D06-MYTOWER-ENEMY-HEALTH-LEVEL-SKIP-CAP-INTERPRETATION-001",
+        "domain": "workshop",
+        "subject": "workshop.enemyHealthLevelSkip.capInterpretation.mytower-reconciliation-2026-12-06",
+        "claim": "MyTower.app's Workshop reconciliation explicitly cautions that the “Levels above 6000” control on the Enemy Health Level Skip route must not be interpreted as proof that EHLS itself has a 6,000-purchase cap. The same reconciliation distinguishes the explicit 6,000-purchase cap on the Health page and records 699 purchases for the ELS tracks; the direct EHLS route recheck produced only a page shell without a readable numeric table.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "MyTower.App/Workshop.md lines 146–151, 161–163, 690, 833, and 1140–1145; MyTower EHLS route https://mytower.app/workshop/upgrade/utility/Enemy%20Health%20Level%20Skip. Source repository TestAccount commit ff783d9bdddfc98c0760ad68c7951e8fe75e9a7c, file blob 86814b6af179e9cf8fcd27573078cd960372d962. Pinned SDK table context: src/data/workshop/table.json at thetowersdk@0.14.1 commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; 700 raw EHLS rows including level 0.",
+        "relatedClaims": [
+          "CLM-D06-MYTOWER-ENEMY-HEALTH-LEVEL-SKIP-CAP-001",
+          "CLM-D06-MYTOWER-HEALTH-CAP-OPENING-001",
+          "CLM-D06-SDK-004",
+          "CLM-D06-SDK-005"
+        ],
+        "relationships": [],
+        "limitations": [
+          "This claim records a source-specific interpretation and limitation, not independent verification of the live-game EHLS cap.",
+          "The MyTower direct EHLS page was not readable during the 2026-12-07 recheck.",
+          "The 699-purchase ELS crosswalk figure is not independently established by a full MyTower table capture.",
+          "The SDK's 700 raw rows include level 0; SDK declarations and data do not automatically prove current in-game behavior.",
+          "Applicable game version is unknown."
+        ]
+      }
+    }
+  }
+}
