@@ -292,15 +292,19 @@
       ],
       "evidence": [
         "Towerstats Core table is preserved in CLM-D09-TOWERSTATS-CORE-SUBSTATS-001.",
-        "Pinned SDK substats.ts blob eaddb95f5562ed0b8b9d8e186b061dc76b20f136 preserves the distinct raw values, including the data-only Death Wave Quantity entry.",
-        "SDK completeness tests preserve the catalog/save-registry exceptions; GRE's 75 SubstatsCluster identifiers are not yet mapped one-to-one to the SDK's 72 chart-mirrored definitions plus data-only entry."
+        "Pinned SDK substats.ts blob eaddb95f5562ed0b8b9d8e186b061dc76b20f136 preserves the 72 main chart rows and a separate Death Wave - Quantity entry under MODULE_SUBSTATS_MISSING_FROM_CHART.",
+        "GRE SubstatsCluster enum in TestAccount blob 016cc346998a2c3fafcc945ca0d01308a74e66d5 has 75 fields including None=0; all 74 non-None identifiers and decoded candidate values match the 74 SDK MODULE_SUBSTATS_CLUSTER rows one-to-one.",
+        "SDK enum/data exceptions remain: Poison Swamp - Chance in the display catalog versus Poison Swamp - Cooldown in the save/effect registry; Death Wave - Quantity is data-only/not in the published chart; Spotlight Quantity has an enum row but no value definition in substats.ts.",
+        "Pinned SDK test module-substats-complete.test.ts blob bf44dec5620e46ee1c1e232bbb74f06094cf5e08 explicitly pins the Poison Swamp chart/registry label exception and rarity-specific catalog/registry gaps.",
+        "Towerstats and SDK values remain distinct source assertions; enum identity mapping does not reconcile numeric values, rarity availability, or unit representations."
       ],
-      "resolution": "OPEN — preserve each community and SDK row, label, and rarity position. The Poison Swamp Chance/Cooldown identity mapping remains unresolved; unit/scale differences remain unnormalized. No source winner is selected."
+      "resolution": "OPEN — preserve each community and SDK row, label, rarity position, and raw value. The separate identifier layer is now reconciled: all 74 non-None GRE SubstatsCluster identifiers match the 74 pinned SDK MODULE_SUBSTATS_CLUSTER names and values one-to-one (the GRE count of 75 includes None=0). This does not resolve the value-catalog differences. The SDK display catalog labels the Poison Swamp slot 'Chance' while its effect/save registry labels it 'Cooldown'; Death Wave - Quantity is maintained separately from the published chart; Spotlight Quantity has an enum identifier but no value definition in substats.ts. Numeric and availability differences remain OPEN; no source winner is selected."
     }
   ],
   "substatIdentifierCrosswalk": {
     "reviewedAt": "2026-12-08",
-    "sourceIdentity": {
+    "sourceRefs": {
+      "greRepository": "gamesloricca-afk/SamanthaTheTower",
       "greBranch": "TestAccount",
       "greCommit": "e363ec2140384c580921d303db2f68f4a062b103",
       "greFile": "GRE/1/09_modules.json",
@@ -308,573 +312,635 @@
       "sdkPackage": "thetowersdk",
       "sdkVersion": "0.14.1",
       "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
-      "sdkSubstatsBlobSha": "eaddb95f5562ed0b8b9d8e186b061dc76b20f136",
-      "sdkSaveRegistryBlobSha": "c36eb5b9f603754eebdcf84e2fdbcf51cf85b631",
-      "sdkCompletenessTestBlobSha": "bf44dec5620e46ee1c1e232bbb74f06094cf5e08"
+      "sdkEnumFile": "src/data/modules/enums.data.ts",
+      "sdkEnumBlobSha": "27eec805e74768fba46cc6629e75cbfda44650ae",
+      "sdkSubstatFile": "src/data/modules/substats.ts",
+      "sdkSubstatBlobSha": "eaddb95f5562ed0b8b9d8e186b061dc76b20f136"
     },
-    "counts": {
-      "greEnumMembersIncludingNone": 75,
-      "greNonzeroIdentifiers": 74,
-      "sdkChartDefinitions": 72,
-      "sdkDataOnlyDefinitions": 1,
-      "sdkDefinitionsTotal": 73,
-      "exactMappings": 72,
-      "labelMismatchMappings": 1,
-      "unmatchedGreIdentifiers": 1
+    "summary": {
+      "greFieldsIncludingNone": 75,
+      "greNoneSentinel": {
+        "identifier": "None",
+        "decodedValueCandidate": 0
+      },
+      "greNonNoneIdentifiers": 74,
+      "sdkEnumRows": 74,
+      "exactIdentifierNameMatches": 74,
+      "exactDecodedCandidateToSdkValueMatches": 74,
+      "sdkMainChartRows": 72,
+      "sdkSeparateMissingFromChartRows": 1,
+      "sdkTotalValueDefinitions": 73,
+      "mainChartExactLabelMatches": 71,
+      "chartLabelDiscrepancies": 1,
+      "separateMissingFromChart": 1,
+      "enumOnlyWithoutValueDefinition": 1
     },
-    "sentinel": {
-      "greEnum": "None",
-      "decodedOrdinalCandidate": 0,
-      "status": "SENTINEL_NOT_A_SUBSTAT"
-    },
-    "mappings": [
-      {
-        "category": "Cannon",
-        "greEnum": "Attack_Speed",
-        "decodedOrdinalCandidate": 1,
-        "sdkChartLabel": "Attack Speed",
-        "status": "MAPPED"
-      },
-      {
-        "category": "Cannon",
-        "greEnum": "Critical_Chance",
-        "decodedOrdinalCandidate": 2,
-        "sdkChartLabel": "Critical Chance",
-        "status": "MAPPED"
-      },
-      {
-        "category": "Cannon",
-        "greEnum": "Critical_Factor",
-        "decodedOrdinalCandidate": 3,
-        "sdkChartLabel": "Critical Factor",
-        "status": "MAPPED"
-      },
-      {
-        "category": "Cannon",
-        "greEnum": "Attack_Range",
-        "decodedOrdinalCandidate": 4,
-        "sdkChartLabel": "Attack Range",
-        "status": "MAPPED"
-      },
-      {
-        "category": "Cannon",
-        "greEnum": "Attack_Per_Meter",
-        "decodedOrdinalCandidate": 5,
-        "sdkChartLabel": "Damage / Meter",
-        "status": "MAPPED"
-      },
-      {
-        "category": "Cannon",
-        "greEnum": "Multishot_Chance",
-        "decodedOrdinalCandidate": 6,
-        "sdkChartLabel": "Multishot Chance",
-        "status": "MAPPED"
-      },
-      {
-        "category": "Cannon",
-        "greEnum": "Multishot_Targets",
-        "decodedOrdinalCandidate": 7,
-        "sdkChartLabel": "Multishot Targets",
-        "status": "MAPPED"
-      },
-      {
-        "category": "Cannon",
-        "greEnum": "Rapid_Fire_Chance",
-        "decodedOrdinalCandidate": 8,
-        "sdkChartLabel": "Rapid Fire Chance",
-        "status": "MAPPED"
-      },
-      {
-        "category": "Cannon",
-        "greEnum": "Rapid_Fire_Duration",
-        "decodedOrdinalCandidate": 9,
-        "sdkChartLabel": "Rapid Fire Duration",
-        "status": "MAPPED"
-      },
-      {
-        "category": "Cannon",
-        "greEnum": "Bounce_Shot_Chance",
-        "decodedOrdinalCandidate": 10,
-        "sdkChartLabel": "Bounce Shot Chance",
-        "status": "MAPPED"
-      },
-      {
-        "category": "Cannon",
-        "greEnum": "Bounce_Shot_Targets",
-        "decodedOrdinalCandidate": 11,
-        "sdkChartLabel": "Bounce Shot Targets",
-        "status": "MAPPED"
+    "mapping": [
+      {
+        "greIdentifier": "Attack_Speed",
+        "greDecodedValueCandidate": 1,
+        "sdkClusterValue": 1,
+        "sdkCategory": "Cannon",
+        "sdkLabel": "Attack Speed",
+        "substatDataDisposition": "CHART_LABEL_EXACT"
       },
-      {
-        "category": "Cannon",
-        "greEnum": "Bounce_Shot_Range",
-        "decodedOrdinalCandidate": 12,
-        "sdkChartLabel": "Bounce Shot Range",
-        "status": "MAPPED"
-      },
-      {
-        "category": "Cannon",
-        "greEnum": "Super_Critical_Chance",
-        "decodedOrdinalCandidate": 13,
-        "sdkChartLabel": "Super Crit Chance",
-        "status": "MAPPED"
-      },
-      {
-        "category": "Cannon",
-        "greEnum": "Super_Critical_Factor",
-        "decodedOrdinalCandidate": 14,
-        "sdkChartLabel": "Super Crit Multi",
-        "status": "MAPPED"
+      {
+        "greIdentifier": "Critical_Chance",
+        "greDecodedValueCandidate": 2,
+        "sdkClusterValue": 2,
+        "sdkCategory": "Cannon",
+        "sdkLabel": "Critical Chance",
+        "substatDataDisposition": "CHART_LABEL_EXACT"
       },
-      {
-        "category": "Cannon",
-        "greEnum": "Rend_Armor_Chance",
-        "decodedOrdinalCandidate": 15,
-        "sdkChartLabel": "Rend Armor Chance",
-        "status": "MAPPED"
+      {
+        "greIdentifier": "Critical_Factor",
+        "greDecodedValueCandidate": 3,
+        "sdkClusterValue": 3,
+        "sdkCategory": "Cannon",
+        "sdkLabel": "Critical Factor",
+        "substatDataDisposition": "CHART_LABEL_EXACT"
       },
-      {
-        "category": "Cannon",
-        "greEnum": "Rend_Armor_Mult",
-        "decodedOrdinalCandidate": 16,
-        "sdkChartLabel": "Rend Armor Multi",
-        "status": "MAPPED"
+      {
+        "greIdentifier": "Attack_Range",
+        "greDecodedValueCandidate": 4,
+        "sdkClusterValue": 4,
+        "sdkCategory": "Cannon",
+        "sdkLabel": "Attack Range",
+        "substatDataDisposition": "CHART_LABEL_EXACT"
       },
-      {
-        "category": "Cannon",
-        "greEnum": "Rend_Armor_Max",
-        "decodedOrdinalCandidate": 17,
-        "sdkChartLabel": "Max Rend Armor Multi",
-        "status": "MAPPED"
+      {
+        "greIdentifier": "Attack_Per_Meter",
+        "greDecodedValueCandidate": 5,
+        "sdkClusterValue": 5,
+        "sdkCategory": "Cannon",
+        "sdkLabel": "Damage / Meter",
+        "substatDataDisposition": "CHART_LABEL_EXACT"
       },
-      {
-        "category": "Armor",
-        "greEnum": "Health_Regen",
-        "decodedOrdinalCandidate": 18,
-        "sdkChartLabel": "Health Regen",
-        "status": "MAPPED"
+      {
+        "greIdentifier": "Multishot_Chance",
+        "greDecodedValueCandidate": 6,
+        "sdkClusterValue": 6,
+        "sdkCategory": "Cannon",
+        "sdkLabel": "Multishot Chance",
+        "substatDataDisposition": "CHART_LABEL_EXACT"
       },
-      {
-        "category": "Armor",
-        "greEnum": "Defense_Percent",
-        "decodedOrdinalCandidate": 19,
-        "sdkChartLabel": "Defense %",
-        "status": "MAPPED"
+      {
+        "greIdentifier": "Multishot_Targets",
+        "greDecodedValueCandidate": 7,
+        "sdkClusterValue": 7,
+        "sdkCategory": "Cannon",
+        "sdkLabel": "Multishot Targets",
+        "substatDataDisposition": "CHART_LABEL_EXACT"
       },
-      {
-        "category": "Armor",
-        "greEnum": "Defense_Absolute",
-        "decodedOrdinalCandidate": 20,
-        "sdkChartLabel": "Defense Absolute",
-        "status": "MAPPED"
+      {
+        "greIdentifier": "Rapid_Fire_Chance",
+        "greDecodedValueCandidate": 8,
+        "sdkClusterValue": 8,
+        "sdkCategory": "Cannon",
+        "sdkLabel": "Rapid Fire Chance",
+        "substatDataDisposition": "CHART_LABEL_EXACT"
       },
-      {
-        "category": "Armor",
-        "greEnum": "Thorn_Damage",
-        "decodedOrdinalCandidate": 21,
-        "sdkChartLabel": "Thorns Damage",
-        "status": "MAPPED"
+      {
+        "greIdentifier": "Rapid_Fire_Duration",
+        "greDecodedValueCandidate": 9,
+        "sdkClusterValue": 9,
+        "sdkCategory": "Cannon",
+        "sdkLabel": "Rapid Fire Duration",
+        "substatDataDisposition": "CHART_LABEL_EXACT"
       },
-      {
-        "category": "Armor",
-        "greEnum": "Lifesteal",
-        "decodedOrdinalCandidate": 22,
-        "sdkChartLabel": "Lifesteal",
-        "status": "MAPPED"
+      {
+        "greIdentifier": "Bounce_Shot_Chance",
+        "greDecodedValueCandidate": 10,
+        "sdkClusterValue": 10,
+        "sdkCategory": "Cannon",
+        "sdkLabel": "Bounce Shot Chance",
+        "substatDataDisposition": "CHART_LABEL_EXACT"
       },
-      {
-        "category": "Armor",
-        "greEnum": "Knockback_Chance",
-        "decodedOrdinalCandidate": 23,
-        "sdkChartLabel": "Knockback Chance",
-        "status": "MAPPED"
+      {
+        "greIdentifier": "Bounce_Shot_Targets",
+        "greDecodedValueCandidate": 11,
+        "sdkClusterValue": 11,
+        "sdkCategory": "Cannon",
+        "sdkLabel": "Bounce Shot Targets",
+        "substatDataDisposition": "CHART_LABEL_EXACT"
       },
-      {
-        "category": "Armor",
-        "greEnum": "Knockback_Force",
-        "decodedOrdinalCandidate": 24,
-        "sdkChartLabel": "Knockback Force",
-        "status": "MAPPED"
+      {
+        "greIdentifier": "Bounce_Shot_Range",
+        "greDecodedValueCandidate": 12,
+        "sdkClusterValue": 12,
+        "sdkCategory": "Cannon",
+        "sdkLabel": "Bounce Shot Range",
+        "substatDataDisposition": "CHART_LABEL_EXACT"
       },
-      {
-        "category": "Armor",
-        "greEnum": "Orb_Speed",
-        "decodedOrdinalCandidate": 25,
-        "sdkChartLabel": "Orb Speed",
-        "status": "MAPPED"
+      {
+        "greIdentifier": "Super_Critical_Chance",
+        "greDecodedValueCandidate": 13,
+        "sdkClusterValue": 13,
+        "sdkCategory": "Cannon",
+        "sdkLabel": "Super Crit Chance",
+        "substatDataDisposition": "CHART_LABEL_EXACT"
       },
-      {
-        "category": "Armor",
-        "greEnum": "Orbs",
-        "decodedOrdinalCandidate": 26,
-        "sdkChartLabel": "Orbs",
-        "status": "MAPPED"
+      {
+        "greIdentifier": "Super_Critical_Factor",
+        "greDecodedValueCandidate": 14,
+        "sdkClusterValue": 14,
+        "sdkCategory": "Cannon",
+        "sdkLabel": "Super Crit Multi",
+        "substatDataDisposition": "CHART_LABEL_EXACT"
       },
-      {
-        "category": "Armor",
-        "greEnum": "Shockwave_Size",
-        "decodedOrdinalCandidate": 27,
-        "sdkChartLabel": "Shockwave Size",
-        "status": "MAPPED"
+      {
+        "greIdentifier": "Rend_Armor_Chance",
+        "greDecodedValueCandidate": 15,
+        "sdkClusterValue": 15,
+        "sdkCategory": "Cannon",
+        "sdkLabel": "Rend Armor Chance",
+        "substatDataDisposition": "CHART_LABEL_EXACT"
       },
-      {
-        "category": "Armor",
-        "greEnum": "Shockwave_Frequency",
-        "decodedOrdinalCandidate": 28,
-        "sdkChartLabel": "Shockwave Frequency",
-        "status": "MAPPED"
+      {
+        "greIdentifier": "Rend_Armor_Mult",
+        "greDecodedValueCandidate": 16,
+        "sdkClusterValue": 16,
+        "sdkCategory": "Cannon",
+        "sdkLabel": "Rend Armor Multi",
+        "substatDataDisposition": "CHART_LABEL_EXACT"
       },
-      {
-        "category": "Armor",
-        "greEnum": "Land_Mine_Chance",
-        "decodedOrdinalCandidate": 29,
-        "sdkChartLabel": "Land Mine Chance",
-        "status": "MAPPED"
+      {
+        "greIdentifier": "Rend_Armor_Max",
+        "greDecodedValueCandidate": 17,
+        "sdkClusterValue": 17,
+        "sdkCategory": "Cannon",
+        "sdkLabel": "Max Rend Armor Multi",
+        "substatDataDisposition": "CHART_LABEL_EXACT"
       },
-      {
-        "category": "Armor",
-        "greEnum": "Land_Mine_Damage",
-        "decodedOrdinalCandidate": 30,
-        "sdkChartLabel": "Land Mine Damage",
-        "status": "MAPPED"
+      {
+        "greIdentifier": "Health_Regen",
+        "greDecodedValueCandidate": 18,
+        "sdkClusterValue": 18,
+        "sdkCategory": "Armor",
+        "sdkLabel": "Health Regen",
+        "substatDataDisposition": "CHART_LABEL_EXACT"
       },
-      {
-        "category": "Armor",
-        "greEnum": "Land_Mine_Radius",
-        "decodedOrdinalCandidate": 31,
-        "sdkChartLabel": "Land Mine Radius",
-        "status": "MAPPED"
+      {
+        "greIdentifier": "Defense_Percent",
+        "greDecodedValueCandidate": 19,
+        "sdkClusterValue": 19,
+        "sdkCategory": "Armor",
+        "sdkLabel": "Defense %",
+        "substatDataDisposition": "CHART_LABEL_EXACT"
       },
-      {
-        "category": "Armor",
-        "greEnum": "Death_Defy",
-        "decodedOrdinalCandidate": 32,
-        "sdkChartLabel": "Death Defy",
-        "status": "MAPPED"
+      {
+        "greIdentifier": "Defense_Absolute",
+        "greDecodedValueCandidate": 20,
+        "sdkClusterValue": 20,
+        "sdkCategory": "Armor",
+        "sdkLabel": "Defense Absolute",
+        "substatDataDisposition": "CHART_LABEL_EXACT"
       },
-      {
-        "category": "Armor",
-        "greEnum": "Wall_Health",
-        "decodedOrdinalCandidate": 33,
-        "sdkChartLabel": "Wall Health",
-        "status": "MAPPED"
+      {
+        "greIdentifier": "Thorn_Damage",
+        "greDecodedValueCandidate": 21,
+        "sdkClusterValue": 21,
+        "sdkCategory": "Armor",
+        "sdkLabel": "Thorns Damage",
+        "substatDataDisposition": "CHART_LABEL_EXACT"
       },
-      {
-        "category": "Armor",
-        "greEnum": "Wall_Rebuild",
-        "decodedOrdinalCandidate": 34,
-        "sdkChartLabel": "Wall Rebuild",
-        "status": "MAPPED"
+      {
+        "greIdentifier": "Lifesteal",
+        "greDecodedValueCandidate": 22,
+        "sdkClusterValue": 22,
+        "sdkCategory": "Armor",
+        "sdkLabel": "Lifesteal",
+        "substatDataDisposition": "CHART_LABEL_EXACT"
       },
-      {
-        "category": "Generator",
-        "greEnum": "Cash_Bonus",
-        "decodedOrdinalCandidate": 35,
-        "sdkChartLabel": "Cash Bonus",
-        "status": "MAPPED"
+      {
+        "greIdentifier": "Knockback_Chance",
+        "greDecodedValueCandidate": 23,
+        "sdkClusterValue": 23,
+        "sdkCategory": "Armor",
+        "sdkLabel": "Knockback Chance",
+        "substatDataDisposition": "CHART_LABEL_EXACT"
       },
-      {
-        "category": "Generator",
-        "greEnum": "Cash_Per_Wave",
-        "decodedOrdinalCandidate": 36,
-        "sdkChartLabel": "Cash / Wave",
-        "status": "MAPPED"
+      {
+        "greIdentifier": "Knockback_Force",
+        "greDecodedValueCandidate": 24,
+        "sdkClusterValue": 24,
+        "sdkCategory": "Armor",
+        "sdkLabel": "Knockback Force",
+        "substatDataDisposition": "CHART_LABEL_EXACT"
       },
-      {
-        "category": "Generator",
-        "greEnum": "Coins_Per_Kill",
-        "decodedOrdinalCandidate": 37,
-        "sdkChartLabel": "Coins / Kill Bonus",
-        "status": "MAPPED"
+      {
+        "greIdentifier": "Orb_Speed",
+        "greDecodedValueCandidate": 25,
+        "sdkClusterValue": 25,
+        "sdkCategory": "Armor",
+        "sdkLabel": "Orb Speed",
+        "substatDataDisposition": "CHART_LABEL_EXACT"
       },
-      {
-        "category": "Generator",
-        "greEnum": "Coins_Per_Wave",
-        "decodedOrdinalCandidate": 38,
-        "sdkChartLabel": "Coins / Wave",
-        "status": "MAPPED"
+      {
+        "greIdentifier": "Orbs",
+        "greDecodedValueCandidate": 26,
+        "sdkClusterValue": 26,
+        "sdkCategory": "Armor",
+        "sdkLabel": "Orbs",
+        "substatDataDisposition": "CHART_LABEL_EXACT"
       },
-      {
-        "category": "Generator",
-        "greEnum": "Free_Attack_Upgrade",
-        "decodedOrdinalCandidate": 39,
-        "sdkChartLabel": "Free Attack Upgrade",
-        "status": "MAPPED"
+      {
+        "greIdentifier": "Shockwave_Size",
+        "greDecodedValueCandidate": 27,
+        "sdkClusterValue": 27,
+        "sdkCategory": "Armor",
+        "sdkLabel": "Shockwave Size",
+        "substatDataDisposition": "CHART_LABEL_EXACT"
       },
-      {
-        "category": "Generator",
-        "greEnum": "Free_Defense_Upgrade",
-        "decodedOrdinalCandidate": 40,
-        "sdkChartLabel": "Free Defense Upgrade",
-        "status": "MAPPED"
+      {
+        "greIdentifier": "Shockwave_Frequency",
+        "greDecodedValueCandidate": 28,
+        "sdkClusterValue": 28,
+        "sdkCategory": "Armor",
+        "sdkLabel": "Shockwave Frequency",
+        "substatDataDisposition": "CHART_LABEL_EXACT"
       },
-      {
-        "category": "Generator",
-        "greEnum": "Free_Utility_Upgrade",
-        "decodedOrdinalCandidate": 41,
-        "sdkChartLabel": "Free Utility Upgrade",
-        "status": "MAPPED"
+      {
+        "greIdentifier": "Land_Mine_Chance",
+        "greDecodedValueCandidate": 29,
+        "sdkClusterValue": 29,
+        "sdkCategory": "Armor",
+        "sdkLabel": "Land Mine Chance",
+        "substatDataDisposition": "CHART_LABEL_EXACT"
       },
-      {
-        "category": "Generator",
-        "greEnum": "Interest_Per_Wave",
-        "decodedOrdinalCandidate": 42,
-        "sdkChartLabel": "Interest / Wave",
-        "status": "MAPPED"
+      {
+        "greIdentifier": "Land_Mine_Damage",
+        "greDecodedValueCandidate": 30,
+        "sdkClusterValue": 30,
+        "sdkCategory": "Armor",
+        "sdkLabel": "Land Mine Damage",
+        "substatDataDisposition": "CHART_LABEL_EXACT"
       },
-      {
-        "category": "Generator",
-        "greEnum": "Recovery_Amount",
-        "decodedOrdinalCandidate": 43,
-        "sdkChartLabel": "Recovery Amount",
-        "status": "MAPPED"
+      {
+        "greIdentifier": "Land_Mine_Radius",
+        "greDecodedValueCandidate": 31,
+        "sdkClusterValue": 31,
+        "sdkCategory": "Armor",
+        "sdkLabel": "Land Mine Radius",
+        "substatDataDisposition": "CHART_LABEL_EXACT"
       },
-      {
-        "category": "Generator",
-        "greEnum": "Max_Recovery",
-        "decodedOrdinalCandidate": 44,
-        "sdkChartLabel": "Max Recovery",
-        "status": "MAPPED"
+      {
+        "greIdentifier": "Death_Defy",
+        "greDecodedValueCandidate": 32,
+        "sdkClusterValue": 32,
+        "sdkCategory": "Armor",
+        "sdkLabel": "Death Defy",
+        "substatDataDisposition": "CHART_LABEL_EXACT"
       },
-      {
-        "category": "Generator",
-        "greEnum": "Package_Chance",
-        "decodedOrdinalCandidate": 45,
-        "sdkChartLabel": "Package Chance",
-        "status": "MAPPED"
+      {
+        "greIdentifier": "Wall_Health",
+        "greDecodedValueCandidate": 33,
+        "sdkClusterValue": 33,
+        "sdkCategory": "Armor",
+        "sdkLabel": "Wall Health",
+        "substatDataDisposition": "CHART_LABEL_EXACT"
       },
-      {
-        "category": "Generator",
-        "greEnum": "Enemy_Attack_Level_Skip",
-        "decodedOrdinalCandidate": 46,
-        "sdkChartLabel": "Enemy Attack Level Skip",
-        "status": "MAPPED"
+      {
+        "greIdentifier": "Wall_Rebuild",
+        "greDecodedValueCandidate": 34,
+        "sdkClusterValue": 34,
+        "sdkCategory": "Armor",
+        "sdkLabel": "Wall Rebuild",
+        "substatDataDisposition": "CHART_LABEL_EXACT"
       },
-      {
-        "category": "Generator",
-        "greEnum": "Enemy_Health_Level_Skip",
-        "decodedOrdinalCandidate": 47,
-        "sdkChartLabel": "Enemy Health Level Skip",
-        "status": "MAPPED"
+      {
+        "greIdentifier": "Cash_Bonus",
+        "greDecodedValueCandidate": 35,
+        "sdkClusterValue": 35,
+        "sdkCategory": "Generator",
+        "sdkLabel": "Cash Bonus",
+        "substatDataDisposition": "CHART_LABEL_EXACT"
       },
-      {
-        "category": "Core",
-        "greEnum": "Chain_Lightning_Damage",
-        "decodedOrdinalCandidate": 48,
-        "sdkChartLabel": "Chain Lightning - Damage",
-        "status": "MAPPED"
+      {
+        "greIdentifier": "Cash_Per_Wave",
+        "greDecodedValueCandidate": 36,
+        "sdkClusterValue": 36,
+        "sdkCategory": "Generator",
+        "sdkLabel": "Cash / Wave",
+        "substatDataDisposition": "CHART_LABEL_EXACT"
       },
-      {
-        "category": "Core",
-        "greEnum": "Chain_Lightning_Quantity",
-        "decodedOrdinalCandidate": 49,
-        "sdkChartLabel": "Chain Lightning - Quantity",
-        "status": "MAPPED"
+      {
+        "greIdentifier": "Coins_Per_Kill",
+        "greDecodedValueCandidate": 37,
+        "sdkClusterValue": 37,
+        "sdkCategory": "Generator",
+        "sdkLabel": "Coins / Kill Bonus",
+        "substatDataDisposition": "CHART_LABEL_EXACT"
       },
-      {
-        "category": "Core",
-        "greEnum": "Chain_Lightning_Chance",
-        "decodedOrdinalCandidate": 50,
-        "sdkChartLabel": "Chain Lightning - Chance",
-        "status": "MAPPED"
+      {
+        "greIdentifier": "Coins_Per_Wave",
+        "greDecodedValueCandidate": 38,
+        "sdkClusterValue": 38,
+        "sdkCategory": "Generator",
+        "sdkLabel": "Coins / Wave",
+        "substatDataDisposition": "CHART_LABEL_EXACT"
       },
-      {
-        "category": "Core",
-        "greEnum": "Smart_Missiles_Damage",
-        "decodedOrdinalCandidate": 51,
-        "sdkChartLabel": "Smart Missiles - Damage",
-        "status": "MAPPED"
+      {
+        "greIdentifier": "Free_Attack_Upgrade",
+        "greDecodedValueCandidate": 39,
+        "sdkClusterValue": 39,
+        "sdkCategory": "Generator",
+        "sdkLabel": "Free Attack Upgrade",
+        "substatDataDisposition": "CHART_LABEL_EXACT"
       },
-      {
-        "category": "Core",
-        "greEnum": "Smart_Missiles_Quantity",
-        "decodedOrdinalCandidate": 52,
-        "sdkChartLabel": "Smart Missiles - Quantity",
-        "status": "MAPPED"
+      {
+        "greIdentifier": "Free_Defense_Upgrade",
+        "greDecodedValueCandidate": 40,
+        "sdkClusterValue": 40,
+        "sdkCategory": "Generator",
+        "sdkLabel": "Free Defense Upgrade",
+        "substatDataDisposition": "CHART_LABEL_EXACT"
       },
-      {
-        "category": "Core",
-        "greEnum": "Smart_Missiles_Cooldown",
-        "decodedOrdinalCandidate": 53,
-        "sdkChartLabel": "Smart Missiles - Cooldown",
-        "status": "MAPPED"
+      {
+        "greIdentifier": "Free_Utility_Upgrade",
+        "greDecodedValueCandidate": 41,
+        "sdkClusterValue": 41,
+        "sdkCategory": "Generator",
+        "sdkLabel": "Free Utility Upgrade",
+        "substatDataDisposition": "CHART_LABEL_EXACT"
       },
-      {
-        "category": "Core",
-        "greEnum": "Death_Wave_Damage",
-        "decodedOrdinalCandidate": 54,
-        "sdkChartLabel": "Death Wave - Damage",
-        "status": "MAPPED"
+      {
+        "greIdentifier": "Interest_Per_Wave",
+        "greDecodedValueCandidate": 42,
+        "sdkClusterValue": 42,
+        "sdkCategory": "Generator",
+        "sdkLabel": "Interest / Wave",
+        "substatDataDisposition": "CHART_LABEL_EXACT"
       },
-      {
-        "category": "Core",
-        "greEnum": "Death_Wave_Quantity",
-        "decodedOrdinalCandidate": 55,
-        "sdkChartLabel": "Death Wave - Quantity",
-        "status": "DATA_ONLY_DEFINITION"
+      {
+        "greIdentifier": "Recovery_Amount",
+        "greDecodedValueCandidate": 43,
+        "sdkClusterValue": 43,
+        "sdkCategory": "Generator",
+        "sdkLabel": "Recovery Amount",
+        "substatDataDisposition": "CHART_LABEL_EXACT"
       },
-      {
-        "category": "Core",
-        "greEnum": "Death_Wave_Cooldown",
-        "decodedOrdinalCandidate": 56,
-        "sdkChartLabel": "Death Wave - Cooldown",
-        "status": "MAPPED"
+      {
+        "greIdentifier": "Max_Recovery",
+        "greDecodedValueCandidate": 44,
+        "sdkClusterValue": 44,
+        "sdkCategory": "Generator",
+        "sdkLabel": "Max Recovery",
+        "substatDataDisposition": "CHART_LABEL_EXACT"
       },
-      {
-        "category": "Core",
-        "greEnum": "Chrono_Field_Duration",
-        "decodedOrdinalCandidate": 57,
-        "sdkChartLabel": "Chrono Field - Duration",
-        "status": "MAPPED"
+      {
+        "greIdentifier": "Package_Chance",
+        "greDecodedValueCandidate": 45,
+        "sdkClusterValue": 45,
+        "sdkCategory": "Generator",
+        "sdkLabel": "Package Chance",
+        "substatDataDisposition": "CHART_LABEL_EXACT"
       },
-      {
-        "category": "Core",
-        "greEnum": "Chrono_Field_Speed_Reduction",
-        "decodedOrdinalCandidate": 58,
-        "sdkChartLabel": "Chrono Field - Speed Reduction",
-        "status": "MAPPED"
+      {
+        "greIdentifier": "Enemy_Attack_Level_Skip",
+        "greDecodedValueCandidate": 46,
+        "sdkClusterValue": 46,
+        "sdkCategory": "Generator",
+        "sdkLabel": "Enemy Attack Level Skip",
+        "substatDataDisposition": "CHART_LABEL_EXACT"
       },
-      {
-        "category": "Core",
-        "greEnum": "Chrono_Field_Cooldown",
-        "decodedOrdinalCandidate": 59,
-        "sdkChartLabel": "Chrono Field - Cooldown",
-        "status": "MAPPED"
+      {
+        "greIdentifier": "Enemy_Health_Level_Skip",
+        "greDecodedValueCandidate": 47,
+        "sdkClusterValue": 47,
+        "sdkCategory": "Generator",
+        "sdkLabel": "Enemy Health Level Skip",
+        "substatDataDisposition": "CHART_LABEL_EXACT"
       },
-      {
-        "category": "Core",
-        "greEnum": "Inner_Land_Mines_Damage",
-        "decodedOrdinalCandidate": 60,
-        "sdkChartLabel": "Inner Land Mines - Damage",
-        "status": "MAPPED"
+      {
+        "greIdentifier": "Chain_Lightning_Damage",
+        "greDecodedValueCandidate": 48,
+        "sdkClusterValue": 48,
+        "sdkCategory": "Core",
+        "sdkLabel": "Chain Lightning - Damage",
+        "substatDataDisposition": "CHART_LABEL_EXACT"
       },
-      {
-        "category": "Core",
-        "greEnum": "Inner_Land_Mines_Quantity",
-        "decodedOrdinalCandidate": 61,
-        "sdkChartLabel": "Inner Land Mines - Quantity",
-        "status": "MAPPED"
+      {
+        "greIdentifier": "Chain_Lightning_Quantity",
+        "greDecodedValueCandidate": 49,
+        "sdkClusterValue": 49,
+        "sdkCategory": "Core",
+        "sdkLabel": "Chain Lightning - Quantity",
+        "substatDataDisposition": "CHART_LABEL_EXACT"
       },
-      {
-        "category": "Core",
-        "greEnum": "Inner_Land_Mines_Cooldown",
-        "decodedOrdinalCandidate": 62,
-        "sdkChartLabel": "Inner Land Mines - Cooldown",
-        "status": "MAPPED"
+      {
+        "greIdentifier": "Chain_Lightning_Chance",
+        "greDecodedValueCandidate": 50,
+        "sdkClusterValue": 50,
+        "sdkCategory": "Core",
+        "sdkLabel": "Chain Lightning - Chance",
+        "substatDataDisposition": "CHART_LABEL_EXACT"
       },
-      {
-        "category": "Core",
-        "greEnum": "Golden_Tower_Bonus",
-        "decodedOrdinalCandidate": 63,
-        "sdkChartLabel": "Golden Tower - Bonus",
-        "status": "MAPPED"
+      {
+        "greIdentifier": "Smart_Missiles_Damage",
+        "greDecodedValueCandidate": 51,
+        "sdkClusterValue": 51,
+        "sdkCategory": "Core",
+        "sdkLabel": "Smart Missiles - Damage",
+        "substatDataDisposition": "CHART_LABEL_EXACT"
       },
-      {
-        "category": "Core",
-        "greEnum": "Golden_Tower_Duration",
-        "decodedOrdinalCandidate": 64,
-        "sdkChartLabel": "Golden Tower - Duration",
-        "status": "MAPPED"
+      {
+        "greIdentifier": "Smart_Missiles_Quantity",
+        "greDecodedValueCandidate": 52,
+        "sdkClusterValue": 52,
+        "sdkCategory": "Core",
+        "sdkLabel": "Smart Missiles - Quantity",
+        "substatDataDisposition": "CHART_LABEL_EXACT"
       },
-      {
-        "category": "Core",
-        "greEnum": "Golden_Tower_Cooldown",
-        "decodedOrdinalCandidate": 65,
-        "sdkChartLabel": "Golden Tower - Cooldown",
-        "status": "MAPPED"
+      {
+        "greIdentifier": "Smart_Missiles_Cooldown",
+        "greDecodedValueCandidate": 53,
+        "sdkClusterValue": 53,
+        "sdkCategory": "Core",
+        "sdkLabel": "Smart Missiles - Cooldown",
+        "substatDataDisposition": "CHART_LABEL_EXACT"
       },
-      {
-        "category": "Core",
-        "greEnum": "Poison_Swamp_Damage",
-        "decodedOrdinalCandidate": 66,
-        "sdkChartLabel": "Poison Swamp - Damage",
-        "status": "MAPPED"
+      {
+        "greIdentifier": "Death_Wave_Damage",
+        "greDecodedValueCandidate": 54,
+        "sdkClusterValue": 54,
+        "sdkCategory": "Core",
+        "sdkLabel": "Death Wave - Damage",
+        "substatDataDisposition": "CHART_LABEL_EXACT"
       },
-      {
-        "category": "Core",
-        "greEnum": "Poison_Swamp_Duration",
-        "decodedOrdinalCandidate": 67,
-        "sdkChartLabel": "Poison Swamp - Duration",
-        "status": "MAPPED"
+      {
+        "greIdentifier": "Death_Wave_Quantity",
+        "greDecodedValueCandidate": 55,
+        "sdkClusterValue": 55,
+        "sdkCategory": "Core",
+        "sdkLabel": "Death Wave - Quantity",
+        "substatDataDisposition": "SEPARATE_MISSING_FROM_CHART"
       },
-      {
-        "category": "Core",
-        "greEnum": "Poison_Swamp_Cooldown",
-        "decodedOrdinalCandidate": 68,
-        "sdkChartLabel": "Poison Swamp - Chance",
-        "status": "LABEL_MISMATCH_REVIEW"
+      {
+        "greIdentifier": "Death_Wave_Cooldown",
+        "greDecodedValueCandidate": 56,
+        "sdkClusterValue": 56,
+        "sdkCategory": "Core",
+        "sdkLabel": "Death Wave - Cooldown",
+        "substatDataDisposition": "CHART_LABEL_EXACT"
       },
-      {
-        "category": "Core",
-        "greEnum": "Black_Hole_Size",
-        "decodedOrdinalCandidate": 69,
-        "sdkChartLabel": "Black Hole - Size",
-        "status": "MAPPED"
+      {
+        "greIdentifier": "Chrono_Field_Duration",
+        "greDecodedValueCandidate": 57,
+        "sdkClusterValue": 57,
+        "sdkCategory": "Core",
+        "sdkLabel": "Chrono Field - Duration",
+        "substatDataDisposition": "CHART_LABEL_EXACT"
       },
-      {
-        "category": "Core",
-        "greEnum": "Black_Hole_Duration",
-        "decodedOrdinalCandidate": 70,
-        "sdkChartLabel": "Black Hole - Duration",
-        "status": "MAPPED"
+      {
+        "greIdentifier": "Chrono_Field_Speed_Reduction",
+        "greDecodedValueCandidate": 58,
+        "sdkClusterValue": 58,
+        "sdkCategory": "Core",
+        "sdkLabel": "Chrono Field - Speed Reduction",
+        "substatDataDisposition": "CHART_LABEL_EXACT"
       },
-      {
-        "category": "Core",
-        "greEnum": "Black_Hole_Cooldown",
-        "decodedOrdinalCandidate": 71,
-        "sdkChartLabel": "Black Hole - Cooldown",
-        "status": "MAPPED"
+      {
+        "greIdentifier": "Chrono_Field_Cooldown",
+        "greDecodedValueCandidate": 59,
+        "sdkClusterValue": 59,
+        "sdkCategory": "Core",
+        "sdkLabel": "Chrono Field - Cooldown",
+        "substatDataDisposition": "CHART_LABEL_EXACT"
       },
-      {
-        "category": "Core",
-        "greEnum": "Spotlight_Bonus",
-        "decodedOrdinalCandidate": 72,
-        "sdkChartLabel": "Spotlight - Bonus",
-        "status": "MAPPED"
+      {
+        "greIdentifier": "Inner_Land_Mines_Damage",
+        "greDecodedValueCandidate": 60,
+        "sdkClusterValue": 60,
+        "sdkCategory": "Core",
+        "sdkLabel": "Inner Land Mines - Damage",
+        "substatDataDisposition": "CHART_LABEL_EXACT"
       },
-      {
-        "category": "Core",
-        "greEnum": "Spotlight_Angle",
-        "decodedOrdinalCandidate": 73,
-        "sdkChartLabel": "Spotlight - Angle",
-        "status": "MAPPED"
+      {
+        "greIdentifier": "Inner_Land_Mines_Quantity",
+        "greDecodedValueCandidate": 61,
+        "sdkClusterValue": 61,
+        "sdkCategory": "Core",
+        "sdkLabel": "Inner Land Mines - Quantity",
+        "substatDataDisposition": "CHART_LABEL_EXACT"
       },
-      {
-        "category": "Core",
-        "greEnum": "Spotlight_Quantity",
-        "decodedOrdinalCandidate": 74,
-        "sdkChartLabel": null,
-        "status": "UNMAPPED"
+      {
+        "greIdentifier": "Inner_Land_Mines_Cooldown",
+        "greDecodedValueCandidate": 62,
+        "sdkClusterValue": 62,
+        "sdkCategory": "Core",
+        "sdkLabel": "Inner Land Mines - Cooldown",
+        "substatDataDisposition": "CHART_LABEL_EXACT"
+      },
+      {
+        "greIdentifier": "Golden_Tower_Bonus",
+        "greDecodedValueCandidate": 63,
+        "sdkClusterValue": 63,
+        "sdkCategory": "Core",
+        "sdkLabel": "Golden Tower - Bonus",
+        "substatDataDisposition": "CHART_LABEL_EXACT"
+      },
+      {
+        "greIdentifier": "Golden_Tower_Duration",
+        "greDecodedValueCandidate": 64,
+        "sdkClusterValue": 64,
+        "sdkCategory": "Core",
+        "sdkLabel": "Golden Tower - Duration",
+        "substatDataDisposition": "CHART_LABEL_EXACT"
+      },
+      {
+        "greIdentifier": "Golden_Tower_Cooldown",
+        "greDecodedValueCandidate": 65,
+        "sdkClusterValue": 65,
+        "sdkCategory": "Core",
+        "sdkLabel": "Golden Tower - Cooldown",
+        "substatDataDisposition": "CHART_LABEL_EXACT"
+      },
+      {
+        "greIdentifier": "Poison_Swamp_Damage",
+        "greDecodedValueCandidate": 66,
+        "sdkClusterValue": 66,
+        "sdkCategory": "Core",
+        "sdkLabel": "Poison Swamp - Damage",
+        "substatDataDisposition": "CHART_LABEL_EXACT"
+      },
+      {
+        "greIdentifier": "Poison_Swamp_Duration",
+        "greDecodedValueCandidate": 67,
+        "sdkClusterValue": 67,
+        "sdkCategory": "Core",
+        "sdkLabel": "Poison Swamp - Duration",
+        "substatDataDisposition": "CHART_LABEL_EXACT"
+      },
+      {
+        "greIdentifier": "Poison_Swamp_Cooldown",
+        "greDecodedValueCandidate": 68,
+        "sdkClusterValue": 68,
+        "sdkCategory": "Core",
+        "sdkLabel": "Poison Swamp - Cooldown",
+        "substatDataDisposition": "CHART_LABEL_DISCREPANCY",
+        "detail": "SDK chart data uses 'Poison Swamp - Chance'; SDK completeness test records the save/effect registry label as 'Poison Swamp - Cooldown'."
+      },
+      {
+        "greIdentifier": "Black_Hole_Size",
+        "greDecodedValueCandidate": 69,
+        "sdkClusterValue": 69,
+        "sdkCategory": "Core",
+        "sdkLabel": "Black Hole - Size",
+        "substatDataDisposition": "CHART_LABEL_EXACT"
+      },
+      {
+        "greIdentifier": "Black_Hole_Duration",
+        "greDecodedValueCandidate": 70,
+        "sdkClusterValue": 70,
+        "sdkCategory": "Core",
+        "sdkLabel": "Black Hole - Duration",
+        "substatDataDisposition": "CHART_LABEL_EXACT"
+      },
+      {
+        "greIdentifier": "Black_Hole_Cooldown",
+        "greDecodedValueCandidate": 71,
+        "sdkClusterValue": 71,
+        "sdkCategory": "Core",
+        "sdkLabel": "Black Hole - Cooldown",
+        "substatDataDisposition": "CHART_LABEL_EXACT"
+      },
+      {
+        "greIdentifier": "Spotlight_Bonus",
+        "greDecodedValueCandidate": 72,
+        "sdkClusterValue": 72,
+        "sdkCategory": "Core",
+        "sdkLabel": "Spotlight - Bonus",
+        "substatDataDisposition": "CHART_LABEL_EXACT"
+      },
+      {
+        "greIdentifier": "Spotlight_Angle",
+        "greDecodedValueCandidate": 73,
+        "sdkClusterValue": 73,
+        "sdkCategory": "Core",
+        "sdkLabel": "Spotlight - Angle",
+        "substatDataDisposition": "CHART_LABEL_EXACT"
+      },
+      {
+        "greIdentifier": "Spotlight_Quantity",
+        "greDecodedValueCandidate": 74,
+        "sdkClusterValue": 74,
+        "sdkCategory": "Core",
+        "sdkLabel": "Spotlight Quantity",
+        "substatDataDisposition": "NO_EXACT_VALUE_DEFINITION",
+        "detail": "Enum row exists, but no matching definition exists in MODULE_SUBSTAT_CANONICAL_DATA or MODULE_SUBSTATS_MISSING_FROM_CHART."
       }
     ],
-    "unresolved": [
-      {
-        "greEnum": "Spotlight_Quantity",
-        "decodedOrdinalCandidate": 74,
-        "classification": "INSUFFICIENT_EVIDENCE",
-        "note": "No matching SDK chart definition or save-registry label was found in the pinned 0.14.1 substat data. The metadata enum declaration alone does not prove a live module substat or value."
-      }
-    ],
-    "labelDiscrepancy": {
-      "greEnum": "Poison_Swamp_Cooldown",
-      "decodedOrdinalCandidate": 68,
-      "sdkChartLabel": "Poison Swamp - Chance",
-      "sdkSaveRegistryLabel": "Poison Swamp - Cooldown",
-      "testDisposition": "Pinned as a known catalog-only / registry-only discrepancy in tests/data/module-substats-complete.test.ts.",
-      "note": "Do not rename or collapse the chart and save-registry labels. Preserve both source representations."
-    },
-    "dataOnlyDefinition": {
-      "greEnum": "Death_Wave_Quantity",
-      "decodedOrdinalCandidate": 55,
-      "sdkLabel": "Death Wave - Quantity",
-      "rarityValues": {
-        "Epic": "+1",
-        "Legendary": "+2",
-        "Mythic": "+3",
-        "Ancestral": "+4"
-      },
-      "note": "SDK source explicitly identifies this as the only substat omitted from the chart and cites the game's deathWaveQuantity field with Range(0, 4)."
-    },
-    "interpretation": "Identifier/label crosswalk only. GRE enum ordinals are decoded metadata candidates; they do not establish substat numeric effect values, rarity availability, or live-game behavior."
+    "interpretation": "This is a source identifier/label crosswalk only. GRE decoded values remain DECODED_CANDIDATE source metadata; matching SDK clusterValue does not prove live-game behavior or numeric substat effects."
+  },
+  "towerHubVisibilityRecheck": {
+    "reviewedAt": "2026-12-08",
+    "source": "https://www.tower-hub.com/wiki/module/sub-module-effects",
+    "pageLastVerified": "2026-07-29",
+    "pageStates": "The page's retrieved text exposes the first 10 rows per family and 'Show all' counts of 17 Cannon, 17 Armor, 13 Generator, and 26 Core.",
+    "declaredRows": 73,
+    "visibleRows": 40,
+    "unexposedRows": 33,
+    "disposition": "NOT_OBSERVED — no Tower Hub values have been inferred from SDK rows or filled into the 33 unexposed positions."
   }
 }
