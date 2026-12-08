@@ -93,3 +93,8 @@ Of 426 claims citing the Milestones page, 419 evidence notes use the older 2026-
 ## Preservation
 
 No canonical claim JSON was edited, merged, deleted, or promoted. No new branch or folder was created. Only existing files under `GKB/reports/` were updated.
+
+
+## Latest review block — 1001–1100
+
+One hundred Coin Bonus enhancement multiplier claims were compared with the current Tower Hub Coins Per Kill Bonus page. All values for levels 11–110 match the stated x1 unlock plus 0.01x per level rule. The page self-reports last verification on 2026-11-01 and was retrieved on 2026-12-09. The 1041–1100 CSV dispositions were already recorded as FORMULA_RECALC_VERIFIED and their canonical blob hashes match; no CSV or claim JSON edit was needed. All remain EXTERNAL-UNVERIFIED as game truth. Manual semantic-review pending remains 382.
