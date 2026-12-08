@@ -542,3 +542,18 @@ Coverage includes:
 - Tournament exclusion and Perk Monte-Carlo / Simulator testing modes.
 
 **Provenance:** USER-PROVIDED / EXTERNAL-UNVERIFIED. The live Help page was not independently retrieved in this update. Preserve the supplied numbers and mechanics as attributed documentation, not verified game behavior. No SDK/Tower Hub values were substituted and no canonical GKB claims were created or published.
+
+
+## Enemies and Waves — Help reference update — 2026-12-08
+
+- Owner-provided article: https://mytower.app/help/enemies-and-waves.
+- Coverage: wave clock, tier/tournament scaling, enemy health/damage/speed/mass, attacks, enemy types, spawn table/caps, Boss/Protector/Elite/Fleet schedules, Wave Skip, Intro Sprint, Enemy Level Skip, Battle Conditions, knockback/stuns and Simulator workflow.
+- Key figures preserved in Help.md include 26-second spawn interval, 8 rolls/second (208/wave), cooldowns, tier thresholds, spawn percentages, mass/speed rules and type multiples.
+- Provenance: USER-PROVIDED / EXTERNAL-UNVERIFIED; no live page retrieval or game-version applicability is claimed.
+
+## Tower Stats — full Help reference update — 2026-12-08
+
+- Expanded the earlier condensed notes with the owner-provided article: https://mytower.app/help/tower-stats.
+- Coverage: damage/attack-speed products, targeting, Rapid Fire, Multishot, crit formula, Range, Damage/Meter, Bounce Shot, shot-trigger sequence, Rend Armor, hit resolution, Orbs, Land Mines, Thorns, Knockback, Shockwave, Frame Rate, Health, Health Regen, damage-taken order, Defense %, Defense Absolute, reductions, Wall, Lifesteal, Recovery Packages, life-saving order, eHP/eRec.
+- Protector Thorns and damage-reduction ordering statements remain source-specific against existing conflicts; no winner is selected.
+- Provenance: USER-PROVIDED / EXTERNAL-UNVERIFIED; no live page retrieval or game-version applicability is claimed.
