@@ -168,7 +168,7 @@ The MyTower-prefix counts are filename-group counts only. They do not include ev
 
 - GRE's 31 type records include `Enemy` (215 fields, 117 methods, 16 properties), `EnemyType`, `FleetType`, `DamageSource`, `EnemyProjectile`, and MiniBoss-related declarations.
 - MyTower has comparatively direct gameplay explanations across `Enemies.md`, `Enemies and Waves.md`, and `Enemies-Mechanics.md`: per-enemy effects, Ultimate-condition exceptions, stats/multipliers, waves, spawn rules, and mechanics interactions.
-- The current D02 claim population is 1,408, while the 2026-12-02 final closure report records 1,401 at its inspected snapshot. The additional seven-file delta is consistent with the later Fleet group visible in the current tree; this requires matching each new claim to its publication report/commit before calling the delta fully reconciled.
+- The current D02 claim population is 1,408, while the 2026-12-02 final closure report records 1,401 at its inspected snapshot. A commit comparison from that closure snapshot to the current GKB HEAD confirms exactly seven added D02 files: one developer-source claim, one Fandom claim, one MyTower Elite claim, one Reddit claim, one Tower Hub claim, and two Tower Hub Escort claims. No D02 claim file was modified or removed in that comparison. The seven Fleet claims are not the seven-file delta; they were already part of the earlier canonical inventory.
 - Existing D02 reports preserve Fleet spawn-cap and Thorns-related disagreements. The official v28.3 Fleet Thorns patch-note context is not automatically a direct resistance percentage and must not be converted into one without an explicit supported formula.
 
 **Interim disposition:** strong cross-source topical coverage; Fleet population and Thorns interpretations remain conflict-sensitive. GRE declarations are not behavioral proof.
@@ -178,7 +178,7 @@ The MyTower-prefix counts are filename-group counts only. They do not include ev
 - GRE's 48 records span condition/Heat/Overheat structures, Dissonance, battle history, tournament lifecycle/data, and UI. The GRE domain is broader than a simple condition catalogue.
 - MyTower provides explanatory condition mechanics in `Files/Battle-Conditions.md` and selected numeric/indexed references in `Data.md`; the captured Tournament Heat claim itself records internal inconsistencies (14-row summary versus 17-row expanded list; Enemy Speed Heat 1,000 values L95/190% versus L99/198%).
 - Five MyTower-prefixed D03 claims are present. Their status remains source-scoped; the recorded internal disagreements must remain explicit.
-- The current 43-file count exceeds the 34-file count in the 2026-12-01 final closure report. The current tree shows additional official and MyTower source groups. Their publication and review lineage needs confirmation against the corresponding reports and claim envelopes.
+- The current 43-file count exceeds the 34-file count in the 2026-12-01 final closure report. Commit comparison confirms exactly nine added D03 files after the closure snapshot: five MyTower source claims and four official-source claims. No D03 claim file was modified or removed in that comparison.
 
 **Interim disposition:** gameplay explanation is useful, but the complete numeric condition matrix is not captured. Official release-note claims, SDK statements, and MyTower indexed values need distinct version/scope treatment.
 
@@ -197,7 +197,7 @@ The MyTower-prefix counts are filename-group counts only. They do not include ev
 - MyTower's `UltimateWeapons.md` currently documents the positional nine-UW unlock cost table and selected Chrono Field and Poison Swamp upgrade examples. Its own coverage note says it is not a complete nine-UW and UW+ table extraction.
 - `Help.md` includes a deeper indexed explanation of UW calculation order, switching, perks, and mechanics. The source remains an independent fan-made reference with unknown page publication/game version unless explicitly scoped.
 - Twenty-three MyTower-prefixed D05 claims are present, including behavior topics such as Chain Lightning targeting, Black Hole capture, Death Wave overlap, Golden Combo eligibility, cooldown timer, and UW stat assembly.
-- Current canonical count is 148 versus 125 in the 2026-11-30 completion report. The 23-file delta corresponds exactly to the 23 MyTower-prefixed D05 claim files in the current tree; the individual source/review lineage still needs to be checked against publisher reports and claim envelopes.
+- Current canonical count is 148 versus 125 in the 2026-11-30 completion report. Commit comparison confirms exactly 23 added D05 files after the completion snapshot, matching the 23 MyTower-prefixed D05 claim files in the current tree. No D05 claim file was modified or removed in that comparison.
 - Prior D05 report retains UW+ maximum-tier/row-count and Golden Combo table/helper conflicts.
 
 **Interim disposition:** broad behavior coverage but incomplete numeric upgrade-table coverage. Do not label UW numeric tables complete from the current MyTower snapshot.
@@ -207,7 +207,7 @@ The MyTower-prefix counts are filename-group counts only. They do not include ev
 - GRE's 35 records include `UpgradeType`, `UpgradeMultiplier`, `Main`, `PlayerData`, and `WorkshopPanelTabs`; there is no dedicated named `Workshop` class in the inspected inventory. Workshop declarations sit mainly in shared types.
 - MyTower `Workshop.md` cross-references all 48 base Workshop upgrades and 18 Enhancements against SDK and Tower Hub references. Its 2026-12-07 direct-route audit records 62 inaccessible routes, four shell-only pages, and zero readable numeric tables; historical indexed captures remain partial.
 - Sixteen MyTower-prefixed D06 claims are present. Example `CLM-D06-MYTOWER-ATTACK-SPEED-OPENING-001` deliberately preserves only an indexed early-row capture, not a complete current level-by-level table. The claim is `EXTERNAL-UNVERIFIED`.
-- Current canonical count is 28 versus 12 in the 2026-11-30 Domain 06 report. The 16-file delta matches the current MyTower-prefixed D06 file group; publication lineage still needs matching to the exact reviewed envelopes/reports.
+- Current canonical count is 28 versus 12 in the 2026-11-30 Domain 06 report. Commit comparison confirms exactly 16 added D06 files after the report snapshot, matching the 16 MyTower-prefixed D06 claim files in the current tree. No D06 claim file was modified or removed in that comparison.
 - The existing D06 report correctly distinguishes base Workshop from Workshop Enhancements (Domain 07) and does not claim runtime verification.
 
 **Interim disposition:** catalog crosswalk is broad, but direct MyTower numeric extraction is materially incomplete. Preserve indexed captures as partial source evidence; do not infer missing levels, costs, or formulas.
@@ -228,3 +228,29 @@ The MyTower-prefix counts are filename-group counts only. They do not include ev
 | 2026-12-08 | BASELINE COMPLETE | Six GRE exports/inventories and prior GKB domain reports located. |
 | 2026-12-08 | FIRST CROSS-SOURCE PASS | Current source-group composition and initial D01–D06 mapping recorded; stale report-count deltas and key evidence boundaries identified. |
 | 2026-12-08 | IN PROGRESS | Claim-level provenance and publisher-lineage checks, conflict register review, and final per-domain dispositions remain underway. |
+
+
+## 13. Commit-level delta verification
+
+A GitHub compare was run from the D02 closure snapshot `507d81c6b519bff11b9ea9549f6642c75c837dc2` to the current pre-report GKB snapshot `128cdfe91de4bd86f35befcc23f5f65f8314d7ff`. The comparison reports 287 commits ahead and 288 changed files repository-wide. Within D01–D06 canonical claim directories, the relevant file delta is:
+
+| Domain | Added | Modified | Removed | Interpretation |
+|---|---:|---:|---:|---|
+| D01 | 0 | 0 | 0 | No canonical claim-file delta |
+| D02 | 7 | 0 | 0 | Seven new source-scoped claims (DEV, Fandom, MyTower Elite, Reddit, Tower Hub, 2 Tower Hub Escort) |
+| D03 | 9 | 0 | 0 | Five MyTower claims and four official-source claims |
+| D04 | 27 | 0 | 0 | Twenty-seven MyTower claims |
+| D05 | 23 | 0 | 0 | Twenty-three MyTower claims |
+| D06 | 16 | 0 | 0 | Sixteen MyTower claims |
+
+This resolves the arithmetic for the post-closure file-count changes: each increase from the earlier closure/progress snapshot is accounted for by newly added source-scoped claim files. It does **not** by itself prove semantic correctness or source truth; that still depends on each claim's review decision, evidence, limitations, and verification status.
+
+The comparison also confirms that the six-domain claim directories were append-only over this interval: no claim file was modified or removed in these six domains. This is a file-level result for the compared commits, not a full history audit of all earlier changes.
+
+## 14. Additional evidence-boundary checks
+
+- The sampled MyTower claim `CLM-D03-MYTOWER-TOURNAMENT-HEAT-001` is `EXTERNAL-UNVERIFIED` and explicitly preserves both the source's 14-versus-17 condition-row discrepancy and its Heat 1,000 Enemy Speed L95/190% versus L99/198% discrepancy.
+- The sampled MyTower claim `CLM-D05-MYTOWER-CHAIN-LIGHTNING-TARGETING-001` is `EXTERNAL-UNVERIFIED`; its evidence is an indexed Help summary, not independent live-page HTML retrieval or controlled game testing.
+- The sampled MyTower claim `CLM-D06-MYTOWER-ATTACK-SPEED-OPENING-001` is `EXTERNAL-UNVERIFIED`; it records only an indexed early-row capture and explicitly excludes inference of missing levels/costs.
+- The sampled D04 claim `CLM-D04-MYTOWER-DAMAGE-PRODUCT-001` is `USER-PROVIDED`, because the corresponding Tower Stats text was supplied by the repository owner. Its claim must not be represented as independently retrieved MyTower content.
+- The current MyTower Workshop report states that the 48/48 base Workshop and 18/18 Enhancement routes have a reference-side catalogue crosswalk, but the latest direct 66-route retrieval produced 62 inaccessible results, four shell-only pages, and zero readable numeric tables. This is a catalogue crosswalk, not a complete numeric-table extraction.
