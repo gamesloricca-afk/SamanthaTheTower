@@ -54,6 +54,7 @@ export function calculateFarmingEconomy(history, { forecast = null, evidenceSour
       runId,
       tier: run.tier ?? null,
       observedAt: run.observedAt ?? null,
+      battleDate: run.battleDate ?? null,
       evidenceRef: run.provenanceRef,
       coinsEarned: run.coinsEarned,
       realTimeSeconds: run.realTimeSeconds,
@@ -63,11 +64,11 @@ export function calculateFarmingEconomy(history, { forecast = null, evidenceSour
 
   const values = eligibleRuns.map(run => run.coinsPerHour);
   // Prefer timestamps for true recency; do not assume undocumented BattleHistory ordering.
-  const timestampsComplete = eligibleRuns.every(run =>
-    typeof run.observedAt === "string" && Number.isFinite(Date.parse(run.observedAt))
+  const battleDatesComplete = eligibleRuns.every(run =>
+    typeof run.battleDate === "string" && Number.isFinite(Date.parse(run.battleDate))
   );
-  const purchaseOrderRuns = timestampsComplete
-    ? [...eligibleRuns].sort((a, b) => Date.parse(b.observedAt) - Date.parse(a.observedAt))
+  const purchaseOrderRuns = battleDatesComplete
+    ? [...eligibleRuns].sort((a, b) => Date.parse(b.battleDate) - Date.parse(a.battleDate))
     : eligibleRuns;
   const recent10Runs = purchaseOrderRuns.slice(0, 10);
   const recent10 = summarize(recent10Runs.map(run => run.coinsPerHour));
@@ -101,7 +102,7 @@ export function calculateFarmingEconomy(history, { forecast = null, evidenceSour
         window: "up_to_10_most_recent_eligible_farming_runs",
         ...recent10,
         runIds: recent10Runs.map(run => run.runId),
-        ordering: timestampsComplete ? "observed_at_descending" : "source_order_unverified"
+        ordering: battleDatesComplete ? "battle_date_descending" : "source_order_unverified"
       },
       sampleQuality: "descriptive_only_no_minimum_sample_threshold_configured"
     },
