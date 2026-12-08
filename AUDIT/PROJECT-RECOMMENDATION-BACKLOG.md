@@ -915,3 +915,19 @@ The follow-up source trace in `TestAccount/SJI-staging/SJI-STATIC-FIELD-CATALOG-
 - **Next action:** After separate implementation authorization, update the SJI owner documentation/schema/output contract as appropriate and define synthetic acceptance for all 16 sections, optional offer/decline/accept branches, JSON readability/re-ingestion, provenance consistency, and persistence disclaimers.
 - **Affected owner:** SJI; AUDIT tracks project decision and acceptance.
 - **Approval boundary:** This item does not authorize parser, schema, tests, workflows, TestAccount, SJI owner-branch, player data, GKB, or runtime changes. No third environment or persistent server/database is permitted.
+
+
+## 2026-12-09 — CF/CPH implementation status overlay
+
+| Item | Owner | Status | Closure condition |
+|---|---|---|---|
+| Account evidence preservation and declaration conflict detection | SJI | IMPLEMENTED / SYNTHETIC PASS | Exact pinned SDK/save mappings and live account acceptance |
+| CF Duration level/value reconciliation | SJI + GKB | PARTIAL | Eligible version-specific mapping; otherwise preserve 13s-derived vs Lab Level 14 as unresolved/conflicting |
+| Farming CPH reconstruction | SJI | IMPLEMENTED / SYNTHETIC PASS | Bind exact BattleHistory raw keys, verify real-time semantics, run representative account acceptance |
+| CF Lab cost/source reconciliation | GKB | PARTIAL — first 10 exposed rows compared | Compare remaining rows and resolve applicable source/game version; never average divergent values |
+| CF dependency graph / REL capability | GKB + SDE | PARTIAL | Expand evidence-backed relationships and test account-specific impact; REL is not a separate branch |
+| Independent coin affordability | SDE | IMPLEMENTED / 56-TEST PASS | Execute against actual validated balance, reservations and level-specific GKB costs |
+| Farm-time equivalent vs economic payback | SDE | IMPLEMENTED / 56-TEST PASS | Supply measured SJI baseline and supported positive incremental CPH for a real candidate |
+| SOP decision gates | SOP | DOCUMENTED | Verify consistent enforcement through the full workflow |
+| CF end-to-end regression | AUDIT / SJI / GKB / SDE / SOP | OPEN | Synthetic same-snapshot Duration/Range/DR/Save request passes the complete trace |
+| Samantha operational readiness | AUDIT | NOT OPERATIONAL | Full end-to-end acceptance and proof within ChatGPT + GitHub boundary |
