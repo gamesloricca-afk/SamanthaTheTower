@@ -15,7 +15,8 @@ const FIELD_MAP = {
   Research: { idField: 'slug', labelField: 'name' },
   Workshop: { idField: 'key', labelField: 'label' },
   'Cards and Masteries': { idField: 'id', labelField: 'name' },
-  Perks: { idField: null, labelField: 'perk' }
+  Perks: { idField: null, labelField: 'perk' },
+  Vault: { idField: null, labelField: null }
 };
 const valueType = value => value === null ? 'null' : Array.isArray(value) ? 'array' : typeof value;
 const stable = value => {
@@ -102,7 +103,7 @@ export function buildSdkDomainCatalogAudit(staging) {
         stats.presentRecords = (stats.presentRecords ?? 0) + 1;
       }
       const id = fields.idField ? raw[fields.idField] : null;
-      const label = raw[fields.labelField];
+      const label = fields.labelField ? raw[fields.labelField] : catalog.exportName;
       if (fields.idField && (typeof id !== 'string' || id.length === 0)) {
         missingId++;
         add(catalog, 'MISSING_OR_EMPTY_SOURCE_ID', 'WARNING', 'Expected source identifier is missing or empty.', { sourceIndex: entry.sourceIndex, field: fields.idField });
