@@ -189,3 +189,45 @@ These are findings and source claims recorded in the MyTower audit, not independ
 **AUDIT-REFRESH-001 is complete for the bounded AUDIT documentation refresh.** It does not close P5, P6, P7, P8, MyTower data work, or Samantha operational acceptance.
 
 No non-AUDIT branch was changed. No tests were executed in this task. Samantha remains **NOT OPERATIONAL**.
+
+
+---
+
+## 9. AUDIT update — CF/CPH evidence-gated decision regression
+
+- Update date: 2026-12-08
+- Scope: documentation-only update on AUDIT; existing files reused, no new files created.
+- Related documents updated:
+  - `AUDIT/P7-SDE-RESOURCE-ALLOCATION-DECISION-READINESS-AUDIT-2026-12-06.md`: added Section 14, recording the CF/CPH failure mode, independent SDE economic verification requirement, distinction between farm-time equivalent and economic payback, cross-module ownership, and required acceptance delta.
+  - `AUDIT/P8-END-TO-END-ACCOUNT-ANALYSIS-ACCEPTANCE-PLAN-2026-12-06.md`: added Section 11, defining `CF-ECON-REGRESSION-001`, synthetic fixture requirements, CPH calculations, CF alternatives, economic distinctions, ownership, and 16 regression assertions.
+- This tracking entry: records the documentation update and its validation boundary.
+
+### 9.1 Principal audit requirements
+
+1. Preserve the evidence-first sequence: Observe → Validate → Reconstruct → Calculate → Evaluate → Compare → Recommend.
+2. Reconstruct CF Lab contribution from total minus base, but do not equate the derived contribution to a Lab level without a verified version-applicable mapping.
+3. Calculate farming CPH from valid non-Tournament BattleHistory runs; report per-run values, median, mean, variation, sample quality, and exclusions.
+4. Require SDE to independently verify spendable balance, reserved resources, candidate cost, income evidence, time-to-afford, horizon, units, and calculation trace. A caller-provided PASS or empty constraint set is not economic proof.
+5. Keep Coin affordability, farm-time equivalent, economic payback, Coin opportunity cost, and Lab-slot opportunity cost separate.
+6. Require REL-backed conditional mechanical analysis; do not assert Mythic survival improvement without adequate evidence.
+7. Permit partial analysis, but block unsupported priority recommendations and return INDETERMINATE when material inputs are unresolved.
+
+### 9.2 Updated status
+
+| Item | Status |
+|---|---|
+| P7 CF/CPH follow-up finding documented | COMPLETE — documentation only |
+| P8 CF regression specification documented | COMPLETE — test plan only |
+| Existing AUDIT files reused | VERIFIED |
+| New repository files created | NONE |
+| SJI/GKB/SDE/SOP/REL implementation changed | NO |
+| Regression tests executed | NO |
+| End-to-end acceptance executed | NO |
+| SDE economic readiness | NOT READY |
+| Samantha operational status | NOT OPERATIONAL (no change established by this documentation update) |
+
+### 9.3 Validation boundary
+
+The two document updates were committed to the AUDIT branch. This update did not execute Node.js, Python, schema validation, CI, account parsing, TowerSDK, or any regression assertion. No assertion in `CF-ECON-REGRESSION-001` is marked PASS. No non-AUDIT branch was changed.
+
+The CF/CPH work is therefore recorded as a P0 cross-module requirement and a proposed regression case, not as implementation or operational acceptance.
