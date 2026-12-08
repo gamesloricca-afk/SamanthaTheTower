@@ -26,7 +26,7 @@
     {
       "sourceType": "OFFICIAL",
       "sourceName": "Tech Tree Games — v29 Patch Notes",
-      "sourceId": "tech-tree-games",
+      "sourceId": "techtreegames-official",
       "sourceReference": "https://www.techtreegames.com/post/v29-patch-notes-august-25-2026",
       "sourceVersion": null,
       "sdkPackage": null,
@@ -51,6 +51,38 @@
     "reviewedAt": "2026-12-09",
     "reviewDecision": "CORRECTED_TO_CURRENT_SOURCE_WITH_DEVELOPER_CORROBORATION",
     "reviewer": "Samantha GKB",
-    "note": "Corrected old 25 Gems snapshot to Cells Card. Current Tower Hub Milestones table and Tech Tree Games v29 patch notes support the new card at Tier 4 Wave 40. Verification remains EXTERNAL-UNVERIFIED."
+    "note": "Corrected old 25 Gems snapshot to Cells Card. Current Tower Hub Milestones table and Tech Tree Games v29 patch notes support the new card at Tier 4 Wave 40. Verification remains EXTERNAL-UNVERIFIED.",
+    "provenanceAmendments": [
+      {
+        "amendmentId": "AMD-SOURCE-ID-NORMALIZE-GKB-GAME-FUNDAMENTALS-0216-2026-12-09",
+        "reviewer": "Samantha GKB ingestion assistant",
+        "amendedAt": "2026-12-09",
+        "note": "Correct the provenance sourceId to the existing stable source-registry identity. Preserve the original sourceName, page URL, evidence, limitations, claim text, domain, verification status and applicable game version.",
+        "previousProvenance": {
+          "sourceType": "OFFICIAL",
+          "sourceName": "Tech Tree Games — v29 Patch Notes",
+          "sourceId": "tech-tree-games",
+          "sourceReference": "https://www.techtreegames.com/post/v29-patch-notes-august-25-2026",
+          "sourceVersion": null,
+          "sdkPackage": null,
+          "sdkVersion": null,
+          "publicationDate": null,
+          "retrievedAt": "2026-12-09",
+          "evidence": "Developer patch notes introduce the new Rare Cells card and state it unlocks at Tier 4, Wave 40.",
+          "limitations": [
+            "Developer patch note supports the card unlock and introduction; it does not itself reproduce the Milestones Standard/Premium table."
+          ]
+        },
+        "appliedPatch": {
+          "sourceId": "techtreegames-official"
+        },
+        "reviewDecision": {
+          "decision": "APPROVE",
+          "reviewer": "Samantha GKB ingestion assistant",
+          "reviewedAt": "2026-12-09",
+          "note": "Source ID normalization only; no semantic claim or verification-status change."
+        }
+      }
+    ]
   }
 }
