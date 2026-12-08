@@ -74,6 +74,7 @@ Missing `sourceVersion`, `publicationDate`, and `applicableGameVersion` are dist
 | Silver, Gold, Platinum, Champion, and Legend tournament reward claims 0521–0620 | 100 | All 100 values match the current Tower Hub tournament reward tables |
 | Legend tournament remainder and Daily Missions rewards, claims 0621–0680 | 60 | All 60 claim texts match current Legend rewards and Daily Missions tables |
 | Daily Missions, Tiers, Gameplay, and Guilds claims 0681–0730 | 50 | All 50 claim texts match current source pages; Tier 16–21 statement retained as a narrower subset of the current Tier 16–24 range |
+| Dissonance, Events, Guilds, and Tournaments claims 0731–0800 | 70 | All 70 claim texts match current source pages and tables |
 | Coin Bonus table costs, levels 1–10 (1291–1300) | 10 | Values and cumulative totals match the cited Tower Hub table |
 | Formula-derived enhancement multipliers | 1,040 | All recalculated values match the stated 1.00x base plus 0.01x per level |
 | SDK Coin Bonus costs, levels 11–300 (2051–2340) | 290 | Every per-level cost and cumulative sum matches the pinned SDK data file |
@@ -133,6 +134,12 @@ Fifty claims were checked against current Tower Hub source pages. Claims 0681–
 
 Sources: Daily Missions https://www.tower-hub.com/wiki/system/daily-missions (last verified 2026-11-01; lines 28–69); Tiers https://www.tower-hub.com/wiki/system/tiers (last verified 2026-11-19; lines 10–28); Gameplay https://www.tower-hub.com/wiki/system/gameplay (last verified 2026-07-29; lines 22–52); Guilds https://www.tower-hub.com/wiki/system/guilds (last verified 2026-07-29; lines 9–42).
 
+### 4.7 Current-source review — claims 0731–0800
+
+Seventy claims were compared individually with current Tower Hub source text. Claims 0731–0745 match the Dissonance page's unlock, per-tier availability, lockouts, boost categories/caps, wave-5000 cap, normal-run application, and tournament/Echo distinctions. Claims 0746–0760 match the Events page's unlock and two-week cycle, mission schedule, mission persistence, medal use, relic progress exclusions, and event-booster scope/repeat-purchase rule. Claims 0761–0775 match the Guild weekly reward chest contribution table. Claims 0776–0788 match the Tournament ticket, bracket, schedule, promotion/demotion, and tier-plus difficulty descriptions. Claims 0789–0790 match the Event Booster scope statement. Claims 0791–0800 match the Dissonance lockout stats and listed exceptions.
+
+Sources: Dissonance https://www.tower-hub.com/wiki/system/dissonance (last verified 2026-11-01; lines 9–49 and 56–61); Events https://www.tower-hub.com/wiki/system/events (last verified 2026-11-01; lines 11–47 and 71–74); Guilds https://www.tower-hub.com/wiki/system/guilds (last verified 2026-07-29; lines 38–53); Tournaments https://www.tower-hub.com/wiki/system/tournaments (last verified 2026-11-01; lines 38–60).
+
 ## 5. Source drift and record-level exceptions
 
 ### 5.1 Milestones snapshot freshness
@@ -176,7 +183,7 @@ All 2,340 canonical records have now received structural and provenance-field in
 
 | Follow-up | Count |
 |---|---:|
-| Manual semantic review still pending | 652 |
+| Manual semantic review still pending | 582 |
 | Milestones source-snapshot revalidation required | 384 |
 | Missing `sourceRecord` envelope | 4 |
 | Current-source drift owner review (claim 0062) | 1 |
