@@ -941,4 +941,4 @@ No live account JSON was used or committed. No main/TestAccount implementation c
 - Actual CF GKB claims remain EXTERNAL-UNVERIFIED; no live player export or verified reservation observation was used. No new files or branches were created. Full Samantha runtime remains NOT OPERATIONAL.
 
 
-- GKB head subsequently advanced to `d0a7e3b9bdf1d5987508ac4fc81153320f434a98` through two documentation-only commits (Tournament reward changelog and review-progress ledger). The three recorded GKB SUCCESS validations apply to prior code head `57a701bf033b2415392667cbcad79c7e48f5ffd1`; a completed rerun on the current documentation-only head was not confirmed.
+- GKB head subsequently advanced to `d0a7e3b9bdf1d5987508ac4fc81153320f434a98` through two documentation-only commits (Tournament reward changelog and review-progress ledger). The three recorded GKB SUCCESS validations apply to prior code head `57a701bf033b2415392667cbcad79c7e48f5ffd1`; on current documentation-only HEAD `d0a7e3b`, Origin/SDK Compatibility and GRE Structural Metadata Inventory succeeded; PR Regression was cancelled. The prior three-workflow SUCCESS set remains on code head `57a701b`.
