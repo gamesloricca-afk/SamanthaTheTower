@@ -338,6 +338,7 @@ export function adaptTheTowerSdkOfficialExport(parsedRoot, {
       coinsEarned: finiteSaveNumber(coinsRaw),
       realTimeSeconds: readSdkBattleSeconds(timeRaw),
       observedAt: entry.battleDate ?? observedAt,
+      battleDate: entry.battleDate ?? null,
       provenanceRef: accountEvidenceRef,
       rawIndex: index,
       sourceFields: {
