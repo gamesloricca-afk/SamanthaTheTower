@@ -145,3 +145,14 @@ Sixty Cash Bonus multiplier claims for levels 221–280 were recalculated agains
 ## Latest review block — 1581–1640
 
 Sixty Cash Bonus enhancement multiplier claims for levels 281–340 were checked against Tower Hub's current x1 unlock plus 0.01x-per-level rule. Their claim texts follow the calculated 3.81x–4.40x sequence. The Tower Hub Utility Enhancements page self-reports last verification on 2026-11-01 and was retrieved on 2026-12-09. Existing CSV dispositions were already FORMULA_RECALC_VERIFIED / STRUCTURAL_REVIEWED. Canonical JSON endpoints 1581 and 1640 were re-fetched; blob SHAs match the ledger and both records remain EXTERNAL-UNVERIFIED. No CSV or canonical JSON edit was needed. Cash Bonus cap divergence (Tower Hub 600 / 7x versus Fandom 400 / 5x) remains an Owner-review issue; this batch does not resolve it. Manual semantic-review pending remains 382.
+
+
+## Final review block — claims 1641–2340 — 2026-12-09
+
+The remaining legacy claim review is complete. A total of 700 existing CSV rows were checked: 260 Cash Bonus multiplier claims (levels 341–400 and 401–600), 150 Free Upgrades multiplier claims (levels 1–150), and 290 Coin Bonus cost/cumulative claims (levels 11–300). All 410 multiplier calculations matched the x1 unlock base plus 0.01x per level. All 290 cost and cumulative totals matched the pinned TheTowerSDK dataset at commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`, recomputed with integer arithmetic.
+
+Twelve canonical JSON endpoint records were re-fetched and their blob SHAs matched the CSV. All 700 ledger rows were already STRUCTURAL_REVIEWED and all claims remain EXTERNAL-UNVERIFIED. No claim JSON or CSV classification was changed.
+
+The Cash Bonus source note is clarified: current Tower Hub Cash / Utility / v29.0.5 pages report 600 levels / 7x; Fandom and TowerStats still report 400 / 5x. Some canonical limitation text incorrectly attributes the 400 / 5x figure to an older Tower Hub Utility page. Keep this stale attribution for Owner review; do not rewrite claims in this audit.
+
+**Overall ledger:** 2,340 claims, all EXTERNAL-UNVERIFIED. Manual semantic review remains 382 PENDING_MANUAL. Open owner/source queues remain as listed in the final checkpoint and ledger.
