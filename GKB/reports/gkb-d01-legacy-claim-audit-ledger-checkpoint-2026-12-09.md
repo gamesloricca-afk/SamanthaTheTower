@@ -25,6 +25,7 @@
 - Completed current-source text comparison for claims 0801–0860 (60 records): Dissonance exceptions/Echo/formula tables and Event Shop/relic/bot rules.
 - Completed current-source text comparison for claims 0861–0920 (60 records): Event, Gems, Cash, Coins, and Power Stones; 0914–0915 flagged for Coin Bonus cap drift.
 - Completed current-source text comparison for claims 0921–0980 (60 records): Power Stones, Medals, Elite Cells, Bits, Milestones, and Profile; 0956–0962 revalidated.
+- Completed current-source text comparison for claims 0981–1000 (20 records): Elite Cell, Coin Bonus level 1–10, and Cash enemy-value table entries.
 - Rebuilt the CSV ledger with one populated row per canonical claim, including SHA-1 Git blob identifiers and exact paths.
 - Recalculated 1,040 formula-derived enhancement multipliers; all matched the stated formula.
 - Cross-checked 10 Tower Hub Coin Bonus cost rows for levels 1–10.
@@ -49,7 +50,7 @@
 ## Open follow-up
 
 - 377 Milestones claims remain in the snapshot-revalidation queue; claims 0047–0050, 0076–0090, and 0485–0500 were revalidated against the current page (last verified 2026-11-19).
-- 404 claims remain in manual semantic review.
+- 384 claims remain in manual semantic review.
 - Claim 0970's v26.0 guild-display introduction detail is not repeated in the current Profile page and remains unconfirmed.
 - Claims 0062, 0914, and 0915 have Coin Bonus cap source-drift exceptions: old claims state level 200 / 3x; current Currency page states level 300 / 4x. Owner disposition is required.
 - Owner disposition is required for exact duplicate candidate IDs 0230/0231.
