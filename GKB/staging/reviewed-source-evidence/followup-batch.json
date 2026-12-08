@@ -11800,8 +11800,78 @@
         "authorizedBy": "Repository owner via explicit integration instruction",
         "authorizedAt": "2026-12-08"
       }
+    },
+    {
+      "domainNumber": 9,
+      "domainId": "modules",
+      "key": "d09-towerhub-module-unmerge-2026-12-08",
+      "records": [
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "Tower Hub",
+              "sourceReference": "https://www.tower-hub.com/wiki/module/module-labs",
+              "sourceVersion": "Page last verified 2026-11-01 (search-indexed page result)",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "evidence": "Tower Hub's Module Labs page states that unmerge results depend on the original merge materials: when a duplicate Epic+ module was required, unmerging returns the lower-level module and that Epic+ duplicate; when any module of the required rarity was allowed, unmerging converts the module into shards of the unmerged type.",
+              "limitations": [
+                "Tower Hub is an unofficial community/fan project and is not affiliated with or endorsed by TechTree Games.",
+                "The retrieved search-indexed page text reports last verified 2026-11-01; this is a source-page verification date, not a game-version identifier.",
+                "This claim preserves Tower Hub's source statement and does not independently verify current live-game behavior.",
+                "GRE metadata exposes Unmerge-related method declarations but not native method bodies; the inspected SDK 0.14.1 merge model does not independently establish these unmerge outcomes.",
+                "The separate Unmerge Module lab unlock condition is a Research-domain fact and is not included in this Modules-domain claim."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "NEW_CANDIDATE — preserve Tower Hub's source-specific unmerge behavior. GRE establishes Unmerge method declarations but not behavior; no live-game verification is inferred.",
+            "canonical": {
+              "claimId": "CLM-D09-TOWERHUB-MODULE-UNMERGE-RESULTS-001",
+              "domain": "modules",
+              "subject": "module.unmerge.materialReturnBehavior.towerhub-2026-11-01",
+              "claim": "Tower Hub reports that unmerge results depend on the original merge materials: if a duplicate Epic+ module was required, unmerging returns the lower-level module and that Epic+ duplicate; if any module of the required rarity was allowed, unmerging converts the module into shards of the unmerged type.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "Tower Hub's Module Labs page states that unmerge results depend on the original merge materials: when a duplicate Epic+ module was required, unmerging returns the lower-level module and that Epic+ duplicate; when any module of the required rarity was allowed, unmerging converts the module into shards of the unmerged type.",
+              "relatedClaims": [
+                "CLM-D09-GRE-010",
+                "CLM-D09-TOWERHUB-MODULE-MERGE-MATERIAL-ICONS-001"
+              ],
+              "relationships": [],
+              "limitations": [
+                "Tower Hub is an unofficial community/fan project and is not affiliated with or endorsed by TechTree Games.",
+                "The retrieved search-indexed page text reports last verified 2026-11-01; this is a source-page verification date, not a game-version identifier.",
+                "This claim preserves Tower Hub's source statement and does not independently verify current live-game behavior.",
+                "GRE metadata exposes Unmerge-related method declarations but not native method bodies; the inspected SDK 0.14.1 merge model does not independently establish these unmerge outcomes.",
+                "The separate Unmerge Module lab unlock condition is a Research-domain fact and is not included in this Modules-domain claim."
+              ]
+            }
+          }
+        }
+      ],
+      "publishAuthorization": {
+        "format": "SAMANTHA_GKB_EXPLICIT_PUBLISH_AUTHORIZATION",
+        "formatVersion": 1,
+        "repository": "gamesloricca-afk/SamanthaTheTower",
+        "branch": "GKB",
+        "batchKey": "d09-towerhub-module-unmerge-2026-12-08",
+        "claimCount": 1,
+        "claimIds": [
+          "CLM-D09-TOWERHUB-MODULE-UNMERGE-RESULTS-001"
+        ],
+        "authorizedBy": "Repository owner via explicit integration instruction",
+        "authorizedAt": "2026-12-08"
+      }
     }
   ],
-  "authorizationRevision": 29,
-  "activePublishBatchKey": null
+  "authorizationRevision": 30,
+  "activePublishBatchKey": "d09-towerhub-module-unmerge-2026-12-08"
 }
