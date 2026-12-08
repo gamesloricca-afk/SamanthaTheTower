@@ -162,6 +162,65 @@
       "sdkSource": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/modules/templates.ts",
       "canonicalSource": "GKB/domains/modules-unique.json",
       "relatedMyTowerClaim": "CLM-D09-MYTOWER-MODULE-TACTICAL-BARRAGE-HELP-001"
+    },
+    {
+      "conflictId": "CNF-D09-ORBITAL-AUGMENT-DAMAGE-BASIS",
+      "status": "OPEN",
+      "canonicalClaims": [
+        "CLM-D09-TOWERSTATS-ARMOR-UNIQUE-EFFECTS-001",
+        "CLM-D09-MYTOWER-MODULE-ORBITAL-AUGMENT-GLOSSARY-001"
+      ],
+      "subject": "Orbital Augment Electron damage basis",
+      "positions": [
+        {
+          "source": "TheTowerSDK 0.14.1 src/data/modules/templates.ts, commit 9a95672578fa064d71ddd54fad2ce5027a310b3a",
+          "detail": "The SDK description and canonical compact catalog state each Electron deals damage equal to 10% of wave health."
+        },
+        {
+          "source": "Towerstats unique-effects guide, updated 2026-11-19",
+          "detail": "The Towerstats Armor table states each Electron hits for 15% of an enemy's remaining health, a quarter as much against bosses and fleets."
+        },
+        {
+          "source": "MyTower Help — Modules glossary, owner-provided transcription",
+          "detail": "The MyTower Help glossary says orbiting electrons deal a share of enemies' remaining health; it does not provide the percentage or boss/fleet adjustment."
+        }
+      ],
+      "evidence": [
+        "Pinned SDK source block for Orbital Augment says 10% of wave health; file blob b1e351e0b4ec826a678ddea5c6475d76213ce322.",
+        "Towerstats' 2026-11-19 Armor unique-effects table states 15% of an enemy's remaining health, a quarter as much against bosses and fleets. Source claim CLM-D09-TOWERSTATS-ARMOR-UNIQUE-EFFECTS-001.",
+        "Owner-provided MyTower Help glossary states electrons deal a share of enemies' remaining health. Source claim CLM-D09-MYTOWER-MODULE-ORBITAL-AUGMENT-GLOSSARY-001, status USER-PROVIDED."
+      ],
+      "resolution": "OPEN — preserve the SDK/canonical 10%-of-wave-health representation separately from Towerstats' 15%-of-enemy-remaining-health representation and the MyTower glossary's less-specific remaining-health description. No source winner or live-game formula is selected."
+    },
+    {
+      "conflictId": "CNF-D09-GALAXY-COMPRESSOR-POISON-SWAMP-EXCLUSION",
+      "status": "OPEN",
+      "canonicalClaims": [
+        "CLM-D09-TOWERSTATS-GENERATOR-UNIQUE-EFFECTS-001",
+        "CLM-D09-MYTOWER-MODULE-GALAXY-COMPRESSOR-HELP-001",
+        "CLM-D09-MYTOWER-GALAXY-COMPRESSOR-HELP-001"
+      ],
+      "subject": "Galaxy Compressor Ultimate Weapon cooldown scope",
+      "positions": [
+        {
+          "source": "TheTowerSDK 0.14.1 src/data/modules/templates.ts and canonical compact catalog",
+          "detail": "The SDK description says a Recovery Package reduces the cooldown of all Ultimate Weapons by the rarity value; no Poison Swamp exception is stated."
+        },
+        {
+          "source": "Towerstats unique-effects guide, updated 2026-11-19",
+          "detail": "The Towerstats Generator table says each Recovery Package cuts cooldown for every Ultimate Weapon except Poison Swamp."
+        },
+        {
+          "source": "MyTower Help — Ultimate Weapons module interactions, inspected 2026-12-05",
+          "detail": "MyTower Help explicitly excludes Poison Swamp from applicable cooldown timers and also states The Dome timer is affected."
+        }
+      ],
+      "evidence": [
+        "Pinned SDK template block for Galaxy Compressor states 'all Ultimate Weapons'; source file blob b1e351e0b4ec826a678ddea5c6475d76213ce322.",
+        "Towerstats' 2026-11-19 Generator unique-effects table explicitly says 'except Poison Swamp'. Source claim CLM-D09-TOWERSTATS-GENERATOR-UNIQUE-EFFECTS-001.",
+        "MyTower Help explicitly excludes Poison Swamp and mentions The Dome timer. Source claims CLM-D09-MYTOWER-MODULE-GALAXY-COMPRESSOR-HELP-001 and CLM-D09-MYTOWER-GALAXY-COMPRESSOR-HELP-001; both remain source-scoped and EXTERNAL-UNVERIFIED."
+      ],
+      "resolution": "OPEN — two community-source positions explicitly exclude Poison Swamp, while the pinned SDK template and canonical effectTemplate say all Ultimate Weapons. Preserve the differing scope and MyTower's additional The Dome statement; no source winner or runtime behavior is selected."
     }
   ]
 }
