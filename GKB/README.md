@@ -328,3 +328,38 @@ npm run audit:source-provenance
 The read-only audit checks source-registry schema and ID/alias uniqueness, provenance source-ID links and coverage, metadata gaps, snapshot manifest identity and content-hash references, snapshot history/predecessor links, and the latest-snapshot pointer. It summarizes recorded snapshot changes without selecting a source or changing a baseline. It does not recalculate normalized object hashes.
 
 Source records are identifiers and attribution aids, not a quality ranking. Fan-made and community reports remain side by side; no winner is selected and no disagreement is automatically resolved.
+
+
+## Farming-economy evidence contract (2026-12-09)
+
+This section defines a reusable calculation contract; it is not a claim that GKB stores player-specific farming results or that every BattleHistory field has already been mapped.
+
+### Ownership
+
+- **SJI** owns player-specific BattleHistory extraction, raw-field mapping, run classification, account observations, and the resulting historical CPH values.
+- **GKB** owns the reusable metric definition, unit rules, source/version context, game-mechanic and upgrade-cost evidence, and unresolved source conflicts.
+- **SDE** owns the decision calculation: spendable resources, affordability, direct versus opportunity cost, farm-time equivalent, incremental economic payback, and comparison of alternatives.
+- **SOP** owns the mandatory gates and abstention rules.
+- **REL** is a logical relationship/retrieval capability, not a separate branch or service. Universal relationships belong in GKB; their account-specific decision impact is evaluated by SDE.
+
+### Historical CPH definition
+
+For each eligible, normalized farming run:
+
+`CPH_run = CoinsEarned / RealTimeSeconds * 3600`
+
+A run is eligible only when the mapped coin-earned value is numeric and nonnegative, real elapsed time is numeric and greater than zero, the run is identified as a farming run, and the field mapping is valid for the applicable SDK/save version. Do not substitute wave time, game-speed-adjusted time, or a forecast duration for real elapsed time unless a separately evidenced definition explicitly requires it.
+
+Tournament runs are excluded from the farming baseline. Missing, malformed, zero-duration, unsupported-mode, and otherwise unclassifiable runs must be listed as excluded with a reason; they must not silently enter the sample.
+
+A report must expose, at minimum: eligible sample count, excluded sample count and reasons, per-run CPH or a traceable run reference, median CPH, mean CPH, dispersion (standard deviation or another explicitly named statistic), tier grouping where tier is known, and the observation window. The median is the primary descriptive baseline; the mean and dispersion are supporting context. Never use the best run as the default baseline or suppress low-performing eligible runs.
+
+Historical measured CPH and forecast CPH are separate result types. Forecasts must state their assumptions and must never overwrite or be presented as measured BattleHistory output. No minimum sample-size threshold is implied here; if the sample is small, disclose the count and mark the estimate as limited rather than inventing a confidence threshold.
+
+### Cost and provenance rules
+
+Upgrade costs are universal knowledge and must be sourced to a pinned, applicable source/version with exact target, level transition, resource, amount, unit, and prerequisites. Tower Hub and TheTowerSDK are third-party/community references; retain attribution and their own version/date context. Agreement between two fan sources is corroboration, not automatically independent verification. Conflicts remain explicit until resolved.
+
+Do not publish a cost as verified merely because it parses from an SDK catalog. Do not infer a missing level cost from a neighboring level without an evidenced formula. Do not mix base Workshop, Enhancement, Lab research, module, and Ultimate Weapon cost tracks.
+
+GKB does not convert Lab-slot time into coin cost. Lab-slot opportunity cost remains a separate time/resource dimension unless a supported, explicit conversion model is supplied.
