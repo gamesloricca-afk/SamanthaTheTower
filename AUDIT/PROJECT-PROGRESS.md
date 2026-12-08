@@ -1302,3 +1302,14 @@ No player data or runtime change. Samantha remains NOT OPERATIONAL.
 | SDE Lab price/CPH rule | IMPLEMENTED / CI PENDING FINAL HEAD | ≥10× threshold suggests another priced Lab or deferral | Final latest-head CI and end-to-end caller integration |
 | Provisional GKB hypothesis costs | ENABLED | Registered unverified GKB costs accepted without status promotion | Ensure UI clearly labels provisional source status |
 | Full Samantha runtime | OPEN / NOT OPERATIONAL | Module-level tests only | Actual upload → GKB → SDE → recommendation acceptance |
+
+
+### Final validation — 2026-12-09
+
+| Workstream | Status | Evidence | Remaining |
+|---|---|---|---|
+| SJI ten-run CPH | IMPLEMENTED / 14-TEST PASS | Run 48132082594, HEAD 5a7e4323ad72b9824a5c505ec5a42cd71e346e7a | Live account validation |
+| SDE Lab purchase guidance | IMPLEMENTED / 62-TEST PASS | Run 48133243973, HEAD c5f8686c05602ab1df5dfd20847b4fc8085cef0a | Production caller/UI integration |
+| SJI → SDE purchase-rate handoff | SYNTHETIC CROSS-BRANCH PASS | Asserted in SDE test suite | Authorized live export |
+| Provisional GKB hypothesis costs | IMPLEMENTED / TESTED | Unverified status retained; wallet affordability remains indeterminate | UI must disclose source status |
+| Samantha operational readiness | NOT OPERATIONAL | No production trace | Full live account acceptance |
