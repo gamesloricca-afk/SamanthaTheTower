@@ -1281,3 +1281,13 @@ No player data or runtime change. Samantha remains NOT OPERATIONAL.
 | REL | PARTIAL | Typed relation capability | Full CF dependency and account survival graph |
 | End-to-end runtime | OPEN | Module integration CI only | Live Samantha runtime and actual player data |
 | Samantha status | NOT OPERATIONAL | No production runtime proof | Full account acceptance and operational boundary test |
+
+
+## 2026-12-09 — TowerSDK duration normalization follow-up
+
+| Workstream | Status | Evidence | Remaining |
+|---|---|---|---|
+| SJI duration reader parity | IMPLEMENTED / 13-TEST PASS | Pinned SDK duration.ts algorithm; milliseconds, seconds, TimeSpan ticks, BigInt ticks covered | Real official export |
+| SJI → SDE latest-head handoff | PENDING RERUN | SDE workflow rerun requested after SJI HEAD update | Verify completed run and log summary |
+| Full account acceptance | OPEN | Synthetic-only tests | Real export, reservation evidence, eligible CF costs and survival effects |
+| Samantha operational readiness | NOT OPERATIONAL | No production trace | Full end-to-end acceptance |
