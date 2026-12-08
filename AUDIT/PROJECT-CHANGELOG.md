@@ -955,3 +955,16 @@ No live account JSON was used or committed. No main/TestAccount implementation c
 
 
 - Final validation for ten-run Lab purchase guidance: SJI run 48132082594 **14/14 PASS** on 5a7e4323ad72b9824a5c505ec5a42cd71e346e7a; SDE run 48133243973 **62/62 PASS** on c5f8686c05602ab1df5dfd20847b4fc8085cef0a. Cross-branch test covers SJI ten-run CPH handoff and alternative Lab suggestion; unverified GKB cost remains provisional and does not prove wallet affordability.
+
+
+## 2026-12-09 — GKB-D01 Legacy Claim Audit Ledger closeout
+
+- Recorded final audit disposition as **COMPLETED WITH OPEN OWNER DISPOSITIONS**.
+- Closed the manual Milestones semantic-review queue at 0 pending across the 2,340-claim legacy population.
+- Applied Owner-approved source corrections to existing claims 0062, 0914, 0915, 0216, 0230, 0231, and 0970.
+- Kept 0230 and 0231 as separate records with distinct single-source provenance (Tower Hub and Fandom respectively).
+- Updated the existing GKB CSV ledger and the existing GKB audit ledger/checkpoint/progress/changelog documents.
+- Preserved all canonical verification statuses as EXTERNAL-UNVERIFIED. No game-truth verification was claimed.
+- Recorded non-blocking open dispositions for 0026/0061, 0367–0370, and the Cash Bonus 600/7x vs 400/5x source discrepancy.
+- GKB closeout HEAD: `49a46eaef3c927fd2b8c6d2a266de1c75bb7a71b`. No branch or folder was created.
+- This closes GKB-D01 only; it does not change the wider project status from end-to-end OPEN / NOT OPERATIONAL.
