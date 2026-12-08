@@ -498,3 +498,12 @@
 - **Branch preflight:** GKB HEAD before this progress write: 76ad5827828b9616167f7d1ddea0079119b9b491; TestAccount HEAD: e363ec2140384c580921d303db2f68f4a062b103; main HEAD: eecda8f5d782496286fc04be671e586ca962ff0f (not modified). Current TestAccount advances remain limited to SJI-staging files; in-scope MyTower/GRE/SDK source blobs are unchanged.
 - **Canonical totals unchanged:** 5440 overall / 324 Modules. Net new claims in this conflict-register update: 0.
 - **Domain status:** Domain 09 remains IN PROGRESS. Continue with the remaining substat, unique-effect semantic, module-merge, and source-provenance gaps. Do not advance to Domain 10.
+
+
+## Domain 09 — Modules — 2026-12-08 continuation 10 — TowerLoop third source for merge conflict
+
+- **Existing source claim rechecked:** CLM-D09-TOWERLOOP-MERGE-001 is already persisted as EXTERNAL-UNVERIFIED. TowerLoop's module merge table states that upgrading a naturally Epic unique module from Legendary+ to Mythic consumes one additional Legendary+ module of the same type.
+- **Conflict register update:** Added CLM-D09-TOWERLOOP-MERGE-001 as a third source position in CNF-D09-MODULE-MERGE-MODEL. The register now preserves: SDK code model (one Legendary+ same-type fodder), SDK community-guide table (four duplicates plus 36 rares for the disputed step), and TowerLoop (one Legendary+ same-type fodder). TowerLoop supports the code-model position for this specific step but does not provide a full cost schedule to reconcile all six guide rows against all nine code-model recipes. The conflict remains OPEN; no winner selected. Register update commit: bc784d4edff2d8afe32f22b5339839b32232065b.
+- **Branch preflight:** GKB HEAD before this progress write: bc784d4edff2d8afe32f22b5339839b32232065b; TestAccount HEAD: e363ec2140384c580921d303db2f68f4a062b103; main HEAD: eecda8f5d782496286fc04be671e586ca962ff0f (not modified). Latest TestAccount changes remain confined to SJI-staging; in-scope MyTower/GRE/SDK files are unchanged.
+- **Canonical totals unchanged:** 5440 overall / 324 Modules. Net new claims in this step: 0; TowerLoop claim already existed and was linked rather than duplicated.
+- **Domain status:** Domain 09 remains IN PROGRESS. Continue with the remaining substat source differences, unique-effect semantic crosswalk, canonical catalog provenance gap, and module merge/slot unlock conflicts. Do not advance to Domain 10.
