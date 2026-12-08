@@ -70,6 +70,7 @@ Missing `sourceVersion`, `publicationDate`, and `applicableGameVersion` are dist
 | Gameplay claims 0003–0012 | 10 | Claim text checked against the cited Gameplay page |
 | Gameplay, Game Speed, Tiers, and Milestones claims 0013–0052 | 40 | All 40 claim texts checked against current retrieved source text; qualifications retained for 0026 and 0046; Milestones snapshot revalidated for 0047–0050 |
 | Game Speed, Currency, Shards, Cash, Milestones, and Tournaments claims 0053–0100 | 48 | 46 source-text matches including one scope-qualified match; 0061 remains a source-scope review item; 0062 is contradicted by the current page and requires owner disposition; Milestones snapshot revalidated for 0076–0090 |
+| Milestones totals/reward patterns and Copper tournament rewards, claims 0485–0520 | 36 | All 36 claim texts match current source tables and descriptions; 16 Milestones records revalidated against the current page |
 | Coin Bonus table costs, levels 1–10 (1291–1300) | 10 | Values and cumulative totals match the cited Tower Hub table |
 | Formula-derived enhancement multipliers | 1,040 | All recalculated values match the stated 1.00x base plus 0.01x per level |
 | SDK Coin Bonus costs, levels 11–300 (2051–2340) | 290 | Every per-level cost and cumulative sum matches the pinned SDK data file |
@@ -102,6 +103,14 @@ Key dispositions:
 - Claim 0062 states a Coin Bonus cap of level 200 / 3x. The currently retrieved Currency page (last verified 2026-11-01) states level 300 / 4x, while retaining the 50-billion unlock threshold and 0.01x per-level increase. The old evidence note points to a 2026-07-29 snapshot. This is recorded as source drift requiring owner review; the canonical claim was not rewritten.
 
 Sources: Game Speed https://www.tower-hub.com/wiki/workshop/game-speed (lines 27–29); Currency https://www.tower-hub.com/wiki/currency/currency (lines 13, 65–73, 91–113, 126–156; last verified 2026-11-01); Shards https://www.tower-hub.com/wiki/currency/currency-shards (lines 9–12); Cash https://www.tower-hub.com/wiki/currency/currency-cash (lines 25–30, 49–70); Milestones https://www.tower-hub.com/wiki/guide/milestones (lines 9–13 and reward tables; last verified 2026-11-19); Tournaments https://www.tower-hub.com/wiki/system/tournaments (lines 9–12, 38–49, 77–79; last verified 2026-11-01).
+
+### 4.3 Current-source review — claims 0485–0520
+
+Thirty-six claims were compared with current source content. Claims 0485–0500 match the current Milestones page: aggregate totals are shown in its totals table; Tier 1–3 rewards are visible in the first milestone table; the Tier 19–21 and Tier 22–24 tables show the 10–80 wave pattern; the Tier 23 Fleet Ultimate BC Lab appears at Waves 40, 50, and 60; and the page explicitly says the exact order of Fleet / Ultimate Battle Condition lab unlocks is unconfirmed. These 16 Milestones claims were removed from the stale-snapshot queue.
+
+Claims 0501–0520 match the current Copper tournament reward table for ranks 1–30, including the Gems and Power Stones values for each rank band. The Tournaments page currently identifies itself as last verified 2026-11-01.
+
+Sources: Milestones https://www.tower-hub.com/wiki/guide/milestones (last verified 2026-11-19; totals lines 34–40, Tier 1–3 lines 41–55, Tier 19–24 tables lines 137–172); Tournaments https://www.tower-hub.com/wiki/system/tournaments (last verified 2026-11-01; Copper reward table lines 77–95).
 
 ## 5. Source drift and record-level exceptions
 
@@ -146,8 +155,8 @@ All 2,340 canonical records have now received structural and provenance-field in
 
 | Follow-up | Count |
 |---|---:|
-| Manual semantic review still pending | 898 |
-| Milestones source-snapshot revalidation required | 400 |
+| Manual semantic review still pending | 862 |
+| Milestones source-snapshot revalidation required | 384 |
 | Missing `sourceRecord` envelope | 4 |
 | Current-source drift owner review (claim 0062) | 1 |
 | Exact duplicate owner disposition | 2 |
