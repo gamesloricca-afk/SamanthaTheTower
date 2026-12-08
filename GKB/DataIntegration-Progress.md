@@ -677,3 +677,15 @@ Domain 09 — Modules has now been re-reviewed, populated where evidence permits
 - Known source discrepancies: Critical Chance mastery label (MyTower “Super Critical Chance” vs SDK/Tower Hub “Slow Attack”); Intro Sprint and Wave Accelerator copy/gem progression in MyTower differs from the SDK/Tower Hub reference progression. Do not choose a winner.
 - Source registry already contains MyTower.app and Tower Hub. Reuse the existing reviewed-source pipeline and publisher; no new adapter or workflow file.
 - **Next:** complete the D10 source crosswalk, stage source-specific USER-PROVIDED and EXTERNAL-UNVERIFIED claims, preserve conflicts, validate, publish, verify persistence on GKB, then refresh the D10 closure report before advancing to Domain 11.
+
+
+### Domain 10 batch — MyTower card samples and Help interactions — 2026-12-08
+
+- **Batch:** `d10-mytower-card-samples-2026-12-08`; 11 reviewed source claims approved and published.
+- **Claims:** six individual card-page samples (Critical Chance, Intro Sprint, Berserker, Health Regen, Land Mine Stun, Wave Accelerator); one Critical Chance copy-progression observation; four Help interactions (Ultimate Crit/Chain Lightning, Super Tower/Spotlight, Area of Effect, Intro Sprint/Golden Combo).
+- **Verification status:** all 11 remain `USER-PROVIDED`; no claim is marked VERIFIED. MyTower is a fan-made reference, and only six individual card detail pages were captured.
+- **Pipeline:** publisher run `48102302544` SUCCESS; created 11, skipped 0, rejected 0, exact semantic duplicates rejected 0. Pre-ingestion duplicate guard, reviewed-source normalizer, canonical publisher, persisted-claim checks and `npm run validate:gkb` passed.
+- **Canonical integrity audit:** `PASSED_WITH_WARNINGS`, errors 0, warnings 7,672, info 5,196; repository audit source count 5,455.
+- **Persistence:** all 11 claim files fetched from branch `GKB`; D10 claim count now `182`. Publisher branch HEAD at verification: `b54b34c16e352e7a8a5b4d523e65c91fc98b74a0`.
+- **Selector cleanup:** completed batch remains in append-only history; active selector reset to null. Cleanup commit: `9584b5ba4db654c05fb06d5a751161d99613bf18`.
+- **Open source discrepancies:** Critical Chance mastery label (MyTower “Super Critical Chance” vs SDK/Tower Hub “Slow Attack”); Intro Sprint and Wave Accelerator cumulative copy/Gem progression differs from SDK/Tower Hub reference progression. Preserve both sources pending version-matched evidence.
