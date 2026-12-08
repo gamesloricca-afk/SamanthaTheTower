@@ -38,3 +38,12 @@
 - Recorded claim 0100 with a wording qualification around the source's protected-tier description.
 - Reduced manual semantic review pending from 945 to 898 and Milestones snapshot revalidation queue from 415 to 400.
 - No canonical claim JSON was changed; verification statuses remain `EXTERNAL-UNVERIFIED`.
+
+
+## 2026-12-09 — Source review block 0485–0520
+
+- Compared all 36 claims with current Tower Hub source text.
+- Revalidated Milestones claims 0485–0500 against the current page marked last verified 2026-11-19, including aggregate totals, Tier 19–24 wave patterns, Tier 23 Fleet Ultimate BC Lab entries, and the unknown unlock-order statement.
+- Matched Copper tournament reward claims 0501–0520 against the current Tournaments reward table, marked last verified 2026-11-01.
+- Reduced manual semantic review pending from 898 to 862 and Milestones snapshot revalidation queue from 400 to 384.
+- No canonical claim JSON was edited or promoted.
