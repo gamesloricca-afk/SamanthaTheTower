@@ -30,7 +30,7 @@ Preserve source wording, context, versions, limitations, and conflicts. Never si
 ## Existing pipeline only
 1. Reuse existing registries, schemas, staging, GRE review, reviewed-source normalizers, controlled previews, duplicate checks, publisher, and validators.
 2. Do not add infrastructure, schemas, folders, adapters, reports, or staging files. Edit existing implementation files only if essential; document every such change in Progress.
-3. The current `reviewed-external-source-batch-preview.mjs` is a fixed seven-record Domain 02 Fleet example, not a generic MyTower importer. Do not use it as one.
+3. The original seven-record Domain 02 Fleet `source-batch.json` example remains Fleet-specific. An owner-approved extension documented in Progress on 2026-12-08 also enables the existing `reviewed-external-source-batch-preview.mjs` and publication workflow to consume the existing `SAMANTHA_GKB_REVIEWED_SOURCE_FOLLOWUP_BATCH` envelope in `followup-batch.json` using `--key <batchKey>`. Use this generalized path for reviewed MyTower and other eligible follow-up batches only with an explicitly selected batch, matching domain/source/status authorization, unique IDs, the read-only Duplicate Guard, the canonical publisher, and the complete validator. Do not treat the Fleet-only `source-batch.json` example as a generic importer; no new adapter or workflow is authorized or required.
 4. Previews are non-writing. Only explicitly approved, schema-valid previews may enter `canonical-publisher.mjs --publish`. Never overwrite existing claim IDs/files.
 
 ## Validation and persistence
