@@ -1,0 +1,100 @@
+{
+  "claimId": "CLM-D02-MYTOWER-INTERACTION-010",
+  "domain": "enemies",
+  "subject": "enemy.interactionProfile.mytower.scatter-child.2026-12-08",
+  "claim": "MyTower.app's owner-provided Enemies and Mechanics reference records the following profile, baseline interaction statuses, and enemy-specific Ultimate-condition notes for Scatter Child. The profile text is reproduced from section 3.10; the 30-entry baseline matrix column is transcribed separately below. These are source-attributed reference statements, not independently verified live-game behavior.\n\n## 3.10 Scatter Child\n\n**Role and behaviour.** Scatter Children are created when a Scatter splits. Each child can split into two more children, across four generations: 30 children in total, with at most 20 alive simultaneously. The first generation has the wave-base health; each following generation has half the health of the preceding generation. Their health ranges from 1× to 0.125× the wave base and their contact damage is 0.5×. Scatter Children do not drop cells; only the parent Scatter can do so.\n\n**Tower**\n- **Tower shots — Affected.**\n- **Knockback — Affected with a restriction:** Scatter Children are heavy, so knockback moves them only a small distance.\n- **Rend Armor — Affected.**\n- **Thorns — Affected.**\n- **Shockwave push — Not affected:** they are not pushed. Anti-Cube Portal's damage boost still applies.\n- **Land Mines — Affected.**\n\n**Cards**\n- **Orbs — Not affected.**\n- **Death Ray — Not affected.**\n- **Nuke — Affected.**\n- **Plasma Cannon — Not affected:** Plasma Cannon targets the parent Scatter, not its children.\n- **Energy Net — Not affected.**\n- **Land Mine Stun — Affected.**\n- **Slow Aura — Affected.**\n\n**Ultimate Weapons**\n- **Chain Lightning — Affected:** the Lightning Amplifier - Scatter lab makes each later Chain Lightning bolt on a Scatter Child hit harder.\n- **Smart Missiles — Affected.**\n- **Death Wave — Affected.**\n- **Chrono Field — Affected.**\n- **Inner Land Mines — Affected.**\n- **Inner Mine Stun — Affected.**\n- **Poison Swamp — Affected.**\n- **Swamp Stun — Affected.**\n- **Black Hole — Not affected:** Scatter Children are never captured and therefore take no Black Hole damage.\n- **The Dome — Affected:** its hits on the Tower and wall are blocked.\n\n**Bots**\n- **Flame Bot — Affected.**\n- **Thunder Bot stun — Not affected.**\n- **Thunder Bot slow — Partly affected:** full slow applies inside the field; the lingering slow after a child leaves the field is one quarter as strong.\n- **Amplify Bot — Affected.**\n\n**Guardian**\n- **Guardian Attack — Affected.**\n- **Guardian Ally — Not affected.**\n- **Guardian Bounty — Not affected.**\n\n**Scatter's Ultimate.** The Scatter Ultimate also increases the health of Scatter Children. While the Ultimate is active, Thorns damage against Scatter Children is halved. Other interactions remain unchanged.\n\nBaseline matrix column (30 entries; • retained exactly as the source's additional-detail marker):\n01. Tower — Tower shots: ✓\n02. Tower — Knockback: ✓•\n03. Tower — Rend Armor: ✓\n04. Tower — Thorns: ✓\n05. Tower — Shockwave push: ✕•\n06. Tower — Land Mines: ✓\n07. Cards — Orbs: ✕\n08. Cards — Death Ray: ✕\n09. Cards — Nuke: ✓\n10. Cards — Plasma Cannon: ✕•\n11. Cards — Energy Net: ✕\n12. Cards — Land Mine Stun: ✓\n13. Cards — Slow Aura: ✓\n14. Ultimate Weapons — Chain Lightning: ✓•\n15. Ultimate Weapons — Smart Missiles: ✓\n16. Ultimate Weapons — Death Wave: ✓\n17. Ultimate Weapons — Chrono Field: ✓\n18. Ultimate Weapons — Inner Land Mines: ✓\n19. Ultimate Weapons — Inner Mine Stun: ✓\n20. Ultimate Weapons — Poison Swamp: ✓\n21. Ultimate Weapons — Swamp Stun: ✓\n22. Ultimate Weapons — Black Hole: ✕•\n23. Ultimate Weapons — The Dome: ✓•\n24. Bots — Flame Bot: ✓\n25. Bots — Thunder Bot stun: ✕\n26. Bots — Thunder Bot slow: ◐•\n27. Bots — Amplify Bot: ✓\n28. Guardian — Guardian Attack: ✓\n29. Guardian — Guardian Ally: ✕\n30. Guardian — Guardian Bounty: ✕",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-12-09",
+  "provenance": [
+    {
+      "sourceType": "COMMUNITY",
+      "sourceName": "MyTower.app — Enemies and Mechanics reference (owner-provided transcription)",
+      "sourceReference": "https://mytower.app/data/enemy-effects; https://mytower.app/help/enemies; https://mytower.app/help/battle-conditions",
+      "sourceVersion": "Owner-provided reference transcription indexed 2026-12-08; repository snapshot TestAccount 45c4992d5e696796e239b744304cb8472d8afba2; MyTower release and applicable game version not stated",
+      "sdkPackage": null,
+      "sdkVersion": null,
+      "publicationDate": null,
+      "retrievedAt": "2026-12-09",
+      "evidence": "Source artifact: TestAccount/MyTower.App/Files/Enemies-Mechanics.md, Document ID ENEMIES-MECHANICS-DOCUMENT-001, blob f286d45969ee3636efd9c19209d9571b9ac5f6e8, inspected at TestAccount HEAD 45c4992d5e696796e239b744304cb8472d8afba2. This record reproduces profile section 3.10 (Scatter Child) and its 30 cells from Section 4, the complete 30-row baseline interaction matrix. The same repository's MyTower.App/README.md (blob a3b85764c7eb509632dd182c3a90d9ba55725ba7) indexes this cross-category reference and describes the source as a consolidation of 13 enemy types and 30 mechanics. The README's 2026-12-08 provenance note says the related Enemy Types / Enemy Effects Help text was supplied by the repository owner and that the live URL was not independently readable. The document itself says profile details are cross-checked against MyTower.App/Files/Enemies.md and Battle-Conditions.md. The cited source URLs are https://mytower.app/data/enemy-effects, https://mytower.app/help/enemies, and https://mytower.app/help/battle-conditions. This evidence establishes what the supplied MyTower reference states; it does not independently establish live-game behavior.",
+      "limitations": [
+        "MyTower.app is an independent fan-made reference, not an official developer source.",
+        "The repository README states the relevant Enemy Types / Enemy Effects help text was supplied by the repository owner and the live URL was not independently readable in that pass; this is not a direct live-page capture or independent gameplay test.",
+        "The source does not state an applicable game release version; applicableGameVersion is therefore null.",
+        "The ✓ / ◐ / ✕ values and • markers are transcribed source annotations. The • marker denotes additional detail, not a fourth effectiveness status; the interactive tooltip text was not supplied.",
+        "The source document says profile details are cross-checked against MyTower.App/Files/Enemies.md and Battle-Conditions.md; those are related materials from the same source corpus, not independent corroboration.",
+        "The 30-mechanic matrix excludes Golden Tower, Golden Bot, Bot Bot, Fetch / Summon / Scout chips, and module effects; no statuses are inferred for those omitted effects.",
+        "Baseline matrix statuses and each enemy's own Ultimate-condition notes are separate views; one enemy's Ultimate is not applied globally to all enemy columns.",
+        "All included interactions remain EXTERNAL-UNVERIFIED as source-specific MyTower reports; no claim of current live-game behavior is made."
+      ]
+    }
+  ],
+  "relatedClaims": [],
+  "relationships": [],
+  "limitations": [
+    "Created from an explicitly reviewed external source evidence envelope.",
+    "Verification is scoped to the source and applicable version recorded here; later versions are not inferred.",
+    "MyTower.app is an independent fan-made reference, not an official developer source.",
+    "The repository README states the relevant Enemy Types / Enemy Effects help text was supplied by the repository owner and the live URL was not independently readable in that pass; this is not a direct live-page capture or independent gameplay test.",
+    "The source does not state an applicable game release version; applicableGameVersion is therefore null.",
+    "The ✓ / ◐ / ✕ values and • markers are transcribed source annotations. The • marker denotes additional detail, not a fourth effectiveness status; the interactive tooltip text was not supplied.",
+    "The source document says profile details are cross-checked against MyTower.App/Files/Enemies.md and Battle-Conditions.md; those are related materials from the same source corpus, not independent corroboration.",
+    "The 30-mechanic matrix excludes Golden Tower, Golden Bot, Bot Bot, Fetch / Summon / Scout chips, and module effects; no statuses are inferred for those omitted effects.",
+    "Baseline matrix statuses and each enemy's own Ultimate-condition notes are separate views; one enemy's Ultimate is not applied globally to all enemy columns.",
+    "All included interactions remain EXTERNAL-UNVERIFIED as source-specific MyTower reports; no claim of current live-game behavior is made."
+  ],
+  "sourceRecord": {
+    "sourceEvidenceEnvelope": {
+      "formatVersion": 1,
+      "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+      "source": {
+        "sourceType": "COMMUNITY",
+        "sourceName": "MyTower.app — Enemies and Mechanics reference (owner-provided transcription)",
+        "sourceReference": "https://mytower.app/data/enemy-effects; https://mytower.app/help/enemies; https://mytower.app/help/battle-conditions",
+        "sourceVersion": "Owner-provided reference transcription indexed 2026-12-08; repository snapshot TestAccount 45c4992d5e696796e239b744304cb8472d8afba2; MyTower release and applicable game version not stated",
+        "publicationDate": null,
+        "retrievedAt": "2026-12-09",
+        "evidence": "Source artifact: TestAccount/MyTower.App/Files/Enemies-Mechanics.md, Document ID ENEMIES-MECHANICS-DOCUMENT-001, blob f286d45969ee3636efd9c19209d9571b9ac5f6e8, inspected at TestAccount HEAD 45c4992d5e696796e239b744304cb8472d8afba2. This record reproduces profile section 3.10 (Scatter Child) and its 30 cells from Section 4, the complete 30-row baseline interaction matrix. The same repository's MyTower.App/README.md (blob a3b85764c7eb509632dd182c3a90d9ba55725ba7) indexes this cross-category reference and describes the source as a consolidation of 13 enemy types and 30 mechanics. The README's 2026-12-08 provenance note says the related Enemy Types / Enemy Effects Help text was supplied by the repository owner and that the live URL was not independently readable. The document itself says profile details are cross-checked against MyTower.App/Files/Enemies.md and Battle-Conditions.md. The cited source URLs are https://mytower.app/data/enemy-effects, https://mytower.app/help/enemies, and https://mytower.app/help/battle-conditions. This evidence establishes what the supplied MyTower reference states; it does not independently establish live-game behavior.",
+        "limitations": [
+          "MyTower.app is an independent fan-made reference, not an official developer source.",
+          "The repository README states the relevant Enemy Types / Enemy Effects help text was supplied by the repository owner and the live URL was not independently readable in that pass; this is not a direct live-page capture or independent gameplay test.",
+          "The source does not state an applicable game release version; applicableGameVersion is therefore null.",
+          "The ✓ / ◐ / ✕ values and • markers are transcribed source annotations. The • marker denotes additional detail, not a fourth effectiveness status; the interactive tooltip text was not supplied.",
+          "The source document says profile details are cross-checked against MyTower.App/Files/Enemies.md and Battle-Conditions.md; those are related materials from the same source corpus, not independent corroboration.",
+          "The 30-mechanic matrix excludes Golden Tower, Golden Bot, Bot Bot, Fetch / Summon / Scout chips, and module effects; no statuses are inferred for those omitted effects.",
+          "Baseline matrix statuses and each enemy's own Ultimate-condition notes are separate views; one enemy's Ultimate is not applied globally to all enemy columns.",
+          "All included interactions remain EXTERNAL-UNVERIFIED as source-specific MyTower reports; no claim of current live-game behavior is made."
+        ]
+      }
+    },
+    "reviewDecision": {
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-09",
+      "note": "NEW_CANDIDATE — preserve this as a source-scoped, per-enemy composite profile containing the complete 30-mechanic baseline column and that enemy's own Ultimate-condition notes. Existing atomic claims and open conflicts remain separate; no source is promoted or selected as winner. The claim remains EXTERNAL-UNVERIFIED.",
+      "canonical": {
+        "claimId": "CLM-D02-MYTOWER-INTERACTION-010",
+        "domain": "enemies",
+        "subject": "enemy.interactionProfile.mytower.scatter-child.2026-12-08",
+        "claim": "MyTower.app's owner-provided Enemies and Mechanics reference records the following profile, baseline interaction statuses, and enemy-specific Ultimate-condition notes for Scatter Child. The profile text is reproduced from section 3.10; the 30-entry baseline matrix column is transcribed separately below. These are source-attributed reference statements, not independently verified live-game behavior.\n\n## 3.10 Scatter Child\n\n**Role and behaviour.** Scatter Children are created when a Scatter splits. Each child can split into two more children, across four generations: 30 children in total, with at most 20 alive simultaneously. The first generation has the wave-base health; each following generation has half the health of the preceding generation. Their health ranges from 1× to 0.125× the wave base and their contact damage is 0.5×. Scatter Children do not drop cells; only the parent Scatter can do so.\n\n**Tower**\n- **Tower shots — Affected.**\n- **Knockback — Affected with a restriction:** Scatter Children are heavy, so knockback moves them only a small distance.\n- **Rend Armor — Affected.**\n- **Thorns — Affected.**\n- **Shockwave push — Not affected:** they are not pushed. Anti-Cube Portal's damage boost still applies.\n- **Land Mines — Affected.**\n\n**Cards**\n- **Orbs — Not affected.**\n- **Death Ray — Not affected.**\n- **Nuke — Affected.**\n- **Plasma Cannon — Not affected:** Plasma Cannon targets the parent Scatter, not its children.\n- **Energy Net — Not affected.**\n- **Land Mine Stun — Affected.**\n- **Slow Aura — Affected.**\n\n**Ultimate Weapons**\n- **Chain Lightning — Affected:** the Lightning Amplifier - Scatter lab makes each later Chain Lightning bolt on a Scatter Child hit harder.\n- **Smart Missiles — Affected.**\n- **Death Wave — Affected.**\n- **Chrono Field — Affected.**\n- **Inner Land Mines — Affected.**\n- **Inner Mine Stun — Affected.**\n- **Poison Swamp — Affected.**\n- **Swamp Stun — Affected.**\n- **Black Hole — Not affected:** Scatter Children are never captured and therefore take no Black Hole damage.\n- **The Dome — Affected:** its hits on the Tower and wall are blocked.\n\n**Bots**\n- **Flame Bot — Affected.**\n- **Thunder Bot stun — Not affected.**\n- **Thunder Bot slow — Partly affected:** full slow applies inside the field; the lingering slow after a child leaves the field is one quarter as strong.\n- **Amplify Bot — Affected.**\n\n**Guardian**\n- **Guardian Attack — Affected.**\n- **Guardian Ally — Not affected.**\n- **Guardian Bounty — Not affected.**\n\n**Scatter's Ultimate.** The Scatter Ultimate also increases the health of Scatter Children. While the Ultimate is active, Thorns damage against Scatter Children is halved. Other interactions remain unchanged.\n\nBaseline matrix column (30 entries; • retained exactly as the source's additional-detail marker):\n01. Tower — Tower shots: ✓\n02. Tower — Knockback: ✓•\n03. Tower — Rend Armor: ✓\n04. Tower — Thorns: ✓\n05. Tower — Shockwave push: ✕•\n06. Tower — Land Mines: ✓\n07. Cards — Orbs: ✕\n08. Cards — Death Ray: ✕\n09. Cards — Nuke: ✓\n10. Cards — Plasma Cannon: ✕•\n11. Cards — Energy Net: ✕\n12. Cards — Land Mine Stun: ✓\n13. Cards — Slow Aura: ✓\n14. Ultimate Weapons — Chain Lightning: ✓•\n15. Ultimate Weapons — Smart Missiles: ✓\n16. Ultimate Weapons — Death Wave: ✓\n17. Ultimate Weapons — Chrono Field: ✓\n18. Ultimate Weapons — Inner Land Mines: ✓\n19. Ultimate Weapons — Inner Mine Stun: ✓\n20. Ultimate Weapons — Poison Swamp: ✓\n21. Ultimate Weapons — Swamp Stun: ✓\n22. Ultimate Weapons — Black Hole: ✕•\n23. Ultimate Weapons — The Dome: ✓•\n24. Bots — Flame Bot: ✓\n25. Bots — Thunder Bot stun: ✕\n26. Bots — Thunder Bot slow: ◐•\n27. Bots — Amplify Bot: ✓\n28. Guardian — Guardian Attack: ✓\n29. Guardian — Guardian Ally: ✕\n30. Guardian — Guardian Bounty: ✕",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "Source artifact: TestAccount/MyTower.App/Files/Enemies-Mechanics.md, Document ID ENEMIES-MECHANICS-DOCUMENT-001, blob f286d45969ee3636efd9c19209d9571b9ac5f6e8, inspected at TestAccount HEAD 45c4992d5e696796e239b744304cb8472d8afba2. This record reproduces profile section 3.10 (Scatter Child) and its 30 cells from Section 4, the complete 30-row baseline interaction matrix. The same repository's MyTower.App/README.md (blob a3b85764c7eb509632dd182c3a90d9ba55725ba7) indexes this cross-category reference and describes the source as a consolidation of 13 enemy types and 30 mechanics. The README's 2026-12-08 provenance note says the related Enemy Types / Enemy Effects Help text was supplied by the repository owner and that the live URL was not independently readable. The document itself says profile details are cross-checked against MyTower.App/Files/Enemies.md and Battle-Conditions.md. The cited source URLs are https://mytower.app/data/enemy-effects, https://mytower.app/help/enemies, and https://mytower.app/help/battle-conditions. This evidence establishes what the supplied MyTower reference states; it does not independently establish live-game behavior.",
+        "relatedClaims": [],
+        "relationships": [],
+        "limitations": [
+          "MyTower.app is an independent fan-made reference, not an official developer source.",
+          "The repository README states the relevant Enemy Types / Enemy Effects help text was supplied by the repository owner and the live URL was not independently readable in that pass; this is not a direct live-page capture or independent gameplay test.",
+          "The source does not state an applicable game release version; applicableGameVersion is therefore null.",
+          "The ✓ / ◐ / ✕ values and • markers are transcribed source annotations. The • marker denotes additional detail, not a fourth effectiveness status; the interactive tooltip text was not supplied.",
+          "The source document says profile details are cross-checked against MyTower.App/Files/Enemies.md and Battle-Conditions.md; those are related materials from the same source corpus, not independent corroboration.",
+          "The 30-mechanic matrix excludes Golden Tower, Golden Bot, Bot Bot, Fetch / Summon / Scout chips, and module effects; no statuses are inferred for those omitted effects.",
+          "Baseline matrix statuses and each enemy's own Ultimate-condition notes are separate views; one enemy's Ultimate is not applied globally to all enemy columns.",
+          "All included interactions remain EXTERNAL-UNVERIFIED as source-specific MyTower reports; no claim of current live-game behavior is made."
+        ]
+      }
+    }
+  }
+}
