@@ -943,12 +943,30 @@
   "towerHubVisibilityRecheck": {
     "reviewedAt": "2026-12-08",
     "source": "https://www.tower-hub.com/wiki/module/sub-module-effects",
-    "pageLastVerified": "2026-07-29",
-    "pageStates": "The page's retrieved text exposes the first 10 rows per family and 'Show all' counts of 17 Cannon, 17 Armor, 13 Generator, and 26 Core.",
     "declaredRows": 73,
     "visibleRows": 40,
     "unexposedRows": 33,
-    "disposition": "NOT_OBSERVED — no Tower Hub values have been inferred from SDK rows or filled into the 33 unexposed positions."
+    "observations": [
+      {
+        "source": "MyTower.App/TowerHub.md",
+        "sourceBlobSha": "bce6ec57d8f67667b3caed350730463a337e2b48",
+        "pageLastVerified": "2026-07-29",
+        "capture": "first 10 rows of each of four family tables; show-all counts 17/17/13/26"
+      },
+      {
+        "source": "Tower Hub search-indexed page result",
+        "retrievedAt": "2026-12-08",
+        "pageLastVerified": "2026-10-28",
+        "capture": "first 10 rows of each of four family tables; show-all counts 17/17/13/26"
+      },
+      {
+        "source": "Tower Hub open-page extract",
+        "retrievedAt": "2026-12-08",
+        "pageLastVerified": "2026-07-29",
+        "capture": "first 10 rows of each of four family tables; show-all counts 17/17/13/26"
+      }
+    ],
+    "disposition": "NOT_OBSERVED — the retrieved page text does not expose the remaining 33 rows. Preserve the conflicting page-verification dates as separate observations; do not infer hidden values from Towerstats or SDK."
   },
   "towerstatsSdkSubstatCrosswalk": {
     "reviewedAt": "2026-12-08",
