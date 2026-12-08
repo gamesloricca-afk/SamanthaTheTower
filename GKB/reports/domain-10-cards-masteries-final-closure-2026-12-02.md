@@ -183,3 +183,17 @@ No schema changes were made. No changes were made to `main`.
 ## 9. Next roadmap priority
 
 D10 is closed for the inspected snapshots with the above limitations retained. Continue in order with **D11 — Bots**, which does not yet have a final domain-closure report in the current GKB reports directory.
+
+
+## Domain 10 re-opened — 2026-12-08 — new post-closure source evidence
+
+**Current status: REOPENED_DUE_NEW_SOURCE_EVIDENCE.** The 2026-12-02 closure report remains a valid historical checkpoint, but Domain 10 is reopened because the TestAccount source branch now contains additional MyTower card and Help captures dated 2026-12-05 through 2026-12-07, after that closure.
+
+- **Canonical baseline:** 171 Cards and Masteries claim files remain persisted (160 SDK, 9 GRE, 2 legacy). Existing claims and the 2026-12-02 closure report are preserved.
+- **MyTower source snapshot:** `MyTower.App/Cards.md`, latest file commit `85df9cfea6fe6c8233b9a84358be2ed8602095b1`, blob `227bd787df58aeaf088cb7cd69ffd2d17defe73f`; six individual card detail samples are recorded, plus the Help cross-reference table. The full MyTower card index and all card detail routes remain unobserved.
+- **MyTower Help snapshot:** `MyTower.App/Help.md`, latest file commit `ff783d9bdddfc98c0760ad68c7951e8fe75e9a7c`, blob `89e951460ffbaa628633924de0a33d5799bb735d`; the source page is `https://mytower.app/help/ultimate-weapons`, inspected 2026-12-05.
+- **Tower Hub reference data captured in Cards.md:** 32-card mastery-stone cost table (page last verified 2026-10-13); shared nine-level Card Mastery Lab time/coin costs from the older Cards HTML snapshot (last verified 2026-07-29); current indexed Cells card details (retrieved 2026-12-07); and the 31-card HTML versus 32-card indexed source-version boundary.
+- **New source discrepancies to reconcile:** MyTower Critical Chance calls its mastery “Super Critical Chance”, while SDK/Tower Hub table labels it “Slow Attack”; MyTower Intro Sprint and Wave Accelerator snapshots record cumulative copies 1/4/9/17/29/49/81 and gems 20/80/180/340/580/980/1,620, differing from SDK/Tower Hub's 1/3/8/16/28/48/80 and 20/60/160/320/560/960/1,600 reference progression. Preserve both source positions.
+- **Source governance:** MyTower.app and Tower Hub are already present in the canonical source registry. Reuse the existing reviewed-source normalizer, duplicate guard, and canonical publisher; extend the existing workflow only as needed for Domain 10. Do not create a new adapter or workflow.
+- **Branch preflight:** GKB HEAD at re-open `4016641d0fc47cf2547b177a501790e03a78b36d`; TestAccount source HEAD `e363ec2140384c580921d303db2f68f4a062b103`; SDK target remains `thetowersdk@0.14.1`, commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`. `main` remains untouched.
+- **Next actions:** reconcile the six MyTower card samples and Help interactions against the 32 SDK card templates and 106 mastery graph assertions; reconcile Tower Hub mastery costs, lab costs, Cells, card acquisition/slot economics, and page-version variants; stage source-specific claims with USER-PROVIDED or EXTERNAL-UNVERIFIED status; preserve Critical Chance and card-copy discrepancies as open conflicts; validate and verify persistence on GKB.
