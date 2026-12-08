@@ -1,0 +1,92 @@
+{
+  "claimId": "CLM-D13-MYTOWER-GAME-SPEED-IMMEDIATE-APPLICATION-001",
+  "domain": "perks",
+  "subject": "perk.increaseMaxGameSpeed.immediateApplication (MyTower Help source report)",
+  "claim": "The MyTower.app Perks Help page reports that taking Increase Max Game Speed immediately sets game speed to the new maximum, regardless of the speed previously selected. It also states that at a displayed speed of 5 or higher the game runs at 0.8 of the displayed value, so a displayed 6.25 runs at five times real time.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-12-08",
+  "provenance": [
+    {
+      "sourceType": "COMMUNITY",
+      "sourceName": "MyTower.app Help — Perks",
+      "sourceReference": "https://mytower.app/help/perks",
+      "sourceVersion": "MyTower.App TestAccount snapshot at commit 45c4992d5e696796e239b744304cb8472d8afba2; file blob 57bf1c2b7861efbb618a41a9a9b81625f58c4a1f; page publication date and game version not stated.",
+      "sdkPackage": null,
+      "sdkVersion": null,
+      "publicationDate": null,
+      "retrievedAt": "2026-12-08",
+      "evidence": "MyTower Help, Increase Max Game Speed: taking the perk sets game speed to the new maximum; displayed speeds of 5 or more run at 0.8 of the displayed value, so 6.25 plays at 5x real time.",
+      "limitations": [
+        "MyTower.app is an independent fan-made reference, not developer-official; this claim records its page statement, not independently verified game behavior.",
+        "The page publication date and applicable game version are not stated in the inspected snapshot.",
+        "The source snapshot is MyTower.App/Files/Perks.md on TestAccount; later page revisions are not inferred.",
+        "The page does not provide a version-matched timing capture or game-speed telemetry."
+      ]
+    }
+  ],
+  "relatedClaims": [
+    "CLM-D13-SDK-NOTE-004",
+    "CLM-D13-SDK-CAT-015",
+    "CLM-D13-SDK-CAT-037"
+  ],
+  "relationships": [],
+  "limitations": [
+    "Created from an explicitly reviewed external source evidence envelope.",
+    "Verification is scoped to the source and applicable version recorded here; later versions are not inferred.",
+    "MyTower.app is an independent fan-made reference, not developer-official; this claim records its page statement, not independently verified game behavior.",
+    "The page publication date and applicable game version are not stated in the inspected snapshot.",
+    "The source snapshot is MyTower.App/Files/Perks.md on TestAccount; later page revisions are not inferred.",
+    "The page does not provide a version-matched timing capture or game-speed telemetry."
+  ],
+  "sourceRecord": {
+    "sourceEvidenceEnvelope": {
+      "formatVersion": 1,
+      "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+      "source": {
+        "sourceType": "COMMUNITY",
+        "sourceName": "MyTower.app Help — Perks",
+        "sourceReference": "https://mytower.app/help/perks",
+        "sourceVersion": "MyTower.App TestAccount snapshot at commit 45c4992d5e696796e239b744304cb8472d8afba2; file blob 57bf1c2b7861efbb618a41a9a9b81625f58c4a1f; page publication date and game version not stated.",
+        "publicationDate": null,
+        "retrievedAt": "2026-12-08",
+        "evidence": "MyTower Help, Increase Max Game Speed: taking the perk sets game speed to the new maximum; displayed speeds of 5 or more run at 0.8 of the displayed value, so 6.25 plays at 5x real time.",
+        "limitations": [
+          "MyTower.app is an independent fan-made reference, not developer-official; this claim records its page statement, not independently verified game behavior.",
+          "The page publication date and applicable game version are not stated in the inspected snapshot.",
+          "The source snapshot is MyTower.App/Files/Perks.md on TestAccount; later page revisions are not inferred.",
+          "The page does not provide a version-matched timing capture or game-speed telemetry."
+        ]
+      }
+    },
+    "reviewDecision": {
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-08",
+      "note": "NEW_CANDIDATE — adds the immediate speed-setting behavior and displayed-versus-actual speed conversion to the existing SDK cap note.",
+      "canonical": {
+        "claimId": "CLM-D13-MYTOWER-GAME-SPEED-IMMEDIATE-APPLICATION-001",
+        "domain": "perks",
+        "subject": "perk.increaseMaxGameSpeed.immediateApplication (MyTower Help source report)",
+        "claim": "The MyTower.app Perks Help page reports that taking Increase Max Game Speed immediately sets game speed to the new maximum, regardless of the speed previously selected. It also states that at a displayed speed of 5 or higher the game runs at 0.8 of the displayed value, so a displayed 6.25 runs at five times real time.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "MyTower Help, Increase Max Game Speed: taking the perk sets game speed to the new maximum; displayed speeds of 5 or more run at 0.8 of the displayed value, so 6.25 plays at 5x real time.",
+        "relatedClaims": [
+          "CLM-D13-SDK-NOTE-004",
+          "CLM-D13-SDK-CAT-015",
+          "CLM-D13-SDK-CAT-037"
+        ],
+        "relationships": [],
+        "limitations": [
+          "MyTower.app is an independent fan-made reference, not developer-official; this claim records its page statement, not independently verified game behavior.",
+          "The page publication date and applicable game version are not stated in the inspected snapshot.",
+          "The source snapshot is MyTower.App/Files/Perks.md on TestAccount; later page revisions are not inferred.",
+          "The page does not provide a version-matched timing capture or game-speed telemetry."
+        ]
+      }
+    }
+  }
+}

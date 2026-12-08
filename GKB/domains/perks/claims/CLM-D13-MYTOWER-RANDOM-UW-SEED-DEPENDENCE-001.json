@@ -1,0 +1,90 @@
+{
+  "claimId": "CLM-D13-MYTOWER-RANDOM-UW-SEED-DEPENDENCE-001",
+  "domain": "perks",
+  "subject": "perk.randomUltimateWeapon.seedDependentSelection (MyTower Help source report)",
+  "claim": "The MyTower.app Perks Help page reports that the random Ultimate Weapon perk's weapon selection depends on the run seed, tier, and number of picks already made; passing on it and taking it at a later pick can therefore produce a different weapon.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-12-08",
+  "provenance": [
+    {
+      "sourceType": "COMMUNITY",
+      "sourceName": "MyTower.app Help — Perks",
+      "sourceReference": "https://mytower.app/help/perks",
+      "sourceVersion": "MyTower.App TestAccount snapshot at commit 45c4992d5e696796e239b744304cb8472d8afba2; file blob 57bf1c2b7861efbb618a41a9a9b81625f58c4a1f; page publication date and game version not stated.",
+      "sdkPackage": null,
+      "sdkVersion": null,
+      "publicationDate": null,
+      "retrievedAt": "2026-12-08",
+      "evidence": "MyTower Help, Unlock Random Ultimate Weapon: the draw depends on the run seed, tier and number of picks made; passing and taking it later can give a different weapon.",
+      "limitations": [
+        "MyTower.app is an independent fan-made reference, not developer-official; this claim records its page statement, not independently verified game behavior.",
+        "The page publication date and applicable game version are not stated in the inspected snapshot.",
+        "The source snapshot is MyTower.App/Files/Perks.md on TestAccount; later page revisions are not inferred.",
+        "The page does not provide the seed algorithm or a reproducible seed-to-weapon fixture."
+      ]
+    }
+  ],
+  "relatedClaims": [
+    "CLM-D13-SDK-NOTE-008",
+    "CLM-D13-SDK-NOTE-011"
+  ],
+  "relationships": [],
+  "limitations": [
+    "Created from an explicitly reviewed external source evidence envelope.",
+    "Verification is scoped to the source and applicable version recorded here; later versions are not inferred.",
+    "MyTower.app is an independent fan-made reference, not developer-official; this claim records its page statement, not independently verified game behavior.",
+    "The page publication date and applicable game version are not stated in the inspected snapshot.",
+    "The source snapshot is MyTower.App/Files/Perks.md on TestAccount; later page revisions are not inferred.",
+    "The page does not provide the seed algorithm or a reproducible seed-to-weapon fixture."
+  ],
+  "sourceRecord": {
+    "sourceEvidenceEnvelope": {
+      "formatVersion": 1,
+      "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+      "source": {
+        "sourceType": "COMMUNITY",
+        "sourceName": "MyTower.app Help — Perks",
+        "sourceReference": "https://mytower.app/help/perks",
+        "sourceVersion": "MyTower.App TestAccount snapshot at commit 45c4992d5e696796e239b744304cb8472d8afba2; file blob 57bf1c2b7861efbb618a41a9a9b81625f58c4a1f; page publication date and game version not stated.",
+        "publicationDate": null,
+        "retrievedAt": "2026-12-08",
+        "evidence": "MyTower Help, Unlock Random Ultimate Weapon: the draw depends on the run seed, tier and number of picks made; passing and taking it later can give a different weapon.",
+        "limitations": [
+          "MyTower.app is an independent fan-made reference, not developer-official; this claim records its page statement, not independently verified game behavior.",
+          "The page publication date and applicable game version are not stated in the inspected snapshot.",
+          "The source snapshot is MyTower.App/Files/Perks.md on TestAccount; later page revisions are not inferred.",
+          "The page does not provide the seed algorithm or a reproducible seed-to-weapon fixture."
+        ]
+      }
+    },
+    "reviewDecision": {
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-08",
+      "note": "NEW_CANDIDATE — adds the source's seed/tier/pick-count dependence beyond the existing SDK statement that a random unowned weapon is selected.",
+      "canonical": {
+        "claimId": "CLM-D13-MYTOWER-RANDOM-UW-SEED-DEPENDENCE-001",
+        "domain": "perks",
+        "subject": "perk.randomUltimateWeapon.seedDependentSelection (MyTower Help source report)",
+        "claim": "The MyTower.app Perks Help page reports that the random Ultimate Weapon perk's weapon selection depends on the run seed, tier, and number of picks already made; passing on it and taking it at a later pick can therefore produce a different weapon.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "MyTower Help, Unlock Random Ultimate Weapon: the draw depends on the run seed, tier and number of picks made; passing and taking it later can give a different weapon.",
+        "relatedClaims": [
+          "CLM-D13-SDK-NOTE-008",
+          "CLM-D13-SDK-NOTE-011"
+        ],
+        "relationships": [],
+        "limitations": [
+          "MyTower.app is an independent fan-made reference, not developer-official; this claim records its page statement, not independently verified game behavior.",
+          "The page publication date and applicable game version are not stated in the inspected snapshot.",
+          "The source snapshot is MyTower.App/Files/Perks.md on TestAccount; later page revisions are not inferred.",
+          "The page does not provide the seed algorithm or a reproducible seed-to-weapon fixture."
+        ]
+      }
+    }
+  }
+}

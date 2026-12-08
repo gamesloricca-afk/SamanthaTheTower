@@ -1,0 +1,98 @@
+{
+  "claimId": "CLM-D13-MYTOWER-PERK-AVAILABILITY-GATES-001",
+  "domain": "perks",
+  "subject": "perk.availability.weaponAndWorkshopGates (MyTower Help source report)",
+  "claim": "The MyTower.app Perks Help page reports that an Ultimate Weapon perk is offerable only when its weapon is owned; a weapon that is owned but switched off for the run still counts as owned. The random Ultimate Weapon perk is offered only while at least one of the ten Ultimate Weapons is unowned. Bounce Shot and Land Mine Damage perks also require their corresponding Workshop upgrades to be unlocked.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-12-08",
+  "provenance": [
+    {
+      "sourceType": "COMMUNITY",
+      "sourceName": "MyTower.app Help — Perks",
+      "sourceReference": "https://mytower.app/help/perks",
+      "sourceVersion": "MyTower.App TestAccount snapshot at commit 45c4992d5e696796e239b744304cb8472d8afba2; file blob 57bf1c2b7861efbb618a41a9a9b81625f58c4a1f; page publication date and game version not stated.",
+      "sdkPackage": null,
+      "sdkVersion": null,
+      "publicationDate": null,
+      "retrievedAt": "2026-12-08",
+      "evidence": "MyTower Help, Offers: UW perks require the affected weapon to be owned, including when switched off; random UW is excluded once all ten are owned; Bounce Shot and Land Mine Damage require their Workshop upgrades to be unlocked.",
+      "limitations": [
+        "MyTower.app is an independent fan-made reference, not developer-official; this claim records its page statement, not independently verified game behavior.",
+        "The page publication date and applicable game version are not stated in the inspected snapshot.",
+        "The source snapshot is MyTower.App/Files/Perks.md on TestAccount; later page revisions are not inferred.",
+        "The ten-UW count is also preserved as a separate open source conflict with the pinned SDK's nine-entry catalog."
+      ]
+    }
+  ],
+  "relatedClaims": [
+    "CLM-D13-SDK-NOTE-005",
+    "CLM-D13-SDK-NOTE-006",
+    "CLM-D13-SDK-NOTE-011",
+    "CLM-D13-SDK-CAT-011",
+    "CLM-D13-SDK-CAT-008",
+    "CLM-D13-MYTOWER-UW-PERK-COUNT-001"
+  ],
+  "relationships": [],
+  "limitations": [
+    "Created from an explicitly reviewed external source evidence envelope.",
+    "Verification is scoped to the source and applicable version recorded here; later versions are not inferred.",
+    "MyTower.app is an independent fan-made reference, not developer-official; this claim records its page statement, not independently verified game behavior.",
+    "The page publication date and applicable game version are not stated in the inspected snapshot.",
+    "The source snapshot is MyTower.App/Files/Perks.md on TestAccount; later page revisions are not inferred.",
+    "The ten-UW count is also preserved as a separate open source conflict with the pinned SDK's nine-entry catalog."
+  ],
+  "sourceRecord": {
+    "sourceEvidenceEnvelope": {
+      "formatVersion": 1,
+      "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+      "source": {
+        "sourceType": "COMMUNITY",
+        "sourceName": "MyTower.app Help — Perks",
+        "sourceReference": "https://mytower.app/help/perks",
+        "sourceVersion": "MyTower.App TestAccount snapshot at commit 45c4992d5e696796e239b744304cb8472d8afba2; file blob 57bf1c2b7861efbb618a41a9a9b81625f58c4a1f; page publication date and game version not stated.",
+        "publicationDate": null,
+        "retrievedAt": "2026-12-08",
+        "evidence": "MyTower Help, Offers: UW perks require the affected weapon to be owned, including when switched off; random UW is excluded once all ten are owned; Bounce Shot and Land Mine Damage require their Workshop upgrades to be unlocked.",
+        "limitations": [
+          "MyTower.app is an independent fan-made reference, not developer-official; this claim records its page statement, not independently verified game behavior.",
+          "The page publication date and applicable game version are not stated in the inspected snapshot.",
+          "The source snapshot is MyTower.App/Files/Perks.md on TestAccount; later page revisions are not inferred.",
+          "The ten-UW count is also preserved as a separate open source conflict with the pinned SDK's nine-entry catalog."
+        ]
+      }
+    },
+    "reviewDecision": {
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-08",
+      "note": "NEW_CANDIDATE — adds the owned-but-disabled distinction and Land Mine Damage Workshop gate to existing SDK UW availability notes.",
+      "canonical": {
+        "claimId": "CLM-D13-MYTOWER-PERK-AVAILABILITY-GATES-001",
+        "domain": "perks",
+        "subject": "perk.availability.weaponAndWorkshopGates (MyTower Help source report)",
+        "claim": "The MyTower.app Perks Help page reports that an Ultimate Weapon perk is offerable only when its weapon is owned; a weapon that is owned but switched off for the run still counts as owned. The random Ultimate Weapon perk is offered only while at least one of the ten Ultimate Weapons is unowned. Bounce Shot and Land Mine Damage perks also require their corresponding Workshop upgrades to be unlocked.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "MyTower Help, Offers: UW perks require the affected weapon to be owned, including when switched off; random UW is excluded once all ten are owned; Bounce Shot and Land Mine Damage require their Workshop upgrades to be unlocked.",
+        "relatedClaims": [
+          "CLM-D13-SDK-NOTE-005",
+          "CLM-D13-SDK-NOTE-006",
+          "CLM-D13-SDK-NOTE-011",
+          "CLM-D13-SDK-CAT-011",
+          "CLM-D13-SDK-CAT-008",
+          "CLM-D13-MYTOWER-UW-PERK-COUNT-001"
+        ],
+        "relationships": [],
+        "limitations": [
+          "MyTower.app is an independent fan-made reference, not developer-official; this claim records its page statement, not independently verified game behavior.",
+          "The page publication date and applicable game version are not stated in the inspected snapshot.",
+          "The source snapshot is MyTower.App/Files/Perks.md on TestAccount; later page revisions are not inferred.",
+          "The ten-UW count is also preserved as a separate open source conflict with the pinned SDK's nine-entry catalog."
+        ]
+      }
+    }
+  }
+}

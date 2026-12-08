@@ -1,0 +1,94 @@
+{
+  "claimId": "CLM-D13-MYTOWER-FIRST-PERK-CHOICE-SKIP-CONDITIONS-001",
+  "domain": "perks",
+  "subject": "perk.firstPerkChoice.skipConditions (MyTower Help source report)",
+  "claim": "The MyTower.app Perks Help page reports that a First Perk Choice slot is skipped when the selected perk is Unlock Random Ultimate Weapon and all ten Ultimate Weapons are already owned, or when the selected perk is Defense Percent and total Defense Percent is already at least 98%. In either case the first option is drawn normally instead.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-12-08",
+  "provenance": [
+    {
+      "sourceType": "COMMUNITY",
+      "sourceName": "MyTower.app Help — Perks",
+      "sourceReference": "https://mytower.app/help/perks",
+      "sourceVersion": "MyTower.App TestAccount snapshot at commit 45c4992d5e696796e239b744304cb8472d8afba2; file blob 57bf1c2b7861efbb618a41a9a9b81625f58c4a1f; page publication date and game version not stated.",
+      "sdkPackage": null,
+      "sdkVersion": null,
+      "publicationDate": null,
+      "retrievedAt": "2026-12-08",
+      "evidence": "MyTower Help, First Perk Choice: a slot is skipped for Unlock Random Ultimate Weapon when all ten weapons are owned, or for Defense Percent when total Defense Percent is 98% or more.",
+      "limitations": [
+        "MyTower.app is an independent fan-made reference, not developer-official; this claim records its page statement, not independently verified game behavior.",
+        "The page publication date and applicable game version are not stated in the inspected snapshot.",
+        "The source snapshot is MyTower.App/Files/Perks.md on TestAccount; later page revisions are not inferred.",
+        "The page does not provide a version-matched runtime trace of these slot-skipping cases."
+      ]
+    }
+  ],
+  "relatedClaims": [
+    "CLM-D13-MYTOWER-BANS-FIRST-CHOICE-INTERACTION-001",
+    "CLM-D13-MYTOWER-DEFENSE-PERCENT-OFFER-CAP-001",
+    "CLM-D13-SDK-CAT-045",
+    "CLM-D13-SDK-CAT-047"
+  ],
+  "relationships": [],
+  "limitations": [
+    "Created from an explicitly reviewed external source evidence envelope.",
+    "Verification is scoped to the source and applicable version recorded here; later versions are not inferred.",
+    "MyTower.app is an independent fan-made reference, not developer-official; this claim records its page statement, not independently verified game behavior.",
+    "The page publication date and applicable game version are not stated in the inspected snapshot.",
+    "The source snapshot is MyTower.App/Files/Perks.md on TestAccount; later page revisions are not inferred.",
+    "The page does not provide a version-matched runtime trace of these slot-skipping cases."
+  ],
+  "sourceRecord": {
+    "sourceEvidenceEnvelope": {
+      "formatVersion": 1,
+      "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+      "source": {
+        "sourceType": "COMMUNITY",
+        "sourceName": "MyTower.app Help — Perks",
+        "sourceReference": "https://mytower.app/help/perks",
+        "sourceVersion": "MyTower.App TestAccount snapshot at commit 45c4992d5e696796e239b744304cb8472d8afba2; file blob 57bf1c2b7861efbb618a41a9a9b81625f58c4a1f; page publication date and game version not stated.",
+        "publicationDate": null,
+        "retrievedAt": "2026-12-08",
+        "evidence": "MyTower Help, First Perk Choice: a slot is skipped for Unlock Random Ultimate Weapon when all ten weapons are owned, or for Defense Percent when total Defense Percent is 98% or more.",
+        "limitations": [
+          "MyTower.app is an independent fan-made reference, not developer-official; this claim records its page statement, not independently verified game behavior.",
+          "The page publication date and applicable game version are not stated in the inspected snapshot.",
+          "The source snapshot is MyTower.App/Files/Perks.md on TestAccount; later page revisions are not inferred.",
+          "The page does not provide a version-matched runtime trace of these slot-skipping cases."
+        ]
+      }
+    },
+    "reviewDecision": {
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-08",
+      "note": "NEW_CANDIDATE — adds the remaining First Perk Choice skip conditions not included in the first MyTower batch.",
+      "canonical": {
+        "claimId": "CLM-D13-MYTOWER-FIRST-PERK-CHOICE-SKIP-CONDITIONS-001",
+        "domain": "perks",
+        "subject": "perk.firstPerkChoice.skipConditions (MyTower Help source report)",
+        "claim": "The MyTower.app Perks Help page reports that a First Perk Choice slot is skipped when the selected perk is Unlock Random Ultimate Weapon and all ten Ultimate Weapons are already owned, or when the selected perk is Defense Percent and total Defense Percent is already at least 98%. In either case the first option is drawn normally instead.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "MyTower Help, First Perk Choice: a slot is skipped for Unlock Random Ultimate Weapon when all ten weapons are owned, or for Defense Percent when total Defense Percent is 98% or more.",
+        "relatedClaims": [
+          "CLM-D13-MYTOWER-BANS-FIRST-CHOICE-INTERACTION-001",
+          "CLM-D13-MYTOWER-DEFENSE-PERCENT-OFFER-CAP-001",
+          "CLM-D13-SDK-CAT-045",
+          "CLM-D13-SDK-CAT-047"
+        ],
+        "relationships": [],
+        "limitations": [
+          "MyTower.app is an independent fan-made reference, not developer-official; this claim records its page statement, not independently verified game behavior.",
+          "The page publication date and applicable game version are not stated in the inspected snapshot.",
+          "The source snapshot is MyTower.App/Files/Perks.md on TestAccount; later page revisions are not inferred.",
+          "The page does not provide a version-matched runtime trace of these slot-skipping cases."
+        ]
+      }
+    }
+  }
+}
