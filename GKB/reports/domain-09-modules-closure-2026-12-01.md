@@ -104,3 +104,44 @@ The D01 active review queue remains restored exactly from its archive: 42 decisi
 ## Next priority
 
 D09 has been reviewed, populated where supported, validated, and its remaining gaps are documented. Proceed to Domain 10 Cards and Masteries. Keep the D09 merge-model and unique-catalog discrepancies open for future independent evidence.
+
+
+## Closure refresh — 2026-12-08
+
+<badge> CLOSED WITH DOCUMENTED GAPS </badge>
+
+The Domain 09 re-review is complete. The domain is closed with unresolved source positions preserved; no conflict has been silently resolved and no unsupported value has been marked VERIFIED.
+
+### Canonical persistence
+
+- Modules claim files: **328** (264 at the prior closure; net +64 since that checkpoint).
+- Composition: SDK 253, GRE 10, MyTower 48, Towerstats 10, Tower Hub 4, TowerLoop 1, legacy records 2.
+- Four Towerstats unique-effect claims were published in batch `d09-towerstats-unique-effects-2026-12-08`.
+- Four Tower Hub source claims were published across three reviewed-source batches:
+  - `CLM-D09-TOWERHUB-MODULE-SLOT-LEVELS-001`
+  - `CLM-D09-TOWERHUB-MODULE-MERGE-RARITY-CEILINGS-001`
+  - `CLM-D09-TOWERHUB-MODULE-MERGE-MATERIAL-ICONS-001`
+  - `CLM-D09-TOWERHUB-MODULE-UNMERGE-RESULTS-001`
+- All four Tower Hub claims remain `EXTERNAL-UNVERIFIED`; no game version or live-game verification is inferred.
+
+### Completed reconciliations
+
+- Towerstats unique effects: 27 rows compared; 25 semantically align, two source differences remain open (Orbital Augment and Galaxy Compressor); Tactical Barrage is not listed by Towerstats; Black Hole Digestor has a scope omission.
+- Towerstats substats: all 73 rows mapped to 73 SDK value definitions (one Poison Swamp label alias); 17 rows contain numeric text differences, two availability differences, 11 unit-representation differences, and 33 formatting differences. Counts overlap; no percentage-to-multiplier conversion was performed.
+- Substat identifiers: 74/74 GRE identifiers map to SDK enum names; 72 main-chart rows, one Death Wave Quantity data-only definition, and one Spotlight Quantity enum-only identifier without a value definition.
+- Tower Hub substats: 40 of 73 rows visible in retrieved text; 33 remain NOT OBSERVED. Search-indexed and open-page extracts report different verification dates; both are preserved.
+- Unique-catalog history: current SDK main is still the pinned 0.14.1 commit, but the original import's exact retrieval commit and date remain unproven.
+
+### Validation
+
+- Reviewed-source publisher runs: 48093341413 (4 created), 48098040749 (1), 48098756796 (2), 48099335441 (1); all SUCCESS.
+- Final publisher run: `48099335441`; `npm run validate:gkb` PASSED; canonical integrity audit PASSED_WITH_WARNINGS (0 errors, 7,661 warnings); full test suite 49 passed, 0 failed.
+- GKB PR Regression and Origin/SDK Compatibility also passed on the final pre-unmerge review head; the final unmerge publisher subsequently ran the complete GKB validator and test suite.
+
+### Open conflicts and remaining gaps
+
+Eight source conflicts remain OPEN: slot-8 level 241/242; module merge cost schedule; Towerstats unique-effect coverage; Orbital Augment damage basis; Galaxy Compressor Poison Swamp exclusion; and Cannon, Armor, and Core substat cross-source differences. The 33 unexposed Tower Hub rows, Spotlight Quantity missing value definition, historical catalog retrieval provenance, and Tower Hub page verification-date variance remain documented gaps. The Tower Hub Module Labs page's Unmerge Module lab unlock statement is a Research Domain 08 backfill candidate, not imported into Domain 09.
+
+### Next domain
+
+Domain 09 is closed with these gaps preserved. **Proceed to Domain 10 — Cards and Masteries.** No changes were made to `main`.
