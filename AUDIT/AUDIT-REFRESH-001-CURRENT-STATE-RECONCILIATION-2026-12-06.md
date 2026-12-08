@@ -312,3 +312,10 @@ Validation evidence: SJI run 48132082594 **14/14 PASS**. SDE latest run must be 
 ### 14.1 Final validation result — 2026-12-09
 
 SJI run 48132082594 passed **14/14** on HEAD 5a7e4323ad72b9824a5c505ec5a42cd71e346e7a. SDE run 48133243973 passed **62/62** on HEAD c5f8686c05602ab1df5dfd20847b4fc8085cef0a. The SDE cross-branch test confirms the SJI ten-run CPH fact reaches the Lab purchase assessment and that the ≥10× threshold selects a lower-ratio priced alternative. An unverified GKB price remains provisional and does not pass wallet affordability. This is synthetic CI validation, not live account acceptance.
+
+
+### 14.2 BattleHistory recency and latest-head CI
+
+The pinned TowerSDK BattleHistory reader exposes the live list but does not document its ordering. The SJI purchase CPH window now sorts by actual per-run battleDate when complete; it does not use import time as a substitute. Without complete run dates, the output marks ordering as source_order_unverified.
+
+Latest validation: SJI HEAD 320675bd8e167c38f10211a5ebaf5013e7cb7146 — run 48134058668 **14/14 PASS**. SDE HEAD 819ae48c55554b23c907ba6f7fd0fb28bb244f39 — rerun 48133792482 **62/62 PASS**; log confirms exact SJI HEAD checkout 320675bd8e167c38f10211a5ebaf5013e7cb7146. Synthetic module acceptance only; live account and full runtime remain open.
