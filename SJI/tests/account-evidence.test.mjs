@@ -1,6 +1,6 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { extractMappedFacts, reconcileDeclaredValue, reconcileCfDuration, adaptTheTowerSdkOfficialExport } from "../src/account-evidence.mjs";
+import { extractMappedFacts, reconcileDeclaredValue, reconcileCfDuration, adaptTheTowerSdkOfficialExport, buildDecisionAccountContext } from "../src/account-evidence.mjs";
 import { calculateFarmingEconomy } from "../src/farming-economy.mjs";
 
 test("mapped extraction preserves zero, null, missing, and original unknown fields", () => {
@@ -128,6 +128,11 @@ test("official TowerSDK export adapter maps exact BattleHistory fields and exclu
   assert.equal(economy.historical.sampleCount,3);
   assert.equal(economy.historical.median,1500);
   assert.equal(economy.historical.excludedRunCount,1);
+  const accountContext = buildDecisionAccountContext(adapted,economy);
+  assert.equal(accountContext.owner,"SJI");
+  assert.equal(accountContext.status,"partial");
+  assert.equal(accountContext.facts.find(x=>x.field==="coins_per_hour").value,1500);
+  assert.equal(accountContext.facts.find(x=>x.field==="reservedCoins").state,"missing");
 });
 
 test("official export adapter fails closed when serialized BattleHistory size is absent", () => {
