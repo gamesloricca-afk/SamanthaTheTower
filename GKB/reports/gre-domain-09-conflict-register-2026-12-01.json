@@ -19,7 +19,8 @@
       "status": "OPEN",
       "canonicalClaims": [
         "CLM-D09-SDK-001",
-        "CLM-D09-SDK-002"
+        "CLM-D09-SDK-002",
+        "CLM-D09-TOWERSTATS-SLOT8-001"
       ],
       "subject": "Module sub-effect slot 8 unlock level",
       "positions": [
@@ -32,9 +33,19 @@
           "claimId": "CLM-D09-SDK-002",
           "source": "TheTowerSDK 0.14.1 community-guide position",
           "value": 242
+        },
+        {
+          "claimId": "CLM-D09-TOWERSTATS-SLOT8-001",
+          "source": "Towerstats module guide, updated 2026-11-19",
+          "value": 241,
+          "detail": "Towerstats reports the eighth slot unlocks at level 241 and requires Ancestral 3 stars. Its text also lists 201 and 241 thresholds, while its rarity table shows six slots for starred Ancestral modules; preserve this internal presentation detail."
         }
       ],
-      "resolution": "No winner selected. Preserve both canonical claims and their original provenance."
+      "resolution": "OPEN — preserve three source positions: pinned SDK code/reference model 241, pinned SDK community-guide table 242, and Towerstats 241. Towerstats provides a third community-source position supporting 241, but the page has an internal presentation inconsistency and does not independently verify live-game behavior. No winner is selected.",
+      "evidence": [
+        "Towerstats' 2026-11-19 module guide reports slot 8 at level 241 and says the level-241 unlock requires Ancestral 3 stars. Source claim: CLM-D09-TOWERSTATS-SLOT8-001; URL: https://towerstats.org/guide/modules/.",
+        "Towerstats' own page has a presentation inconsistency: its text lists thresholds 201 and 241, while the rarity table shows six slots for starred Ancestral modules. Preserve the source's statement and its internal limitation separately."
+      ]
     },
     {
       "conflictId": "CNF-D09-MODULE-MERGE-MODEL",
