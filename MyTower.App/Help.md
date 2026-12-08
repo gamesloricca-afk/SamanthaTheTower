@@ -486,14 +486,14 @@ The user supplied the following exact MyTower Help URLs for this copy task. Each
 | Help index | https://mytower.app/help | Direct page reader inaccessible; no rendered article list returned | NOT COPIED; catalogue remains unknown |
 | Ultimate Weapons | https://mytower.app/help/ultimate-weapons | Indexed article text available; existing notes rechecked against it | Existing notes retained; recheck complete |
 | Perks | https://mytower.app/help/perks | Direct page reader inaccessible; exact route known from user | NOT COPIED; content not available |
-| Enemies and Waves | https://mytower.app/help/enemies-and-waves | Direct page reader inaccessible; exact route known from user | NOT COPIED; content not available |
-| Tower Stats | https://mytower.app/help/tower-stats | Direct page reader inaccessible; exact route known from user | NOT COPIED; content not available |
+| Enemies and Waves | https://mytower.app/help/enemies-and-waves | Live reader inaccessible; owner-provided article text received 2026-12-08 | Detailed structured summary captured below; not a direct live-page capture |
+| Tower Stats | https://mytower.app/help/tower-stats | Live reader inaccessible; owner-provided article text received 2026-12-08 | Detailed structured summary captured below; not a direct live-page capture |
 | Builds | https://mytower.app/help/builds | Direct page reader inaccessible; exact route known from user | NOT COPIED; content not available |
 | Glossary | https://mytower.app/help/glossary | Direct page reader inaccessible; exact route known from user | NOT COPIED; content not available |
 
 No article contents, headings, definitions, or mechanics have been inferred for inaccessible pages. The five identified child routes are now tracked explicitly so they are not lost as generic “unknown Help pages.” The public reader's failure is an access limitation, not evidence that the pages are empty or absent. These URLs are user-supplied source references; only Ultimate Weapons has readable article content in this inspection pass.
 
-**Next action:** obtain readable rendered content for Perks, Enemies and Waves, Tower Stats, Builds, Glossary, and the Help index, then transcribe each into the appropriate existing topic file and update this coverage table. Preserve MyTower's attribution/linkback and keep all statements classified as third-party documentation unless independently verified.
+**Next action:** obtain readable rendered content for remaining gaps such as Builds and the Help index. Enemies and Waves and Tower Stats owner-provided article text has since been summarized in the sections below; neither summary is a direct live-page capture. Preserve MyTower's attribution/linkback and keep all statements classified as third-party documentation unless independently verified.
 
 
 ## Internal-link inventory — Ultimate Weapons article — 2026-12-05
@@ -1477,7 +1477,7 @@ The source describes two testing tools:
 **Provenance:** the full text was supplied by the repository owner on 2026-12-08 and is attributed to https://mytower.app/help/perks. The live page was not independently retrieved in this update. Treat this section as **USER-PROVIDED / EXTERNAL-UNVERIFIED**, not a direct MyTower page capture or independent gameplay verification. No SDK/Tower Hub values were substituted, no missing values were inferred, and no canonical GKB claim was created or published.
 
 
-## Enemies and Waves — owner-provided Help transcription — 2026-12-08
+## Enemies and Waves — detailed owner-provided Help summary — 2026-12-08
 
 Source page: https://mytower.app/help/enemies-and-waves
 
@@ -1523,7 +1523,7 @@ Simulator workflow: choose tier/league and Start At a later wave; inspect Wave t
 Provenance: full article text and numeric statements were supplied by the repository owner on 2026-12-08 and attributed to https://mytower.app/help/enemies-and-waves. The live page was not independently retrieved. USER-PROVIDED / EXTERNAL-UNVERIFIED; game-version applicability is unknown. No missing values were inferred.
 
 
-## Tower Stats — full owner-provided Help transcription — 2026-12-08
+## Tower Stats — detailed owner-provided Help summary — 2026-12-08
 
 Source page: https://mytower.app/help/tower-stats
 
