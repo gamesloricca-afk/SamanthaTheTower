@@ -1589,3 +1589,12 @@ GKB advanced after code validation from `57a701bf033b2415392667cbcad79c7e48f5ffd
 - Existing GKB claim/report artifacts were updated; no new branch/folder was created.
 
 **Project boundary remains unchanged:** GKB-D01 is closed, while the wider Samantha end-to-end acceptance remains OPEN and Samantha remains NOT OPERATIONAL.
+
+
+### Latest recency correction and CI — 2026-12-09
+
+- Do not assume TowerSDK BattleHistory array order is chronological; pinned reader does not document ordering.
+- SJI sorts by actual battleDate when every eligible farming run has a valid timestamp; otherwise emits source_order_unverified. Snapshot/import time is not treated as run time.
+- SJI HEAD 320675bd8e167c38f10211a5ebaf5013e7cb7146: 14/14 PASS, run 48134058668.
+- SDE HEAD 819ae48c55554b23c907ba6f7fd0fb28bb244f39: 62/62 PASS, rerun 48133792482; workflow log confirms exact SJI HEAD checkout.
+- Live player export and Samantha end-to-end acceptance remain open. Samantha remains NOT OPERATIONAL.
