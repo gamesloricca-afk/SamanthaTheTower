@@ -407,7 +407,8 @@ export function buildDecisionAccountContext(adaptedExport, farmingEconomy) {
       : null,
     statistic: "arithmetic_mean",
     sampleCount: recent10?.sampleCount ?? 0,
-    runIds: recent10?.runIds ?? []
+    runIds: recent10?.runIds ?? [],
+    ordering: recent10?.ordering ?? "unavailable"
   });
   facts.push({
     field: "coins_per_hour",
