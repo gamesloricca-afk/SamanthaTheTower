@@ -20,7 +20,8 @@
       "canonicalClaims": [
         "CLM-D09-SDK-001",
         "CLM-D09-SDK-002",
-        "CLM-D09-TOWERSTATS-SLOT8-001"
+        "CLM-D09-TOWERSTATS-SLOT8-001",
+        "CLM-D09-TOWERHUB-MODULE-SLOT-LEVELS-001"
       ],
       "subject": "Module sub-effect slot 8 unlock level",
       "positions": [
@@ -39,12 +40,20 @@
           "source": "Towerstats module guide, updated 2026-11-19",
           "value": 241,
           "detail": "Towerstats reports the eighth slot unlocks at level 241 and requires Ancestral 3 stars. Its text also lists 201 and 241 thresholds, while its rarity table shows six slots for starred Ancestral modules; preserve this internal presentation detail."
+        },
+        {
+          "claimId": "CLM-D09-TOWERHUB-MODULE-SLOT-LEVELS-001",
+          "source": "Tower Hub Modules page; search-indexed page text last verified 2026-10-28",
+          "value": 241,
+          "slotIndexExplicit": false,
+          "detail": "Tower Hub lists additional sub-module effect slot unlock levels 41, 101, 141, 161, 201, and 241. The retrieved statement does not explicitly number the slot associated with each threshold; retain 241 as a listed unlock level, not a direct slot-8 assertion."
         }
       ],
-      "resolution": "OPEN — preserve three source positions: pinned SDK code/reference model 241, pinned SDK community-guide table 242, and Towerstats 241. Towerstats provides a third community-source position supporting 241, but the page has an internal presentation inconsistency and does not independently verify live-game behavior. No winner is selected.",
+      "resolution": "OPEN — preserve four source positions without selecting a winner: pinned SDK code/reference model states 241; pinned SDK community-guide table states 242; Towerstats states slot 8 is 241 (with its own presentation inconsistency); Tower Hub lists 241 among additional slot unlock thresholds but does not explicitly identify the slot number. No live-game capture or version-matched in-game test resolves the SDK's internal 241/242 difference.",
       "evidence": [
         "Towerstats' 2026-11-19 module guide reports slot 8 at level 241 and says the level-241 unlock requires Ancestral 3 stars. Source claim: CLM-D09-TOWERSTATS-SLOT8-001; URL: https://towerstats.org/guide/modules/.",
-        "Towerstats' own page has a presentation inconsistency: its text lists thresholds 201 and 241, while the rarity table shows six slots for starred Ancestral modules. Preserve the source's statement and its internal limitation separately."
+        "Towerstats' own page has a presentation inconsistency: its text lists thresholds 201 and 241, while the rarity table shows six slots for starred Ancestral modules. Preserve the source's statement and its internal limitation separately.",
+        "Tower Hub Modules page source claim CLM-D09-TOWERHUB-MODULE-SLOT-LEVELS-001, retrieved 2026-12-08; source URL https://www.tower-hub.com/wiki/module/modules. It lists additional slot unlock levels through 241 but does not explicitly number the slot in the retrieved text."
       ]
     },
     {
@@ -1145,5 +1154,22 @@
       }
     ],
     "interpretation": "The 73 Towerstats rows map to 73 SDK value definitions when the documented Poison Swamp chart-label alias is retained. This does not validate either source against live gameplay. Formatting-only differences are kept as source presentation; percentage/x or meter/percent scale differences are not converted. Same-unit numeric and availability differences remain open. The SDK Death Wave Quantity definition is separate from its published display chart."
+  },
+  "towerHubSlotUnlockEvidence": {
+    "canonicalClaimId": "CLM-D09-TOWERHUB-MODULE-SLOT-LEVELS-001",
+    "sourceReference": "https://www.tower-hub.com/wiki/module/modules",
+    "pageLastVerified": "2026-10-28",
+    "retrievedAt": "2026-12-08",
+    "reportedLevels": [
+      41,
+      101,
+      141,
+      161,
+      201,
+      241
+    ],
+    "explicitSlotNumbering": false,
+    "verificationStatus": "EXTERNAL-UNVERIFIED",
+    "note": "The source supports a list of additional unlock thresholds; do not infer a specific slot index from the retrieved text."
   }
 }
