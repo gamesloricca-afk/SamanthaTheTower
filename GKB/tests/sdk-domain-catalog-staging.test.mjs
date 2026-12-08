@@ -19,7 +19,10 @@ const inputCatalogs = [
   { domain: 'Perks', exportName: 'PERK_LABS', sourceRef: 'thetowersdk/data#PERK_LABS', records: [{ id: 'perk.lab.synthetic', name: 'Synthetic Perk Lab' }] },
   { domain: 'Perks', exportName: 'PERK_CHOICE_FACTS', sourceRef: 'thetowersdk/data#PERK_CHOICE_FACTS', records: ['Synthetic choice fact'] },
   { domain: 'Perks', exportName: 'STANDARD_PERK_MATH_FACTS', sourceRef: 'thetowersdk/data#STANDARD_PERK_MATH_FACTS', records: ['Synthetic formula fact'] },
-  { domain: 'Perks', exportName: 'RANDOM_UW_PERK_STATS', sourceRef: 'thetowersdk/data#RANDOM_UW_PERK_STATS', records: [{ weapon: 'Synthetic UW', stoneValue: 1 }] }
+  { domain: 'Perks', exportName: 'RANDOM_UW_PERK_STATS', sourceRef: 'thetowersdk/data#RANDOM_UW_PERK_STATS', records: [{ weapon: 'Synthetic UW', stoneValue: 1 }] },
+  { domain: 'Vault', exportName: 'VAULT_V29_POWER', sourceRef: 'thetowersdk/data#VAULT_V29_POWER', records: [{"categories":[{"name":"Attack","unlockCost":25,"autoUnlocked":false}],"upgrades":[{"category":"Attack","name":"Damage","vaultId":1,"levelCosts":[10,20],"status":null}]}] },
+  { domain: 'Vault', exportName: 'VAULT_V29_HARMONY', sourceRef: 'thetowersdk/data#VAULT_V29_HARMONY', records: [{"categories":[{"name":"Gameplay","unlockCost":0,"autoUnlocked":true}],"upgrades":[{"category":"Gameplay","name":"Damage Cap Slider","vaultId":1020,"levelCosts":[25],"status":null}]}] },
+  { domain: 'Vault', exportName: 'VAULT_V29_ENEMY', sourceRef: 'thetowersdk/data#VAULT_V29_ENEMY', records: [{"categories":[{"name":"Simple","unlockCost":0,"autoUnlocked":true}],"upgrades":[{"category":"Simple","vaultId":3000,"enemy":"Basic","stat":"Attack (-1%)","levelCosts":[25,26,28],"status":null}]}] }
 ];
 
 const result = buildSdkDomainCatalogStaging({
@@ -36,8 +39,8 @@ assert.equal(result.schemaVersion, '1.0.0');
 assert.equal(result.source.sdkVersion, '0.14.1');
 assert.equal(result.source.sdkGameVersion, 'v28.3.0');
 assert.equal(result.source.verificationStatus, 'EXTERNAL-UNVERIFIED');
-assert.equal(result.catalogs.length, 8);
-assert.deepEqual(result.catalogs.map(item => item.recordCount), [2, 1, 1, 1, 1, 1, 1, 1]);
+assert.equal(result.catalogs.length, 11);
+assert.deepEqual(result.catalogs.map(item => item.recordCount), [2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]);
 assert.deepEqual(result.catalogs[0].records[0].rawRecord, source);
 assert.deepEqual(result.catalogs[0].records[0].rawRecord.unknownField, ['keep', 7]);
 assert.equal(result.catalogs[0].records[0].rawRecord.levels[0].extra.preserve, true);
@@ -50,6 +53,12 @@ assert.equal(result.catalogs[4].records[0].rawRecord.name, 'Synthetic Perk Lab')
 assert.equal(result.catalogs[5].records[0].rawRecord, 'Synthetic choice fact');
 assert.equal(result.catalogs[6].records[0].rawRecord, 'Synthetic formula fact');
 assert.equal(result.catalogs[7].records[0].rawRecord.weapon, 'Synthetic UW');
+assert.equal(result.catalogs[8].exportName, 'VAULT_V29_POWER');
+assert.deepEqual(result.catalogs[8].records[0].rawRecord, {"categories":[{"name":"Attack","unlockCost":25,"autoUnlocked":false}],"upgrades":[{"category":"Attack","name":"Damage","vaultId":1,"levelCosts":[10,20],"status":null}]});
+assert.equal(result.catalogs[9].exportName, 'VAULT_V29_HARMONY');
+assert.deepEqual(result.catalogs[9].records[0].rawRecord, {"categories":[{"name":"Gameplay","unlockCost":0,"autoUnlocked":true}],"upgrades":[{"category":"Gameplay","name":"Damage Cap Slider","vaultId":1020,"levelCosts":[25],"status":null}]});
+assert.equal(result.catalogs[10].exportName, 'VAULT_V29_ENEMY');
+assert.deepEqual(result.catalogs[10].records[0].rawRecord, {"categories":[{"name":"Simple","unlockCost":0,"autoUnlocked":true}],"upgrades":[{"category":"Simple","vaultId":3000,"enemy":"Basic","stat":"Attack (-1%)","levelCosts":[25,26,28],"status":null}]});
 assert.equal(result.policy.rawRecordsPreserved, true);
 assert.equal(result.policy.sourceOrderPreserved, true);
 assert.equal(result.policy.unknownFieldsPreserved, true);
