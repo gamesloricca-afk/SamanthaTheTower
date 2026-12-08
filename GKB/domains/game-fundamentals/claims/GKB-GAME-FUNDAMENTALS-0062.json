@@ -2,41 +2,69 @@
   "claimId": "GKB-GAME-FUNDAMENTALS-0062",
   "domain": "game-fundamentals",
   "subject": "economy.coins.bonus-enhancement-unlock-and-cap",
-  "claim": "Tower Hub reports that Coin Bonus enhancement unlocks after 50 billion Coins have been spent on Utility enhancements; it adds x1 on unlock and 0.01x per level, up to level 200 for a 3x bonus.",
+  "claim": "Tower Hub reports that Coin Bonus enhancement unlocks after 50 billion Coins have been spent on Utility enhancements; it adds x1 on unlock and 0.01x per level, up to level 300 for a 4x bonus.",
   "classification": "OBJECTIVE",
   "verificationStatus": "EXTERNAL-UNVERIFIED",
   "applicableGameVersion": null,
-  "lastReviewedAt": "2026-11-30",
+  "lastReviewedAt": "2026-12-09",
   "provenance": [
     {
       "sourceType": "COMMUNITY",
-      "sourceName": "Tower Hub",
+      "sourceName": "Tower Hub — Currency",
       "sourceId": "tower-hub",
       "sourceReference": "https://www.tower-hub.com/wiki/currency/currency",
       "sourceVersion": null,
       "sdkPackage": null,
       "sdkVersion": null,
       "publicationDate": null,
-      "retrievedAt": "2026-11-30",
-      "evidence": "Line 73 states the unlock threshold, per-level increase, and cap. Line 73 of the Currency page. The page is marked last verified 2026-07-29.",
+      "retrievedAt": "2026-12-09",
+      "evidence": "Current Coins overview states 50B Utility spend unlock, x1 unlock increment, +0.01x per level, maximum level 300 / 4x.",
       "limitations": [
-        "Tower Hub is an unofficial community project, not a developer-official source.",
-        "The page does not specify an applicable game release version.",
-        "This is a source-attributed report and has not been independently verified in the live game."
+        "Community/source documentation; no independent in-game verification performed."
+      ]
+    },
+    {
+      "sourceType": "COMMUNITY",
+      "sourceName": "Tower Hub — Utility Enhancements",
+      "sourceId": "tower-hub",
+      "sourceReference": "https://www.tower-hub.com/wiki/workshop/workshop-enhancement-utility",
+      "sourceVersion": null,
+      "sdkPackage": null,
+      "sdkVersion": null,
+      "publicationDate": null,
+      "retrievedAt": "2026-12-09",
+      "evidence": "Current Utility Enhancements section independently states Coin Bonus caps at level 300 / 4x.",
+      "limitations": [
+        "Community/source documentation; no independent in-game verification performed."
+      ]
+    },
+    {
+      "sourceType": "COMMUNITY",
+      "sourceName": "Tower Hub — Coins Per Kill Bonus",
+      "sourceId": "tower-hub",
+      "sourceReference": "https://www.tower-hub.com/wiki/workshop/coins-per-kill-bonus",
+      "sourceVersion": null,
+      "sdkPackage": null,
+      "sdkVersion": null,
+      "publicationDate": null,
+      "retrievedAt": "2026-12-09",
+      "evidence": "Current Coins Per Kill Bonus page independently states 50B Utility spend unlock, x1 unlock, +0.01x per level, maximum level 300 / 4x.",
+      "limitations": [
+        "Community/source documentation; no independent in-game verification performed."
       ]
     }
   ],
   "relatedClaims": [],
   "relationships": [],
   "limitations": [
-    "Applicable game version is unknown.",
-    "Retain as an attributed external report; do not promote to VERIFIED without independent evidence."
+    "Applicable game release version is not specified by the cited pages.",
+    "This record is an externally sourced claim. GKB does not have an independent game-truth verifier; retain EXTERNAL-UNVERIFIED."
   ],
   "sourceRecord": {
     "intake": "MANUAL_SOURCE_REVIEW",
-    "reviewedAt": "2026-11-30",
-    "reviewDecision": "ACCEPT_AS_EXTERNAL_UNVERIFIED",
+    "reviewedAt": "2026-12-09",
+    "reviewDecision": "REVALIDATED_CURRENT_SOURCE_TEXT",
     "reviewer": "Samantha GKB",
-    "note": "Atomic claim extracted from the cited Currency overview. No verification-status promotion."
+    "note": "Corrected stale level-200 / 3x statement to current Tower Hub level-300 / 4x after cross-checking Currency, Utility Enhancements, and Coins Per Kill Bonus pages. Verification remains EXTERNAL-UNVERIFIED."
   }
 }
