@@ -253,3 +253,18 @@ The previously recorded **NOT OPERATIONAL** disposition remains in force. Owner-
 - No live player attachment, full account report, end-to-end Samantha runtime, or production readiness test was executed.
 
 **Disposition:** Module-level improvements PARTIALLY VERIFIED; integrated account-analysis acceptance OPEN; Samantha remains **NOT OPERATIONAL**.
+
+
+## 11. 2026-12-09 — TowerSDK adapter and CF same-snapshot regression
+
+| Component | Implementation result | Validation | Current blocker |
+|---|---|---|---|
+| SJI | Pinned official-export parsed-root adapter; exact BattleHistory aliases; live list size guard; raw snapshot preservation; SDE accountContext projection | 10/10 synthetic tests PASS | No live export; reservedCoins absent in SDK field catalog |
+| SDE | Four-way CF Duration/Range/DR/Save regression; ineligible GKB cost rejected; no recommendation under unresolved feasibility/effects | 58/58 synthetic tests PASS | Current CF costs remain unverified; direct affordability blocked without reservations |
+| GKB | Existing CF claims retain Tower Hub/SDK source divergence and unverified status | Status inspected on current branch | No resolved applicable game version or independently validated costs |
+| SOP | v1.8 source eligibility and BattleHistory gates appended | Document change verified | Runtime enforcement not demonstrated |
+| REL | Remains a logical capability with limited evidence-backed edge | No complete graph acceptance | Survival/dependency graph incomplete |
+
+The pinned SDK reports its own CPH as the mean of the three best runs. SJI deliberately uses median CPH over all eligible classified farming runs as the sustained baseline and treats the SDK's top-three mean as a separate peak comparator.
+
+Disposition: SJI/SDE synthetic acceptance PASS; integrated runtime remains OPEN; Samantha remains NOT OPERATIONAL.
