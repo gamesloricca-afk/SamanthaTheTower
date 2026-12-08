@@ -674,7 +674,7 @@ Domain 09 — Modules has now been re-reviewed, populated where evidence permits
 - Existing canonical baseline: 171 D10 claim files (160 SDK, 9 GRE, 2 legacy), unchanged at re-open.
 - New MyTower evidence: six direct card detail samples in `MyTower.App/Cards.md`, plus four card/UW Help interactions in `MyTower.App/Help.md`. Current source commits/blobs are recorded in the D10 reopening addendum.
 - New Tower Hub evidence captured in the same MyTower source note: 32 card mastery-stone costs, nine shared Mastery Lab time/coin costs, Cells card Tier 4 Wave 40 detail, card acquisition/slot economics, and a 31-card HTML versus 32-card indexed source-version boundary.
-- Known source discrepancies: Critical Chance mastery label (MyTower “Super Critical Chance” vs SDK/Tower Hub “Slow Attack”); Intro Sprint and Wave Accelerator copy/gem progression in MyTower differs from the SDK/Tower Hub reference progression. Do not choose a winner.
+- Known source discrepancies: Critical Chance mastery label (MyTower “Super Critical Chance” vs SDK “Slow Attack”; Tower Hub capture does not expose a mastery name); Intro Sprint and Wave Accelerator copy/gem progression in MyTower differs from the SDK/Tower Hub reference progression. Do not choose a winner.
 - Source registry already contains MyTower.app and Tower Hub. Reuse the existing reviewed-source pipeline and publisher; no new adapter or workflow file.
 - **Next:** complete the D10 source crosswalk, stage source-specific USER-PROVIDED and EXTERNAL-UNVERIFIED claims, preserve conflicts, validate, publish, verify persistence on GKB, then refresh the D10 closure report before advancing to Domain 11.
 
@@ -704,3 +704,18 @@ Domain 09 — Modules has now been re-reviewed, populated where evidence permits
 - **Persistence:** all four claim files fetched from branch `GKB`; D10 claim count now `186`; total canonical claim files `5459`. Publisher commit: `be8c5d0493465e6a011f764913ff3793315e1221`.
 - **Selector cleanup:** completed batch remains in append-only history; active selector reset to null. Cleanup commit: `050185dc3d328bca48e235ea1f42a84c54e2087b`.
 - **Cross-source reconciliation:** all 32 Tower Hub mastery-stone costs match the pinned SDK cost map (including the Package Chance / Recovery Package Chance alias); the nine Tower Hub lab-time rows match the SDK's day values, while coin costs are not present in the pinned SDK source; Cells card data matches the SDK template and adds the Tier 4 Wave 40 unlock statement.
+
+
+## Domain 10 re-closure — 2026-12-08
+
+**Status: CLOSED_WITH_DOCUMENTED_OPEN_CONFLICTS_AND_SOURCE_COVERAGE_GAPS.** Domain 10 was reopened after the 2026-12-02 closure to process post-closure MyTower and Tower Hub source material. All eligible evidence from the inspected snapshot has now been reconciled, published, validated and persisted; the 2026-12-02 closure remains historical.
+
+- **Canonical count:** 186 Cards and Masteries claims (171 at the prior closure; +15). Total GKB claim files: 5,459.
+- **Composition:** SDK 160; GRE 9; MyTower 11; Tower Hub 4; legacy 2.
+- **New source statuses:** 11 MyTower claims USER-PROVIDED; four Tower Hub claims EXTERNAL-UNVERIFIED. No status was promoted to VERIFIED.
+- **Open conflicts:** (1) MyTower Critical Chance mastery name “Super Critical Chance” versus SDK “Slow Attack”; Tower Hub capture confirms affected stats but does not expose a mastery name. (2) MyTower Intro Sprint/Wave Accelerator copy/Gem progression 1/4/9/17/29/49/81 and 20/80/180/340/580/980/1,620 versus SDK/Tower Hub reference 1/3/8/16/28/48/80 and 20/60/160/320/560/960/1,600. No winner selected.
+- **Version variant:** Tower Hub opened HTML snapshot 31 cards (last verified 2026-07-29) versus current indexed 32-card result including Cells (last verified 2026-10-13); this is not treated as proof of a game-version change.
+- **Remaining gaps:** MyTower full card index and all detail pages not recovered; only six card samples; Tower Hub Mastery Overview HTML exposes only first 10 rows; SDK Cells mastery graph node absent despite card-template/cost-map coverage; Tower Hub coin costs remain external; exact Super Tower formula is not visible in Help.md snapshot; Chain Lightning Ultimate Crit Mastery bug status unknown.
+- **Validation:** MyTower publisher run 48102302544 and Tower Hub publisher run 48102726357 both SUCCESS; their canonical validators passed with 0 errors. Final audit after Tower Hub: PASSED_WITH_WARNINGS, 0 errors, 7,676 warnings, 5,200 info. GKB PR Regression 48102726332, Origin/SDK Compatibility 48102726268, and GRE Structural Metadata 48102726220 all SUCCESS.
+- **Closure report:** `GKB/reports/domain-10-cards-masteries-final-closure-2026-12-02.md` refreshed with the complete re-review, conflicts, source-version variants, validation and remaining gaps. The SDK-only read-only comparison JSON remains unchanged.
+- **Next active domain:** **Domain 11 — Bots.** All writes remain on `GKB`; `main` was not modified.
