@@ -653,7 +653,7 @@
 
 ## Domain 09 closure refresh — 2026-12-08
 
-<badge color="success">CLOSED WITH DOCUMENTED GAPS</badge>
+**Status: CLOSED WITH DOCUMENTED GAPS**
 
 Domain 09 — Modules has now been re-reviewed, populated where evidence permits, validated, and its remaining gaps documented. This closure supersedes earlier continuation entries that kept Domain 09 IN PROGRESS; those entries remain as historical checkpoints.
 
