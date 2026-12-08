@@ -47,3 +47,11 @@
 - Matched Copper tournament reward claims 0501–0520 against the current Tournaments reward table, marked last verified 2026-11-01.
 - Reduced manual semantic review pending from 898 to 862 and Milestones snapshot revalidation queue from 400 to 384.
 - No canonical claim JSON was edited or promoted.
+
+
+## 2026-12-09 — Tournament reward review block 0521–0620
+
+- Compared 100 Silver, Gold, Platinum, Champion, and Legend tournament reward claims against the current Tower Hub reward tables.
+- All checked Gems, Power Stones, and Keys values matched the cited source table.
+- Reduced manual semantic review pending from 862 to 762.
+- No canonical claim JSON was edited or promoted; verification statuses remain `EXTERNAL-UNVERIFIED`.
