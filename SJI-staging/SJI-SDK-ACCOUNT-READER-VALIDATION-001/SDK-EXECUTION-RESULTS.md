@@ -1,13 +1,13 @@
 # SDK Execution Results
 
 **Task:** SJI-SDK-ACCOUNT-READER-VALIDATION-001  
-**Result:** SINGLE-FIXTURE EXECUTION PASS — GENERIC VALIDATION NOT YET ESTABLISHED  
+**Result:** SINGLE-FIXTURE EXECUTION PASS — THREE ADDITIONAL FIXTURES LOCATED, NOT EXECUTED  
 **SDK:** TowerSDK 0.14.1  
 **Source commit:** `9a95672578fa064d71ddd54fad2ce5027a310b3a`
 
 ## Runtime and input handling
 
-The first supplied official Tool Export JSON attachment was processed locally through the pinned browser ESM bundle. The public bundle API `readSjiBrowserExport(Blob)` completed successfully.
+The initial Loricca Tool Export JSON attachment was processed locally through the pinned browser ESM bundle. The public bundle API `readSjiBrowserExport(Blob)` completed successfully.
 
 | Check | Observed result |
 |---|---|
@@ -19,7 +19,7 @@ The first supplied official Tool Export JSON attachment was processed locally th
 | Compatibility status | `UNVERIFIED_GAME_VERSION` |
 | Source authority | `SUPPORTING_ONLY` |
 
-## Typed extractor results
+## Initial typed extractor results — Loricca only
 
 | SDK domain | Result shape | Count / structure | Warnings |
 |---|---|---:|---:|
@@ -31,9 +31,21 @@ The first supplied official Tool Export JSON attachment was processed locally th
 | `relics` | Object | 350 relic records; 5 profile relic indices | 0 |
 | `battleHistory` | Array | 17 records | n/a |
 
-The seven typed extractor calls returned without exceptions. Where an extractor does not expose a warning array, the table uses n/a rather than implying a warning check was performed.
+The seven typed extractor calls returned without exceptions for Loricca. Where an extractor does not expose a warning array, the table uses n/a rather than implying a warning check was performed.
 
-## Important normalized-root observations
+## Additional fixture discovery
+
+Repository-tree inspection on TestAccount located these existing files:
+
+| Player fixture | Path | Status |
+|---|---|---|
+| Tr3 | `fixtures/player-saves/tr3.json` | FOUND — SDK execution not yet performed |
+| Tom | `fixtures/player-saves/tom.json` | FOUND — SDK execution not yet performed |
+| VX | `fixtures/player-saves/vxibes.json` | FOUND — SDK execution not yet performed |
+
+These are discovery facts only. No claim is made about their parsed contents, account progression, schema compatibility, or extractor results. No fixture file was changed.
+
+## Important normalized-root observations from initial fixture
 
 The SDK normalized source keys to its canonical field names (for example, `userName`, `currentTier`, `highestWaveThisTier`, `ultimateWeaponUnlocked`, and `ultimateWeaponOn`). This is the required naming convention for SDK-backed reporting; source-style PascalCase labels from a manual inspection must not be represented as SDK field names.
 
@@ -50,10 +62,10 @@ The normalized root includes direct fields beyond the seven typed extractor doma
 7. Tournament root fields are present, but exact record/date/league/rank interpretation still requires record-level reconciliation.
 8. SDK compatibility remains `UNVERIFIED_GAME_VERSION`; do not upgrade that status based only on a successful read.
 
-## Generic multi-account interpretation
+## Multi-account interpretation
 
-This result proves only that the pinned SDK executed successfully against the first supplied fixture. It does not prove the same behavior for other accounts, sparse/locked states, or other export versions. The reader must derive all account-specific values from each input and must not depend on the identity, balances, progression, or inventory of this fixture.
+Only Loricca has a recorded SDK execution result in this task. Tr3, Tom, and VX are now known to exist as repository fixtures, but their SDK execution and semantic comparison remain pending. Do not infer cross-account compatibility from file discovery or from the successful Loricca run.
 
 ## Privacy
 
-The original player save and the complete player-specific SDK extraction remain local and are not included in this repository task folder. This document contains only bounded technical execution metadata and aggregate extractor structure.
+The original player saves and complete player-specific SDK extractions are not included in this task folder. This document contains only bounded technical execution metadata and fixture path/status metadata.
