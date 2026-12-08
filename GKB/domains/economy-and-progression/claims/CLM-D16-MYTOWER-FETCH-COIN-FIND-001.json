@@ -1,0 +1,92 @@
+{
+  "claimId": "CLM-D16-MYTOWER-FETCH-COIN-FIND-001",
+  "domain": "economy-and-progression",
+  "subject": "economy.fetch.coinFindPayout.mytower",
+  "claim": "The MyTower.app Economy Help page reports that a Fetch coin find pays the lesser of (a) the run's coins earned so far per real second and (b) 0.2% of the coins per minute earned over the last five real minutes, excluding Fetch's own coins; the payout is at least 1 coin, is not multiplied by bonuses, and is zero during Intro Sprint.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-12-09",
+  "provenance": [
+    {
+      "sourceType": "COMMUNITY",
+      "sourceName": "MyTower.app — Economy Help",
+      "sourceReference": "https://mytower.app/help/economy; https://github.com/gamesloricca-afk/SamanthaTheTower/blob/45c4992d5e696796e239b744304cb8472d8afba2/MyTower.App/Files/Economy.md",
+      "sourceVersion": "MyTower.App/Files/Economy.md at TestAccount commit 45c4992d5e696796e239b744304cb8472d8afba2; blob 9b74a41fe6b68b6e4f1812a1edac33dc79fc3f43; page publication date and applicable game version not stated.",
+      "sdkPackage": null,
+      "sdkVersion": null,
+      "publicationDate": null,
+      "retrievedAt": "2026-12-09",
+      "evidence": "MyTower.App/Files/Economy.md, section “Guardian income”: Fetch coin finds use the lesser of run coins so far per real second and 0.2% of coins per minute over the previous five real minutes (excluding Fetch's own coins), at least 1; no bonus applies; no payout during Intro Sprint.",
+      "limitations": [
+        "MyTower.app is an independent fan-made reference, not developer-official; this claim records the page's report and is not independent verification of live-game behavior.",
+        "The Help page does not state an applicable game release or publication date; do not infer either from the SDK package version.",
+        "The source is a community-authored explanatory reference; preserve its wording and scope rather than treating it as official implementation evidence.",
+        "The SDK comparison is src/mechanics/resource-drops/coin-fetch.ts at pinned commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; it estimates using run coin total divided by run duration and expected coin procs, rather than the rolling five-minute expression."
+      ]
+    }
+  ],
+  "relatedClaims": [
+    "CLM-D16-SDK-035",
+    "GKB-GAME-FUNDAMENTALS-0804",
+    "GKB-GAME-FUNDAMENTALS-0805"
+  ],
+  "relationships": [],
+  "limitations": [
+    "Created from an explicitly reviewed external source evidence envelope.",
+    "Verification is scoped to the source and applicable version recorded here; later versions are not inferred.",
+    "MyTower.app is an independent fan-made reference, not developer-official; this claim records the page's report and is not independent verification of live-game behavior.",
+    "The Help page does not state an applicable game release or publication date; do not infer either from the SDK package version.",
+    "The source is a community-authored explanatory reference; preserve its wording and scope rather than treating it as official implementation evidence.",
+    "The SDK comparison is src/mechanics/resource-drops/coin-fetch.ts at pinned commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; it estimates using run coin total divided by run duration and expected coin procs, rather than the rolling five-minute expression."
+  ],
+  "sourceRecord": {
+    "sourceEvidenceEnvelope": {
+      "formatVersion": 1,
+      "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+      "source": {
+        "sourceType": "COMMUNITY",
+        "sourceName": "MyTower.app — Economy Help",
+        "sourceReference": "https://mytower.app/help/economy; https://github.com/gamesloricca-afk/SamanthaTheTower/blob/45c4992d5e696796e239b744304cb8472d8afba2/MyTower.App/Files/Economy.md",
+        "sourceVersion": "MyTower.App/Files/Economy.md at TestAccount commit 45c4992d5e696796e239b744304cb8472d8afba2; blob 9b74a41fe6b68b6e4f1812a1edac33dc79fc3f43; page publication date and applicable game version not stated.",
+        "retrievedAt": "2026-12-09",
+        "publicationDate": null,
+        "evidence": "MyTower.App/Files/Economy.md, section “Guardian income”: Fetch coin finds use the lesser of run coins so far per real second and 0.2% of coins per minute over the previous five real minutes (excluding Fetch's own coins), at least 1; no bonus applies; no payout during Intro Sprint.",
+        "limitations": [
+          "MyTower.app is an independent fan-made reference, not developer-official; this claim records the page's report and is not independent verification of live-game behavior.",
+          "The Help page does not state an applicable game release or publication date; do not infer either from the SDK package version.",
+          "The source is a community-authored explanatory reference; preserve its wording and scope rather than treating it as official implementation evidence.",
+          "The SDK comparison is src/mechanics/resource-drops/coin-fetch.ts at pinned commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; it estimates using run coin total divided by run duration and expected coin procs, rather than the rolling five-minute expression."
+        ]
+      }
+    },
+    "reviewDecision": {
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-09",
+      "note": "NEW_CANDIDATE — D16 coin-income effect of Fetch. Fetch reward odds, daily caps and chip mechanics remain routed to Guardians (D12). The SDK coin-fetch estimator uses a 0.2% run-CPM approximation; it is not treated as the same exact formula.",
+      "canonical": {
+        "claimId": "CLM-D16-MYTOWER-FETCH-COIN-FIND-001",
+        "domain": "economy-and-progression",
+        "subject": "economy.fetch.coinFindPayout.mytower",
+        "claim": "The MyTower.app Economy Help page reports that a Fetch coin find pays the lesser of (a) the run's coins earned so far per real second and (b) 0.2% of the coins per minute earned over the last five real minutes, excluding Fetch's own coins; the payout is at least 1 coin, is not multiplied by bonuses, and is zero during Intro Sprint.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "MyTower.App/Files/Economy.md, section “Guardian income”: Fetch coin finds use the lesser of run coins so far per real second and 0.2% of coins per minute over the previous five real minutes (excluding Fetch's own coins), at least 1; no bonus applies; no payout during Intro Sprint.",
+        "relatedClaims": [
+          "CLM-D16-SDK-035",
+          "GKB-GAME-FUNDAMENTALS-0804",
+          "GKB-GAME-FUNDAMENTALS-0805"
+        ],
+        "relationships": [],
+        "limitations": [
+          "MyTower.app is an independent fan-made reference, not developer-official; this claim records the page's report and is not independent verification of live-game behavior.",
+          "The Help page does not state an applicable game release or publication date; do not infer either from the SDK package version.",
+          "The source is a community-authored explanatory reference; preserve its wording and scope rather than treating it as official implementation evidence.",
+          "The SDK comparison is src/mechanics/resource-drops/coin-fetch.ts at pinned commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; it estimates using run coin total divided by run duration and expected coin procs, rather than the rolling five-minute expression."
+        ]
+      }
+    }
+  }
+}
