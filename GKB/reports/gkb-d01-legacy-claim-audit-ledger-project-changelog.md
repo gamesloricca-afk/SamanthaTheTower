@@ -97,3 +97,12 @@
 - Flagged claims 0914 and 0915 for the same Coin Bonus cap source drift as 0062: old level-200 / 3x claim versus current level-300 / 4x source.
 - Reduced manual semantic review pending from 522 to 464.
 - No canonical claim JSON was edited or promoted.
+
+
+## 2026-12-09 — Source review block 0921–0980
+
+- Compared 60 claims against current Tower Hub Currency, Milestones, and Profile pages.
+- Matched Power Stones, Medals, Elite Cells, Bits, and Profile content; revalidated Milestones claims 0956–0962.
+- Kept claim 0970's v26.0 introduction detail unconfirmed because the current Profile page does not repeat that version history.
+- Reduced manual semantic review pending from 464 to 404 and Milestones snapshot revalidation queue from 384 to 377.
+- No canonical claim JSON was edited or promoted.
