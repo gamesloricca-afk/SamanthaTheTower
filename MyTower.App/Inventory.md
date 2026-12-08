@@ -509,13 +509,13 @@ The following exact route list was supplied for the Help-copy task. Status refle
 |---|---|---|
 | /help | https://mytower.app/help | Identified; direct reader inaccessible; landing-page contents and article catalogue not copied |
 | /help/ultimate-weapons | https://mytower.app/help/ultimate-weapons | Indexed article text available; existing detailed notes in Help.md rechecked |
-| /help/perks | https://mytower.app/help/perks | Identified; direct reader inaccessible; article content not copied |
-| /help/enemies-and-waves | https://mytower.app/help/enemies-and-waves | Identified; direct reader inaccessible; article content not copied |
+| /help/perks | https://mytower.app/help/perks | Live reader inaccessible; owner-provided article text supplied | Detailed structured summary is in Help.md; not a direct live-page capture |
+| /help/enemies-and-waves | https://mytower.app/help/enemies-and-waves | Live reader inaccessible; owner-provided article text received 2026-12-08 | Detailed structured summary is in Help.md; not a direct live-page capture |
 | /help/tower-stats | https://mytower.app/help/tower-stats | Live reader inaccessible; owner supplied full article text on 2026-12-08 | Detailed structured summary is in Help.md; not a direct live-page capture |
 | /help/builds | https://mytower.app/help/builds | Identified; direct reader inaccessible; article content not copied |
-| /help/glossary | https://mytower.app/help/glossary | Identified; direct reader inaccessible; article content not copied |
+| /help/glossary | https://mytower.app/help/glossary | Live reader inaccessible; owner-provided glossary text supplied | Structured glossary is in Help.md; not a direct live-page capture |
 
-**Coverage result:** 1 child article rechecked; 5 child articles identified but not copied; Help index identified but not copied. Do not mark this Help set complete. No missing content was inferred. See Help.md for the per-route audit trail and next action.
+**Coverage result:** 1 child article has indexed text; 4 additional child articles (Perks, Enemies and Waves, Tower Stats, Glossary) have owner-provided text summarized in Help.md; Builds remains without supplied content; Help index identified but not copied. Do not mark this Help set complete. No missing content was inferred. See Help.md for the per-route audit trail and next action.
 
 
 ## Ultimate Weapons Help internal links — 2026-12-05
