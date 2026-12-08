@@ -208,14 +208,14 @@
 
 ## Batch log
 - Domain 01 and Domain 02 historical batches remain recorded in their domain sections above.
-- Domain 03 revalidation batches `d03-mytower-tournament-heat`, `d03-mytower-ranged-ultimate-lab-note`, and `d03-official-and-mytower-condition-interactions` are recorded in the Domain 03 section with source versions, reconciliation classes, workflow runs, validator results, publication commits, and canonical before/after counts.
+- Domain 03 revalidation batches `d03-mytower-tournament-heat`, `d03-mytower-ranged-ultimate-lab-note`, and `d03-official-and-mytower-condition-interactions` are recorded in the Domain 03 section. Domain 04 batch `d04-mytower-tower-stats` is recorded in the Domain 04 section with source versions, manual and automated reconciliation results, workflow runs, validator results, publication commit, and canonical before/after counts.
 - For each future batch, record source and commit/version; candidate counts by reconciliation class; review decisions; actual validation results; published IDs; commit SHA; canonical before/after counts; unresolved conflicts and gaps.
 
 ## Planning artifact status
 - `DataIntegration-Plan.md`: present on GKB; unchanged.
-- `DataIntegration-Progress.md`: updated with the Domain 03 source revalidation, seven persisted claims, duplicate-guard classifications, integrity audits, full validator results, branch heads, and remaining gaps.
-- Seven new canonical claim files were persisted; no existing canonical claim file was overwritten or deleted.
-- Existing files modified: the existing reviewed-source follow-up batch JSON and existing Domain 03 publication workflow. No new adapter, schema, workflow file, folder, staging file, or report file was created.
+- `DataIntegration-Progress.md`: updated with Domain 03 and Domain 04 source revalidation, 34 persisted claims across the two domains, duplicate-guard classifications, integrity audits, full validator results, branch heads, conflicts and remaining gaps.
+- Thirty-four new canonical claim files were persisted across Domain 03 and Domain 04; no existing canonical claim file was overwritten or deleted.
+- Existing files modified: the reviewed-source follow-up batch JSON, existing reviewed-source publication workflow, DataIntegration-Progress.md, and existing MyTower.App Help/Data/Inventory/README files on TestAccount. No new adapter, schema, workflow file, folder, staging file, or report file was created.
 
 
 ## Domain 04 — Combat Mechanics revalidation — 2026-12-08 — IN PROGRESS
