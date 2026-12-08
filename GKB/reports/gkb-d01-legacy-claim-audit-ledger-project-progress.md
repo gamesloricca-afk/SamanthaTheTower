@@ -113,3 +113,10 @@ Sixty Coin Bonus enhancement multiplier claims for levels 171–230 were recalcu
 ## Latest review block — 1221–1280
 
 Sixty Coin Bonus enhancement multiplier claims for levels 231–290 were recalculated against Tower Hub's x1 unlock plus 0.01x-per-level rule. All 60 values match. The page self-reports last verification on 2026-11-01 and was retrieved on 2026-12-09. CSV dispositions were already FORMULA_RECALC_VERIFIED / STRUCTURAL_REVIEWED, and canonical endpoint blob hashes match; no CSV or claim JSON edit was needed. All remain EXTERNAL-UNVERIFIED as game truth. Manual semantic-review pending remains 382.
+
+
+## Latest review block — 1281–1340
+
+Sixty claims were checked across three groups: Coin Bonus multiplier levels 291–300 (10/10 match), Coin Bonus cost-table levels 1–10 (10/10 cost and cumulative values match), and Cash Bonus multiplier levels 1–40 (40/40 match). Tower Hub pages report last verification on 2026-11-01 and were retrieved on 2026-12-09. Existing CSV dispositions were already correct: 50 FORMULA_RECALC_VERIFIED, 10 TOWER_HUB_COST_TABLE_TRANSCRIPTION_VERIFIED, all 60 STRUCTURAL_REVIEWED. Endpoint and group-boundary canonical blob hashes match the ledger.
+
+A source-scope qualification remains open: current Tower Hub Cash and Utility Enhancements pages state Cash Bonus cap 600 / 7x, while Fandom and TowerStats secondary community references state 400 / 5x. The limitations on claims 1301–1340 call 400 / 5x an older Utility Enhancements page, but the currently retrieved Tower Hub Utility page also states 600 / 7x. The claim texts assert only levels 1–40, whose values match. Keep this as an Owner-review item; no canonical change or cap selection was made. All remain EXTERNAL-UNVERIFIED. Manual semantic-review pending remains 382.
