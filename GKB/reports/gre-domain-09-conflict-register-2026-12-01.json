@@ -221,6 +221,81 @@
         "MyTower Help explicitly excludes Poison Swamp and mentions The Dome timer. Source claims CLM-D09-MYTOWER-MODULE-GALAXY-COMPRESSOR-HELP-001 and CLM-D09-MYTOWER-GALAXY-COMPRESSOR-HELP-001; both remain source-scoped and EXTERNAL-UNVERIFIED."
       ],
       "resolution": "OPEN — two community-source positions explicitly exclude Poison Swamp, while the pinned SDK template and canonical effectTemplate say all Ultimate Weapons. Preserve the differing scope and MyTower's additional The Dome statement; no source winner or runtime behavior is selected."
+    },
+    {
+      "conflictId": "CNF-D09-SUBSTATS-CANNON-CROSS-SOURCE",
+      "status": "OPEN",
+      "canonicalClaims": [
+        "CLM-D09-TOWERSTATS-CANNON-SUBSTATS-001",
+        "CLM-D09-GRE-006"
+      ],
+      "subject": "Cannon substat values and availability across community tables and SDK",
+      "positions": [
+        {
+          "source": "Towerstats and Tower Hub community tables",
+          "detail": "Critical Chance Epic/Legendary/Mythic 4/6/8%; Critical Factor Epic 6; Multishot Chance Common unavailable; Bounce Shot Range Mythic 1.8m; Damage/Meter raw values 0.005/0.01/0.025/0.04/0.075/0.15."
+        },
+        {
+          "source": "TheTowerSDK 0.14.1 src/data/modules/substats.ts, blob eaddb95f5562ed0b8b9d8e186b061dc76b20f136",
+          "detail": "Critical Chance Epic/Legendary/Mythic 6/8/10%; Critical Factor Epic +5x; Multishot Chance Common +0.3; Bounce Shot Range Mythic +1.6m; Damage/Meter +3/+5/+7/+14/+20/+30%."
+        }
+      ],
+      "evidence": [
+        "Towerstats Cannon table is preserved in CLM-D09-TOWERSTATS-CANNON-SUBSTATS-001; the 40-row Tower Hub capture in MyTower.App/Modules.md agrees with the overlapping Cannon rows.",
+        "Pinned SDK substats.ts preserves the distinct values and raw unit strings; its source blob is eaddb95f5562ed0b8b9d8e186b061dc76b20f136.",
+        "The GRE structural audit records SubstatsCluster identifiers but does not establish live-game numeric values."
+      ],
+      "resolution": "OPEN — preserve each community-table and SDK value/availability position. Damage/Meter is also a unit/scale representation issue and must not be normalized without a source-backed conversion contract. No source winner is selected."
+    },
+    {
+      "conflictId": "CNF-D09-SUBSTATS-ARMOR-CROSS-SOURCE",
+      "status": "OPEN",
+      "canonicalClaims": [
+        "CLM-D09-TOWERSTATS-ARMOR-SUBSTATS-001",
+        "CLM-D09-GRE-006"
+      ],
+      "subject": "Armor substat values and unit representations across community tables and SDK",
+      "positions": [
+        {
+          "source": "Towerstats and Tower Hub community tables",
+          "detail": "Wall Rebuild Mythic -80s; Health Regen and Defense Absolute shown as percentages; Land Mine Damage and Wall Health shown as percentages; Shockwave Frequency Mythic -3."
+        },
+        {
+          "source": "TheTowerSDK 0.14.1 src/data/modules/substats.ts",
+          "detail": "Wall Rebuild Mythic -60s; corresponding multiplier values are stored as x values for Health Regen, Defense Absolute, Land Mine Damage, and Wall Health; Shockwave Frequency raw literal is '+-3'."
+        }
+      ],
+      "evidence": [
+        "Towerstats Armor table is preserved in CLM-D09-TOWERSTATS-ARMOR-SUBSTATS-001; Tower Hub's overlapping rows agree with the captured values.",
+        "Pinned SDK source blob eaddb95f5562ed0b8b9d8e186b061dc76b20f136 preserves the distinct Wall Rebuild value and raw multiplier strings.",
+        "The percent-versus-x representations may encode a scale conversion; no conversion is assumed. The '+-3' SDK string is retained as a source literal."
+      ],
+      "resolution": "OPEN — Wall Rebuild Mythic is a direct value discrepancy (-80s versus -60s). Percentage versus x-multiplier fields and the '+-3' formatting remain source representation issues, not auto-normalized conflicts. No source winner is selected."
+    },
+    {
+      "conflictId": "CNF-D09-SUBSTATS-CORE-CROSS-SOURCE",
+      "status": "OPEN",
+      "canonicalClaims": [
+        "CLM-D09-TOWERSTATS-CORE-SUBSTATS-001",
+        "CLM-D09-GRE-006"
+      ],
+      "subject": "Core substat values, labels, and rarity availability across community tables and SDK",
+      "positions": [
+        {
+          "source": "Towerstats Core table",
+          "detail": "Golden Tower Cooldown Legendary -5s; Chrono Field Duration Legendary 4s; Death Wave Quantity -/-/-/1/2/3; Inner Land Mines Damage 8/15/25/50/100/250; Poison Swamp Damage 8/15/25/50/100/250; Poison Swamp Duration -/-/-/2/5/10; Poison Swamp Cooldown -/-2/-4/-6/-8/-10."
+        },
+        {
+          "source": "TheTowerSDK 0.14.1 src/data/modules/substats.ts and save registry",
+          "detail": "Golden Tower Cooldown Legendary -6s; Chrono Field Duration raw literal 43s; data-only Death Wave Quantity starts at Epic +1 and advances +2/+3/+4; Inner Land Mines Damage +2/+5/+15/+40/+100/+150x; Poison Swamp Damage +0.5/+0.8/+1.5/+4/+10/+20x; Poison Swamp Duration +5/+10/+13s; display catalog labels Poison Swamp - Chance while save registry separately labels Poison Swamp - Cooldown."
+        }
+      ],
+      "evidence": [
+        "Towerstats Core table is preserved in CLM-D09-TOWERSTATS-CORE-SUBSTATS-001.",
+        "Pinned SDK substats.ts blob eaddb95f5562ed0b8b9d8e186b061dc76b20f136 preserves the distinct raw values, including the data-only Death Wave Quantity entry.",
+        "SDK completeness tests preserve the catalog/save-registry exceptions; GRE's 75 SubstatsCluster identifiers are not yet mapped one-to-one to the SDK's 72 chart-mirrored definitions plus data-only entry."
+      ],
+      "resolution": "OPEN — preserve each community and SDK row, label, and rarity position. The Poison Swamp Chance/Cooldown identity mapping remains unresolved; unit/scale differences remain unnormalized. No source winner is selected."
     }
   ]
 }
