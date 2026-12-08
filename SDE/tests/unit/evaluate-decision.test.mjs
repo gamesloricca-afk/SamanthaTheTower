@@ -299,6 +299,7 @@ test("CF Lab cost with EXTERNAL-UNVERIFIED GKB provenance remains usable as a pr
   const request = structuredClone(fixture);
   request.schemaVersion = "3.0.0";
   request.requestId = "cross-branch-cf-synthetic-trace";
+  request.objective.description = "Choose the next Lab to research";
   request.contextStatus = "complete";
   request.accountContext = accountContext;
   request.constraints = [{
