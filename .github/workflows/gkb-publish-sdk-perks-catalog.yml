@@ -102,141 +102,146 @@ jobs:
             git commit -m "data(GKB): publish reviewed SDK Perks catalog batches"
             git push origin HEAD:GKB
           fi
-publish-vault-catalog:
-    if: ${{ github.event_name == 'push' && contains(github.event.commits.*.modified, 'GKB/staging/sdk-review-batches/vault-catalog/READY.json') }}
-    runs-on: ubuntu-24.04
-    timeout-minutes: 60
-    steps:
-      - name: Checkout canonical GKB
-        uses: actions/checkout@v5
-        with:
-          ref: GKB
-          persist-credentials: true
-      - name: Setup Node.js
-        uses: actions/setup-node@v5
-        with:
-          node-version: "20"
-          cache: npm
-          cache-dependency-path: GKB/runtime/package-lock.json
-      - name: Install pinned SDK and verify import safeguards
-        working-directory: GKB/runtime
-        run: |
-          npm ci --ignore-scripts --no-audit --no-fund
-          node -e "const p=require('./node_modules/thetowersdk/package.json'); if(p.version!=='0.14.1') throw new Error('Expected thetowersdk@0.14.1, got '+p.version)"
-          npm run test:sdk-domain-catalog-staging
-          npm run test:sdk-catalog-controlled-import
-          npm run test:reviewed-assertion-normalizer
-          npm run test:canonical-publisher
-      - name: Generate raw SDK catalog staging snapshot
-        working-directory: GKB/runtime
-        run: npm run stage:sdk-domain-catalogs
-      - name: Verify v29 Vault exports against the installed pinned SDK
-        working-directory: GKB/runtime
-        run: |
-          node --input-type=module <<'NODE'
-          import assert from 'node:assert/strict';
-          import fs from 'node:fs';
-          import * as data from 'thetowersdk/data';
-          const staged = JSON.parse(fs.readFileSync('../staging/sdk-domain-catalogs.json', 'utf8'));
-          const expected = ['VAULT_V29_POWER','VAULT_V29_HARMONY','VAULT_V29_ENEMY'];
-          assert.equal(staged.source.sdkPackage, 'thetowersdk');
-          assert.equal(staged.source.sdkVersion, '0.14.1');
-          assert.equal(staged.source.sdkGameVersion, 'v28.3.0');
-          assert.equal(data.VAULT_V29_VERIFIED, false);
-          assert.match(data.VAULT_V29_PROVENANCE, /v29\.0\.0/);
-          for (const name of expected) {
-            const catalog = staged.catalogs.find(item => item.exportName === name);
-            assert.ok(catalog, 'Missing staged export '+name);
-            assert.equal(catalog.domain, 'Vault');
-            assert.equal(catalog.recordCount, 1);
-            assert.deepEqual(catalog.records[0].rawRecord, data[name], 'Raw export mismatch: '+name);
-          }
-          assert.equal(data.VAULT_V29_POWER.categories.length, 4);
-          assert.equal(data.VAULT_V29_POWER.upgrades.length, 47);
-          assert.equal(data.VAULT_V29_HARMONY.categories.length, 7);
-          assert.equal(data.VAULT_V29_HARMONY.upgrades.length, 33);
-          assert.equal(data.VAULT_V29_ENEMY.categories.length, 4);
-          assert.equal(data.VAULT_V29_ENEMY.upgrades.length, 36);
-          console.log(JSON.stringify({status:'PASSED',sdkVersion:'0.14.1',generatedDataVersion:'v29.0.0',verifiedFlag:data.VAULT_V29_VERIFIED,exports:expected,nodeCounts:[47,33,36]},null,2));
-          NODE
-      - name: Build controlled Vault catalog preview
-        working-directory: GKB/runtime
-        run: |
-          node ../adapter/controlled-import.mjs ../staging/sdk-domain-catalogs.json ../staging/sdk-review-batches/vault-catalog/decisions-01.json ../staging/sdk-review-batches/vault-catalog/preview-01.json
-      - name: Verify preview identity and raw catalog preservation
-        working-directory: GKB/runtime
-        run: |
-          node --input-type=module <<'NODE'
-          import assert from 'node:assert/strict';
-          import fs from 'node:fs';
-          const p=JSON.parse(fs.readFileSync('../staging/sdk-review-batches/vault-catalog/preview-01.json','utf8'));
-          const expected=['CLM-D15-SDK-V29-POWER-001','CLM-D15-SDK-V29-HARMONY-001','CLM-D15-SDK-V29-ENEMY-001'];
-          assert.equal(p.format,'SAMANTHA_GKB_CONTROLLED_IMPORT_PREVIEW');
-          assert.equal(p.importedCount,3);
-          assert.deepEqual(p.claims.map(x=>x.claimId),expected);
-          assert.ok(p.claims.every(x=>x.domain==='vault'&&x.verificationStatus==='EXTERNAL-UNVERIFIED'&&x.applicableGameVersion===null));
-          assert.ok(p.claims.every(x=>x.provenance[0].sdkVersion==='0.14.1'&&x.provenance[0].sdkGameVersion==='v28.3.0'));
-          assert.ok(p.claims.every(x=>x.sourceRecord.catalogEnvelope.recordKind==='SDK_DATA_CATALOG_RECORD_ENVELOPE'));
-          assert.deepEqual(p.claims.map(x=>x.sourceRecord.sourceCatalogRecord.upgrades.length),[47,33,36]);
-          console.log(JSON.stringify({status:'PREVIEW_VERIFIED',claimIds:expected,rawTreeRecordsPreserved:true},null,2));
-          NODE
-      - name: Run read-only pre-ingestion duplicate guard
-        working-directory: GKB/runtime
-        run: |
-          node --input-type=module <<'NODE'
-          import fs from 'node:fs';
-          const p=JSON.parse(fs.readFileSync('../staging/sdk-review-batches/vault-catalog/preview-01.json','utf8'));
-          fs.writeFileSync('/tmp/sdk-vault-duplicate-input.json',JSON.stringify({records:p.claims},null,2));
-          NODE
-          npm run match:pre-ingestion -- --batch /tmp/sdk-vault-duplicate-input.json --output /tmp/sdk-vault-duplicate-report.json --canonical-root ../domains
-          node --input-type=module <<'NODE'
-          import assert from 'node:assert/strict';
-          import fs from 'node:fs';
-          const r=JSON.parse(fs.readFileSync('/tmp/sdk-vault-duplicate-report.json','utf8'));
-          assert.equal(r.readOnly,true);
-          assert.equal(r.canonicalWrites,0);
-          assert.equal(r.automaticApprovals,0);
-          assert.equal(r.summary.invalidOrUnsupportedCount,0);
-          assert.equal(r.summary.counts.EXACT_DUPLICATE,0);
-          console.log(JSON.stringify({status:'DUPLICATE_GUARD_PASSED',incoming:r.summary.incomingCount,counts:r.summary.counts,existingCount:r.summary.existingCount},null,2));
-          NODE
-      - name: Publish reviewed Vault catalog through canonical publisher
-        working-directory: GKB/runtime
-        run: node ../adapter/canonical-publisher.mjs --publish ../staging/sdk-review-batches/vault-catalog/preview-01.json --report ../reports/sdk-vault-catalog-publish-01.json
-      - name: Verify publisher and persisted claims
-        working-directory: GKB/runtime
-        run: |
-          node --input-type=module <<'NODE'
-          import assert from 'node:assert/strict';
-          import fs from 'node:fs';
-          import path from 'node:path';
-          import {auditCanonicalIntegrity} from '../adapter/canonical-integrity-audit.mjs';
-          const p=JSON.parse(fs.readFileSync('../staging/sdk-review-batches/vault-catalog/preview-01.json','utf8'));
-          const r=JSON.parse(fs.readFileSync('../reports/sdk-vault-catalog-publish-01.json','utf8'));
-          assert.deepEqual(r.summary,{created:3,skipped:0,rejected:0,exactSemanticDuplicatesRejected:0});
-          for (const c of p.claims) {
-            const f=path.join('../domains/vault/claims',c.claimId+'.json');
-            assert.ok(fs.existsSync(f),'Missing persisted claim '+c.claimId);
-            const stored=JSON.parse(fs.readFileSync(f,'utf8'));
-            assert.equal(stored.verificationStatus,'EXTERNAL-UNVERIFIED');
-            assert.equal(stored.provenance[0].sdkVersion,'0.14.1');
-            assert.equal(stored.provenance[0].sdkVersion,'0.14.1');
-            assert.equal(stored.sourceRecord.sourceCatalogRecord.upgrades.length,c.sourceRecord.sourceCatalogRecord.upgrades.length);
-          }
-          const audit=auditCanonicalIntegrity();
-          assert.equal(audit.summary.errors,0,JSON.stringify(audit.findings.filter(x=>x.severity==='ERROR')));
-          console.log(JSON.stringify({status:'PERSISTENCE_VERIFIED',created:r.summary.created,integrity:audit.summary},null,2));
-          NODE
-      - name: Run the complete canonical GKB validator suite
-        working-directory: GKB/runtime
-        run: npm run validate:gkb
-      - name: Commit canonical Vault claims, preview and publisher report
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add GKB/domains/vault/claims GKB/staging/sdk-review-batches/vault-catalog/preview-01.json GKB/reports/sdk-vault-catalog-publish-01.json
-          git commit -m "data(GKB): publish reviewed SDK Vault v29 catalog"
-          git fetch origin GKB
-          git rebase origin/GKB
-          git push origin HEAD:GKB
-
+  publish-vault-catalog:
+      if: ${{ github.event_name == 'push' && contains(github.event.commits.*.modified, 'GKB/staging/sdk-review-batches/vault-catalog/READY.json') }}
+      runs-on: ubuntu-24.04
+      timeout-minutes: 60
+      steps:
+        - name: Checkout canonical GKB
+          uses: actions/checkout@v5
+          with:
+            ref: GKB
+            persist-credentials: true
+        - name: Setup Node.js
+          uses: actions/setup-node@v5
+          with:
+            node-version: "20"
+            cache: npm
+            cache-dependency-path: GKB/runtime/package-lock.json
+        - name: Install pinned SDK and verify import safeguards
+          working-directory: GKB/runtime
+          run: |
+            npm ci --ignore-scripts --no-audit --no-fund
+            node -e "const p=require('./node_modules/thetowersdk/package.json'); if(p.version!=='0.14.1') throw new Error('Expected thetowersdk@0.14.1, got '+p.version)"
+            npm run test:sdk-domain-catalog-staging
+            npm run test:sdk-catalog-controlled-import
+            npm run test:reviewed-assertion-normalizer
+            npm run test:canonical-publisher
+        - name: Generate raw SDK catalog staging snapshot
+          working-directory: GKB/runtime
+          run: npm run stage:sdk-domain-catalogs
+        - name: Verify v29 Vault exports against the installed pinned SDK
+          working-directory: GKB/runtime
+          run: |
+            node --input-type=module <<'NODE'
+            import assert from 'node:assert/strict';
+            import fs from 'node:fs';
+            import * as data from 'thetowersdk/data';
+            const staged = JSON.parse(fs.readFileSync('../staging/sdk-domain-catalogs.json', 'utf8'));
+            const expected = ['VAULT_V29_POWER','VAULT_V29_HARMONY','VAULT_V29_ENEMY'];
+            assert.equal(staged.source.sdkPackage, 'thetowersdk');
+            assert.equal(staged.source.sdkVersion, '0.14.1');
+            assert.equal(staged.source.sdkGameVersion, 'v28.3.0');
+            assert.equal(data.VAULT_V29_VERIFIED, false);
+            assert.match(data.VAULT_V29_PROVENANCE, /v29\.0\.0/);
+            for (const name of expected) {
+              const catalog = staged.catalogs.find(item => item.exportName === name);
+              assert.ok(catalog, 'Missing staged export '+name);
+              assert.equal(catalog.domain, 'Vault');
+              assert.equal(catalog.recordCount, 1);
+              assert.deepEqual(catalog.records[0].rawRecord, data[name], 'Raw export mismatch: '+name);
+            }
+            assert.equal(data.VAULT_V29_POWER.categories.length, 4);
+            assert.equal(data.VAULT_V29_POWER.upgrades.length, 47);
+            assert.equal(data.VAULT_V29_HARMONY.categories.length, 7);
+            assert.equal(data.VAULT_V29_HARMONY.upgrades.length, 33);
+            assert.equal(data.VAULT_V29_ENEMY.categories.length, 4);
+            assert.equal(data.VAULT_V29_ENEMY.upgrades.length, 36);
+          const levels = tree => tree.upgrades.reduce((n,u)=>n+u.levelCosts.length,0);
+          assert.equal(levels(data.VAULT_V29_POWER),223);
+          assert.equal(levels(data.VAULT_V29_HARMONY),65);
+          assert.equal(levels(data.VAULT_V29_ENEMY),1080);
+            console.log(JSON.stringify({status:'PASSED',sdkVersion:'0.14.1',generatedDataVersion:'v29.0.0',verifiedFlag:data.VAULT_V29_VERIFIED,exports:expected,nodeCounts:[47,33,36]},null,2));
+            NODE
+        - name: Build controlled Vault catalog preview
+          working-directory: GKB/runtime
+          run: |
+            node ../adapter/controlled-import.mjs ../staging/sdk-domain-catalogs.json ../staging/sdk-review-batches/vault-catalog/decisions-01.json ../staging/sdk-review-batches/vault-catalog/preview-01.json
+        - name: Verify preview identity and raw catalog preservation
+          working-directory: GKB/runtime
+          run: |
+            node --input-type=module <<'NODE'
+            import assert from 'node:assert/strict';
+            import fs from 'node:fs';
+            const p=JSON.parse(fs.readFileSync('../staging/sdk-review-batches/vault-catalog/preview-01.json','utf8'));
+            const expected=['CLM-D15-SDK-V29-POWER-001','CLM-D15-SDK-V29-HARMONY-001','CLM-D15-SDK-V29-ENEMY-001'];
+            assert.equal(p.format,'SAMANTHA_GKB_CONTROLLED_IMPORT_PREVIEW');
+            assert.equal(p.importedCount,3);
+            assert.deepEqual(p.claims.map(x=>x.claimId),expected);
+            assert.ok(p.claims.every(x=>x.domain==='vault'&&x.verificationStatus==='EXTERNAL-UNVERIFIED'&&x.applicableGameVersion===null));
+            assert.ok(p.claims.every(x=>x.provenance[0].sdkVersion==='0.14.1'&&x.provenance[0].sdkGameVersion==='v28.3.0'));
+            assert.ok(p.claims.every(x=>x.sourceRecord.catalogEnvelope.recordKind==='SDK_DATA_CATALOG_RECORD_ENVELOPE'));
+            assert.deepEqual(p.claims.map(x=>x.sourceRecord.sourceCatalogRecord.upgrades.length),[47,33,36]);
+            console.log(JSON.stringify({status:'PREVIEW_VERIFIED',claimIds:expected,rawTreeRecordsPreserved:true},null,2));
+            NODE
+        - name: Run read-only pre-ingestion duplicate guard
+          working-directory: GKB/runtime
+          run: |
+            node --input-type=module <<'NODE'
+            import fs from 'node:fs';
+            const p=JSON.parse(fs.readFileSync('../staging/sdk-review-batches/vault-catalog/preview-01.json','utf8'));
+            fs.writeFileSync('/tmp/sdk-vault-duplicate-input.json',JSON.stringify({records:p.claims},null,2));
+            NODE
+            npm run match:pre-ingestion -- --batch /tmp/sdk-vault-duplicate-input.json --output /tmp/sdk-vault-duplicate-report.json --canonical-root ../domains
+            node --input-type=module <<'NODE'
+            import assert from 'node:assert/strict';
+            import fs from 'node:fs';
+            const r=JSON.parse(fs.readFileSync('/tmp/sdk-vault-duplicate-report.json','utf8'));
+            assert.equal(r.readOnly,true);
+            assert.equal(r.canonicalWrites,0);
+            assert.equal(r.automaticApprovals,0);
+            assert.equal(r.summary.invalidOrUnsupportedCount,0);
+            assert.equal(r.summary.counts.EXACT_DUPLICATE,0);
+            console.log(JSON.stringify({status:'DUPLICATE_GUARD_PASSED',incoming:r.summary.incomingCount,counts:r.summary.counts,existingCount:r.summary.existingCount},null,2));
+            NODE
+        - name: Publish reviewed Vault catalog through canonical publisher
+          working-directory: GKB/runtime
+          run: node ../adapter/canonical-publisher.mjs --publish ../staging/sdk-review-batches/vault-catalog/preview-01.json --report ../reports/sdk-vault-catalog-publish-01.json
+        - name: Verify publisher and persisted claims
+          working-directory: GKB/runtime
+          run: |
+            node --input-type=module <<'NODE'
+            import assert from 'node:assert/strict';
+            import fs from 'node:fs';
+            import path from 'node:path';
+            import {auditCanonicalIntegrity} from '../adapter/canonical-integrity-audit.mjs';
+            const p=JSON.parse(fs.readFileSync('../staging/sdk-review-batches/vault-catalog/preview-01.json','utf8'));
+            const r=JSON.parse(fs.readFileSync('../reports/sdk-vault-catalog-publish-01.json','utf8'));
+            assert.deepEqual(r.summary,{created:3,skipped:0,rejected:0,exactSemanticDuplicatesRejected:0});
+            for (const c of p.claims) {
+              const f=path.join('../domains/vault/claims',c.claimId+'.json');
+              assert.ok(fs.existsSync(f),'Missing persisted claim '+c.claimId);
+              const stored=JSON.parse(fs.readFileSync(f,'utf8'));
+              assert.equal(stored.verificationStatus,'EXTERNAL-UNVERIFIED');
+              assert.equal(stored.provenance[0].sdkVersion,'0.14.1');
+              assert.equal(stored.provenance[0].sdkVersion,'0.14.1');
+              assert.equal(stored.sourceRecord.sourceCatalogRecord.upgrades.length,c.sourceRecord.sourceCatalogRecord.upgrades.length);
+            }
+            const audit=auditCanonicalIntegrity();
+            assert.equal(audit.summary.errors,0,JSON.stringify(audit.findings.filter(x=>x.severity==='ERROR')));
+            console.log(JSON.stringify({status:'PERSISTENCE_VERIFIED',created:r.summary.created,integrity:audit.summary},null,2));
+            NODE
+        - name: Run the complete canonical GKB validator suite
+          working-directory: GKB/runtime
+          run: npm run validate:gkb
+        - name: Commit canonical Vault claims, preview and publisher report
+          run: |
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add GKB/domains/vault/claims GKB/staging/sdk-review-batches/vault-catalog/preview-01.json GKB/reports/sdk-vault-catalog-publish-01.json
+            git commit -m "data(GKB): publish reviewed SDK Vault v29 catalog"
+            git fetch origin GKB
+            git rebase origin/GKB
+            git push origin HEAD:GKB
+  
+  
