@@ -309,3 +309,25 @@ The new SJI and SDE tests are synthetic module-level regressions. They establish
 2. Resolve the mapping and source-version conflicts without promoting community data automatically.
 3. Build the same-snapshot CF Duration, Range, DR, and Save/Defer alternatives from SJI facts and GKB evidence.
 4. Execute the full SJI → GKB/REL → SDE → SOP path with traceable input/output and no caller-trusted feasibility shortcut.
+
+
+## 13. Follow-up acceptance results — 2026-12-09
+
+| Gate | Result | Evidence / reason |
+|---|---|---|
+| SDK official-export BattleHistory mapping | PASS — synthetic | Pinned SDK field aliases, _size truncation, Tournament boolean, and duration conversion tested |
+| Raw snapshot preservation | PASS — synthetic | Adapter returns the parsed root unchanged; stale list capacity is not imported |
+| SJI account context projection | PASS — synthetic | Coins and measured median CPH carry SJI provenance; reservedCoins remains missing |
+| Sustained farming baseline | PASS — synthetic | Median/mean/dispersion over eligible farming runs; Tournament and unknown run type excluded |
+| SDE direct affordability with missing reservation | BLOCKED safely | SDE returns indeterminate; it does not substitute zero reservations |
+| CF Lab cost eligibility | BLOCKED safely | All four existing GKB CF claims remain EXTERNAL-UNVERIFIED and have no applicable game version |
+| CF survival benefit comparison | UNKNOWN | No synthetic numerical survival effect is asserted without account/threat/BC evidence |
+| CF four-way comparison | PASS — abstention behavior | Duration/Range/DR/Save share one snapshot; no unsupported winner |
+| SOP enforcement | DOCUMENTED | v1.8 addendum records adapter and source-eligibility stop conditions |
+| Live ChatGPT + GitHub runtime | NOT TESTED | No live export or supported runtime bridge was available in this acceptance pass |
+
+SJI tests: 10/10 PASS (run 48121195919). SDE tests: 58/58 PASS (run 48121286774).
+
+### Acceptance disposition
+
+The synthetic regression confirms that the pipeline preserves uncertainty and abstains at the correct gates. It does not establish operational end-to-end integration. The next valid closure inputs are: (1) an authorized/minimized official export, (2) separately evidenced reserved coin amount, (3) version-resolved eligible CF costs, and (4) evidence-backed marginal survival effects for the candidate alternatives.
