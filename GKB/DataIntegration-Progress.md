@@ -2,18 +2,18 @@
 
 ## Current state
 
-- Status: **IN PROGRESS — Domains 01–15 completed for their inspected source snapshots with documented evidence gaps; Domain 16 Economy and Progression remains active after its first MyTower Help publication.**
+- Status: **IN PROGRESS — Domains 01–05 and 07–20 are processed for their inspected source snapshots; Domain 02 was reopened and reclosed for the 2026-12-09 MyTower Enemies and Mechanics source. Domain 06 Workshop remains the first incomplete domain because its pre-existing MyTower claims and batch history still require reconciliation.**
 - Last checked: 2026-12-09
 - Canonical target: GKB branch only
-- Completed domains: **15/20**
-- Current domain: **Economy and Progression (Domain 16)**
-- Current publishing batch: none active.
-- Current canonical inventory: **5,517 claim files**. Domain 11 Bots: **46**; Domain 12 Guardians: **61**; Domain 13 Perks: **157**; Domain 14 Relics: **45**; Domain 15 Vault: **47**; Domain 16 Economy and Progression: **75**. Domain 14 added 9 persisted source claims; Domain 15 added 7; Domain 16 added 12; no existing claim file was overwritten or deleted.
+- Completed domains: **19/20** (Domain 02 revalidation closed; Domain 06 remains active)
+- Current domain: **Workshop (Domain 06)**
+- Current publishing batch: none active; `d02-mytower-enemy-interaction-profiles-2026-12-09` is persisted and its selector has been cleared.
+- Current canonical inventory: **5,535 claim files**. Domain 02 Enemies: **1,421** (up from 1,408); Domain 11 Bots: **46**; Domain 12 Guardians: **61**; Domain 13 Perks: **157**; Domain 14 Relics: **45**; Domain 15 Vault: **47**; Domain 16 Economy and Progression: **80**. Domain 02 added 13 persisted MyTower profile claims; no existing claim file was overwritten or deleted.
 
 
 ## Current repository and source heads
 - Repository: `gamesloricca-afk/SamanthaTheTower`
-- Current pre-progress-update heads: GKB 69236481b074b7dd8591c8d656b1f2a866ba021f; TestAccount 45c4992d5e696796e239b744304cb8472d8afba2; main eecda8f5d782496286fc04be671e586ca962ff0f (not modified). SDK remains pinned to thetowersdk@0.14.1, commit 9a95672578fa064d71ddd54fad2ce5027a310b3a.
+- Current heads before this progress update: GKB fe6cb5f3361809dc9bf6542ec11bf9aeb4248491; TestAccount 45c4992d5e696796e239b744304cb8472d8afba2; main eecda8f5d782496286fc04be671e586ca962ff0f (not modified). SDK remains pinned to thetowersdk@0.14.1, release commit 9a95672578fa064d71ddd54fad2ce5027a310b3a.
 - `GKB` HEAD at the start of the targeted Perks maintenance: `9b6edda7d30a69e34808bfa0550bad98ecd5bd9b`. Workflow extension commit: `e239ef75a75f920b5e3679e80d738596f861a48b`; reviewed-source preview commit: `9a43a0953af3514590c6a2857ab12317aeded1b2`; publication-authorization commit: `15f2f25f9729b03701d6363780b9921c9e242719`; canonical claim publication commit: `881f7a573a5e3389b246a2370d0cdb97cb2389f9`. Active batch selection was then cleared; `GKB` HEAD immediately before this progress update: `93b7a1abb94de9bad451000b85f07425bbd1dc79`.
 - `TestAccount` HEAD: `ff783d9bdddfc98c0760ad68c7951e8fe75e9a7c`
 - `TestAccount` advanced from `ec648d4ebbb9f24de01d656df867b4360f0736ff` during this review; the intervening commit changed only `SJI-staging/UO-11-UAP-GOLDEN-OUTPUT-001/`. No GRE, MyTower.App, or SDK snapshot paths in scope changed.
@@ -32,7 +32,7 @@
 - Current Domain 13 Perks claim files: **134** (133 before the targeted batch).
 - Current Domain 06 Workshop claim files: **26**. Fourteen Domain 06 MyTower claim files were already present at starting GKB HEAD `9b6edda7...` but were not yet reflected in this progress tracker; Domain 06 remains open pending reconciliation of that state and its batch history.
 - Game Fundamentals claim files: **2,362**.
-- Enemies claim files: **1,408**.
+- Enemies claim files at the pre-publication checkpoint: **1,408**; after the 2026-12-09 MyTower interaction-profile batch: **1,421**.
 - Battle Conditions claim files: **43**.
 - Combat Mechanics claim files: **99**.
 - Ultimate Weapons claim files: **148**.
@@ -1024,3 +1024,26 @@ The following workflows completed against progress commit `00287062eb9fb0900c9ea
 - **GKB Origin and SDK Compatibility** run `48139299084`: workflow SUCCESS, but the embedded compatibility reports remain `COMPLETED_WITH_CONFLICTS`. SDK execution and origin-evidence integrity passed; schema validation reports 70 expected `ORIGIN_GRAPH_SCHEMA_MISMATCH` occurrences because graph origin `game` is not allowed by the current schema. The report marks these as expected origin conflicts only and preserves them without automatic normalization. This is an existing cross-source schema conflict, not a canonical claim validator failure; it remains documented and unresolved.
 
 The PR Regression and canonical integrity results validate the 5,522-claim GKB inventory and the then-current progress/report files. The documentation-only commit below triggers the same workflows again; no canonical claims or counts are changed by that commit.
+
+
+## Domain 02 — MyTower Enemies and Mechanics profile publication — 2026-12-09
+
+**Disposition: CLOSED FOR THIS NEW SOURCE REVALIDATION PASS; source and runtime limitations remain documented.**
+
+- Reopened Domain 02 because MyTower's cross-category `Enemies and Mechanics` reference had not been reconciled against canonical claims. The existing legacy `GKB/ENEMY_MECHANICS.md` is a different draft reference and was not overwritten.
+- Branch preflight before publication: GKB `c3cf96cf0eb45555debf15546e390f6d84d0ea56`; TestAccount `45c4992d5e696796e239b744304cb8472d8afba2`; main `eecda8f5d782496286fc04be671e586ca962ff0f` (not modified). Current TestAccount commit `45c4992d5e696796e239b744304cb8472d8afba2` changes `MyTower.App/README.md` to index the cross-category reference; the `Enemies-Mechanics.md` blob `f286d45969ee3636efd9c19209d9571b9ac5f6e8` was already present in its parent commit `9c14e3b408f51f9625b0f8bfb30e367ef9acc5d2`.
+- Source document: `MyTower.App/Files/Enemies-Mechanics.md`, Document ID `ENEMIES-MECHANICS-DOCUMENT-001`, blob `f286d45969ee3636efd9c19209d9571b9ac5f6e8`; README blob `a3b85764c7eb509632dd182c3a90d9ba55725ba7`. It contains 13 enemy profiles, a 30-row by 13-column baseline matrix (390 status cells), and enemy-specific Ultimate-condition notes. The dot marker is preserved as a source detail marker, not an effectiveness status.
+- Provenance: MyTower.app is registered in the canonical source registry as a COMMUNITY / fan-made source. The repository README states the related Enemy Types / Enemy Effects Help text was supplied by the repository owner and the live URL was not independently readable in that pass. Source references retained: `https://mytower.app/data/enemy-effects`, `https://mytower.app/help/enemies`, and `https://mytower.app/help/battle-conditions`. No applicable game version or publication date is stated. These are source-attributed records, not direct live-page captures or independent gameplay verification.
+- SDK provenance was rechecked: `thetowersdk@0.14.1`, release commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`, package manifest blob `6956cab352e6af0b08932f753f83273186faa50a`. SDK was not used as evidence for these 13 MyTower claims; no SDK version was assigned to their provenance. GRE D02 JSON blob at current TestAccount HEAD remains `4e2419bbb156bac83e343ffdc9a5a7dcff3ae4b0` and was not used as evidence for the interaction matrix.
+- Batch: `d02-mytower-enemy-interaction-profiles-2026-12-09`; staging/authorization commit `c802ead2c08a9134ab9543c460d8385d3e972d05`; canonical publication commit `fe6cb5f3361809dc9bf6542ec11bf9aeb4248491`.
+- Reconciliation / duplicate guard: 13 incoming composite per-enemy profile records; 5,522 existing canonical claims. Results: `NEW_CANDIDATE` 13; `EXACT_DUPLICATE` 0; `VERSION_VARIANT` 0; `SAME_SUBJECT_REVIEW` 0; `POTENTIAL_TEXT_MATCH` 0; invalid/unsupported 0. No automatic approvals or canonical writes occurred in the read-only guard.
+- Reviewed/published IDs: `CLM-D02-MYTOWER-INTERACTION-001` through `CLM-D02-MYTOWER-INTERACTION-013` (Basic, Fast, Tank, Ranged, Protector, Boss, Vampire, Ray, Scatter, Scatter Child, Saboteur, Commander, Overcharge). Each record preserves its complete profile text and 30 baseline matrix statuses. All 13 remain `OBJECTIVE` / `EXTERNAL-UNVERIFIED`, with `applicableGameVersion: null`.
+- Conflict handling: the Protector profile links to `CLM-D17-SDK-042`, `CLM-D17-SDK-043`, and `CLM-D17-GAMEVAULT-PROTECTOR-001`; its 70%-of-usual-Thorns statement is retained as MyTower evidence and does not resolve the open 30% versus 60% Protector Thorns conflict `GKB-CONFLICT-D17-THORNS-PROTECTOR-PENALTY-001`. Saboteur and Overcharge profiles link to the open Fleet Thorns conflict `CNF-D02-EN-001-THORNS-RESISTANCE`; the source's 15%-of-usual-share / current-health wording does not select a winner. Both conflicts remain OPEN.
+- Cross-domain routing: the complete enemy interaction context is retained in Domain 02 profile records. No separate Domain 03, 05, 09, 10, 11, or 12 claims were generated from this matrix; source-specific details remain in context rather than being duplicated out of order.
+- Existing pipeline outcomes: reviewed-source preview verified; duplicate guard passed; canonical publisher `PUBLISHED` with 13 created, 0 skipped, 0 rejected, 0 exact semantic duplicates rejected. Complete GKB validator: **49/49 PASS, 0 failed**. Canonical integrity audit: `PASSED_WITH_WARNINGS`, **0 errors**, 7,814 warnings, 5,276 informational findings. Source-provenance audit test passed: 10 registered sources, 9 snapshots, 5,681 provenance records, 2,069 sourceId gaps reported. The warnings/gaps remain diagnostics and were not represented as zero.
+- Workflow results: reviewed-source publication run `48144533533` SUCCESS; GKB PR Regression `48144533522` SUCCESS; GKB Origin and SDK Compatibility `48144533686` SUCCESS; GRE Structural Metadata Inventory `48144533754` SUCCESS.
+- Persistence verified by fetching all 13 claim files from branch GKB. Counts: total canonical claims **5,522 → 5,535** (+13); Domain 02 Enemies **1,408 → 1,421** (+13). No existing claim ID/file was overwritten or deleted.
+- Phase accounting: EXTRACTED 13; STAGED 13; REVIEWED 13; VALIDATED 13; PUBLISHED 13; PERSISTED 13.
+- The completed batch remains in `GKB/staging/reviewed-source-evidence/followup-batch.json` as history. Its `activePublishBatchKey` was cleared after publication; no active Domain 02 batch remains.
+- Remaining gaps: the live MyTower pages were not independently retrievable; the source/game version and publication date are unknown; original interactive tooltip text for dot markers was not supplied; every imported profile remains EXTERNAL-UNVERIFIED pending independent, version-matched evidence or controlled testing. The Fleet Thorns and Protector Thorns conflicts remain unresolved.
+- Domain 02 is closed for this specific MyTower source revalidation pass. The first incomplete domain in the required order is Domain 06 Workshop: the existing 14 MyTower claim files and their batch history noted in the Canonical baseline section still require reconciliation. Do not advance past Domain 06 until that work is completed.
