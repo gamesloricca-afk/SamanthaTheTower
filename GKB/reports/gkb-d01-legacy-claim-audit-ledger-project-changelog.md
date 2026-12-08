@@ -131,3 +131,11 @@
 - Recorded source freshness: page last verified 2026-11-01; retrieved 2026-12-09.
 - Confirmed all 60 existing CSV rows were already FORMULA_RECALC_VERIFIED / STRUCTURAL_REVIEWED; canonical endpoint blob SHA values for claims 1101 and 1160 match.
 - No CSV or canonical claim JSON changes were required. No claim was promoted; all remain EXTERNAL-UNVERIFIED. Manual semantic-review pending remains 382.
+
+
+## 2026-12-09 — Source review block 1161–1220
+
+- Recalculated 60 Coin Bonus enhancement multiplier claims (levels 171–230) against the current Tower Hub x1 unlock plus 0.01x-per-level rule; all matched.
+- Recorded source freshness: page last verified 2026-11-01; retrieved 2026-12-09.
+- Confirmed all 60 CSV rows were already FORMULA_RECALC_VERIFIED / STRUCTURAL_REVIEWED; canonical endpoint blob SHA values for claims 1161 and 1220 match.
+- No CSV or canonical claim JSON change was needed. No claim was promoted; all remain EXTERNAL-UNVERIFIED. Manual semantic-review pending remains 382.
