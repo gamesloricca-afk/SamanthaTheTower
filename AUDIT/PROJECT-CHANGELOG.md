@@ -968,3 +968,7 @@ No live account JSON was used or committed. No main/TestAccount implementation c
 - Recorded non-blocking open dispositions for 0026/0061, 0367–0370, and the Cash Bonus 600/7x vs 400/5x source discrepancy.
 - GKB closeout HEAD: `49a46eaef3c927fd2b8c6d2a266de1c75bb7a71b`. No branch or folder was created.
 - This closes GKB-D01 only; it does not change the wider project status from end-to-end OPEN / NOT OPERATIONAL.
+
+
+- Recency correctness follow-up: TowerSDK does not document BattleHistory array order, so SJI now sorts the ten-run CPH window by actual battleDate when available and marks source_order_unverified otherwise; import time is never substituted for battle date.
+- Latest rerun: SJI 320675bd8e167c38f10211a5ebaf5013e7cb7146, run 48134058668 **14/14 PASS**; SDE 819ae48c55554b23c907ba6f7fd0fb28bb244f39, rerun 48133792482 **62/62 PASS**, with exact SJI HEAD checkout confirmed in job log.
