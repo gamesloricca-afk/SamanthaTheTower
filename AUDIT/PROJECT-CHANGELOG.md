@@ -907,3 +907,14 @@ Owner authorization received for README alignment across all seven branches and 
 - Scanned controlling UAP documents; no active UAP rule permitting section omission remains. Ten-section SJI Player Report v1.1.0 remains a distinct unresolved reconciliation item.
 - No CI/runtime/SDK/parser/player-data/UAP generation/end-to-end tests were run. Documentation verification does not prove implementation conformance.
 - **Status:** AUDIT documentation write and post-write content/scope verification complete; implementation and end-to-end acceptance not verified.
+
+
+## 2026-12-09 — CF/CPH owner-branch implementation
+
+- **SJI** (`0013a0b3ec7e1429529ad423c9ad9b5a7fe34fca`; current branch head `8b69271d218878b97260b34112bc8931d3525ffa)): added account evidence extraction/reconciliation, version-bound CF duration mapping, and provenance-backed BattleHistory CPH summaries. Synthetic CI: 7/7 PASS.
+- **SDE** (current head `6820fcc594a6277cc23a5eadf615f0843ee99317`): added independent direct-coin affordability, unit/provenance fail-closed behavior, separate SJI measured CPH baseline provenance, and distinct farm-time equivalent/economic payback. CI: 56/56 PASS.
+- **GKB** (our CF claim/relationship update `07503a537a5232dbf658f2c90a20cd70f764fef9`; current head `99df354be90ead49801720d9e22983255cb6ca59`): added Tower Hub comparisons to existing CF Duration, Range, Damage Reduction and Reduction % claims; documented first-ten-row source divergence; added CF Damage Reduction `GATES` relationship to CF Reduction %; documented CPH/REL ownership and evidence rules. Current GKB PR Regression, Origin/SDK Compatibility and GRE Structural Metadata Inventory workflows: SUCCESS.
+- **SOP** (current head `2c793b68cf2b148a7d2ef29af7bcf5208f8b9cbb`): appended operational account-economy and CF decision gates to existing SOP-DA-001 v1.8.
+- **AUDIT:** updated existing P7, P8, Refresh, changelog, checkpoint, progress and backlog documents; no new AUDIT files.
+
+No live account JSON was used or committed. No main/TestAccount implementation changes or new branches were made by this work. Full end-to-end account acceptance remains OPEN; Samantha remains NOT OPERATIONAL.
