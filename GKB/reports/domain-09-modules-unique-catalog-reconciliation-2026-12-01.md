@@ -82,3 +82,24 @@ A row-by-row comparison of all 27 Towerstats unique-effect rarity arrays against
 - **Multiverse Nexus** 20/10/1/-10 matches across Towerstats, canonical, and pinned SDK.
 
 The remaining unique-catalog questions are the 27-versus-28 page coverage (Tactical Barrage omitted by Towerstats), the original canonical catalog's unpinned source provenance, and the semantic crosswalk of 24 wording variants / six SDK baseEffect fields. These are separate from the rarity-array comparison.
+
+
+## Effect-template source conflicts (2026-12-08)
+
+Two material source differences were identified from the persisted Towerstats family tables, pinned SDK 0.14.1 templates, and MyTower Help claims. Both are registered OPEN in the Domain 09 conflict register.
+
+1. **Orbital Augment — CNF-D09-ORBITAL-AUGMENT-DAMAGE-BASIS**
+   - SDK and canonical catalog: each Electron deals damage equal to 10% of wave health.
+   - Towerstats: each Electron hits for 15% of an enemy's remaining health, reduced to a quarter against bosses and fleets.
+   - MyTower Help owner-provided glossary: describes a share of enemies' remaining health, without a numeric percentage.
+   - Preserve all three source positions. The glossary supports the remaining-health basis but does not verify the 15% value or boss/fleet adjustment.
+
+2. **Galaxy Compressor — CNF-D09-GALAXY-COMPRESSOR-POISON-SWAMP-EXCLUSION**
+   - SDK and canonical catalog: a Recovery Package reduces cooldowns of all Ultimate Weapons; no Poison Swamp exception is stated.
+   - Towerstats: explicitly says all Ultimate Weapons except Poison Swamp.
+   - MyTower Help: explicitly excludes Poison Swamp and additionally says The Dome timer is affected.
+   - Preserve the differing scope; two community references support the exclusion, but this does not independently establish live-game behavior.
+
+**Source-scope omission, not an automatic conflict:** Towerstats' Black Hole Digestor text omits the caveat that free upgrades cannot increase Tower Range. The pinned SDK and MyTower Help include that caveat. Preserve the omission without inferring a contradiction.
+
+The 27-row rarity-array crosswalk is complete; the semantic effectTemplate/baseEffect crosswalk remains partial. No canonical effect template or rarity value was overwritten, and no source winner was selected.
