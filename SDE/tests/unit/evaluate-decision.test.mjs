@@ -188,7 +188,7 @@ test("CF same-snapshot comparison abstains when source-divergent Lab costs and e
   request.accountContext.status = "partial";
   request.accountContext.facts = [
     {field:"coins",state:"known",value:900,unit:"Coins",provenance:{ref:"fixture:SJI:coins",owner:"SJI",status:"verified"}},
-    {field:"reservedCoins",state:"known",value:100,unit:"Coins",provenance:{ref:"fixture:SJI:reserved",owner:"SJI",status:"verified"}},
+    {field:"reservedCoins",state:"missing",value:null,unit:"Coins",provenance:null},
     {field:"coins_per_hour",state:"known",value:1250,unit:"Coins/hour",provenance:{ref:"fixture:SJI:measured-cph",owner:"SJI",status:"verified"}}
   ];
   const criteria = ["account_fit","objective_fit","existing_synergy","resource_cost","opportunity_cost","immediate_value","long_term_value","reliability","flexibility"]
@@ -213,7 +213,6 @@ test("CF same-snapshot comparison abstains when source-divergent Lab costs and e
     confidence:"Moderate",
     sources:[
       {ref:"fixture:SJI:coins",owner:"SJI",status:"verified"},
-      {ref:"fixture:SJI:reserved",owner:"SJI",status:"verified"},
       {ref:"fixture:SJI:measured-cph",owner:"SJI",status:"verified"},
       {ref:"fixture:GKB:cf-duration",owner:"GKB",status:"unverified"},
       {ref:"fixture:GKB:cf-range",owner:"GKB",status:"unverified"},
