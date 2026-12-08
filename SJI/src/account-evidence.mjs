@@ -174,3 +174,140 @@ export function reconcileCfDuration({
       : null
   };
 }
+
+
+const TOWER_SDK_VERSION = "0.14.1";
+const TOWER_SDK_COMMIT = "9a95672578fa064d71ddd54fad2ce5027a310b3a";
+const TOWER_SDK_SOURCE = "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/save/battle/history.ts";
+
+function readLiveList(value) {
+  if (Array.isArray(value)) return { status: "present", items: value };
+  if (!value || typeof value !== "object") return { status: "malformed", items: [] };
+  const items = Array.isArray(value._items) ? value._items : Array.isArray(value.items) ? value.items : null;
+  if (!items) return { status: "malformed", items: [] };
+  if (!Number.isInteger(value._size) || value._size < 0 || value._size > items.length) {
+    return { status: "indeterminate", items: [], reason: "battle_history_live_size_missing_or_invalid" };
+  }
+  return { status: "present", items: items.slice(0, value._size) };
+}
+
+function finiteSaveNumber(value) {
+  if (typeof value === "number" && Number.isFinite(value)) return value;
+  if (typeof value === "string" && value.trim() !== "") {
+    const parsed = Number(value.trim());
+    if (Number.isFinite(parsed)) return parsed;
+  }
+  return null;
+}
+
+// Mirrors the pinned SDK's common duration encodings; ambiguous objects are rejected.
+function readSdkBattleSeconds(raw) {
+  if (raw && typeof raw === "object") {
+    const isTimeSpan = String(raw.typeName ?? "").toLowerCase().includes("timespan");
+    if (raw.__type === "BigInt" && raw.__value != null) {
+      const ticks = finiteSaveNumber(raw.__value);
+      return ticks !== null ? ticks / 10_000_000 : null;
+    }
+    if (Object.hasOwn(raw, "value__")) {
+      const inner = finiteSaveNumber(raw.value__);
+      if (inner === null) return null;
+      if (isTimeSpan && Math.abs(inner) >= 1_000_000_000) return Math.abs(inner) / 10_000_000;
+      return readSdkBattleSeconds(inner);
+    }
+    if (typeof raw.totalSeconds === "number" && Number.isFinite(raw.totalSeconds)) return raw.totalSeconds;
+    if (typeof raw.seconds === "number" && Number.isFinite(raw.seconds)) return raw.seconds;
+    return null;
+  }
+  const value = finiteSaveNumber(raw);
+  if (value === null || value < 0) return null;
+  if (value >= 1_000_000_000) return value / 10_000_000;
+  if (value >= 1_000_000) return value / 1000;
+  if (Number.isInteger(value) && value >= 100_000 && value % 1000 === 0 && value / 1000 < 3600) return value / 1000;
+  return value;
+}
+
+/**
+ * Adapt the parsed root returned by TheTowerSDK 0.14.1's official-export decoder.
+ * This does not decrypt private saves or treat an SDK catalog as live-game proof.
+ */
+export function adaptTheTowerSdkOfficialExport(parsedRoot, {
+  snapshotRef = "SJI:synthetic-or-user-snapshot",
+  observedAt = null,
+  sdkVersion = TOWER_SDK_VERSION,
+  sdkCommit = TOWER_SDK_COMMIT
+} = {}) {
+  if (!parsedRoot || typeof parsedRoot !== "object" || Array.isArray(parsedRoot)) {
+    return { status: "invalid_input", reason: "decoded_save_root_must_be_an_object", history: [], evidenceSources: [] };
+  }
+  const versionNumber = finiteSaveNumber(parsedRoot.versionNumber);
+  const saveFormatVersion = versionNumber === null ? null : String(versionNumber);
+  const sdkMappingRef = `external:TheTowerSDK@${sdkVersion}:${sdkCommit}:battleHistory-and-player-coins`;
+  const accountEvidenceRef = `${snapshotRef}:battleHistory`;
+  const evidenceSources = [
+    { ref: sdkMappingRef, owner: "external", status: "supported", source: "TheTowerSDK official-export field and BattleHistory reader", sdkVersion, sdkCommit, sourceUrl: TOWER_SDK_SOURCE },
+    { ref: accountEvidenceRef, owner: "SJI", status: "verified", source: "Observed decoded official-export snapshot", observedAt }
+  ];
+  const historyKey = Object.keys(parsedRoot).find(key => key.toLowerCase() === "battlehistory");
+  if (!historyKey) {
+    return { status: "partial", reason: "battle_history_missing_from_save", saveFormatVersion, sdkVersion, sdkCommit, history: [], evidenceSources, accountEvidenceRef, sdkMappingRef };
+  }
+  const live = readLiveList(parsedRoot[historyKey]);
+  if (live.status !== "present") {
+    return { status: "indeterminate", reason: live.reason ?? "battle_history_shape_unrecognized", saveFormatVersion, sdkVersion, sdkCommit, history: [], evidenceSources, accountEvidenceRef, sdkMappingRef };
+  }
+  const history = live.items.map((raw, index) => {
+    const entry = raw && typeof raw === "object" && !Array.isArray(raw) ? raw : {};
+    const coinsRaw = Object.hasOwn(entry, "coinsEarned") ? entry.coinsEarned : entry.coinsEarnedThisRound;
+    const timeRaw = Object.hasOwn(entry, "realTime") ? entry.realTime
+      : Object.hasOwn(entry, "realTimeThisRound") ? entry.realTimeThisRound
+        : entry.gameplayTimeThisRound;
+    const tournament = entry.isTournament;
+    return {
+      runId: entry.battleDate != null ? String(entry.battleDate) : `battleHistory:${index}`,
+      runType: tournament === true ? "TOURNAMENT" : tournament === false ? "FARMING" : "UNKNOWN",
+      tier: finiteSaveNumber(entry.tier),
+      coinsEarned: finiteSaveNumber(coinsRaw),
+      realTimeSeconds: readSdkBattleSeconds(timeRaw),
+      observedAt: entry.battleDate ?? observedAt,
+      provenanceRef: accountEvidenceRef,
+      rawIndex: index,
+      sourceFields: {
+        coinsEarned: Object.hasOwn(entry, "coinsEarned") ? "coinsEarned" : "coinsEarnedThisRound",
+        realTime: Object.hasOwn(entry, "realTime") ? "realTime" : Object.hasOwn(entry, "realTimeThisRound") ? "realTimeThisRound" : "gameplayTimeThisRound",
+        isTournament: typeof tournament === "boolean" ? "isTournament" : null
+      }
+    };
+  });
+  const coinsPresent = Object.hasOwn(parsedRoot, "coins");
+  const coinsValue = coinsPresent ? finiteSaveNumber(parsedRoot.coins) : null;
+  return {
+    status: "adapted",
+    saveFormatVersion,
+    sdkVersion,
+    sdkCommit,
+    sourceUrl: TOWER_SDK_SOURCE,
+    battleHistoryStatus: "present",
+    battleRunCount: history.length,
+    history,
+    accountFacts: [{
+      field: "coins",
+      state: !coinsPresent ? "missing" : coinsValue === null ? "unsupported" : "known",
+      value: coinsValue,
+      unit: "Coins",
+      rawPath: "coins",
+      provenance: { ref: accountEvidenceRef, owner: "SJI", status: "verified" }
+    }, {
+      field: "reservedCoins",
+      state: "missing",
+      value: null,
+      unit: "Coins",
+      rawPath: null,
+      provenance: null,
+      reason: "TheTowerSDK player-data field catalog does not define a reservedCoins field; reservation must be separately supplied or remain unknown."
+    }],
+    evidenceSources,
+    accountEvidenceRef,
+    sdkMappingRef,
+    rawPreserved: true
+  };
+}
