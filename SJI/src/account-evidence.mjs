@@ -181,6 +181,7 @@ const TOWER_SDK_COMMIT = "9a95672578fa064d71ddd54fad2ce5027a310b3a";
 const TOWER_SDK_SOURCE_URLS = [
   "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/save/battle/history.ts",
   "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/save/battle/history-normalize.ts",
+  "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/save/battle/duration.ts",
   "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/player-stats/fields.data.ts"
 ];
 
@@ -225,15 +226,19 @@ function readSdkBoolean(value) {
   return numeric === 1 ? true : numeric === 0 ? false : null;
 }
 
-function normalizeSdkDurationMagnitude(abs, forceTicks = false) {
-  if (abs === 0) return 0;
-  if (forceTicks && abs >= 1) return abs / 10_000_000;
-  const candidates = [{seconds:abs,kind:"raw"},{seconds:abs/1000,kind:"ms"}];
-  if (abs >= 1_000_000_000) candidates.push({seconds:abs/10_000_000,kind:"ticks"});
-  const plausible = candidates.filter(x=>x.seconds>0&&x.seconds<=86_400*35);
+const SDK_TICKS_PER_SECOND = 10_000_000;
+const SDK_MIN_TICKS_MAGNITUDE = 1_000_000_000;
+const SDK_MIN_DECODER_MILLISECONDS_MAGNITUDE = 1_000_000;
+const SDK_MAX_PLAUSIBLE_SECONDS = 86_400 * 35;
+
+function pickSdkDurationSeconds(abs) {
+  const candidates = [{seconds:abs,kind:"raw"}];
+  if (abs >= SDK_MIN_TICKS_MAGNITUDE) candidates.push({seconds:abs/SDK_TICKS_PER_SECOND,kind:"ticks"});
+  candidates.push({seconds:abs/1000,kind:"ms"});
+  const plausible = candidates.filter(x=>x.seconds>0&&x.seconds<=SDK_MAX_PLAUSIBLE_SECONDS);
   if (!plausible.length) {
-    if (abs >= 1_000_000_000) return abs/10_000_000;
-    if (abs >= 1_000_000) return abs/1000;
+    if (abs >= SDK_MIN_TICKS_MAGNITUDE) return abs/SDK_TICKS_PER_SECOND;
+    if (abs >= SDK_MIN_DECODER_MILLISECONDS_MAGNITUDE) return abs/1000;
     return abs;
   }
   const raw = plausible.find(x=>x.kind==="raw");
@@ -241,11 +246,20 @@ function normalizeSdkDurationMagnitude(abs, forceTicks = false) {
   const ticks = plausible.find(x=>x.kind==="ticks");
   if (ticks && (!raw || ticks.seconds >= raw.seconds/10)) return ticks.seconds;
   if (raw && ms) {
-    if (Number.isInteger(abs) && abs%1000===0) return ms.seconds;
-    if (raw.seconds>=86_400 && ms.seconds<3_600 && abs<1_000_000) return raw.seconds;
+    const millisecondInteger = Number.isInteger(abs) && abs%1000===0 &&
+      Math.abs(ms.seconds*1000-abs)<=1;
+    if (millisecondInteger) return ms.seconds;
+    if (raw.seconds>=86_400 && ms.seconds<3_600 && abs<SDK_MIN_DECODER_MILLISECONDS_MAGNITUDE) return raw.seconds;
     if (raw.seconds<86_400 && ms.seconds<3_600 && raw.seconds>ms.seconds*10) return raw.seconds;
   }
   return Math.max(...plausible.map(x=>x.seconds));
+}
+
+function normalizeSdkDurationMagnitude(value, forceTicks = false) {
+  const abs = Math.abs(value);
+  if (abs === 0) return 0;
+  if (forceTicks && abs >= 1) return abs/SDK_TICKS_PER_SECOND;
+  return pickSdkDurationSeconds(abs);
 }
 
 function readSdkBattleSeconds(raw) {
@@ -259,8 +273,8 @@ function readSdkBattleSeconds(raw) {
       const inner = finiteSaveNumber(raw.value__);
       return inner === null ? null : normalizeSdkDurationMagnitude(Math.abs(inner), isTimeSpan && Math.abs(inner)>=1_000_000_000);
     }
-    if (typeof raw.totalSeconds === "number" && Number.isFinite(raw.totalSeconds) && raw.totalSeconds>=0) return raw.totalSeconds;
-    if (typeof raw.seconds === "number" && Number.isFinite(raw.seconds) && raw.seconds>=0) return raw.seconds;
+    if (typeof raw.totalSeconds === "number" && Number.isFinite(raw.totalSeconds) && raw.totalSeconds>=0) return normalizeSdkDurationMagnitude(raw.totalSeconds);
+    if (typeof raw.seconds === "number" && Number.isFinite(raw.seconds) && raw.seconds>=0) return normalizeSdkDurationMagnitude(raw.seconds);
     return null;
   }
   const value = finiteSaveNumber(raw);
