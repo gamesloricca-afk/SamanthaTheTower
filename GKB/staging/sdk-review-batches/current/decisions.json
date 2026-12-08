@@ -2,7 +2,7 @@
   "format": "SAMANTHA_GKB_REVIEWED_SDK_BATCH",
   "formatVersion": 1,
   "domain": "bots",
-  "reviewedAt": "2026-12-02",
+  "reviewedAt": "2026-12-08",
   "sdk": {
     "package": "thetowersdk",
     "version": "0.14.1",
@@ -14,7 +14,7 @@
   "reconciliation": {
     "source": "GKB/staging/objects/6453c7eceb1b07d423370beec54557c27456985bb6e1f0ba3197014e37fb2439.json",
     "parentNodes": "GKB/staging/objects/5208cb1ceb6051279a9da721d4b26ee5c67950eaa4c71eedba71d07233fe86d9.json",
-    "note": "These decisions use the actual staged source assertion IDs and their parent nodes 199–201. They do not reuse the rejected node-map artifact's incorrect IDs 457–467 or its colliding claim IDs 001–011."
+    "note": "These decisions use the actual staged source assertion IDs and their parent nodes 199–201. They do not reuse the rejected node-map artifact's incorrect IDs 457–467 or its colliding claim IDs 001–011. This continuation also reviews Thunder Bot's per-bot assertion `sdk-graph-node-000204-assertion-002`; it is separate from the previously reviewed nodes 199–201."
   },
   "decisions": [
     {
@@ -121,7 +121,45 @@
         ],
         "relationships": []
       }
+    },
+    {
+      "stagingRecordId": "sdk-graph-node-000204-assertion-002",
+      "decision": "APPROVE",
+      "reviewer": "User-directed review",
+      "reviewedAt": "2026-12-08",
+      "note": "NEW_CANDIDATE — the previously imported per-bot maximum-level assertions covered Flame, Golden, Amplify and Bot Bot but omitted Thunder Bot. The exact staged assertion 000204-002 and pinned catalog/fixture agree on maxUpgradeLevel 20. Preserve per-stat ceilings and EXTERNAL-UNVERIFIED status.",
+      "canonical": {
+        "claimId": "CLM-D11-SDK-035",
+        "domain": "bots",
+        "subject": "bot.ThunderBot.maximumStatLevel",
+        "claim": "Within the pinned SDK catalog, the highest maxLevel among Thunder Bot's four base stats is 20; this is the maximum of its per-stat ceilings, not a shared cap for every stat.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "SDK assertion sdk-graph-node-000204-assertion-002 records Thunder Bot maxUpgradeLevel 20. `src/data/bots/data.ts` and `facts/v29.0.0/bots.json` show Thunder Bot's Duration and Linger stat ceilings at 20, and Cooldown and Range at 15; `tests/data/bots-reference-values.test.ts` compares the per-stat caps against the v29.0.0 fixture.",
+        "sourceName": "TheTowerSDK 0.14.1 — Bot catalog and v29.0.0 reference fixtures",
+        "sourceType": "OTHER",
+        "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/bots.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/bots/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/bots-reference-values.test.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/facts/v29.0.0/bots.json",
+        "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; BOT_UPGRADES_DATA at the same commit; supporting v29.0.0 reference fixture facts/v29.0.0/bots.json and tests/data/bots-reference-values.test.ts; no applicable game version assigned because graph and fixture version contexts are retained separately.",
+        "publicationDate": null,
+        "provenanceLimitations": [
+          "TheTowerSDK is a third-party reference implementation, not an official game source; this claim describes the pinned SDK model, not independently verified live-game behavior.",
+          "The SDK knowledge graph records readAgainstVersion v28.3.0, while the supporting regression fixture is explicitly v29.0.0; both contexts are preserved and no game version is assigned to the canonical claim.",
+          "Source code and package tests verify consistency within the SDK repository, not independent in-game behavior."
+        ],
+        "limitations": [
+          "This claim is the maximum of Thunder Bot's four per-stat ceilings, not a shared cap for every stat.",
+          "No independent version-matched in-game measurement was performed."
+        ],
+        "relatedClaims": [
+          "CLM-D11-SDK-019",
+          "CLM-D11-SDK-028",
+          "CLM-D11-TOWERHUB-THUNDER-001",
+          "CLM-D11-MYTOWER-THUNDER-STANDARD-001"
+        ],
+        "relationships": []
+      }
     }
   ],
-  "note": "Prepared from the correct staged assertion IDs and exact pinned SDK source context. This batch is staged for the existing controlled-import workflow; it is not a canonical publisher preview and does not claim publication or persistence."
+  "note": "Prepared from the correct staged assertion IDs and exact pinned SDK source context. This batch is staged for the existing controlled-import workflow; it is not a canonical publisher preview and does not claim publication or persistence. Added one previously omitted per-bot maxUpgradeLevel assertion for Thunder Bot, node 204 assertion 002; all four earlier decisions are preserved."
 }
