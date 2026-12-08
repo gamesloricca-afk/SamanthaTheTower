@@ -163,3 +163,14 @@ No canonical claim JSON was changed. No missing metadata was inferred or backfil
 - All 60 CSV rows were already FORMULA_RECALC_VERIFIED / STRUCTURAL_REVIEWED. Canonical endpoint blob SHAs for claims 1521 and 1580 match.
 - No CSV or canonical claim JSON change was needed. The Cash Bonus cap/source-scope divergence recorded earlier remains open; this batch asserts only levels 221–280.
 - All claims remain EXTERNAL-UNVERIFIED.
+
+
+## Additional source review — 2026-12-09 — Cash Bonus multipliers 1581–1640
+
+- Claims 1581–1640 cover Cash Bonus levels 281–340. The current Tower Hub rule is x1 on unlock plus 0.01x per level; the 60 CSV claim texts follow the resulting 3.81x–4.40x sequence.
+- Tower Hub Utility Enhancements page reports Last verified 2026-11-01; current retrieval date 2026-12-09.
+- All 60 CSV rows were already FORMULA_RECALC_VERIFIED / STRUCTURAL_REVIEWED.
+- Canonical JSON endpoints 1581 and 1640 were re-fetched. Their blob SHAs match the ledger; both retain EXTERNAL-UNVERIFIED and the expected Tower Hub Cash source reference.
+- No CSV or canonical JSON change was needed.
+- Cap conflict remains open: current Tower Hub Cash/Utility pages say 600 / 7x, while Fandom shows 400 / 5x. These claims concern levels 281–340 only; no cap conclusion or promotion was made.
+- Manual semantic-review pending count remains 382.
