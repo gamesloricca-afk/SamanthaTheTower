@@ -511,7 +511,7 @@ The following exact route list was supplied for the Help-copy task. Status refle
 | /help/ultimate-weapons | https://mytower.app/help/ultimate-weapons | Indexed article text available; existing detailed notes in Help.md rechecked |
 | /help/perks | https://mytower.app/help/perks | Identified; direct reader inaccessible; article content not copied |
 | /help/enemies-and-waves | https://mytower.app/help/enemies-and-waves | Identified; direct reader inaccessible; article content not copied |
-| /help/tower-stats | https://mytower.app/help/tower-stats | Identified; direct reader inaccessible; article content not copied |
+| /help/tower-stats | https://mytower.app/help/tower-stats | Live reader inaccessible; owner supplied full article text on 2026-12-08 | Detailed structured summary is in Help.md; not a direct live-page capture |
 | /help/builds | https://mytower.app/help/builds | Identified; direct reader inaccessible; article content not copied |
 | /help/glossary | https://mytower.app/help/glossary | Identified; direct reader inaccessible; article content not copied |
 
