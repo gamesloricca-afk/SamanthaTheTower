@@ -458,3 +458,31 @@ P8 test case `CF-ECON-REGRESSION-001` is the authoritative regression specificat
 ### Remaining boundary
 
 SDE still relies on validated SJI facts and source-supported GKB costs/effects supplied in its request. It does not independently parse raw player JSON or execute an upstream GKB/SJI/REL runtime. Full CF Duration/Range/DR/Save comparison remains an end-to-end acceptance gate.
+
+
+## 16. Follow-up implementation — official BattleHistory adapter and CF abstention — 2026-12-09
+
+### SJI adapter
+
+SJI now exposes adaptTheTowerSdkOfficialExport(parsedRoot), pinned to TheTowerSDK 0.14.1 commit 9a95672578fa064d71ddd54fad2ce5027a310b3a. It consumes the parsed root returned by the SDK official External Tools JSON decoder; it is not a private-save decoder and does not claim to parse raw bytes itself.
+
+- Reads only live BattleHistory entries. Serialized _items requires a valid _size; stale backing-array capacity is ignored.
+- Maps coinsEarned / coinsEarnedThisRound, realTime / realTimeThisRound / gameplayTimeThisRound, tier, battleDate, and boolean isTournament.
+- Only explicit isTournament:false is classified as Farming; missing/non-boolean values remain UNKNOWN and are excluded.
+- Preserves the raw parsed snapshot and save versionNumber; it does not equate that integer to a semantic game version.
+- Projects an SDE v3 accountContext. It preserves reservedCoins as missing because the pinned SDK player-data field catalog has no such field.
+
+### SDE CF regression
+
+The SDE regression now compares CF Duration, CF Range, CF Damage Reduction, and Save/Defer against the same synthetic account/farming context. It rejects a direct cost whose GKB provenance is ineligible and abstains when CF cost/affordability or survival effects remain unknown.
+
+### Validation
+
+- SJI: 10/10 PASS, run 48121195919, commit d3bda3a576e8bb6e2c461bbc0efee88b1d1e2478.
+- SDE: 58/58 PASS, run 48121286774, commit 22fbd2388177747366f9ccddb6cf29fd1076c78e.
+- SOP v1.8: appended the TowerSDK BattleHistory and CF source-eligibility gates.
+- GKB: the four CF Lab claims remain EXTERNAL-UNVERIFIED, applicableGameVersion=null, and source-divergent. This is a deliberate block on economic claims, not a missing bypass.
+
+### Decision
+
+Synthetic module acceptance PASS; complete integrated runtime acceptance NOT PASSED. No live player export was supplied or parsed. Reserved coin observations, eligible CF costs, game-version resolution, and evidenced CF survival effects remain blockers.
