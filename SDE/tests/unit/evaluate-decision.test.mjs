@@ -3,6 +3,7 @@ import { pathToFileURL } from "node:url";
 import assert from "node:assert/strict";
 import fs from "node:fs";
 import { evaluateDecision, checkFeasibility } from "../../src/index.mjs";
+import { evaluateLabPurchaseOptions } from "../../src/evaluation/evaluate-decision-v3.mjs";
 const fixture = JSON.parse(fs.readFileSync(new URL("../fixtures/third-uw-request.json", import.meta.url), "utf8"));
 
 const sjiAdapterUrl = process.env.SJI_ADAPTER_MODULE ? pathToFileURL(process.env.SJI_ADAPTER_MODULE) : null;
@@ -350,4 +351,25 @@ test("CF Lab cost with EXTERNAL-UNVERIFIED GKB provenance is rejected, not treat
   assert.ok(result.alternatives.slice(0,3).every(x=>x.benefits.find(b=>b.metric==="survival_effect").state==="unknown"));
   assert.ok(result.alternatives.slice(0,3).every(x=>x.economicRecovery.economicPayback.status==="not_calculated"));
   assert.equal(result.alternatives[3].feasibility.status,"feasible");
+});
+
+
+test("Lab purchase assessment suggests another Lab at ten times latest-ten-run CPH", () => {
+  const assessment = evaluateLabPurchaseOptions([
+    {id:"lab-a",label:"Lab A",costs:[{resource:"Coins",amount:1000,unit:"Coins",costType:"direct"}]},
+    {id:"lab-b",label:"Lab B",costs:[{resource:"Coins",amount:400,unit:"Coins",costType:"direct"}]},
+    {id:"lab-c",label:"Lab C",costs:[{resource:"Coins",amount:800,unit:"Coins",costType:"direct"}]}
+  ],{facts:[{field:"coins_per_hour_10_run",state:"known",value:100,unit:"Coins/hour"}]});
+  assert.equal(assessment.status,"alternative_suggested");
+  assert.equal(assessment.targetLab.alternativeId,"lab-a");
+  assert.equal(assessment.targetLab.purchaseRatio,10);
+  assert.equal(assessment.suggestedAlternative.alternativeId,"lab-b");
+});
+
+test("missing ten-run CPH does not block the rest of the decision", () => {
+  const assessment = evaluateLabPurchaseOptions([
+    {id:"lab-a",label:"Lab A",costs:[{resource:"Coins",amount:1000,unit:"Coins",costType:"direct"}]}
+  ],{facts:[]});
+  assert.equal(assessment.status,"unavailable");
+  assert.match(assessment.guidance,/do not block/i);
 });
