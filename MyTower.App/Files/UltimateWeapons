@@ -1,0 +1,385 @@
+# Ultimate Weapons
+
+How each Ultimate Weapon fires or blocks, what its upgrades and Plus do, how cooldowns, queueing and syncing work, and what changes them.
+
+Page: https://mytower.app/help/ultimate-weapons
+
+Ultimate Weapons are ten weapons you unlock and upgrade with stones. They act on their own during a run: seven fire on a cooldown, Chain Lightning and Spotlight are always on, and The Dome always blocks part of every hit and grows stronger on its cooldown. This page explains each weapon, how their timers work, how they sync, and what else changes them.
+
+## Unlocking and upgrading
+
+The stone price of an unlock depends on how many weapons you already own, not on which one: 5, 50, 150, 300, 800, 1,250, 1,750, 2,400, 3,000 and 3,650 for the first to the tenth. Plus upgrades open once you own nine weapons. Each weapon’s Plus upgrade is unlocked the same way, for 500, 625, 750, 975, 1,250, 1,650, 2,200, 2,900, 3,800 and 4,800. [Ultimate Weapons](https://mytower.app/uws/unlocks) and [Plus Unlocks](https://mytower.app/uws/unlocks/plus) list them. Which weapons you are offered when you buy one is on [Builds, presets and settings](https://mytower.app/help/builds.md).
+
+Each weapon has three upgrades, bought level by level with stones, and its Plus has its own levels. The values and costs per level are in the [Ultimate Weapons](https://mytower.app/uws/Death%2520Wave) cost table (the **Plus** tab for the Plus). Your levels go on the [Ultimate Weapons](https://mytower.app/uws) input page.
+
+In a run a weapon works only while it is unlocked (or granted by a perk), switched on, and the run is not an Ultimate Weapon Dissonance run. Its Plus works only while the Plus is unlocked and its own switch is on.
+
+## How a stat adds up
+
+Every upgrade starts from its table value at your level. Then, in this order:
+
+1. Add the upgrade’s lab, if it has one (for example **Golden Tower Bonus**, **Golden Tower Duration**, **Chrono Field Duration**).
+2. For Black Hole Size only, multiply by the **Black Hole Size** vault node. For Golden Tower Bonus only, multiply by the **Golden Tower Bonus** perk.
+3. Add the Core module substats for that upgrade (for example **Golden Tower - Bonus**, **Death Wave - Cooldown**).
+4. For Golden Tower Bonus only, multiply by the **Golden Tower Bonus** vault node.
+5. For a damage stat (the Damage upgrade of Chain Lightning, Smart Missiles, Death Wave, Inner Land Mines and Poison Swamp, and Spotlight’s Bonus), multiply by the **Ultimate Damage** relics, by the **Ultimate Damage** vault node, by the weapon’s own vault node (for example **Death Wave Damage**), by the Ultimate Weapon Dissonance boost, and by the weapon’s damage perk if it has one.
+6. Add a flat perk (**Extra Smart Missiles**, **Death Wave Bonus Wave**, **Chrono Field Duration**, **Black Hole Duration**).
+7. Clamp to the stat’s limit, if it has one: Inner Land Mines’ cooldown never goes below 37 s, Chrono Field’s Slow % never above 90%, Chain Lightning’s Chance % never above 100%, and The Dome’s Block % never above 85%.
+
+Example: Golden Tower Bonus at level 20 (21) with the lab maxed (+3.75), the perk (×1.5), +8 from substats and the vault node at +5% is (21 + 3.75) × 1.5 + 8 = 45.125, then × 1.05 = 47.38.
+
+The **Ultimate Damage** vault node and a weapon’s own node multiply each other: both at +25% give ×1.5625. Neither touches Golden Tower Bonus or Black Hole Size, which have their own nodes. The Dome has no lab or vault node: its section gives its order.
+
+## Cooldowns and durations
+
+Smart Missiles, Death Wave, Chrono Field, Inner Land Mines, Golden Tower, Poison Swamp and Black Hole each have a timer that counts down in game time. When it passes zero the weapon fires and a full cooldown is added to the timer. Any overshoot carries over, so a weapon fires exactly once per cooldown on average, at any game speed.
+
+- The timer keeps counting while the weapon is active. The next activation comes one cooldown after the last one started, not one cooldown after it ended.
+- A weapon fires on cooldown whether or not there are enemies to hit.
+- At the start of a fresh run every timer is set to its full cooldown, so nothing fires at once: the first activation comes one cooldown in. A Chrono Field, Poison Swamp, Golden Tower or Black Hole whose cooldown is at or below its duration starts ready and fires right away instead. Death Wave never does, except through Multiverse Nexus.
+- A run starts with no perks, so the round-start check uses your stats without them.
+- What happens when a weapon fires while its last activation is still running depends on the weapon: Golden Tower and Black Hole queue the new one to start when the current one ends, Chrono Field restarts its duration, Poison Swamp adds another swamp, Death Wave adds its waves to the ones still to come, and Smart Missiles and Inner Land Mines are instant. Each weapon’s section has the details.
+- **Galaxy Compressor** takes its seconds off every cooldown timer each time you pick up a recovery package: 10, 13, 17 or 20 s by rarity. Poison Swamp is the one weapon it does not speed up.
+- In tournaments, the **Ultimate Weapon Durations** battle condition shortens Golden Tower, Black Hole, Chrono Field and Poison Swamp, but never below 15, 15, 5 and 2 s. The length is fixed when each activation starts. See [Battle Conditions](https://mytower.app/data/battle-conditions).
+- Resuming a saved run picks up a Black Hole, Golden Tower or Chrono Field that was active, and a Death Wave volley in progress.
+- The Dome’s timer counts down the same way, Galaxy Compressor included, and starts full at the start of a run. When it passes zero it adds one activation to The Dome instead of firing (see The Dome).
+
+> [UW Timing](https://mytower.app/tools/uw-timing) shows whether a weapon is permanently active, how your weapons’ cycles line up over time, and what Multiverse Nexus does to them.
+
+## Chain Lightning
+
+Chain Lightning has no cooldown. Every time one of your tower’s projectiles hits an enemy, it has a **Chance %** to cast, even when the shot killed the enemy. A cast sends one bolt to each of the **Bolts** enemies nearest the enemy that was hit, with no range limit, and every bolt deals the same damage. The enemy that was hit takes no Chain Lightning damage itself unless **Dimension Core** is equipped, and if it is the only enemy on the field the cast does nothing, even with Dimension Core.
+
+- Without the **Light Speed Shots** lab it rolls once per hit: bounce hits and **Echoing Shot** repeats count, so more hits a second means more casts. With the lab, all the hits an enemy takes in one frame roll together and cast at most once, though that cast carries every hit’s damage. So at a high Chance % a cast is near certain and more Chance % adds little; Echoing Shot from Amplify Bot+ still adds damage, but its extra rolls stop mattering. The number of casts is then capped by how many enemies get hit, so it depends on enemy density.
+- **Damage** is a multiplier on your tower damage (see Damage for every weapon). A bolt also carries the multipliers of the enemy that was shot (its shock, Spotlight and other damage taken), not those of the enemies it lands on.
+- **Damage** runs from ×2 up; **Bolts** from 1 to 5; **Chance %** from 5% to 27.5%, never above 100%. Core substats add to all three. **Chain Lightning Damage** (perk) doubles the damage.
+- The **Ultimate Crit** card rolls once per cast, and a crit applies to every bolt of that cast.
+
+Because Smite is a share of a normal enemy’s health, it barely touches Bosses and fleets (they have 20 times that health, so 100 hits take about 3% of it). On enemies near normal health it can do most of the work: a Protector (0.6 times) dies to its 100 hits, surely so with any **Protector Health** lab level, and Scatter children from the second split on die too. A Ray or a first-split Scatter child stops short, at most about 97% and 68% with their health labs and vault nodes maxed, so it needs one more hit. For a Ray the **Plasma Cannon** card’s mastery, which also fires at elites, can make up the rest.
+
+- **Chain Lightning Shock**, **Shock Chance** and **Shock Multiplier** (labs): a bolt that lands can shock the enemy, making it take more damage from everything.
+- **Chain Thunder** (lab): an enemy that survives Chain Lightning deals less damage to your tower: 5/3 × the Chain Lightning and Smite damage it has taken ÷ its max health, up to the lab’s cap (3% a level, 90% at level 30, reached at 54% of its health). **Pulsar Harvester** cuts lower its max health but not the damage already counted, so hits taken before a cut count for more once the next Chain Lightning or Smite hit lands (the reduction is only worked out then). Smite usually lands its hits before the cuts, so together they reach the cap even on Bosses and fleet leaders, an Overcharge’s bolts included. See [Pulsar Harvester](https://mytower.app/help/modules.md).
+- **Lightning Amplifier - Scatter** (lab): on Scatter enemies, each bolt after the first hits harder.
+- **Dimension Core** (module): each cast has a 60% chance to also strike the enemy that was hit, doubles Shock Chance and the Shock Multiplier bonus, and lets shock stack (5 to 20 times by rarity).
+
+Values and stone costs per level: [Chain Lightning](https://mytower.app/uws/Chain%2520Lightning). Your levels go on [Ultimate Weapons](https://mytower.app/uws).
+
+### Chain Lightning+
+
+Also called: Smite
+
+**Smite** (Plus): each bolt that lands rolls Chance % again. On a success it deals 0.05% to 0.60% (by level) of a normal enemy’s health for the wave. That damage ignores your tower damage, crits and damage taken, but is raised by the enemy health perks and lowered by anything that lowers enemy health levels. An enemy can take at most 100 Smite hits in its life. An armour point from **Armored Enemies** blocks a Smite hit completely, and the blocked hit still uses up the proc and counts toward the 100. The game’s run stats show Smite’s damage on a **Smite** row of its own.
+
+- **Smite** has levels 0 to 11, bought with stones once the Plus is unlocked ([Plus Unlocks](https://mytower.app/uws/unlocks/plus) has the unlock prices). Values and costs per level: [Chain Lightning+](https://mytower.app/uws/Chain%2520Lightning/plus).
+- It works only while the Plus is unlocked and its own switch is on.
+
+## Smart Missiles
+
+Each cooldown, Smart Missiles launches **Quantity** missiles from the tower, 0.23 s apart. A missile sets off on a random heading and weaves until an enemy comes within its search circle, then locks on and homes in at three times the speed. It explodes on touching any enemy, not only its target. If its target dies first it starts searching again from where it is. A missile that finds nothing vanishes after 30 s plus the **Missile Despawn Time** lab (+1 s a level), and missiles carry on across waves.
+
+- **Damage** is a multiplier on your tower damage (see Damage for every weapon below). **Quantity** is missiles per volley (5 to 20), **Cooldown** 180 s down to 20 s. Core substats add Damage, Quantity and take seconds off Cooldown; **Extra Smart Missiles** adds 4 missiles.
+- Without the **Missiles Explosion** lab a missile hits only the enemy it touches. With it, the missile also blasts every enemy in a small circle whose size comes from **Missile Radius**, the **Area of Effect** card’s mastery and **Tactical Barrage**. The missile’s search circle and blast are fixed sizes: they do not grow with Range.
+- **Missile Amplifier** (lab): every enemy keeps a count of the missiles that hit it, and each further hit is stronger. With the lab, hits on one enemy deal ×1, then ×s, ×2s, ×3s and so on, where s is the lab’s value (up to 38.5). The count lasts the enemy’s life.
+- The **Area of Effect** card multiplies missile damage.
+- At most 150 missiles can be in flight; launches past that are lost.
+
+**Missile Barrage** is a lab, not an upgrade: a button that launches a volley of ordinary missiles (20, plus 5 a level of **Missile Barrage Quantity**). It holds one charge and cannot be used during Intro Sprint. Without **Recharge Missile Barrage** it is once per run; with it, the charge returns after 1,500 waves at level 1 down to 200 at level 7, and skipped waves count. The vault’s **Missile Barrage Automation** fires it for you when it is ready; **Smart Missile Barrage Automation** (with the automate switch off) fires it whenever the tower is hit and a charge is ready.
+
+- **Tactical Barrage** (Core module) doubles the **Missile Radius** and **Missile Amplifier** bonuses, and every 14, 10, 6 or 2 s (by rarity) fires a homing missile at the enemy with the most Smart Missile hits (ties: target priority, then nearest). When it hits, every Smart Missile in flight switches to that enemy.
+- **Spotlight Missiles** (lab) launches one missile every 20 s minus the lab level (down to 2 s) at a random enemy in the Spotlight. It needs Spotlight, not Smart Missiles, and uses Smart Missiles’ Damage and **Missile Amplifier** count. It has its own switch in the run.
+
+Values and stone costs per level: [Smart Missiles](https://mytower.app/uws/Smart%2520Missiles). Your levels go on [Ultimate Weapons](https://mytower.app/uws).
+
+### Smart Missiles+
+
+Also called: Cover Fire
+
+**Cover Fire** (Plus) launches one extra missile every 13 s at level 0, down to every 2 s at the top level. Its timer starts full each run. Its missiles are ordinary Smart Missiles.
+
+- **Cover Fire** has levels 0 to 11, bought with stones once the Plus is unlocked ([Plus Unlocks](https://mytower.app/uws/unlocks/plus) has the unlock prices). Values and costs per level: [Smart Missiles+](https://mytower.app/uws/Smart%2520Missiles/plus).
+- It works only while the Plus is unlocked and its own switch is on.
+
+## Death Wave
+
+Each activation sends out **Quantity** effect waves, the first at once and the rest 4 s apart. A moment after each effect wave, every enemy on the field is tagged, wherever it is (enemies already certain to die to a shot in flight are skipped). After the last effect wave of the activation, one damaging wall grows out from the tower to about the edge of your range and stays there until its damage is spent.
+
+- **Tags** last for the enemy’s life. Each tag raises the enemy’s Death Wave amplifier: the first sets it to the **Death Wave Damage Amplifier** lab’s value (×5 with no research, up to ×50), each further tag adds that value again. Each tag also strips one armor layer per level of **Death Wave Armor Stripping**.
+- **The wall** carries one pool of damage. Each enemy it reaches is hit once for the pool times that enemy’s amplifier. If the hit kills, the pool shrinks by what the kill used; if the enemy survives, the pool is used up and the wall is gone. The wall ignores armor. Enemies marked by **Death Penalty** die to it without using any pool.
+- **The pool** is your tower damage × the Core module’s factor × Death Wave’s Damage × the Kill Wall multiplier (Plus), and the rest of Damage for every weapon below.
+- **Quantity** is waves per activation (1 to 5; substats add up to 3 and **Death Wave Bonus Wave** adds 1, so up to 9). **Cooldown** runs from 300 s to 50 s.
+- **Spacing**: waves are 4 s apart unless they would not fit. When Quantity × 4 s is more than the cooldown minus 4 s, the gap shrinks to (cooldown − 4) ÷ Quantity, so the volley ends 4 s before the next activation. With Multiverse Nexus the synced cooldown is used.
+- **Overlap**: an activation that comes while waves are still pending adds its waves to the queue, and each activation still fires its own wall. A wall fired while another is alive adds its damage to the live wall’s pool; enemies it has already hit are not hit again.
+
+- **Tower health**: each kill of a tagged enemy, by anything, raises your tower’s max health multiplier by 0.0005, up to the cap from the **Death Wave Health** lab (×5 with no research, up to ×12.5). Once it reaches the cap it stays there for the run. Your current health grows in proportion, and so does the Wall’s. It starts at ×1 each run, and a skipped wave repeats the gain of the wave played.
+- **Coins**: a tagged enemy killed by anything gives × the **Death Wave Coin Bonus** lab (×1.5 with no research, up to ×2.5). A tagged elite’s cells are multiplied by **Death Wave Cells Bonus**.
+- **Amplify Bot**’s Echoing Shot (Bot+) repeats each tag on enemies in its aura.
+- The **Ultimate Weapon Durations** battle condition does not shorten Death Wave.
+
+Values and stone costs per level: [Death Wave](https://mytower.app/uws/Death%2520Wave). Your levels go on [Ultimate Weapons](https://mytower.app/uws).
+
+### Death Wave+
+
+Also called: Kill Wall
+
+**Kill Wall** (Plus) starts at 1 each activation and grows with every tag: the first tag sets it to the Plus value (3 at level 0 up to 108), each further tag on any enemy adds that value again. The wall’s pool is multiplied by it, so it pays most with many enemies on the field and a high Quantity.
+
+- **Kill Wall** has levels 0 to 14, bought with stones once the Plus is unlocked ([Plus Unlocks](https://mytower.app/uws/unlocks/plus) has the unlock prices). Values and costs per level: [Death Wave+](https://mytower.app/uws/Death%2520Wave/plus).
+- It works only while the Plus is unlocked and its own switch is on.
+
+## Chrono Field
+
+Each activation opens a circle around the tower for **Duration** seconds. Enemies whose bodies overlap it move slower by **Slow %**. Without the **Chrono Field Range** lab the circle is about the size of your range circle; each level of the lab (+3 m, up to +60 m) pushes it out. That lab also pushes the enemy spawn ring outward, makes the tower and wall slightly bigger (so melee enemies stop a little further out), and moves Poison Swamp and the Inner Land Mine ring outward. It does not change your range.
+
+- **Duration** runs from 5 s to 40 s; the **Chrono Field Duration** lab adds up to 30 s, substats add more, and the **Chrono Field Duration** perk adds 5 s. **Slow %** runs from 20% to 75%; substats add more, up to 90%. **Cooldown** runs from 180 s to 60 s.
+- Saboteurs, Commanders and Overcharge enemies feel only half the slow. Enemies held in a Black Hole are not slowed. The slow multiplies with other slows.
+- **Chrono Field Damage Reduction** (lab): enemies inside the field deal 10% less damage, up to 25% with **Chrono Field Reduction %**.
+- An activation while the field is up restarts its duration; it does not add to it. With a cooldown at or below the duration the field is always up.
+
+Values and stone costs per level: [Chrono Field](https://mytower.app/uws/Chrono%2520Field). Your levels go on [Ultimate Weapons](https://mytower.app/uws).
+
+### Chrono Field+
+
+Also called: Chrono Loop
+
+**Chrono Loop** (Plus) makes enemies in the field circle the tower while they close in: they turn at a fixed rate (half the Plus value in radians per second, unaffected by slows) and their inward speed is cut further, by 5% a level. It does not move enemies under a Protector’s shield or enemies that are stopped.
+
+- **Chrono Loop** has levels 0 to 13, bought with stones once the Plus is unlocked ([Plus Unlocks](https://mytower.app/uws/unlocks/plus) has the unlock prices). Values and costs per level: [Chrono Field+](https://mytower.app/uws/Chrono%2520Field/plus).
+- It works only while the Plus is unlocked and its own switch is on.
+
+## Inner Land Mines
+
+**Quantity** mines sit evenly spaced on a ring close to the tower. Each cooldown re-arms only the empty spots: an armed mine stays until an enemy touches it, across waves, and a cooldown that finds every mine armed is wasted. An enemy that stops short of the ring, such as a ranged enemy, never sets them off. When an enemy touches a mine it explodes, hitting every enemy in its blast radius once.
+
+- **Damage** is a multiplier on your tower damage; **Quantity** runs from 3 to 6 mines; **Cooldown** from 200 s to 50 s, never below 37 s even with substats.
+- **Inner Mine Blast Radius** (lab) widens the blast by 10% a level, and the **Area of Effect** card’s mastery widens it too. The card itself multiplies the damage. The ring and blast grow a little with Range and the **Chrono Field Range** lab.
+- **Inner Mine Stun** (lab) stuns everything the blast hits for 2.4 s (half for fleet leaders).
+- **Inner Mine Rotation Speed** (lab) turns the ring, up to about 14° a second. Without it the ring stays still.
+- **Extra Inner Mines** (perk) adds a separate ring of 6 mines outside the first, which re-arms with it.
+
+**Space Displacer** and **Magnetic Hook** (modules) place extra inner mines of their own, using Inner Land Mines’ damage, even if you have not unlocked the weapon.
+
+Values and stone costs per level: [Inner Land Mines](https://mytower.app/uws/Inner%2520Land%2520Mines). Your levels go on [Ultimate Weapons](https://mytower.app/uws).
+
+### Inner Land Mines+
+
+Also called: Charge Mines
+
+**Charge Mines** (Plus): an armed mine’s damage grows the longer it waits, by its Plus value per second (×1 + value × seconds, from 0.5 a second at level 0 to 50.9). The charge starts again when the spot re-arms. **Inner Land Mine - Chrono Jump** (lab, needs the Plus) adds a jump in charge each time a mine hits an enemy, bigger for enemies that mines have hit before.
+
+- **Charge Mines** has levels 0 to 14, bought with stones once the Plus is unlocked ([Plus Unlocks](https://mytower.app/uws/unlocks/plus) has the unlock prices). Values and costs per level: [Inner Land Mines+](https://mytower.app/uws/Inner%2520Land%2520Mines/plus).
+- It works only while the Plus is unlocked and its own switch is on.
+
+## Golden Tower
+
+While Golden Tower is active, every kill’s coins and cash are multiplied by its **Bonus**. It has no area and no target: what counts is that the enemy dies inside the window. It does not raise Coins / Wave, Cash / Wave, interest or Fetch’s coins. A wave skip pays a copy of the last wave’s coins, so a skip right after a Golden Tower wave pays the boosted amount.
+
+- **Bonus** runs from ×5 to ×21 (+0.8 a level). The **Golden Tower Bonus** lab adds 0.15 a level (up to +3.75), the **Golden Tower Bonus** perk multiplies the two by 1.5, substats add up to 4, and the vault node multiplies the total by up to 1.05. See How a stat adds up for the order.
+- **Duration** runs from 15 s to 53 s; the **Golden Tower Duration** lab adds 1 s a level (up to 20) and substats add more. **Cooldown** runs from 300 s to 100 s; only substats lower it further.
+- Golden Tower multiplies with every other coin bonus, including Black Hole’s, Spotlight’s and Death Wave’s.
+- When it fires while already active, the new activation waits and starts the moment the current one ends, with its full duration. With a duration longer than the cooldown, the waiting time keeps growing, so it never switches off.
+
+Values and stone costs per level: [Golden Tower](https://mytower.app/uws/Golden%2520Tower). Your levels go on [Ultimate Weapons](https://mytower.app/uws).
+
+### Golden Tower+
+
+Also called: Golden Combo
+
+**Golden Combo** (Plus) counts kills during the window, but only of enemies that spawned during it: anything already on the field when the window opened never adds to the combo. When the window ends with a combo of at least 1, you get a lump of coins and cash. The lump is Golden Tower’s extra share of every kill in the window (from any enemy) × ((1 + rate) to the power of the combo − 1), where the rate is 0.03% to 0.45% by level. So it compounds: at 0.45% and 965 kills the lump is 75 times that share. Each queued activation pays its own lump. During Intro Sprint the coin lump is not paid; the cash lump is. A run that ends during a window pays nothing for it.
+
+> [Golden Combo](https://mytower.app/tools/golden-combo) works out the lump for your build.
+
+- **Golden Combo** has levels 0 to 14, bought with stones once the Plus is unlocked ([Plus Unlocks](https://mytower.app/uws/unlocks/plus) has the unlock prices). Values and costs per level: [Golden Tower+](https://mytower.app/uws/Golden%2520Tower/plus).
+- It works only while the Plus is unlocked and its own switch is on.
+
+## Poison Swamp
+
+Each activation places one swamp at a random angle next to the tower, overlapping it, for **Duration** seconds. An enemy that touches a swamp takes a hit and is poisoned for the rest of its life: it takes a poison tick every second, even after it leaves the swamp or the swamp is gone, and moves at 75% speed.
+
+- **Damage** is a multiplier on your tower damage (see Damage for every weapon). **Duration** runs from 30 s to 100 s; **Cooldown** from 125 s to 50 s. Core substats add to all three.
+- Swamps overlap: a new one is placed while older ones are still there. With a duration longer than the cooldown, several are up at once.
+- Galaxy Compressor does not speed up Poison Swamp, and Multiverse Nexus does not sync it.
+- The **Swamp Radius** lab, the **Area of Effect** card’s mastery and the **Poison Swamp Radius** perk (×1.5) make the swamp bigger. With the **Swamp Range Slider** vault node you can pick a lower **Swamp Radius** level in the run.
+- **Swamp Stun** (labs **Swamp Stun**, **Swamp Stun Chance**, **Swamp Stun Time**): every swamp an enemy enters can stun it, 5% plus 2.5% a level, for 1 s plus 0.3 s a level. Bosses can be stunned; fleet leaders take half. It has its own switch in the run.
+- **Swamp Rend - Basic Enemies** and **Swamp Rend - Additional Enemies** (labs): poison hits harder, and more so on enemies with Rend Armor stacks. The first lab covers Basic enemies; the second adds a type each level: Ranged, Fast, Tank, Protector, Boss, Vampire, then Scatter children at level 7 and the Scatter itself at level 8 (its text says Scatter and Ray), then Saboteur, Commander and Overcharge. Rays never get it (see [Known bugs](https://mytower.app/help/known-bugs.md)).
+- **Harmony Conductor** (module): poisoned enemies sometimes miss their attacks.
+
+Each poison tick on an enemy hits harder than the last, growing in a straight line: the nth tick deals n × the ramp factor × the swamp’s damage, so enemies that live long take the most. The ramp factor is 1.5 without the Plus.
+
+Values and stone costs per level: [Poison Swamp](https://mytower.app/uws/Poison%2520Swamp). Your levels go on [Ultimate Weapons](https://mytower.app/uws).
+
+### Poison Swamp+
+
+Also called: Death Creep
+
+**Death Creep** (Plus) makes the poison ramp up faster: the ramp factor (1.5 without the Plus) becomes 1 plus the Plus value, 2.2 at level 0, up to 12.1. The nth tick on an enemy deals n × the ramp factor × the swamp’s damage.
+
+- **Death Creep** has levels 0 to 14, bought with stones once the Plus is unlocked ([Plus Unlocks](https://mytower.app/uws/unlocks/plus) has the unlock prices). Values and costs per level: [Poison Swamp+](https://mytower.app/uws/Poison%2520Swamp/plus).
+- It works only while the Plus is unlocked and its own switch is on.
+
+## Black Hole
+
+Each activation opens one Black Hole (two with the **Extra Black Hole** lab, three with **Primordial Collapse** equipped too) on a ring at about 84% of your range, evenly spaced and turned to a new random angle every activation. Enemies that touch a hole are caught: they are pulled to its centre at a fixed slow speed, cannot be knocked back, are not slowed by Chrono Field, and melee enemies cannot attack. They are let go when they leave the hole or when it closes.
+
+- **Size** sets the hole’s diameter (30 to 70). It is a fixed size on the battlefield: more Range moves the holes outward but does not make them bigger. The **Black Hole Size** vault node multiplies the stone value and substats add on top (70 × 1.25 + 6 = 93.5). With the **Black Hole Size Slider** vault node you can set a lower Size level before a run, in the weapon’s upgrade panel in the workshop; it cannot be changed during a run.
+- **Duration** runs from 15 s to 38 s (substats and the **Black Hole Duration** perk, +12 s, add more). **Cooldown** runs from 200 s to 50 s; only substats lower it further.
+- Never caught: Bosses, Vampires, Scatters, Rays, Saboteurs, Commanders and Overcharge enemies, and Tanks, Fast and Ranged enemies while their Ultimate is on. Protectors can be caught.
+- Ranged enemies inside can still shoot unless you have the **Black Hole disable Ranged Enemies** lab.
+- **Black Hole Damage** (lab): everything caught loses 0.2% of its max health a second per level (2% at level 10). Armor blocks it and damage bonuses do not raise it.
+- **Coins**: the **Black Hole Coin Bonus** lab multiplies the coins of any enemy that ever touched a hole (×1 + 0.5 a level, up to ×11), even one that cannot be caught, such as a Boss. It does not raise cash. With **Gilded Sniper**, a gilded kill anywhere while Black Hole is active gets it too.
+- It queues like Golden Tower: an activation while one is open starts when it ends, with its full duration, and holes are placed again.
+
+Values and stone costs per level: [Black Hole](https://mytower.app/uws/Black%2520Hole). Your levels go on [Ultimate Weapons](https://mytower.app/uws).
+
+### Black Hole+
+
+Also called: Consume
+
+**Consume** (Plus): when each activation ends, every enemy still caught takes 5% to 75% (by level) of a normal enemy’s health for the wave, once per enemy, ignoring armor. It also adds a core in the middle of each hole where caught enemies are pulled in faster. Lowering enemy health levels (for example with **Pulsar Harvester**) lowers Consume’s damage too.
+
+- **Consume** has levels 0 to 14, bought with stones once the Plus is unlocked ([Plus Unlocks](https://mytower.app/uws/unlocks/plus) has the unlock prices). Values and costs per level: [Black Hole+](https://mytower.app/uws/Black%2520Hole/plus).
+- It works only while the Plus is unlocked and its own switch is on.
+
+## Spotlight
+
+Spotlight has no cooldown and deals no damage itself. Its beams (**Quantity**, 1 to 4, evenly spaced) turn slowly around the tower, 2° a second, a full turn every 3 minutes. An enemy inside a beam takes its **Bonus** times more damage from almost everything, Chain Lightning bolts fired from it included.
+
+- A beam reaches across the whole field: there is no range limit. An enemy counts as lit if it is within half the **Angle** plus 2° of the beam’s centre (plus 12° for a Boss). Beams can overlap.
+- **Bonus** runs from ×8 up; **Angle** from 30° to 90°. Core substats add to both. **Spotlight Damage Bonus** (perk) multiplies Bonus by 1.5. Bonus counts as a damage stat, so the **Ultimate Damage** relics and vault node, and the **Spotlight Bonus** node, raise it.
+- So the multipliers shared by every Ultimate Weapon (the **Ultimate Damage** relics and vault node, the Ultimate Weapon Dissonance boost and **Super Tower**’s mastery) count twice when a weapon hits a lit enemy: once in the weapon’s Damage and once in the Bonus.
+- **Spotlight Coin Bonus** (lab): a kill on a lit enemy pays ×1 plus 0.1 a level (up to ×3) coins.
+- **Spotlight Missiles** (lab): see Smart Missiles.
+- **Om Chip** (module): when a Boss spawns, one beam locks onto it until it dies, and enemies near the lit Boss take extra damage (×2 to ×15 by rarity).
+- Smite’s damage is the one thing the light does not raise.
+
+> [Spotlight Coverage Path](https://mytower.app/paths/spotlight-coverage) orders Angle and Quantity for the most coverage.
+
+Values and stone costs per level: [Spotlight](https://mytower.app/uws/Spotlight). Your levels go on [Ultimate Weapons](https://mytower.app/uws).
+
+### Spotlight+
+
+Also called: Light Range
+
+**Light Range** (Plus): lit enemies take more damage the farther they are from the tower, like **Damage / Meter** and scaled by the Plus value.
+
+- **Light Range** has levels 0 to 19, bought with stones once the Plus is unlocked ([Plus Unlocks](https://mytower.app/uws/unlocks/plus) has the unlock prices). Values and costs per level: [Spotlight+](https://mytower.app/uws/Spotlight/plus).
+- It works only while the Plus is unlocked and its own switch is on.
+
+## The Dome
+
+The Dome blocks a share of every enemy hit on the tower and on the wall. Its **Block %** is always on. Every **Cooldown** seconds it activates, and each activation blocks **Amplification** % of the damage that still gets through. Activations build on each other, so the longer the tower goes without losing health, the more The Dome blocks. A hit that costs health sends it back to its Block %.
+
+- The share of a hit that gets through is (1 − Block %) × (1 − Amplification) to the power of the activations. Example: 50% Block and 10% Amplification after 5 activations let 0.5 × 0.9 to the power of 5 ≈ 30% through, a 70% block. Activations have no cap, but The Dome never blocks more than 99.99% of a hit, so the block never reaches 100%.
+- **Block %** runs from 25% at level 0 to 80% at level 35: 3% a level up to 40% at level 5, 2% a level up to 60% at level 15, then 1% a level. **Amplification** runs from 1% to 20% (1% a level), **Cooldown** from 300 s to 50 s (10 s a level).
+- Core module substats add to all three: **The Dome - Block %** (+5% at Ancestral), **The Dome - Amplification** (+1% at Mythic, +1.5% at Ancestral) and **The Dome - Cooldown** (−5 s at Mythic, −10 s at Ancestral), from the main and the assist module. Block % with substats never goes above 85%. The perk **The Dome Cooldown** then multiplies the cooldown by 0.8. No lab, vault node or relic changes The Dome.
+- It cuts a hit before everything else: Defense %, the other percentage cuts and Defense Absolute come after it (see [Tower stats](https://mytower.app/help/tower-stats.md)). A Vampire’s drain is not cut by it and never resets it.
+- Resets: a hit on the tower or the wall that costs health resets it, a hit that breaks the wall included. A hit that costs no health keeps the activations when your other defenses would have blocked all of it even without The Dome (Defense Absolute covering what is left), or when something stopped a hit that would still have cost health after The Dome’s cut: an Energy Shield charge, a life saver saving a lethal hit, Second Wind, Demon Mode, Wall Invincibility (wall hits), the Nuke’s 15 seconds of immortality, or a Harmony Conductor or Flashbang miss. Attacks that deal no damage, such as a Saboteur’s or a Commander’s, keep them too. A hit that only comes to 0 because of The Dome’s own cut still resets it.
+- Wave skip: when The Dome activated during the wave that just ended, every wave the next wave skip jumps over adds one activation.
+- Switching The Dome off clears its activations and restarts its cooldown. Switching it on clears nothing. A run starts with none.
+- A Saboteur that picks The Dome drains Block % levels, and once Block % is at level 0 it switches The Dome off: no block, and its timer adds no activations.
+- The game’s **Damage Blocked** stat has a row for The Dome.
+
+Values and stone costs per level: [The Dome](https://mytower.app/uws/The%2520Dome). Your levels go on [Ultimate Weapons](https://mytower.app/uws).
+
+### The Dome+
+
+Also called: Preservation
+
+**Preservation** (Plus): a hit that resets The Dome leaves it up to this many activations: 1 at level 0, up to 11.
+
+- **Preservation** has levels 0 to 10, bought with stones once the Plus is unlocked ([Plus Unlocks](https://mytower.app/uws/unlocks/plus) has the unlock prices). Values and costs per level: [The Dome+](https://mytower.app/uws/The%2520Dome/plus).
+- It works only while the Plus is unlocked and its own switch is on.
+
+## Damage for every weapon
+
+Chain Lightning, Smart Missiles, Death Wave, Inner Land Mines and Poison Swamp hit for a share of your tower damage: your current tower damage (with Berserker, Amplifying Strike, Project Funding and the like), × the weapon’s Damage, × the Core module’s factor, × the damage the enemy takes (shock, Spotlight and so on). Your crit chance and crit factor count as their average effect (1 + crit factor × crit chance, and the same for super crits), so crit upgrades raise these weapons too.
+
+- **Ultimate Crit** (card): each hit has the card’s chance (1% to 3%) to be multiplied by your tower’s crit factor. For Chain Lightning only, the **Ultimate Crit Mastery** lab adds to the chance (see [Known bugs](https://mytower.app/help/known-bugs.md)). A Smart Missile, Inner Land Mine or Poison Swamp hit cannot crit an enemy that still has armor from the Armored battle condition.
+- **Super Tower** (card) with its mastery: while Super Tower is active, the five Damage stats and Spotlight’s Bonus are multiplied by 35% of the card’s value, raised 3% per level of the **Super Tower Bonus** lab. Because Spotlight’s Bonus carries it too, weapon damage on an enemy in the Spotlight gets it twice. A Chain Lightning bolt multiplies by it once more on its own, so Chain Lightning gets it twice anywhere, and three times when the enemy that was shot is in the Spotlight.
+- **Ultimate Damage** relics and vault nodes, and Ultimate Weapon Dissonance: see How a stat adds up.
+- **Area of Effect** (card) multiplies Smart Missiles, Inner Land Mines and Poison Swamp damage.
+- **Amplify Bot**’s Echoing Shot (Bot+) repeats Smart Missile and Inner Land Mine hits on enemies in its aura.
+- In an Ultimate Weapon Dissonance run the weapons do nothing at all: no activations, no cooldowns, no Plus, no coin windows.
+
+The [SM Damage Calculator](https://mytower.app/tools/sm-damage) works out a Smart Missile hit, and [Coverage](https://mytower.app/tools/coverage) how much of the field your weapons cover.
+
+## Saboteur
+
+Each attack a Saboteur lands drains one level from one of your weapons’ first upgrade (Damage, Bonus or Size, Slow % for Chrono Field, Block % for The Dome), from the weapons you own, even ones switched off. When that upgrade is already at 0 the attack disables the weapon instead: it keeps its cooldown running but does not fire. Everything the Saboteur took comes back when it dies or leaves. See [Enemies and waves](https://mytower.app/help/enemies-and-waves.md).
+
+## Perma and sync
+
+A weapon is **perma** when it is always active: its duration is at least its cooldown (after Galaxy Compressor’s cuts, for the weapons it speeds up). Golden Tower and Black Hole queue, so once perma they stay perma, and Chrono Field restarts its duration, so it does too. Poison Swamp keeps overlapping swamps going.
+
+Weapons are **synced** when they fire together. Two weapons with the same cooldown that start together stay together, because each timer carries its overshoot exactly. A fresh run starts every timer at its full cooldown, so weapons with equal cooldowns fire together from the first activation. Unequal cooldowns drift apart and line up again only at a common multiple. Golden Tower multiplies coins from kills, so it pays most when its window lines up with the weapons that kill the most.
+
+Turning a weapon off and on again partway into a run is the usual way to offset one weapon from another (see Switching weapons on and off).
+
+> The **Sync Visualizer** and **Perma** views of [UW Timing](https://mytower.app/tools/uw-timing) draw your weapons’ cycles over a run and check perma with Galaxy Compressor and Multiverse Nexus.
+
+## Multiverse Nexus
+
+**Multiverse Nexus** (Core module, main or assist slot) puts Death Wave, Golden Tower and Black Hole on one shared timer, so all three always fire together. The shared cooldown is the average of the three cooldowns (only the ones active: unlocked and switched on), rounded to a whole second, then + 20 s (Epic), + 10 s (Legendary), + 1 s (Mythic) or − 10 s (Ancestral). A tie at .5 rounds to the even number before the offset: an average of 78.5 with a Mythic gives 78 + 1 = 79.
+
+- At the start of a run the three timers are set to the average plus the offset, not rounded. If that is at or below Golden Tower’s or Black Hole’s duration, all three start ready and fire at once.
+- With all three active, lowering one member’s cooldown lowers the average by a third as much (before the rounding).
+- Death Wave’s effect-wave spacing uses the shared cooldown.
+- Switching one of the three on during a run sets all three timers to the new average, so the ones already running restart with it.
+
+> The **MVN Cooldown** view of [UW Timing](https://mytower.app/tools/uw-timing) works out the shared cooldown for your build.
+
+## Switching weapons on and off
+
+In a run each weapon has an on/off button, and each Plus its own. A switched-off weapon does nothing: no activations, no coin windows, no Plus. Its timer is frozen where it was.
+
+- Switching a weapon on does not reset its timer: it carries on from where it was frozen. A weapon off since the start therefore fires one full cooldown after you switch it on (or at once, if it starts ready, see Cooldowns and durations). Spotlight lights up at once.
+- With Multiverse Nexus, switching on Death Wave, Golden Tower or Black Hole sets all three timers to the new average.
+- Switching a cooldown weapon off resets its timer to its full cooldown. Spotlight’s beams keep turning while it is off, so they come back 2° further round for every second it was off.
+- You have 40 switches a run, shared by the weapon and Plus buttons. Every press counts, on or off. The count starts at 40 when a run starts, and a resumed run, or one paused for a tournament, keeps what it had left. When they run out, a button can still switch something on but not off.
+- Example: Black Hole with a 38 s duration and a 50 s cooldown, and a 12 s / 50 s Thunder Bot switched on 38 s in. Nothing fires at the start; Black Hole runs 50 to 88 s, Thunder Bot 88 to 100 s, then Black Hole 100 to 138 s and so on.
+
+In the [Simulator](https://mytower.app/tools/simulator), the run’s **In-Run Settings** have the same switches under **Ultimate Weapons** and **Ultimate Weapons+**, starting from your save. **Turn On At** beside a weapon that is on starts the run with it off and switches it on at a set number of seconds or a wave, the way you would by tapping its button. The **Events** tab logs it as Turned On. See [Advanced](https://mytower.app/help/simulator.md).
+
+## Perk-granted weapons
+
+**Unlock Random Ultimate Weapon** gives you one weapon you do not own, for the rest of the run, at fixed levels on top of your own (which are 0 for a weapon you do not own). Labs, substats and vault nodes still apply; its Plus never does. The levels it adds, in upgrade order:
+
+- Chain Lightning: Damage +7, Bolts +2, Chance % +7.
+- Smart Missiles: Damage +7, Quantity +6, Cooldown +7.
+- Death Wave: Damage +7, Quantity +1, Cooldown +9.
+- Chrono Field: Duration +17, Slow % +4, Cooldown +6.
+- Inner Land Mines: Damage +7, Quantity +2, Cooldown +7.
+- Golden Tower: Bonus +5, Duration +15, Cooldown +7 (×9, 30 s, 230 s).
+- Poison Swamp: Damage +7, Duration +4, Cooldown +7.
+- Black Hole: Size +10, Duration +5, Cooldown +7 (50, 20 s, 130 s).
+- Spotlight: Bonus +14, Angle +15, Quantity +0.
+- The Dome: Block % +5, Amplification +0, Cooldown +0 (40%, 1%, 300 s).
+
+- The grant sets no timer. Every weapon’s timer was set at the start of the run to its level-0 cooldown and stayed frozen, so a granted weapon first fires one level-0 cooldown after the grant (for example 300 s for Golden Tower), and from then on at its granted cooldown. A Death Wave, Golden Tower or Black Hole granted under Multiverse Nexus joins the shared timer instead.
+- A granted Spotlight does not count for target priority.
+- [Perks](https://mytower.app/help/perks.md) explains how the weapon is drawn.
+
+## Ultimate Weapon perks
+
+Each weapon has one perk, offered only if you own the weapon (even if it is switched off). Each can be taken once and labs do not change it:
+
+- **Chain Lightning Damage**: Chain Lightning damage ×2.
+- **Extra Smart Missiles**: +4 missiles a volley.
+- **Death Wave Bonus Wave**: +1 effect wave.
+- **Chrono Field Duration**: +5 s.
+- **Extra Inner Mines**: a second ring of 6 mines outside the first.
+- **Golden Tower Bonus**: the stone and lab part of the Bonus ×1.5.
+- **Poison Swamp Radius**: swamp radius ×1.5.
+- **Black Hole Duration**: +12 s.
+- **Spotlight Damage Bonus**: Spotlight’s Bonus ×1.5.
+- **The Dome Cooldown**: The Dome’s cooldown ×0.8, after its substats.
+
+A perk taken partway into a run changes the weapon from then on. [Perks](https://mytower.app/help/perks.md) explains how offers are drawn; your priority list and bans are on [Perks](https://mytower.app/perks).
+
+## Testing weapons in the Simulator
+
+- While a run plays, the **Ultimate Weapons** and **Timers** tabs show what is up and when, **Layers** shows or hides each weapon’s effects, **Inspect** shows an enemy’s Death Wave amplifier and its Spotlight bonus, and **Events** logs every activation.
+- On **Results**, the **Ultimate Weapons** tab shows when each weapon was active, and **Damage Dealt** shows what each one did.
+- To test an upgrade, make a scratch build, change the level on [Ultimate Weapons](https://mytower.app/uws), and compare the two in the Simulator. [How to test an upgrade](https://mytower.app/help/test-an-upgrade.md) walks through it.
+- To test a stagger, set **Turn On At** on one weapon; to test without a weapon, switch it off in the run’s **In-Run Settings**.
+
+For the order to buy Plus levels in, see [UW Plus Path](https://mytower.app/paths/uw-plus) and [Spotlight Coverage Path](https://mytower.app/paths/spotlight-coverage).
