@@ -382,4 +382,4 @@ SDE returns `comparative_only` and no recommendation. This is correct: the regre
 
 SJI now mirrors the pinned TowerSDK 0.14.1 duration reader's candidate-selection behavior for raw seconds, milliseconds, TimeSpan ticks, and BigInt ticks. The pinned SDK duration source is explicitly included in adapter provenance. Regression examples cover the distinct encodings and assert normalized seconds.
 
-SJI CI passed **13/13** on commit `c17187c7b42dc58b8b2a4ff4653cfac1cdb6a621` (run `48129323010`). This proves the synthetic adapter examples only. Re-running the SDE cross-branch test against the latest SJI head remains a separate acceptance check.
+SJI CI passed **13/13** on commit `c17187c7b42dc58b8b2a4ff4653cfac1cdb6a621` (run `48129323010`). SDE was rerun (attempt 2) and passed **59/59** (run `48124427955`); its job log confirms checkout of that exact SJI HEAD and execution of the cross-branch SJI → SDE test. This proves synthetic module integration only.
