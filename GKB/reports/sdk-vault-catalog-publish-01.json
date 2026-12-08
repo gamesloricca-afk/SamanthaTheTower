@@ -1,0 +1,83 @@
+{
+  "format": "SAMANTHA_GKB_CANONICAL_PUBLISH_REPORT",
+  "formatVersion": 1,
+  "publishedAt": "2026-12-08T18:15:02.701Z",
+  "previewFormat": "SAMANTHA_GKB_CONTROLLED_IMPORT_PREVIEW",
+  "summary": {
+    "created": 3,
+    "skipped": 0,
+    "rejected": 0,
+    "exactSemanticDuplicatesRejected": 0
+  },
+  "records": [
+    {
+      "index": 0,
+      "status": "CREATED",
+      "claimId": "CLM-D15-SDK-V29-POWER-001",
+      "domain": "vault",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/vault/claims/CLM-D15-SDK-V29-POWER-001.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D15-SDK-V29-POWER-001",
+        "domainCandidates": [
+          "vault"
+        ],
+        "subject": "vault.v29.powerTree.catalog",
+        "claim": "The pinned TheTowerSDK v0.14.1 generated v29.0.0 Vault reference exports a Power tree with 4 categories and 47 upgrades containing 223 per-level key-cost entries. Each upgrade retains its Vault ID and level-cost array; the full raw tree record is preserved in sourceRecord.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "vault": "87960b9d53a9983aea0870dc6c245b12621d26117fd3bbac1783113a4e5541f1"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 24
+      }
+    },
+    {
+      "index": 1,
+      "status": "CREATED",
+      "claimId": "CLM-D15-SDK-V29-HARMONY-001",
+      "domain": "vault",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/vault/claims/CLM-D15-SDK-V29-HARMONY-001.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D15-SDK-V29-HARMONY-001",
+        "domainCandidates": [
+          "vault"
+        ],
+        "subject": "vault.v29.harmonyTree.catalog",
+        "claim": "The pinned TheTowerSDK v0.14.1 generated v29.0.0 Vault reference exports a Harmony tree with 7 categories and 33 upgrades containing 65 per-level key-cost entries. Each upgrade retains its Vault ID, optional dependency, and level-cost array; the full raw tree record is preserved in sourceRecord.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "vault": "cf05b609ef1a0cac635dd28cddbcea56806d46a9672e222bea6735d0ac5dcdae"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 1
+      }
+    },
+    {
+      "index": 2,
+      "status": "CREATED",
+      "claimId": "CLM-D15-SDK-V29-ENEMY-001",
+      "domain": "vault",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/vault/claims/CLM-D15-SDK-V29-ENEMY-001.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D15-SDK-V29-ENEMY-001",
+        "domainCandidates": [
+          "vault"
+        ],
+        "subject": "vault.v29.enemyTree.catalog",
+        "claim": "The pinned TheTowerSDK v0.14.1 generated v29.0.0 Vault reference exports an Enemy tree with 4 categories and 36 enemy-stat upgrades containing 1,080 per-level key-cost entries. Each upgrade record retains its category, Vault ID, enemy, stat label, and level-cost array; the full raw tree record is preserved in sourceRecord.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "vault": "ad368e876ae0e427d52440267239baed9d93348af597b72969ff2534afb44bf0"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 2
+      }
+    }
+  ]
+}
