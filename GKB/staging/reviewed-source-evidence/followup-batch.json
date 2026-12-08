@@ -9042,9 +9042,2083 @@
         ],
         "authorizedBy": "Repository owner via explicit integration instruction",
         "authorizedAt": "2026-12-08"
+      },
+      "supersededBy": "d09-mytower-module-help-path-reviewed-2026-12-08",
+      "supersededAt": "2026-12-08",
+      "supersededReason": "Re-reviewed against existing canonical MyTower claims and exact MyTower.App Help/Modules/Paths/Tools source lines; 5 duplicate/subset records removed, remaining 33 claims have source-specific scope and provenance corrected."
+    },
+    {
+      "domainNumber": 9,
+      "domainId": "modules",
+      "key": "d09-mytower-module-help-path-reviewed-2026-12-08",
+      "sourceBatchKey": "d09-mytower-module-help-path-evidence-2026-12-08",
+      "records": [
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceId": "mytower-app",
+              "sourceName": "MyTower.app — Modules crosswalk and Help: Tactical Barrage",
+              "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/ff783d9bdddfc98c0760ad68c7951e8fe75e9a7c/MyTower.App/Modules.md",
+              "sourceVersion": "MyTower.App Modules crosswalk inspected 2026-12-05; TestAccount commit ff783d9bdddfc98c0760ad68c7951e8fe75e9a7c; game version unknown",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-05",
+              "evidence": "MyTower.App/Modules.md line 52 records Tactical Barrage timing as 14/10/6/2 seconds by rarity; MyTower.App/Help.md line 253 describes the periodic homing missile and target redirection. Modules blob 360ff12906ee6606b04ff718165e67a6cf03f27c; Help blob 89e951460ffbaa628633924de0a33d5799bb735d.",
+              "limitations": [
+                "MyTower.app is an independent community reference, not developer-official and not independent proof of live-game behavior.",
+                "The source is an indexed Help transcription recorded in MyTower.App/Modules.md after inspection on 2026-12-05; applicable game release version is not stated.",
+                "No standalone module item-detail page or complete module catalogue was recovered in this inspection.",
+                "The claim preserves only the behavior and limits explicitly stated by MyTower Help; missing probability, rarity scaling, timing, caps, or trigger details are not inferred.",
+                "The pinned SDK is supporting software evidence only; differing source descriptions remain separate and unresolved.",
+                "The claim remains EXTERNAL-UNVERIFIED pending version-matched in-game evidence."
+              ],
+              "repository": "gamesloricca-afk/SamanthaTheTower",
+              "branch": "TestAccount",
+              "commit": "ff783d9bdddfc98c0760ad68c7951e8fe75e9a7c",
+              "sourceFile": "MyTower.App/Modules.md",
+              "sourceBlobSha": "360ff12906ee6606b04ff718165e67a6cf03f27c",
+              "additionalSourceFiles": [
+                {
+                  "path": "MyTower.App/Help.md",
+                  "blobSha": "89e951460ffbaa628633924de0a33d5799bb735d"
+                }
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "SAME_SUBJECT_REVIEW — this claim is limited to the 14/10/6/2-second rarity schedule; the already-persisted MyTower claim covers the wider homing/target-redirection effect. Preserve the numeric schedule as a distinct source detail.",
+            "canonical": {
+              "claimId": "CLM-D09-MYTOWER-MODULE-TACTICAL-BARRAGE-HELP-001",
+              "domain": "modules",
+              "subject": "module.unique.tactical-barrage.homingMissileIntervalByRarity",
+              "claim": "MyTower.App's Modules crosswalk records Tactical Barrage's periodic homing-missile interval as 14/10/6/2 seconds by rarity.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower.App/Modules.md line 52 records Tactical Barrage timing as 14/10/6/2 seconds by rarity; MyTower.App/Help.md line 253 describes the periodic homing missile and target redirection. Modules blob 360ff12906ee6606b04ff718165e67a6cf03f27c; Help blob 89e951460ffbaa628633924de0a33d5799bb735d.",
+              "relatedClaims": [
+                "CLM-D09-MYTOWER-TACTICAL-BARRAGE-HELP-001"
+              ],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is an independent community reference, not developer-official and not independent proof of live-game behavior.",
+                "The source is an indexed Help transcription recorded in MyTower.App/Modules.md after inspection on 2026-12-05; applicable game release version is not stated.",
+                "No standalone module item-detail page or complete module catalogue was recovered in this inspection.",
+                "The claim preserves only the behavior and limits explicitly stated by MyTower Help; missing probability, rarity scaling, timing, caps, or trigger details are not inferred.",
+                "The pinned SDK is supporting software evidence only; differing source descriptions remain separate and unresolved.",
+                "The claim remains EXTERNAL-UNVERIFIED pending version-matched in-game evidence."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceId": "mytower-app",
+              "sourceName": "MyTower.app Help — Ultimate Weapons: Multiverse Nexus",
+              "sourceReference": "https://mytower.app/help/ultimate-weapons",
+              "sourceVersion": "MyTower Help /help/ultimate-weapons inspected 2026-12-05; game version unknown",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-05",
+              "evidence": "MyTower.App/Help.md lines 185–195: active, unlocked, switched-on Death Wave, Golden Tower and Black Hole share a timer; the article lists +20s Epic, +10s Legendary, +1s Mythic and −10s Ancestral offsets. Help blob 89e951460ffbaa628633924de0a33d5799bb735d.",
+              "limitations": [
+                "MyTower.app is an independent community reference, not developer-official and not independent proof of live-game behavior.",
+                "The source is an indexed Help transcription recorded in MyTower.App/Modules.md after inspection on 2026-12-05; applicable game release version is not stated.",
+                "No standalone module item-detail page or complete module catalogue was recovered in this inspection.",
+                "The claim preserves only the behavior and limits explicitly stated by MyTower Help; missing probability, rarity scaling, timing, caps, or trigger details are not inferred.",
+                "The pinned SDK is supporting software evidence only; differing source descriptions remain separate and unresolved.",
+                "The claim remains EXTERNAL-UNVERIFIED pending version-matched in-game evidence."
+              ],
+              "repository": "gamesloricca-afk/SamanthaTheTower",
+              "branch": "TestAccount",
+              "commit": "ff783d9bdddfc98c0760ad68c7951e8fe75e9a7c",
+              "sourceFile": "MyTower.App/Help.md",
+              "sourceBlobSha": "89e951460ffbaa628633924de0a33d5799bb735d"
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "SAME_SUBJECT_REVIEW — this claim is limited to the explicit rarity offsets; the already-persisted MyTower claim covers the shared-timer model and mid-run reset behavior. Preserve the numeric offsets as a distinct source detail.",
+            "canonical": {
+              "claimId": "CLM-D09-MYTOWER-MODULE-MULTIVERSE-NEXUS-HELP-001",
+              "domain": "modules",
+              "subject": "module.unique.multiverse-nexus.cooldownOffsetByRarity",
+              "claim": "MyTower Help lists Multiverse Nexus shared-cooldown offsets as +20 seconds at Epic, +10 seconds at Legendary, +1 second at Mythic, and −10 seconds at Ancestral.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower.App/Help.md lines 185–195: active, unlocked, switched-on Death Wave, Golden Tower and Black Hole share a timer; the article lists +20s Epic, +10s Legendary, +1s Mythic and −10s Ancestral offsets. Help blob 89e951460ffbaa628633924de0a33d5799bb735d.",
+              "relatedClaims": [
+                "CLM-D09-MYTOWER-MULTIVERSE-NEXUS-HELP-001"
+              ],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is an independent community reference, not developer-official and not independent proof of live-game behavior.",
+                "The source is an indexed Help transcription recorded in MyTower.App/Modules.md after inspection on 2026-12-05; applicable game release version is not stated.",
+                "No standalone module item-detail page or complete module catalogue was recovered in this inspection.",
+                "The claim preserves only the behavior and limits explicitly stated by MyTower Help; missing probability, rarity scaling, timing, caps, or trigger details are not inferred.",
+                "The pinned SDK is supporting software evidence only; differing source descriptions remain separate and unresolved.",
+                "The claim remains EXTERNAL-UNVERIFIED pending version-matched in-game evidence."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceId": "mytower-app",
+              "sourceName": "MyTower.app Help — Modules glossary: Space Displacer",
+              "sourceReference": "https://mytower.app/help/ultimate-weapons",
+              "sourceVersion": "MyTower Help indexed content inspected 2026-12-05; game version unknown",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-05",
+              "evidence": "MyTower.App/Help.md line 1168 says Land Mines can spawn as Inner Land Mines. The separate Modules crosswalk at lines 23 and 56 describes additional ILMs using ILM damage and operation without ILM unlocked. Help blob 89e951460ffbaa628633924de0a33d5799bb735d; Modules blob 360ff12906ee6606b04ff718165e67a6cf03f27c.",
+              "limitations": [
+                "MyTower.app is an independent community reference, not developer-official and not independent proof of live-game behavior.",
+                "The source is an indexed Help transcription recorded in MyTower.App/Modules.md after inspection on 2026-12-05; applicable game release version is not stated.",
+                "No standalone module item-detail page or complete module catalogue was recovered in this inspection.",
+                "The claim preserves only the behavior and limits explicitly stated by MyTower Help; missing probability, rarity scaling, timing, caps, or trigger details are not inferred.",
+                "The pinned SDK is supporting software evidence only; differing source descriptions remain separate and unresolved.",
+                "The claim remains EXTERNAL-UNVERIFIED pending version-matched in-game evidence."
+              ],
+              "repository": "gamesloricca-afk/SamanthaTheTower",
+              "branch": "TestAccount",
+              "commit": "ff783d9bdddfc98c0760ad68c7951e8fe75e9a7c",
+              "sourceFile": "MyTower.App/Help.md",
+              "sourceBlobSha": "89e951460ffbaa628633924de0a33d5799bb735d",
+              "additionalSourceFiles": [
+                {
+                  "path": "MyTower.App/Modules.md",
+                  "blobSha": "360ff12906ee6606b04ff718165e67a6cf03f27c"
+                }
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "SAME_SUBJECT_REVIEW — this record preserves the Help glossary's Land-Mine-to-ILM wording; the already-persisted MyTower claim preserves the separate additional-ILM-damage and ILM-unlock statement from the interaction crosswalk.",
+            "canonical": {
+              "claimId": "CLM-D09-MYTOWER-MODULE-SPACE-DISPLACER-HELP-001",
+              "domain": "modules",
+              "subject": "module.unique.space-displacer.landMineSpawnAsInnerLandMine",
+              "claim": "MyTower Help's module glossary describes Space Displacer as allowing Land Mines to spawn as Inner Land Mines.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower.App/Help.md line 1168 says Land Mines can spawn as Inner Land Mines. The separate Modules crosswalk at lines 23 and 56 describes additional ILMs using ILM damage and operation without ILM unlocked. Help blob 89e951460ffbaa628633924de0a33d5799bb735d; Modules blob 360ff12906ee6606b04ff718165e67a6cf03f27c.",
+              "relatedClaims": [
+                "CLM-D09-MYTOWER-SPACE-DISPLACER-HELP-001"
+              ],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is an independent community reference, not developer-official and not independent proof of live-game behavior.",
+                "The source is an indexed Help transcription recorded in MyTower.App/Modules.md after inspection on 2026-12-05; applicable game release version is not stated.",
+                "No standalone module item-detail page or complete module catalogue was recovered in this inspection.",
+                "The claim preserves only the behavior and limits explicitly stated by MyTower Help; missing probability, rarity scaling, timing, caps, or trigger details are not inferred.",
+                "The pinned SDK is supporting software evidence only; differing source descriptions remain separate and unresolved.",
+                "The claim remains EXTERNAL-UNVERIFIED pending version-matched in-game evidence."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceId": "mytower-app",
+              "sourceName": "MyTower.app Help — Modules glossary: Magnetic Hook",
+              "sourceReference": "https://mytower.app/help/ultimate-weapons",
+              "sourceVersion": "MyTower Help indexed content inspected 2026-12-05; game version unknown",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-05",
+              "evidence": "MyTower.App/Help.md line 1158 says Magnetic Hook fires Inner Land Mines at Bosses entering range. The separate Modules crosswalk at lines 24 and 57 describes additional ILMs using ILM damage and operation without ILM unlocked. Help blob 89e951460ffbaa628633924de0a33d5799bb735d; Modules blob 360ff12906ee6606b04ff718165e67a6cf03f27c.",
+              "limitations": [
+                "MyTower.app is an independent community reference, not developer-official and not independent proof of live-game behavior.",
+                "The source is an indexed Help transcription recorded in MyTower.App/Modules.md after inspection on 2026-12-05; applicable game release version is not stated.",
+                "No standalone module item-detail page or complete module catalogue was recovered in this inspection.",
+                "The claim preserves only the behavior and limits explicitly stated by MyTower Help; missing probability, rarity scaling, timing, caps, or trigger details are not inferred.",
+                "The pinned SDK is supporting software evidence only; differing source descriptions remain separate and unresolved.",
+                "The claim remains EXTERNAL-UNVERIFIED pending version-matched in-game evidence."
+              ],
+              "repository": "gamesloricca-afk/SamanthaTheTower",
+              "branch": "TestAccount",
+              "commit": "ff783d9bdddfc98c0760ad68c7951e8fe75e9a7c",
+              "sourceFile": "MyTower.App/Help.md",
+              "sourceBlobSha": "89e951460ffbaa628633924de0a33d5799bb735d",
+              "additionalSourceFiles": [
+                {
+                  "path": "MyTower.App/Modules.md",
+                  "blobSha": "360ff12906ee6606b04ff718165e67a6cf03f27c"
+                }
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "SAME_SUBJECT_REVIEW — this record preserves the Help glossary's Boss-entry trigger; the already-persisted MyTower claim preserves the separate additional-ILM-damage and ILM-unlock statement from the interaction crosswalk.",
+            "canonical": {
+              "claimId": "CLM-D09-MYTOWER-MODULE-MAGNETIC-HOOK-HELP-001",
+              "domain": "modules",
+              "subject": "module.unique.magnetic-hook.bossEntryInnerLandMineTrigger",
+              "claim": "MyTower Help's module glossary describes Magnetic Hook as firing Inner Land Mines at Bosses entering range.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower.App/Help.md line 1158 says Magnetic Hook fires Inner Land Mines at Bosses entering range. The separate Modules crosswalk at lines 24 and 57 describes additional ILMs using ILM damage and operation without ILM unlocked. Help blob 89e951460ffbaa628633924de0a33d5799bb735d; Modules blob 360ff12906ee6606b04ff718165e67a6cf03f27c.",
+              "relatedClaims": [
+                "CLM-D09-MYTOWER-MAGNETIC-HOOK-HELP-001"
+              ],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is an independent community reference, not developer-official and not independent proof of live-game behavior.",
+                "The source is an indexed Help transcription recorded in MyTower.App/Modules.md after inspection on 2026-12-05; applicable game release version is not stated.",
+                "No standalone module item-detail page or complete module catalogue was recovered in this inspection.",
+                "The claim preserves only the behavior and limits explicitly stated by MyTower Help; missing probability, rarity scaling, timing, caps, or trigger details are not inferred.",
+                "The pinned SDK is supporting software evidence only; differing source descriptions remain separate and unresolved.",
+                "The claim remains EXTERNAL-UNVERIFIED pending version-matched in-game evidence."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceId": "mytower-app",
+              "sourceName": "MyTower.app Help and Modules crosswalk — Pulsar Harvester",
+              "sourceReference": "https://mytower.app/help/ultimate-weapons",
+              "sourceVersion": "MyTower Help and Modules crosswalk inspected 2026-12-05; game version unknown",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-05",
+              "evidence": "MyTower.App/Help.md line 1165 states projectile hits may lower enemy Health and Attack level by one. MyTower.App/Modules.md lines 25 and 58 record the level-down and its described Smite/Consume and Chain Thunder scenario interactions. Help blob 89e951460ffbaa628633924de0a33d5799bb735d; Modules blob 360ff12906ee6606b04ff718165e67a6cf03f27c.",
+              "limitations": [
+                "MyTower.app is an independent community reference, not developer-official and not independent proof of live-game behavior.",
+                "The source is an indexed Help transcription recorded in MyTower.App/Modules.md after inspection on 2026-12-05; applicable game release version is not stated.",
+                "No standalone module item-detail page or complete module catalogue was recovered in this inspection.",
+                "The claim preserves only the behavior and limits explicitly stated by MyTower Help; missing probability, rarity scaling, timing, caps, or trigger details are not inferred.",
+                "The pinned SDK is supporting software evidence only; differing source descriptions remain separate and unresolved.",
+                "The claim remains EXTERNAL-UNVERIFIED pending version-matched in-game evidence."
+              ],
+              "repository": "gamesloricca-afk/SamanthaTheTower",
+              "branch": "TestAccount",
+              "commit": "ff783d9bdddfc98c0760ad68c7951e8fe75e9a7c",
+              "sourceFile": "MyTower.App/Help.md",
+              "sourceBlobSha": "89e951460ffbaa628633924de0a33d5799bb735d",
+              "additionalSourceFiles": [
+                {
+                  "path": "MyTower.App/Modules.md",
+                  "blobSha": "360ff12906ee6606b04ff718165e67a6cf03f27c"
+                }
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "SAME_SUBJECT_REVIEW — this record covers the projectile-hit enemy Health/Attack level-down effect and the cited Smite/Consume/Chain Thunder scenarios; the already-persisted MyTower claim covers the separate Overcharge bolt interaction.",
+            "canonical": {
+              "claimId": "CLM-D09-MYTOWER-MODULE-PULSAR-HARVESTER-HELP-001",
+              "domain": "modules",
+              "subject": "module.unique.pulsar-harvester.projectileHitEnemyLeveldown",
+              "claim": "MyTower Help describes Pulsar Harvester projectile hits as potentially lowering enemy Health and Attack level by one. The Modules crosswalk says the level-down behavior can affect Smite/Consume health-based damage and Chain Thunder cap progression in the scenarios it documents.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower.App/Help.md line 1165 states projectile hits may lower enemy Health and Attack level by one. MyTower.App/Modules.md lines 25 and 58 record the level-down and its described Smite/Consume and Chain Thunder scenario interactions. Help blob 89e951460ffbaa628633924de0a33d5799bb735d; Modules blob 360ff12906ee6606b04ff718165e67a6cf03f27c.",
+              "relatedClaims": [
+                "CLM-D09-MYTOWER-PULSAR-HARVESTER-HELP-001"
+              ],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is an independent community reference, not developer-official and not independent proof of live-game behavior.",
+                "The source is an indexed Help transcription recorded in MyTower.App/Modules.md after inspection on 2026-12-05; applicable game release version is not stated.",
+                "No standalone module item-detail page or complete module catalogue was recovered in this inspection.",
+                "The claim preserves only the behavior and limits explicitly stated by MyTower Help; missing probability, rarity scaling, timing, caps, or trigger details are not inferred.",
+                "The pinned SDK is supporting software evidence only; differing source descriptions remain separate and unresolved.",
+                "The claim remains EXTERNAL-UNVERIFIED pending version-matched in-game evidence."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceId": "mytower-app",
+              "sourceName": "MyTower.app Help — Ultimate Weapons and module glossary",
+              "sourceReference": "https://mytower.app/help/ultimate-weapons",
+              "sourceVersion": "MyTower Help indexed content inspected 2026-12-05; TestAccount snapshot rechecked 2026-12-08; game version unknown",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "evidence": "MyTower.App/Help.md lines 1143 and 948: Anti-Cube Portal (Armor); enemies touched by Shockwave, including Bosses, take ×10/×15/×20/×25 damage by rarity for 7 seconds.",
+              "limitations": [
+                "This statement comes from an owner-provided transcription attributed to MyTower Help — Modules glossary in TestAccount/MyTower.App/Help.md.",
+                "The exact external glossary route and capture/publication date were not independently established.",
+                "The text is a glossary summary, not a direct module detail-page capture or complete module catalogue.",
+                "No missing probability, rarity scaling, timing, caps, or formulas are inferred.",
+                "The claim is retained as USER-PROVIDED and is not independent proof of live-game behavior.",
+                "The cited Help glossary is an independent third-party description, not developer-official; applicable game release version is not established."
+              ],
+              "repository": "gamesloricca-afk/SamanthaTheTower",
+              "branch": "TestAccount",
+              "commit": "ff783d9bdddfc98c0760ad68c7951e8fe75e9a7c",
+              "sourceFile": "MyTower.App/Help.md",
+              "sourceBlobSha": "89e951460ffbaa628633924de0a33d5799bb735d"
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "SOURCE_REVIEW — the exact claim text is present in MyTower.App/Help.md; preserve as EXTERNAL-UNVERIFIED, not USER-PROVIDED. glossary summary only; the detailed rarity-dependent multiplier is not supplied in this source. Direct source capture: MyTower.App/Help.md lines 1143 and 948: Anti-Cube Portal (Armor); enemies touched by Shockwave, including Bosses, take ×10/×15/×20/×25 damage by rarity for 7 seconds.",
+            "canonical": {
+              "claimId": "CLM-D09-MYTOWER-MODULE-ANTI-CUBE-PORTAL-GLOSSARY-001",
+              "domain": "modules",
+              "subject": "module.unique.anti-cube-portal.effectDescription",
+              "claim": "MyTower Help states that enemies touched by Shockwave, including Bosses, take ×10/×15/×20/×25 damage according to module rarity for 7 seconds.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower.App/Help.md lines 1143 and 948: Anti-Cube Portal (Armor); enemies touched by Shockwave, including Bosses, take ×10/×15/×20/×25 damage by rarity for 7 seconds.",
+              "relatedClaims": [
+                "CLM-D09-SDK-027",
+                "CLM-D09-SDK-028",
+                "CLM-D09-SDK-029",
+                "CLM-D09-SDK-030"
+              ],
+              "relationships": [],
+              "limitations": [
+                "This statement comes from an owner-provided transcription attributed to MyTower Help — Modules glossary in TestAccount/MyTower.App/Help.md.",
+                "The exact external glossary route and capture/publication date were not independently established.",
+                "The text is a glossary summary, not a direct module detail-page capture or complete module catalogue.",
+                "No missing probability, rarity scaling, timing, caps, or formulas are inferred.",
+                "The claim is retained as USER-PROVIDED and is not independent proof of live-game behavior.",
+                "This claim records the cited MyTower Help description only; it is not independently verified live-game behavior."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceId": "mytower-app",
+              "sourceName": "MyTower.app Help — Ultimate Weapons and module glossary",
+              "sourceReference": "https://mytower.app/help/ultimate-weapons",
+              "sourceVersion": "MyTower Help indexed content inspected 2026-12-05; TestAccount snapshot rechecked 2026-12-08; game version unknown",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "evidence": "MyTower.App/Help.md lines 1145 and 821: Amplifying Strike (Cannon) multiplies Tower damage by ×5 briefly after a Boss or Elite kill.",
+              "limitations": [
+                "This statement comes from an owner-provided transcription attributed to MyTower Help — Modules glossary in TestAccount/MyTower.App/Help.md.",
+                "The exact external glossary route and capture/publication date were not independently established.",
+                "The text is a glossary summary, not a direct module detail-page capture or complete module catalogue.",
+                "No missing probability, rarity scaling, timing, caps, or formulas are inferred.",
+                "The claim is retained as USER-PROVIDED and is not independent proof of live-game behavior.",
+                "The cited Help glossary is an independent third-party description, not developer-official; applicable game release version is not established."
+              ],
+              "repository": "gamesloricca-afk/SamanthaTheTower",
+              "branch": "TestAccount",
+              "commit": "ff783d9bdddfc98c0760ad68c7951e8fe75e9a7c",
+              "sourceFile": "MyTower.App/Help.md",
+              "sourceBlobSha": "89e951460ffbaa628633924de0a33d5799bb735d"
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "SAME-SUBJECT REVIEW — the SDK template also lists Fleet kills; MyTower's glossary states Boss or Elite. Preserve the narrower MyTower scope. Direct source capture: MyTower.App/Help.md lines 1145 and 821: Amplifying Strike (Cannon) multiplies Tower damage by ×5 briefly after a Boss or Elite kill.",
+            "canonical": {
+              "claimId": "CLM-D09-MYTOWER-MODULE-AMPLIFYING-STRIKE-GLOSSARY-001",
+              "domain": "modules",
+              "subject": "module.unique.amplifying-strike.effectDescription",
+              "claim": "MyTower Help states that a Boss or Elite kill briefly multiplies Tower damage by ×5 through Amplifying Strike.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower.App/Help.md lines 1145 and 821: Amplifying Strike (Cannon) multiplies Tower damage by ×5 briefly after a Boss or Elite kill.",
+              "relatedClaims": [
+                "CLM-D09-SDK-023",
+                "CLM-D09-SDK-024",
+                "CLM-D09-SDK-025",
+                "CLM-D09-SDK-026"
+              ],
+              "relationships": [],
+              "limitations": [
+                "This statement comes from an owner-provided transcription attributed to MyTower Help — Modules glossary in TestAccount/MyTower.App/Help.md.",
+                "The exact external glossary route and capture/publication date were not independently established.",
+                "The text is a glossary summary, not a direct module detail-page capture or complete module catalogue.",
+                "No missing probability, rarity scaling, timing, caps, or formulas are inferred.",
+                "The claim is retained as USER-PROVIDED and is not independent proof of live-game behavior.",
+                "This claim records the cited MyTower Help description only; it is not independently verified live-game behavior."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceId": "mytower-app",
+              "sourceName": "MyTower.app Help — Ultimate Weapons and module glossary",
+              "sourceReference": "https://mytower.app/help/ultimate-weapons",
+              "sourceVersion": "MyTower Help indexed content inspected 2026-12-05; TestAccount snapshot rechecked 2026-12-08; game version unknown",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "evidence": "MyTower.App/Help.md lines 1146 and 882: each Bounce Shot hop multiplies projectile damage again; the Ancestral glossary factor is 1.8 per hop.",
+              "limitations": [
+                "This statement comes from an owner-provided transcription attributed to MyTower Help — Modules glossary in TestAccount/MyTower.App/Help.md.",
+                "The exact external glossary route and capture/publication date were not independently established.",
+                "The text is a glossary summary, not a direct module detail-page capture or complete module catalogue.",
+                "No missing probability, rarity scaling, timing, caps, or formulas are inferred.",
+                "The claim is retained as USER-PROVIDED and is not independent proof of live-game behavior.",
+                "The cited Help glossary is an independent third-party description, not developer-official; applicable game release version is not established."
+              ],
+              "repository": "gamesloricca-afk/SamanthaTheTower",
+              "branch": "TestAccount",
+              "commit": "ff783d9bdddfc98c0760ad68c7951e8fe75e9a7c",
+              "sourceFile": "MyTower.App/Help.md",
+              "sourceBlobSha": "89e951460ffbaa628633924de0a33d5799bb735d"
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "SAME-SUBJECT REVIEW — the SDK template expresses this as +80% per bounce; retain the MyTower 1.8-per-hop wording without rewriting its presentation. Direct source capture: MyTower.App/Help.md lines 1146 and 882: each Bounce Shot hop multiplies projectile damage again; the Ancestral glossary factor is 1.8 per hop.",
+            "canonical": {
+              "claimId": "CLM-D09-MYTOWER-MODULE-ASTRAL-DELIVERANCE-GLOSSARY-001",
+              "domain": "modules",
+              "subject": "module.unique.astral-deliverance.effectDescription",
+              "claim": "MyTower Help states that Astral Deliverance multiplies projectile damage again on each Bounce Shot hop; its glossary gives an Ancestral factor of 1.8 per hop.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower.App/Help.md lines 1146 and 882: each Bounce Shot hop multiplies projectile damage again; the Ancestral glossary factor is 1.8 per hop.",
+              "relatedClaims": [
+                "CLM-D09-SDK-003",
+                "CLM-D09-SDK-004",
+                "CLM-D09-SDK-005",
+                "CLM-D09-SDK-006"
+              ],
+              "relationships": [],
+              "limitations": [
+                "This statement comes from an owner-provided transcription attributed to MyTower Help — Modules glossary in TestAccount/MyTower.App/Help.md.",
+                "The exact external glossary route and capture/publication date were not independently established.",
+                "The text is a glossary summary, not a direct module detail-page capture or complete module catalogue.",
+                "No missing probability, rarity scaling, timing, caps, or formulas are inferred.",
+                "The claim is retained as USER-PROVIDED and is not independent proof of live-game behavior.",
+                "This claim records the cited MyTower Help description only; it is not independently verified live-game behavior."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceId": "mytower-app",
+              "sourceName": "MyTower.app Help — Ultimate Weapons and module glossary",
+              "sourceReference": "https://mytower.app/help/ultimate-weapons",
+              "sourceVersion": "MyTower Help indexed content inspected 2026-12-05; TestAccount snapshot rechecked 2026-12-08; game version unknown",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "evidence": "MyTower.App/Help.md lines 1148 and 861: Being Annihilator increases Super Crit Chance; after a Super Crit, the next five shots are Super Crits.",
+              "limitations": [
+                "This statement comes from an owner-provided transcription attributed to MyTower Help — Modules glossary in TestAccount/MyTower.App/Help.md.",
+                "The exact external glossary route and capture/publication date were not independently established.",
+                "The text is a glossary summary, not a direct module detail-page capture or complete module catalogue.",
+                "No missing probability, rarity scaling, timing, caps, or formulas are inferred.",
+                "The claim is retained as USER-PROVIDED and is not independent proof of live-game behavior.",
+                "The cited Help glossary is an independent third-party description, not developer-official; applicable game release version is not established."
+              ],
+              "repository": "gamesloricca-afk/SamanthaTheTower",
+              "branch": "TestAccount",
+              "commit": "ff783d9bdddfc98c0760ad68c7951e8fe75e9a7c",
+              "sourceFile": "MyTower.App/Help.md",
+              "sourceBlobSha": "89e951460ffbaa628633924de0a33d5799bb735d"
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "SOURCE_REVIEW — the exact claim text is present in MyTower.App/Help.md; preserve as EXTERNAL-UNVERIFIED, not USER-PROVIDED. summary description only; rarity-specific chance values are not asserted here. Direct source capture: MyTower.App/Help.md lines 1148 and 861: Being Annihilator increases Super Crit Chance; after a Super Crit, the next five shots are Super Crits.",
+            "canonical": {
+              "claimId": "CLM-D09-MYTOWER-MODULE-BEING-ANNIHILATOR-GLOSSARY-001",
+              "domain": "modules",
+              "subject": "module.unique.being-annihilator.effectDescription",
+              "claim": "MyTower Help states that Being Annihilator increases Super Crit Chance and, after a Super Crit, makes the next five shots Super Crits.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower.App/Help.md lines 1148 and 861: Being Annihilator increases Super Crit Chance; after a Super Crit, the next five shots are Super Crits.",
+              "relatedClaims": [
+                "CLM-D09-SDK-007",
+                "CLM-D09-SDK-008",
+                "CLM-D09-SDK-009",
+                "CLM-D09-SDK-010"
+              ],
+              "relationships": [],
+              "limitations": [
+                "This statement comes from an owner-provided transcription attributed to MyTower Help — Modules glossary in TestAccount/MyTower.App/Help.md.",
+                "The exact external glossary route and capture/publication date were not independently established.",
+                "The text is a glossary summary, not a direct module detail-page capture or complete module catalogue.",
+                "No missing probability, rarity scaling, timing, caps, or formulas are inferred.",
+                "The claim is retained as USER-PROVIDED and is not independent proof of live-game behavior.",
+                "This claim records the cited MyTower Help description only; it is not independently verified live-game behavior."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceId": "mytower-app",
+              "sourceName": "MyTower.app Help — Ultimate Weapons and module glossary",
+              "sourceReference": "https://mytower.app/help/ultimate-weapons",
+              "sourceVersion": "MyTower Help indexed content inspected 2026-12-05; TestAccount snapshot rechecked 2026-12-08; game version unknown",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "evidence": "MyTower.App/Help.md line 1149: Black Hole Digestor adds Coins/Kill Bonus for each free upgrade obtained that wave; free upgrades cannot increase Range.",
+              "limitations": [
+                "This statement comes from an owner-provided transcription attributed to MyTower Help — Modules glossary in TestAccount/MyTower.App/Help.md.",
+                "The exact external glossary route and capture/publication date were not independently established.",
+                "The text is a glossary summary, not a direct module detail-page capture or complete module catalogue.",
+                "No missing probability, rarity scaling, timing, caps, or formulas are inferred.",
+                "The claim is retained as USER-PROVIDED and is not independent proof of live-game behavior.",
+                "The cited Help glossary is an independent third-party description, not developer-official; applicable game release version is not established."
+              ],
+              "repository": "gamesloricca-afk/SamanthaTheTower",
+              "branch": "TestAccount",
+              "commit": "ff783d9bdddfc98c0760ad68c7951e8fe75e9a7c",
+              "sourceFile": "MyTower.App/Help.md",
+              "sourceBlobSha": "89e951460ffbaa628633924de0a33d5799bb735d"
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "SOURCE_REVIEW — the exact claim text is present in MyTower.App/Help.md; preserve as EXTERNAL-UNVERIFIED, not USER-PROVIDED. glossary summary only; no numeric bonus by rarity is asserted here. Direct source capture: MyTower.App/Help.md line 1149: Black Hole Digestor adds Coins/Kill Bonus for each free upgrade obtained that wave; free upgrades cannot increase Range.",
+            "canonical": {
+              "claimId": "CLM-D09-MYTOWER-MODULE-BLACK-HOLE-DIGESTOR-GLOSSARY-001",
+              "domain": "modules",
+              "subject": "module.unique.black-hole-digestor.effectDescription",
+              "claim": "MyTower Help states that Black Hole Digestor adds Coins/Kill Bonus for each free upgrade obtained that wave, while free upgrades cannot increase Tower Range.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower.App/Help.md line 1149: Black Hole Digestor adds Coins/Kill Bonus for each free upgrade obtained that wave; free upgrades cannot increase Range.",
+              "relatedClaims": [
+                "CLM-D09-SDK-063",
+                "CLM-D09-SDK-064",
+                "CLM-D09-SDK-065",
+                "CLM-D09-SDK-066"
+              ],
+              "relationships": [],
+              "limitations": [
+                "This statement comes from an owner-provided transcription attributed to MyTower Help — Modules glossary in TestAccount/MyTower.App/Help.md.",
+                "The exact external glossary route and capture/publication date were not independently established.",
+                "The text is a glossary summary, not a direct module detail-page capture or complete module catalogue.",
+                "No missing probability, rarity scaling, timing, caps, or formulas are inferred.",
+                "The claim is retained as USER-PROVIDED and is not independent proof of live-game behavior.",
+                "This claim records the cited MyTower Help description only; it is not independently verified live-game behavior."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceId": "mytower-app",
+              "sourceName": "MyTower.app Help — Ultimate Weapons and module glossary",
+              "sourceReference": "https://mytower.app/help/ultimate-weapons",
+              "sourceVersion": "MyTower Help indexed content inspected 2026-12-05; TestAccount snapshot rechecked 2026-12-08; game version unknown",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "evidence": "MyTower.App/Help.md line 1151: Death Penalty has a chance to mark each spawning enemy to die in one hit.",
+              "limitations": [
+                "This statement comes from an owner-provided transcription attributed to MyTower Help — Modules glossary in TestAccount/MyTower.App/Help.md.",
+                "The exact external glossary route and capture/publication date were not independently established.",
+                "The text is a glossary summary, not a direct module detail-page capture or complete module catalogue.",
+                "No missing probability, rarity scaling, timing, caps, or formulas are inferred.",
+                "The claim is retained as USER-PROVIDED and is not independent proof of live-game behavior.",
+                "The cited Help glossary is an independent third-party description, not developer-official; applicable game release version is not established."
+              ],
+              "repository": "gamesloricca-afk/SamanthaTheTower",
+              "branch": "TestAccount",
+              "commit": "ff783d9bdddfc98c0760ad68c7951e8fe75e9a7c",
+              "sourceFile": "MyTower.App/Help.md",
+              "sourceBlobSha": "89e951460ffbaa628633924de0a33d5799bb735d"
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "SOURCE_REVIEW — the exact claim text is present in MyTower.App/Help.md; preserve as EXTERNAL-UNVERIFIED, not USER-PROVIDED. glossary summary only; no rarity chance or proc details are inferred. Direct source capture: MyTower.App/Help.md line 1151: Death Penalty has a chance to mark each spawning enemy to die in one hit.",
+            "canonical": {
+              "claimId": "CLM-D09-MYTOWER-MODULE-DEATH-PENALTY-GLOSSARY-001",
+              "domain": "modules",
+              "subject": "module.unique.death-penalty.effectDescription",
+              "claim": "MyTower Help states that Death Penalty has a chance to mark each spawning enemy to die in one hit.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower.App/Help.md line 1151: Death Penalty has a chance to mark each spawning enemy to die in one hit.",
+              "relatedClaims": [
+                "CLM-D09-SDK-011",
+                "CLM-D09-SDK-012",
+                "CLM-D09-SDK-013",
+                "CLM-D09-SDK-014"
+              ],
+              "relationships": [],
+              "limitations": [
+                "This statement comes from an owner-provided transcription attributed to MyTower Help — Modules glossary in TestAccount/MyTower.App/Help.md.",
+                "The exact external glossary route and capture/publication date were not independently established.",
+                "The text is a glossary summary, not a direct module detail-page capture or complete module catalogue.",
+                "No missing probability, rarity scaling, timing, caps, or formulas are inferred.",
+                "The claim is retained as USER-PROVIDED and is not independent proof of live-game behavior.",
+                "This claim records the cited MyTower Help description only; it is not independently verified live-game behavior."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceId": "mytower-app",
+              "sourceName": "MyTower.app Help — Ultimate Weapons and module glossary",
+              "sourceReference": "https://mytower.app/help/ultimate-weapons",
+              "sourceVersion": "MyTower Help indexed content inspected 2026-12-05; TestAccount snapshot rechecked 2026-12-08; game version unknown",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "evidence": "MyTower.App/Help.md line 1154: Gilded Sniper has a chance on each kill to apply all coin bonuses even when the enemy was outside their range. The same line notes GS can mean Increase Max Game Speed in Income Breakdown; the claim uses the full module name.",
+              "limitations": [
+                "This statement comes from an owner-provided transcription attributed to MyTower Help — Modules glossary in TestAccount/MyTower.App/Help.md.",
+                "The exact external glossary route and capture/publication date were not independently established.",
+                "The text is a glossary summary, not a direct module detail-page capture or complete module catalogue.",
+                "No missing probability, rarity scaling, timing, caps, or formulas are inferred.",
+                "The claim is retained as USER-PROVIDED and is not independent proof of live-game behavior.",
+                "The cited Help glossary is an independent third-party description, not developer-official; applicable game release version is not established."
+              ],
+              "repository": "gamesloricca-afk/SamanthaTheTower",
+              "branch": "TestAccount",
+              "commit": "ff783d9bdddfc98c0760ad68c7951e8fe75e9a7c",
+              "sourceFile": "MyTower.App/Help.md",
+              "sourceBlobSha": "89e951460ffbaa628633924de0a33d5799bb735d"
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "SOURCE_REVIEW — the exact claim text is present in MyTower.App/Help.md; preserve as EXTERNAL-UNVERIFIED, not USER-PROVIDED. the glossary also notes GS can mean Increase Max Game Speed in Income Breakdown; the module identity is preserved by full name and context. Direct source capture: MyTower.App/Help.md line 1154: Gilded Sniper has a chance on each kill to apply all coin bonuses even when the enemy was outside their range. The same line notes GS can mean Increase Max Game Speed in Income Breakdown; the claim uses the full module name.",
+            "canonical": {
+              "claimId": "CLM-D09-MYTOWER-MODULE-GILDED-SNIPER-GLOSSARY-001",
+              "domain": "modules",
+              "subject": "module.unique.gilded-sniper.effectDescription",
+              "claim": "MyTower Help states that Gilded Sniper has a chance on each kill to apply all coin bonuses even when the enemy is outside their range.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower.App/Help.md line 1154: Gilded Sniper has a chance on each kill to apply all coin bonuses even when the enemy was outside their range. The same line notes GS can mean Increase Max Game Speed in Income Breakdown; the claim uses the full module name.",
+              "relatedClaims": [
+                "CLM-D09-SDK-099",
+                "CLM-D09-SDK-100",
+                "CLM-D09-SDK-101",
+                "CLM-D09-SDK-102"
+              ],
+              "relationships": [],
+              "limitations": [
+                "This statement comes from an owner-provided transcription attributed to MyTower Help — Modules glossary in TestAccount/MyTower.App/Help.md.",
+                "The exact external glossary route and capture/publication date were not independently established.",
+                "The text is a glossary summary, not a direct module detail-page capture or complete module catalogue.",
+                "No missing probability, rarity scaling, timing, caps, or formulas are inferred.",
+                "The claim is retained as USER-PROVIDED and is not independent proof of live-game behavior.",
+                "This claim records the cited MyTower Help description only; it is not independently verified live-game behavior."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceId": "mytower-app",
+              "sourceName": "MyTower.app Help — Ultimate Weapons and module glossary",
+              "sourceReference": "https://mytower.app/help/ultimate-weapons",
+              "sourceVersion": "MyTower Help indexed content inspected 2026-12-05; TestAccount snapshot rechecked 2026-12-08; game version unknown",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "evidence": "MyTower.App/Help.md line 1155: Havoc Bringer has a chance to max Rend Armor at once.",
+              "limitations": [
+                "This statement comes from an owner-provided transcription attributed to MyTower Help — Modules glossary in TestAccount/MyTower.App/Help.md.",
+                "The exact external glossary route and capture/publication date were not independently established.",
+                "The text is a glossary summary, not a direct module detail-page capture or complete module catalogue.",
+                "No missing probability, rarity scaling, timing, caps, or formulas are inferred.",
+                "The claim is retained as USER-PROVIDED and is not independent proof of live-game behavior.",
+                "The cited Help glossary is an independent third-party description, not developer-official; applicable game release version is not established."
+              ],
+              "repository": "gamesloricca-afk/SamanthaTheTower",
+              "branch": "TestAccount",
+              "commit": "ff783d9bdddfc98c0760ad68c7951e8fe75e9a7c",
+              "sourceFile": "MyTower.App/Help.md",
+              "sourceBlobSha": "89e951460ffbaa628633924de0a33d5799bb735d"
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "SOURCE_REVIEW — the exact claim text is present in MyTower.App/Help.md; preserve as EXTERNAL-UNVERIFIED, not USER-PROVIDED. summary description only; rarity-specific chance values are not asserted here. Direct source capture: MyTower.App/Help.md line 1155: Havoc Bringer has a chance to max Rend Armor at once.",
+            "canonical": {
+              "claimId": "CLM-D09-MYTOWER-MODULE-HAVOC-BRINGER-GLOSSARY-001",
+              "domain": "modules",
+              "subject": "module.unique.havoc-bringer.effectDescription",
+              "claim": "MyTower Help states that Havoc Bringer has a chance to max Rend Armor at once.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower.App/Help.md line 1155: Havoc Bringer has a chance to max Rend Armor at once.",
+              "relatedClaims": [
+                "CLM-D09-SDK-015",
+                "CLM-D09-SDK-016",
+                "CLM-D09-SDK-017",
+                "CLM-D09-SDK-018"
+              ],
+              "relationships": [],
+              "limitations": [
+                "This statement comes from an owner-provided transcription attributed to MyTower Help — Modules glossary in TestAccount/MyTower.App/Help.md.",
+                "The exact external glossary route and capture/publication date were not independently established.",
+                "The text is a glossary summary, not a direct module detail-page capture or complete module catalogue.",
+                "No missing probability, rarity scaling, timing, caps, or formulas are inferred.",
+                "The claim is retained as USER-PROVIDED and is not independent proof of live-game behavior.",
+                "This claim records the cited MyTower Help description only; it is not independently verified live-game behavior."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceId": "mytower-app",
+              "sourceName": "MyTower.app Help — Ultimate Weapons and module glossary",
+              "sourceReference": "https://mytower.app/help/ultimate-weapons",
+              "sourceVersion": "MyTower Help indexed content inspected 2026-12-05; TestAccount snapshot rechecked 2026-12-08; game version unknown",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "evidence": "MyTower.App/Help.md lines 1157 and 1531: Infinity Threshold lets free upgrades exceed the 6,000 in-run level by 1,000–4,000 levels according to rarity for Damage, Health and Health Regen; the Help says it grants no levels itself.",
+              "limitations": [
+                "This statement comes from an owner-provided transcription attributed to MyTower Help — Modules glossary in TestAccount/MyTower.App/Help.md.",
+                "The exact external glossary route and capture/publication date were not independently established.",
+                "The text is a glossary summary, not a direct module detail-page capture or complete module catalogue.",
+                "No missing probability, rarity scaling, timing, caps, or formulas are inferred.",
+                "The claim is retained as USER-PROVIDED and is not independent proof of live-game behavior.",
+                "The cited Help glossary is an independent third-party description, not developer-official; applicable game release version is not established."
+              ],
+              "repository": "gamesloricca-afk/SamanthaTheTower",
+              "branch": "TestAccount",
+              "commit": "ff783d9bdddfc98c0760ad68c7951e8fe75e9a7c",
+              "sourceFile": "MyTower.App/Help.md",
+              "sourceBlobSha": "89e951460ffbaa628633924de0a33d5799bb735d"
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "SOURCE_REVIEW — the exact claim text is present in MyTower.App/Help.md; preserve as EXTERNAL-UNVERIFIED, not USER-PROVIDED. summary description only; rarity-specific extra-level amounts are not asserted here. Direct source capture: MyTower.App/Help.md lines 1157 and 1531: Infinity Threshold lets free upgrades exceed the 6,000 in-run level by 1,000–4,000 levels according to rarity for Damage, Health and Health Regen; the Help says it grants no levels itself.",
+            "canonical": {
+              "claimId": "CLM-D09-MYTOWER-MODULE-INFINITY-THRESHOLD-GLOSSARY-001",
+              "domain": "modules",
+              "subject": "module.unique.infinity-threshold.effectDescription",
+              "claim": "MyTower Help states that Infinity Threshold allows free upgrades to exceed the 6,000 in-run level by 1,000–4,000 levels by rarity for Damage, Health and Health Regen; the Help says it grants no levels itself.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower.App/Help.md lines 1157 and 1531: Infinity Threshold lets free upgrades exceed the 6,000 in-run level by 1,000–4,000 levels according to rarity for Damage, Health and Health Regen; the Help says it grants no levels itself.",
+              "relatedClaims": [
+                "CLM-D09-SDK-107",
+                "CLM-D09-SDK-108",
+                "CLM-D09-SDK-109",
+                "CLM-D09-SDK-110"
+              ],
+              "relationships": [],
+              "limitations": [
+                "This statement comes from an owner-provided transcription attributed to MyTower Help — Modules glossary in TestAccount/MyTower.App/Help.md.",
+                "The exact external glossary route and capture/publication date were not independently established.",
+                "The text is a glossary summary, not a direct module detail-page capture or complete module catalogue.",
+                "No missing probability, rarity scaling, timing, caps, or formulas are inferred.",
+                "The claim is retained as USER-PROVIDED and is not independent proof of live-game behavior.",
+                "This claim records the cited MyTower Help description only; it is not independently verified live-game behavior."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceId": "mytower-app",
+              "sourceName": "MyTower.app Help — Ultimate Weapons and module glossary",
+              "sourceReference": "https://mytower.app/help/ultimate-weapons",
+              "sourceVersion": "MyTower Help indexed content inspected 2026-12-05; TestAccount snapshot rechecked 2026-12-08; game version unknown",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "evidence": "MyTower.App/Help.md line 1160: Orb hits lower enemy damage and speed, stacking up to 50%.",
+              "limitations": [
+                "This statement comes from an owner-provided transcription attributed to MyTower Help — Modules glossary in TestAccount/MyTower.App/Help.md.",
+                "The exact external glossary route and capture/publication date were not independently established.",
+                "The text is a glossary summary, not a direct module detail-page capture or complete module catalogue.",
+                "No missing probability, rarity scaling, timing, caps, or formulas are inferred.",
+                "The claim is retained as USER-PROVIDED and is not independent proof of live-game behavior.",
+                "The cited Help glossary is an independent third-party description, not developer-official; applicable game release version is not established."
+              ],
+              "repository": "gamesloricca-afk/SamanthaTheTower",
+              "branch": "TestAccount",
+              "commit": "ff783d9bdddfc98c0760ad68c7951e8fe75e9a7c",
+              "sourceFile": "MyTower.App/Help.md",
+              "sourceBlobSha": "89e951460ffbaa628633924de0a33d5799bb735d"
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "SOURCE_REVIEW — the exact claim text is present in MyTower.App/Help.md; preserve as EXTERNAL-UNVERIFIED, not USER-PROVIDED. summary description only; per-hit rarity values are not asserted here. Direct source capture: MyTower.App/Help.md line 1160: Orb hits lower enemy damage and speed, stacking up to 50%.",
+            "canonical": {
+              "claimId": "CLM-D09-MYTOWER-MODULE-NEGATIVE-MASS-PROJECTOR-GLOSSARY-001",
+              "domain": "modules",
+              "subject": "module.unique.negative-mass-projector.effectDescription",
+              "claim": "MyTower Help states that Negative Mass Projector causes Orb hits to lower enemy damage and speed, stacking up to 50%.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower.App/Help.md line 1160: Orb hits lower enemy damage and speed, stacking up to 50%.",
+              "relatedClaims": [
+                "CLM-D09-SDK-031",
+                "CLM-D09-SDK-032",
+                "CLM-D09-SDK-033",
+                "CLM-D09-SDK-034"
+              ],
+              "relationships": [],
+              "limitations": [
+                "This statement comes from an owner-provided transcription attributed to MyTower Help — Modules glossary in TestAccount/MyTower.App/Help.md.",
+                "The exact external glossary route and capture/publication date were not independently established.",
+                "The text is a glossary summary, not a direct module detail-page capture or complete module catalogue.",
+                "No missing probability, rarity scaling, timing, caps, or formulas are inferred.",
+                "The claim is retained as USER-PROVIDED and is not independent proof of live-game behavior.",
+                "This claim records the cited MyTower Help description only; it is not independently verified live-game behavior."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceId": "mytower-app",
+              "sourceName": "MyTower.app Help — Ultimate Weapons and module glossary",
+              "sourceReference": "https://mytower.app/help/ultimate-weapons",
+              "sourceVersion": "MyTower Help indexed content inspected 2026-12-05; TestAccount snapshot rechecked 2026-12-08; game version unknown",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "evidence": "MyTower.App/Help.md line 1161: orbiting Electrons deal a share of enemies' remaining health.",
+              "limitations": [
+                "This statement comes from an owner-provided transcription attributed to MyTower Help — Modules glossary in TestAccount/MyTower.App/Help.md.",
+                "The exact external glossary route and capture/publication date were not independently established.",
+                "The text is a glossary summary, not a direct module detail-page capture or complete module catalogue.",
+                "No missing probability, rarity scaling, timing, caps, or formulas are inferred.",
+                "The claim is retained as USER-PROVIDED and is not independent proof of live-game behavior.",
+                "The cited Help glossary is an independent third-party description, not developer-official; applicable game release version is not established."
+              ],
+              "repository": "gamesloricca-afk/SamanthaTheTower",
+              "branch": "TestAccount",
+              "commit": "ff783d9bdddfc98c0760ad68c7951e8fe75e9a7c",
+              "sourceFile": "MyTower.App/Help.md",
+              "sourceBlobSha": "89e951460ffbaa628633924de0a33d5799bb735d"
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "CONFLICT REVIEW — the pinned SDK template states that each Electron deals 10% of wave health; MyTower's glossary says a share of remaining health. Preserve the source-specific damage basis. Direct source capture: MyTower.App/Help.md line 1161: orbiting Electrons deal a share of enemies' remaining health.",
+            "canonical": {
+              "claimId": "CLM-D09-MYTOWER-MODULE-ORBITAL-AUGMENT-GLOSSARY-001",
+              "domain": "modules",
+              "subject": "module.unique.orbital-augment.effectDescription",
+              "claim": "MyTower Help states that Orbital Augment lets orbiting Electrons deal a share of enemies' remaining health.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower.App/Help.md line 1161: orbiting Electrons deal a share of enemies' remaining health.",
+              "relatedClaims": [
+                "CLM-D09-SDK-047",
+                "CLM-D09-SDK-048",
+                "CLM-D09-SDK-049",
+                "CLM-D09-SDK-050"
+              ],
+              "relationships": [],
+              "limitations": [
+                "This statement comes from an owner-provided transcription attributed to MyTower Help — Modules glossary in TestAccount/MyTower.App/Help.md.",
+                "The exact external glossary route and capture/publication date were not independently established.",
+                "The text is a glossary summary, not a direct module detail-page capture or complete module catalogue.",
+                "No missing probability, rarity scaling, timing, caps, or formulas are inferred.",
+                "The claim is retained as USER-PROVIDED and is not independent proof of live-game behavior.",
+                "This claim records the cited MyTower Help description only; it is not independently verified live-game behavior."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceId": "mytower-app",
+              "sourceName": "MyTower.app Help — Ultimate Weapons and module glossary",
+              "sourceReference": "https://mytower.app/help/ultimate-weapons",
+              "sourceVersion": "MyTower Help indexed content inspected 2026-12-05; TestAccount snapshot rechecked 2026-12-08; game version unknown",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "evidence": "MyTower.App/Help.md line 1163: Primordial Collapse adds a Black Hole and reduces damage from enemies in Black Hole range; the Help separately notes PC can also mean Plasma Cannon in card context.",
+              "limitations": [
+                "This statement comes from an owner-provided transcription attributed to MyTower Help — Modules glossary in TestAccount/MyTower.App/Help.md.",
+                "The exact external glossary route and capture/publication date were not independently established.",
+                "The text is a glossary summary, not a direct module detail-page capture or complete module catalogue.",
+                "No missing probability, rarity scaling, timing, caps, or formulas are inferred.",
+                "The claim is retained as USER-PROVIDED and is not independent proof of live-game behavior.",
+                "The cited Help glossary is an independent third-party description, not developer-official; applicable game release version is not established."
+              ],
+              "repository": "gamesloricca-afk/SamanthaTheTower",
+              "branch": "TestAccount",
+              "commit": "ff783d9bdddfc98c0760ad68c7951e8fe75e9a7c",
+              "sourceFile": "MyTower.App/Help.md",
+              "sourceBlobSha": "89e951460ffbaa628633924de0a33d5799bb735d"
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "SOURCE_REVIEW — the exact claim text is present in MyTower.App/Help.md; preserve as EXTERNAL-UNVERIFIED, not USER-PROVIDED. the glossary also uses PC for Plasma Cannon in card context; preserve the module identity by full name and context. Direct source capture: MyTower.App/Help.md line 1163: Primordial Collapse adds a Black Hole and reduces damage from enemies in Black Hole range; the Help separately notes PC can also mean Plasma Cannon in card context.",
+            "canonical": {
+              "claimId": "CLM-D09-MYTOWER-MODULE-PRIMORDIAL-COLLAPSE-GLOSSARY-001",
+              "domain": "modules",
+              "subject": "module.unique.primordial-collapse.effectDescription",
+              "claim": "MyTower Help states that Primordial Collapse adds a Black Hole and reduces damage from enemies within Black Hole range.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower.App/Help.md line 1163: Primordial Collapse adds a Black Hole and reduces damage from enemies in Black Hole range; the Help separately notes PC can also mean Plasma Cannon in card context.",
+              "relatedClaims": [
+                "CLM-D09-SDK-095",
+                "CLM-D09-SDK-096",
+                "CLM-D09-SDK-097",
+                "CLM-D09-SDK-098"
+              ],
+              "relationships": [],
+              "limitations": [
+                "This statement comes from an owner-provided transcription attributed to MyTower Help — Modules glossary in TestAccount/MyTower.App/Help.md.",
+                "The exact external glossary route and capture/publication date were not independently established.",
+                "The text is a glossary summary, not a direct module detail-page capture or complete module catalogue.",
+                "No missing probability, rarity scaling, timing, caps, or formulas are inferred.",
+                "The claim is retained as USER-PROVIDED and is not independent proof of live-game behavior.",
+                "This claim records the cited MyTower Help description only; it is not independently verified live-game behavior."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceId": "mytower-app",
+              "sourceName": "MyTower.app Help — Ultimate Weapons and module glossary",
+              "sourceReference": "https://mytower.app/help/ultimate-weapons",
+              "sourceVersion": "MyTower Help indexed content inspected 2026-12-05; TestAccount snapshot rechecked 2026-12-08; game version unknown",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "evidence": "MyTower.App/Help.md line 1164: Project Funding multiplies Tower damage by log10 of cash and the source notes smooth growth, not discrete jumps at powers of ten.",
+              "limitations": [
+                "This statement comes from an owner-provided transcription attributed to MyTower Help — Modules glossary in TestAccount/MyTower.App/Help.md.",
+                "The exact external glossary route and capture/publication date were not independently established.",
+                "The text is a glossary summary, not a direct module detail-page capture or complete module catalogue.",
+                "No missing probability, rarity scaling, timing, caps, or formulas are inferred.",
+                "The claim is retained as USER-PROVIDED and is not independent proof of live-game behavior.",
+                "The cited Help glossary is an independent third-party description, not developer-official; applicable game release version is not established."
+              ],
+              "repository": "gamesloricca-afk/SamanthaTheTower",
+              "branch": "TestAccount",
+              "commit": "ff783d9bdddfc98c0760ad68c7951e8fe75e9a7c",
+              "sourceFile": "MyTower.App/Help.md",
+              "sourceBlobSha": "89e951460ffbaa628633924de0a33d5799bb735d"
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "CONFLICT REVIEW — the SDK template expresses the multiplier as 100% of the number of digits in current cash. Preserve both mathematical descriptions; do not normalize one into the other. Direct source capture: MyTower.App/Help.md line 1164: Project Funding multiplies Tower damage by log10 of cash and the source notes smooth growth, not discrete jumps at powers of ten.",
+            "canonical": {
+              "claimId": "CLM-D09-MYTOWER-MODULE-PROJECT-FUNDING-GLOSSARY-001",
+              "domain": "modules",
+              "subject": "module.unique.project-funding.effectDescription",
+              "claim": "MyTower Help describes Project Funding as multiplying Tower damage by log10 of current cash and states that growth is smooth rather than discrete at powers of ten.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower.App/Help.md line 1164: Project Funding multiplies Tower damage by log10 of cash and the source notes smooth growth, not discrete jumps at powers of ten.",
+              "relatedClaims": [
+                "CLM-D09-SDK-067",
+                "CLM-D09-SDK-068",
+                "CLM-D09-SDK-069",
+                "CLM-D09-SDK-070"
+              ],
+              "relationships": [],
+              "limitations": [
+                "This statement comes from an owner-provided transcription attributed to MyTower Help — Modules glossary in TestAccount/MyTower.App/Help.md.",
+                "The exact external glossary route and capture/publication date were not independently established.",
+                "The text is a glossary summary, not a direct module detail-page capture or complete module catalogue.",
+                "No missing probability, rarity scaling, timing, caps, or formulas are inferred.",
+                "The claim is retained as USER-PROVIDED and is not independent proof of live-game behavior.",
+                "This claim records the cited MyTower Help description only; it is not independently verified live-game behavior."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceId": "mytower-app",
+              "sourceName": "MyTower.app Help — Ultimate Weapons and module glossary",
+              "sourceReference": "https://mytower.app/help/ultimate-weapons",
+              "sourceVersion": "MyTower Help indexed content inspected 2026-12-05; TestAccount snapshot rechecked 2026-12-08; game version unknown",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "evidence": "MyTower.App/Help.md line 1166: each Recovery Package grants a temporary +50% Attack Speed bonus.",
+              "limitations": [
+                "This statement comes from an owner-provided transcription attributed to MyTower Help — Modules glossary in TestAccount/MyTower.App/Help.md.",
+                "The exact external glossary route and capture/publication date were not independently established.",
+                "The text is a glossary summary, not a direct module detail-page capture or complete module catalogue.",
+                "No missing probability, rarity scaling, timing, caps, or formulas are inferred.",
+                "The claim is retained as USER-PROVIDED and is not independent proof of live-game behavior.",
+                "The cited Help glossary is an independent third-party description, not developer-official; applicable game release version is not established."
+              ],
+              "repository": "gamesloricca-afk/SamanthaTheTower",
+              "branch": "TestAccount",
+              "commit": "ff783d9bdddfc98c0760ad68c7951e8fe75e9a7c",
+              "sourceFile": "MyTower.App/Help.md",
+              "sourceBlobSha": "89e951460ffbaa628633924de0a33d5799bb735d"
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "SOURCE_REVIEW — the exact claim text is present in MyTower.App/Help.md; preserve as EXTERNAL-UNVERIFIED, not USER-PROVIDED. the SDK template additionally supplies rarity-dependent duration and decay; those values are not added to this MyTower claim. Direct source capture: MyTower.App/Help.md line 1166: each Recovery Package grants a temporary +50% Attack Speed bonus.",
+            "canonical": {
+              "claimId": "CLM-D09-MYTOWER-MODULE-RESTORATIVE-BONUS-GLOSSARY-001",
+              "domain": "modules",
+              "subject": "module.unique.restorative-bonus.effectDescription",
+              "claim": "MyTower Help states that each Recovery Package grants a temporary +50% Attack Speed bonus through Restorative Bonus.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower.App/Help.md line 1166: each Recovery Package grants a temporary +50% Attack Speed bonus.",
+              "relatedClaims": [
+                "CLM-D09-SDK-071",
+                "CLM-D09-SDK-072",
+                "CLM-D09-SDK-073",
+                "CLM-D09-SDK-074"
+              ],
+              "relationships": [],
+              "limitations": [
+                "This statement comes from an owner-provided transcription attributed to MyTower Help — Modules glossary in TestAccount/MyTower.App/Help.md.",
+                "The exact external glossary route and capture/publication date were not independently established.",
+                "The text is a glossary summary, not a direct module detail-page capture or complete module catalogue.",
+                "No missing probability, rarity scaling, timing, caps, or formulas are inferred.",
+                "The claim is retained as USER-PROVIDED and is not independent proof of live-game behavior.",
+                "This claim records the cited MyTower Help description only; it is not independently verified live-game behavior."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceId": "mytower-app",
+              "sourceName": "MyTower.app Help — Ultimate Weapons and module glossary",
+              "sourceReference": "https://mytower.app/help/ultimate-weapons",
+              "sourceVersion": "MyTower Help indexed content inspected 2026-12-05; TestAccount snapshot rechecked 2026-12-08; game version unknown",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "evidence": "MyTower.App/Help.md line 1169: Sharp Fortitude increases Wall health and regeneration and grants Wall Thorns that grow with hits.",
+              "limitations": [
+                "This statement comes from an owner-provided transcription attributed to MyTower Help — Modules glossary in TestAccount/MyTower.App/Help.md.",
+                "The exact external glossary route and capture/publication date were not independently established.",
+                "The text is a glossary summary, not a direct module detail-page capture or complete module catalogue.",
+                "No missing probability, rarity scaling, timing, caps, or formulas are inferred.",
+                "The claim is retained as USER-PROVIDED and is not independent proof of live-game behavior.",
+                "The cited Help glossary is an independent third-party description, not developer-official; applicable game release version is not established."
+              ],
+              "repository": "gamesloricca-afk/SamanthaTheTower",
+              "branch": "TestAccount",
+              "commit": "ff783d9bdddfc98c0760ad68c7951e8fe75e9a7c",
+              "sourceFile": "MyTower.App/Help.md",
+              "sourceBlobSha": "89e951460ffbaa628633924de0a33d5799bb735d"
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "SOURCE_REVIEW — the exact claim text is present in MyTower.App/Help.md; preserve as EXTERNAL-UNVERIFIED, not USER-PROVIDED. summary description only; no rarity multiplier or per-hit increment is asserted here. Direct source capture: MyTower.App/Help.md line 1169: Sharp Fortitude increases Wall health and regeneration and grants Wall Thorns that grow with hits.",
+            "canonical": {
+              "claimId": "CLM-D09-MYTOWER-MODULE-SHARP-FORTITUDE-GLOSSARY-001",
+              "domain": "modules",
+              "subject": "module.unique.sharp-fortitude.effectDescription",
+              "claim": "MyTower Help states that Sharp Fortitude increases Wall health and regeneration and grants Wall Thorns that grow with hits.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower.App/Help.md line 1169: Sharp Fortitude increases Wall health and regeneration and grants Wall Thorns that grow with hits.",
+              "relatedClaims": [
+                "CLM-D09-SDK-043",
+                "CLM-D09-SDK-044",
+                "CLM-D09-SDK-045",
+                "CLM-D09-SDK-046"
+              ],
+              "relationships": [],
+              "limitations": [
+                "This statement comes from an owner-provided transcription attributed to MyTower Help — Modules glossary in TestAccount/MyTower.App/Help.md.",
+                "The exact external glossary route and capture/publication date were not independently established.",
+                "The text is a glossary summary, not a direct module detail-page capture or complete module catalogue.",
+                "No missing probability, rarity scaling, timing, caps, or formulas are inferred.",
+                "The claim is retained as USER-PROVIDED and is not independent proof of live-game behavior.",
+                "This claim records the cited MyTower Help description only; it is not independently verified live-game behavior."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceId": "mytower-app",
+              "sourceName": "MyTower.app Help — Ultimate Weapons and module glossary",
+              "sourceReference": "https://mytower.app/help/ultimate-weapons",
+              "sourceVersion": "MyTower Help indexed content inspected 2026-12-05; TestAccount snapshot rechecked 2026-12-08; game version unknown",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "evidence": "MyTower.App/Help.md line 1170: Singularity Harness increases Bot range; enemies burned by Flame Bot take double damage for the rest of their life.",
+              "limitations": [
+                "This statement comes from an owner-provided transcription attributed to MyTower Help — Modules glossary in TestAccount/MyTower.App/Help.md.",
+                "The exact external glossary route and capture/publication date were not independently established.",
+                "The text is a glossary summary, not a direct module detail-page capture or complete module catalogue.",
+                "No missing probability, rarity scaling, timing, caps, or formulas are inferred.",
+                "The claim is retained as USER-PROVIDED and is not independent proof of live-game behavior.",
+                "The cited Help glossary is an independent third-party description, not developer-official; applicable game release version is not established."
+              ],
+              "repository": "gamesloricca-afk/SamanthaTheTower",
+              "branch": "TestAccount",
+              "commit": "ff783d9bdddfc98c0760ad68c7951e8fe75e9a7c",
+              "sourceFile": "MyTower.App/Help.md",
+              "sourceBlobSha": "89e951460ffbaa628633924de0a33d5799bb735d"
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "SOURCE_REVIEW — the exact claim text is present in MyTower.App/Help.md; preserve as EXTERNAL-UNVERIFIED, not USER-PROVIDED. summary description only; rarity-dependent range values are not asserted here. Direct source capture: MyTower.App/Help.md line 1170: Singularity Harness increases Bot range; enemies burned by Flame Bot take double damage for the rest of their life.",
+            "canonical": {
+              "claimId": "CLM-D09-MYTOWER-MODULE-SINGULARITY-HARNESS-GLOSSARY-001",
+              "domain": "modules",
+              "subject": "module.unique.singularity-harness.effectDescription",
+              "claim": "MyTower Help states that Singularity Harness increases Bot range and makes enemies burned by Flame Bot take double damage for the rest of their life.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower.App/Help.md line 1170: Singularity Harness increases Bot range; enemies burned by Flame Bot take double damage for the rest of their life.",
+              "relatedClaims": [
+                "CLM-D09-SDK-051",
+                "CLM-D09-SDK-052",
+                "CLM-D09-SDK-053",
+                "CLM-D09-SDK-054"
+              ],
+              "relationships": [],
+              "limitations": [
+                "This statement comes from an owner-provided transcription attributed to MyTower Help — Modules glossary in TestAccount/MyTower.App/Help.md.",
+                "The exact external glossary route and capture/publication date were not independently established.",
+                "The text is a glossary summary, not a direct module detail-page capture or complete module catalogue.",
+                "No missing probability, rarity scaling, timing, caps, or formulas are inferred.",
+                "The claim is retained as USER-PROVIDED and is not independent proof of live-game behavior.",
+                "This claim records the cited MyTower Help description only; it is not independently verified live-game behavior."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceId": "mytower-app",
+              "sourceName": "MyTower.app Help — Ultimate Weapons and module glossary",
+              "sourceReference": "https://mytower.app/help/ultimate-weapons",
+              "sourceVersion": "MyTower Help indexed content inspected 2026-12-05; TestAccount snapshot rechecked 2026-12-08; game version unknown",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "evidence": "MyTower.App/Help.md line 1171: Sentry Protocol stops Orb movement and makes Orbs fire mini-orbs.",
+              "limitations": [
+                "This statement comes from an owner-provided transcription attributed to MyTower Help — Modules glossary in TestAccount/MyTower.App/Help.md.",
+                "The exact external glossary route and capture/publication date were not independently established.",
+                "The text is a glossary summary, not a direct module detail-page capture or complete module catalogue.",
+                "No missing probability, rarity scaling, timing, caps, or formulas are inferred.",
+                "The claim is retained as USER-PROVIDED and is not independent proof of live-game behavior.",
+                "The cited Help glossary is an independent third-party description, not developer-official; applicable game release version is not established."
+              ],
+              "repository": "gamesloricca-afk/SamanthaTheTower",
+              "branch": "TestAccount",
+              "commit": "ff783d9bdddfc98c0760ad68c7951e8fe75e9a7c",
+              "sourceFile": "MyTower.App/Help.md",
+              "sourceBlobSha": "89e951460ffbaa628633924de0a33d5799bb735d"
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "SOURCE_REVIEW — the exact claim text is present in MyTower.App/Help.md; preserve as EXTERNAL-UNVERIFIED, not USER-PROVIDED. summary description only; rarity-dependent mini-orb counts are not asserted here. Direct source capture: MyTower.App/Help.md line 1171: Sentry Protocol stops Orb movement and makes Orbs fire mini-orbs.",
+            "canonical": {
+              "claimId": "CLM-D09-MYTOWER-MODULE-SENTRY-PROTOCOL-GLOSSARY-001",
+              "domain": "modules",
+              "subject": "module.unique.sentry-protocol.effectDescription",
+              "claim": "MyTower Help states that Sentry Protocol stops Orb movement and makes Orbs fire mini-orbs at enemies.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower.App/Help.md line 1171: Sentry Protocol stops Orb movement and makes Orbs fire mini-orbs.",
+              "relatedClaims": [
+                "CLM-D09-SDK-103",
+                "CLM-D09-SDK-104",
+                "CLM-D09-SDK-105",
+                "CLM-D09-SDK-106"
+              ],
+              "relationships": [],
+              "limitations": [
+                "This statement comes from an owner-provided transcription attributed to MyTower Help — Modules glossary in TestAccount/MyTower.App/Help.md.",
+                "The exact external glossary route and capture/publication date were not independently established.",
+                "The text is a glossary summary, not a direct module detail-page capture or complete module catalogue.",
+                "No missing probability, rarity scaling, timing, caps, or formulas are inferred.",
+                "The claim is retained as USER-PROVIDED and is not independent proof of live-game behavior.",
+                "This claim records the cited MyTower Help description only; it is not independently verified live-game behavior."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceId": "mytower-app",
+              "sourceName": "MyTower.app Help — Ultimate Weapons and module glossary",
+              "sourceReference": "https://mytower.app/help/ultimate-weapons",
+              "sourceVersion": "MyTower Help indexed content inspected 2026-12-05; TestAccount snapshot rechecked 2026-12-08; game version unknown",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "evidence": "MyTower.App/Help.md line 1172: Shrink Ray hits can shrink enemy mass.",
+              "limitations": [
+                "This statement comes from an owner-provided transcription attributed to MyTower Help — Modules glossary in TestAccount/MyTower.App/Help.md.",
+                "The exact external glossary route and capture/publication date were not independently established.",
+                "The text is a glossary summary, not a direct module detail-page capture or complete module catalogue.",
+                "No missing probability, rarity scaling, timing, caps, or formulas are inferred.",
+                "The claim is retained as USER-PROVIDED and is not independent proof of live-game behavior.",
+                "The cited Help glossary is an independent third-party description, not developer-official; applicable game release version is not established."
+              ],
+              "repository": "gamesloricca-afk/SamanthaTheTower",
+              "branch": "TestAccount",
+              "commit": "ff783d9bdddfc98c0760ad68c7951e8fe75e9a7c",
+              "sourceFile": "MyTower.App/Help.md",
+              "sourceBlobSha": "89e951460ffbaa628633924de0a33d5799bb735d"
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "SOURCE_REVIEW — the exact claim text is present in MyTower.App/Help.md; preserve as EXTERNAL-UNVERIFIED, not USER-PROVIDED. summary description only; the glossary does not state proc chance, stack behavior, or shrink amount. Direct source capture: MyTower.App/Help.md line 1172: Shrink Ray hits can shrink enemy mass.",
+            "canonical": {
+              "claimId": "CLM-D09-MYTOWER-MODULE-SHRINK-RAY-GLOSSARY-001",
+              "domain": "modules",
+              "subject": "module.unique.shrink-ray.effectDescription",
+              "claim": "MyTower Help states that Shrink Ray hits can shrink enemy mass.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower.App/Help.md line 1172: Shrink Ray hits can shrink enemy mass.",
+              "relatedClaims": [
+                "CLM-D09-SDK-019",
+                "CLM-D09-SDK-020",
+                "CLM-D09-SDK-021",
+                "CLM-D09-SDK-022"
+              ],
+              "relationships": [],
+              "limitations": [
+                "This statement comes from an owner-provided transcription attributed to MyTower Help — Modules glossary in TestAccount/MyTower.App/Help.md.",
+                "The exact external glossary route and capture/publication date were not independently established.",
+                "The text is a glossary summary, not a direct module detail-page capture or complete module catalogue.",
+                "No missing probability, rarity scaling, timing, caps, or formulas are inferred.",
+                "The claim is retained as USER-PROVIDED and is not independent proof of live-game behavior.",
+                "This claim records the cited MyTower Help description only; it is not independently verified live-game behavior."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceId": "mytower-app",
+              "sourceName": "MyTower.app Help — Ultimate Weapons and module glossary",
+              "sourceReference": "https://mytower.app/help/ultimate-weapons",
+              "sourceVersion": "MyTower Help indexed content inspected 2026-12-05; TestAccount snapshot rechecked 2026-12-08; game version unknown",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "evidence": "MyTower.App/Help.md lines 1181 and 1557: Wormhole Redirector lets Health Regen heal up to a share of Recovery Packages' Max Recovery.",
+              "limitations": [
+                "This statement comes from an owner-provided transcription attributed to MyTower Help — Modules glossary in TestAccount/MyTower.App/Help.md.",
+                "The exact external glossary route and capture/publication date were not independently established.",
+                "The text is a glossary summary, not a direct module detail-page capture or complete module catalogue.",
+                "No missing probability, rarity scaling, timing, caps, or formulas are inferred.",
+                "The claim is retained as USER-PROVIDED and is not independent proof of live-game behavior.",
+                "The cited Help glossary is an independent third-party description, not developer-official; applicable game release version is not established."
+              ],
+              "repository": "gamesloricca-afk/SamanthaTheTower",
+              "branch": "TestAccount",
+              "commit": "ff783d9bdddfc98c0760ad68c7951e8fe75e9a7c",
+              "sourceFile": "MyTower.App/Help.md",
+              "sourceBlobSha": "89e951460ffbaa628633924de0a33d5799bb735d"
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "SOURCE_REVIEW — the exact claim text is present in MyTower.App/Help.md; preserve as EXTERNAL-UNVERIFIED, not USER-PROVIDED. summary description only; the glossary does not state the rarity-dependent percentage. Direct source capture: MyTower.App/Help.md lines 1181 and 1557: Wormhole Redirector lets Health Regen heal up to a share of Recovery Packages' Max Recovery.",
+            "canonical": {
+              "claimId": "CLM-D09-MYTOWER-MODULE-WORMHOLE-REDIRECTOR-GLOSSARY-001",
+              "domain": "modules",
+              "subject": "module.unique.wormhole-redirector.effectDescription",
+              "claim": "MyTower Help states that Wormhole Redirector lets Health Regen heal up to a share of Recovery Packages' Max Recovery.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower.App/Help.md lines 1181 and 1557: Wormhole Redirector lets Health Regen heal up to a share of Recovery Packages' Max Recovery.",
+              "relatedClaims": [
+                "CLM-D09-SDK-035",
+                "CLM-D09-SDK-036",
+                "CLM-D09-SDK-037",
+                "CLM-D09-SDK-038"
+              ],
+              "relationships": [],
+              "limitations": [
+                "This statement comes from an owner-provided transcription attributed to MyTower Help — Modules glossary in TestAccount/MyTower.App/Help.md.",
+                "The exact external glossary route and capture/publication date were not independently established.",
+                "The text is a glossary summary, not a direct module detail-page capture or complete module catalogue.",
+                "No missing probability, rarity scaling, timing, caps, or formulas are inferred.",
+                "The claim is retained as USER-PROVIDED and is not independent proof of live-game behavior.",
+                "This claim records the cited MyTower Help description only; it is not independently verified live-game behavior."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceId": "mytower-app",
+              "sourceName": "MyTower.app Help — Ultimate Weapons and module glossary",
+              "sourceReference": "https://mytower.app/help/ultimate-weapons",
+              "sourceVersion": "MyTower Help indexed content inspected 2026-12-05; TestAccount snapshot rechecked 2026-12-08; game version unknown",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "evidence": "MyTower.App/Help.md line 1147: an Assist module is a second module of the same type contributing a share of its effects; Assist Module labs increase that share.",
+              "limitations": [
+                "This statement comes from an owner-provided transcription attributed to MyTower Help — Modules glossary in TestAccount/MyTower.App/Help.md.",
+                "The exact external glossary route and capture/publication date were not independently established.",
+                "The text is a glossary summary, not a direct module detail-page capture or complete module catalogue.",
+                "No missing probability, rarity scaling, timing, caps, or formulas are inferred.",
+                "The claim is retained as USER-PROVIDED and is not independent proof of live-game behavior.",
+                "The cited Help glossary is an independent third-party description, not developer-official; applicable game release version is not established."
+              ],
+              "repository": "gamesloricca-afk/SamanthaTheTower",
+              "branch": "TestAccount",
+              "commit": "ff783d9bdddfc98c0760ad68c7951e8fe75e9a7c",
+              "sourceFile": "MyTower.App/Help.md",
+              "sourceBlobSha": "89e951460ffbaa628633924de0a33d5799bb735d"
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "SOURCE_REVIEW — the exact claim text is present in MyTower.App/Help.md; preserve as EXTERNAL-UNVERIFIED, not USER-PROVIDED. this defines the effect-share concept but does not quantify the share. Do not infer a numeric efficiency from this glossary entry. Direct source capture: MyTower.App/Help.md line 1147: an Assist module is a second module of the same type contributing a share of its effects; Assist Module labs increase that share.",
+            "canonical": {
+              "claimId": "CLM-D09-MYTOWER-ASSIST-MODULE-EFFECT-SHARE-GLOSSARY-001",
+              "domain": "modules",
+              "subject": "assistModule.effectShare",
+              "claim": "MyTower Help defines an Assist module as a second module of the same type that contributes a share of its effects; Assist Module labs increase that share.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower.App/Help.md line 1147: an Assist module is a second module of the same type contributing a share of its effects; Assist Module labs increase that share.",
+              "relatedClaims": [
+                "CLM-D09-SDK-219",
+                "CLM-D09-SDK-223",
+                "CLM-D09-SDK-226",
+                "CLM-D09-SDK-227",
+                "CLM-D09-SDK-228"
+              ],
+              "relationships": [],
+              "limitations": [
+                "This statement comes from an owner-provided transcription attributed to MyTower Help — Modules glossary in TestAccount/MyTower.App/Help.md.",
+                "The exact external glossary route and capture/publication date were not independently established.",
+                "The text is a glossary summary, not a direct module detail-page capture or complete module catalogue.",
+                "No missing probability, rarity scaling, timing, caps, or formulas are inferred.",
+                "The claim is retained as USER-PROVIDED and is not independent proof of live-game behavior.",
+                "This claim records the cited MyTower Help description only; it is not independently verified live-game behavior."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceId": "mytower-app",
+              "sourceName": "MyTower.app Help — Ultimate Weapons and module glossary",
+              "sourceReference": "https://mytower.app/help/ultimate-weapons",
+              "sourceVersion": "MyTower Help indexed content inspected 2026-12-05; TestAccount snapshot rechecked 2026-12-08; game version unknown",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "evidence": "MyTower.App/Help.md line 1174: 10 consecutive module pulls without a Rare force a Rare; 150 consecutive pulls without an Epic force an Epic.",
+              "limitations": [
+                "This statement comes from an owner-provided transcription attributed to MyTower Help — Modules glossary in TestAccount/MyTower.App/Help.md.",
+                "The exact external glossary route and capture/publication date were not independently established.",
+                "The text is a glossary summary, not a direct module detail-page capture or complete module catalogue.",
+                "No missing probability, rarity scaling, timing, caps, or formulas are inferred.",
+                "The claim is retained as USER-PROVIDED and is not independent proof of live-game behavior.",
+                "The cited Help glossary is an independent third-party description, not developer-official; applicable game release version is not established."
+              ],
+              "repository": "gamesloricca-afk/SamanthaTheTower",
+              "branch": "TestAccount",
+              "commit": "ff783d9bdddfc98c0760ad68c7951e8fe75e9a7c",
+              "sourceFile": "MyTower.App/Help.md",
+              "sourceBlobSha": "89e951460ffbaa628633924de0a33d5799bb735d"
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "SOURCE_REVIEW — the exact claim text is present in MyTower.App/Help.md; preserve as EXTERNAL-UNVERIFIED, not USER-PROVIDED. these values align with GRE's decoded RARE_PITY=10 and PITY=150 candidates, but the glossary does not promote those GRE candidates to VERIFIED live-game rules. Direct source capture: MyTower.App/Help.md line 1174: 10 consecutive module pulls without a Rare force a Rare; 150 consecutive pulls without an Epic force an Epic.",
+            "canonical": {
+              "claimId": "CLM-D09-MYTOWER-MODULE-PITY-THRESHOLDS-GLOSSARY-001",
+              "domain": "modules",
+              "subject": "module.pull.pityThresholds",
+              "claim": "MyTower Help states that 10 consecutive module pulls without a Rare force a Rare, and 150 consecutive pulls without an Epic force an Epic.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower.App/Help.md line 1174: 10 consecutive module pulls without a Rare force a Rare; 150 consecutive pulls without an Epic force an Epic.",
+              "relatedClaims": [
+                "CLM-D09-GRE-009",
+                "CLM-D09-SDK-182",
+                "CLM-D09-SDK-183",
+                "CLM-D09-SDK-184",
+                "CLM-D09-SDK-185"
+              ],
+              "relationships": [],
+              "limitations": [
+                "This statement comes from an owner-provided transcription attributed to MyTower Help — Modules glossary in TestAccount/MyTower.App/Help.md.",
+                "The exact external glossary route and capture/publication date were not independently established.",
+                "The text is a glossary summary, not a direct module detail-page capture or complete module catalogue.",
+                "No missing probability, rarity scaling, timing, caps, or formulas are inferred.",
+                "The claim is retained as USER-PROVIDED and is not independent proof of live-game behavior.",
+                "This claim records the cited MyTower Help description only; it is not independently verified live-game behavior."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceId": "mytower-app",
+              "sourceName": "MyTower.app Help — Ultimate Weapons and module glossary",
+              "sourceReference": "https://mytower.app/help/ultimate-weapons",
+              "sourceVersion": "MyTower Help indexed content inspected 2026-12-05; TestAccount snapshot rechecked 2026-12-08; game version unknown",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "evidence": "MyTower.App/Help.md lines 1176 and 1180: Common, Rare, Rare+, Epic, Epic+, Legendary, Legendary+, Mythic, Mythic+, Ancestral, then Ancestral with one to five stars; unique effect begins at Epic.",
+              "limitations": [
+                "This statement comes from an owner-provided transcription attributed to MyTower Help — Modules glossary in TestAccount/MyTower.App/Help.md.",
+                "The exact external glossary route and capture/publication date were not independently established.",
+                "The text is a glossary summary, not a direct module detail-page capture or complete module catalogue.",
+                "No missing probability, rarity scaling, timing, caps, or formulas are inferred.",
+                "The claim is retained as USER-PROVIDED and is not independent proof of live-game behavior.",
+                "The cited Help glossary is an independent third-party description, not developer-official; applicable game release version is not established."
+              ],
+              "repository": "gamesloricca-afk/SamanthaTheTower",
+              "branch": "TestAccount",
+              "commit": "ff783d9bdddfc98c0760ad68c7951e8fe75e9a7c",
+              "sourceFile": "MyTower.App/Help.md",
+              "sourceBlobSha": "89e951460ffbaa628633924de0a33d5799bb735d"
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "SOURCE_REVIEW — the exact claim text is present in MyTower.App/Help.md; preserve as EXTERNAL-UNVERIFIED, not USER-PROVIDED. the sequence aligns with the GRE enum declarations and SDK 15-label/16-entry-save-enum distinction; it remains a source-specific statement, not live-game verification. Direct source capture: MyTower.App/Help.md lines 1176 and 1180: Common, Rare, Rare+, Epic, Epic+, Legendary, Legendary+, Mythic, Mythic+, Ancestral, then Ancestral with one to five stars; unique effect begins at Epic.",
+            "canonical": {
+              "claimId": "CLM-D09-MYTOWER-MODULE-RARITY-SEQUENCE-GLOSSARY-001",
+              "domain": "modules",
+              "subject": "module.rarity.displaySequence",
+              "claim": "MyTower Help lists module rarities as Common, Rare, Rare+, Epic, Epic+, Legendary, Legendary+, Mythic, Mythic+, Ancestral, then Ancestral with one to five stars; it states unique effect begins at Epic.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower.App/Help.md lines 1176 and 1180: Common, Rare, Rare+, Epic, Epic+, Legendary, Legendary+, Mythic, Mythic+, Ancestral, then Ancestral with one to five stars; unique effect begins at Epic.",
+              "relatedClaims": [
+                "CLM-D09-GRE-001",
+                "CLM-D09-SDK-163",
+                "CLM-D09-SDK-193",
+                "CLM-D09-SDK-194",
+                "CLM-D09-SDK-195",
+                "CLM-D09-SDK-196"
+              ],
+              "relationships": [],
+              "limitations": [
+                "This statement comes from an owner-provided transcription attributed to MyTower Help — Modules glossary in TestAccount/MyTower.App/Help.md.",
+                "The exact external glossary route and capture/publication date were not independently established.",
+                "The text is a glossary summary, not a direct module detail-page capture or complete module catalogue.",
+                "No missing probability, rarity scaling, timing, caps, or formulas are inferred.",
+                "The claim is retained as USER-PROVIDED and is not independent proof of live-game behavior.",
+                "This claim records the cited MyTower Help description only; it is not independently verified live-game behavior."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceId": "mytower-app",
+              "sourceName": "MyTower.app repository — Modules and Paths evidence",
+              "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/ff783d9bdddfc98c0760ad68c7951e8fe75e9a7c/MyTower.App/Modules.md",
+              "sourceVersion": "TestAccount commit ff783d9bdddfc98c0760ad68c7951e8fe75e9a7c; indexed Modules/Paths inspection 2026-12-05; game version unknown",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "evidence": "MyTower.App/Modules.md lines 8 and 32 state that Lab Damage Path reads equipped module identity and substats and can include module labs in the evaluated upgrade set. MyTower.App/Paths.md lines 13–17 describe selected-source/target and current-build/candidate-step evaluation. Modules blob 360ff12906ee6606b04ff718165e67a6cf03f27c; Paths blob 8199ef87817f6cce1b04895b2b74c17775fad21d.",
+              "limitations": [
+                "MyTower.app is an independent community reference, not developer-official and not independent proof of live-game behavior.",
+                "The source is an indexed Help transcription recorded in MyTower.App/Modules.md after inspection on 2026-12-05; applicable game release version is not stated.",
+                "No standalone module item-detail page or complete module catalogue was recovered in this inspection.",
+                "The claim preserves only the behavior and limits explicitly stated by MyTower Help; missing probability, rarity scaling, timing, caps, or trigger details are not inferred.",
+                "The pinned SDK is supporting software evidence only; differing source descriptions remain separate and unresolved.",
+                "The claim remains EXTERNAL-UNVERIFIED pending version-matched in-game evidence."
+              ],
+              "repository": "gamesloricca-afk/SamanthaTheTower",
+              "branch": "TestAccount",
+              "commit": "ff783d9bdddfc98c0760ad68c7951e8fe75e9a7c",
+              "sourceFile": "MyTower.App/Modules.md",
+              "sourceBlobSha": "360ff12906ee6606b04ff718165e67a6cf03f27c",
+              "additionalSourceFiles": [
+                {
+                  "path": "MyTower.App/Paths.md",
+                  "blobSha": "8199ef87817f6cce1b04895b2b74c17775fad21d"
+                }
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "SAME_SUBJECT_REVIEW — this is a MyTower planner-input description, not proof that the planner reproduces in-game module effects or that all module labs are included.",
+            "canonical": {
+              "claimId": "CLM-D09-MYTOWER-LAB-DAMAGE-PATH-MODULE-INPUTS-001",
+              "domain": "modules",
+              "subject": "module.inputs.labDamagePath",
+              "claim": "MyTower's Lab Damage Path build state reads the equipped module identity and its substats, and can include module labs for the equipped module/substats in the evaluated upgrade candidate set.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower.App/Modules.md lines 8 and 32 state that Lab Damage Path reads equipped module identity and substats and can include module labs in the evaluated upgrade set. MyTower.App/Paths.md lines 13–17 describe selected-source/target and current-build/candidate-step evaluation. Modules blob 360ff12906ee6606b04ff718165e67a6cf03f27c; Paths blob 8199ef87817f6cce1b04895b2b74c17775fad21d.",
+              "relatedClaims": [
+                "CLM-D09-SDK-169",
+                "CLM-D09-SDK-170",
+                "CLM-D09-SDK-219",
+                "CLM-D09-SDK-223"
+              ],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is an independent community reference, not developer-official and not independent proof of live-game behavior.",
+                "The source is an indexed Help transcription recorded in MyTower.App/Modules.md after inspection on 2026-12-05; applicable game release version is not stated.",
+                "No standalone module item-detail page or complete module catalogue was recovered in this inspection.",
+                "The claim preserves only the behavior and limits explicitly stated by MyTower Help; missing probability, rarity scaling, timing, caps, or trigger details are not inferred.",
+                "The pinned SDK is supporting software evidence only; differing source descriptions remain separate and unresolved.",
+                "The claim remains EXTERNAL-UNVERIFIED pending version-matched in-game evidence."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceId": "mytower-app",
+              "sourceName": "MyTower.app repository — Advanced Enemy Stats tool inputs",
+              "sourceReference": "https://mytower.app/tools/enemy-stats/advanced?from=lab-ehp-path",
+              "sourceVersion": "TestAccount commit ff783d9bdddfc98c0760ad68c7951e8fe75e9a7c; indexed tool/Modules inspection 2026-12-05; game version unknown",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "evidence": "MyTower.App/Modules.md lines 9 and 34 and MyTower.App/Tools.md lines 41–42 and 186: Advanced Enemy Stats autofill reads Generator module main and assist substats and a substat-efficiency value. Modules blob 360ff12906ee6606b04ff718165e67a6cf03f27c; Tools blob 90d6b166e6dfdcad8dbc5f8a7747fc00571f2724.",
+              "limitations": [
+                "MyTower.app is an independent community reference, not developer-official and not independent proof of live-game behavior.",
+                "The source is an indexed Help transcription recorded in MyTower.App/Modules.md after inspection on 2026-12-05; applicable game release version is not stated.",
+                "No standalone module item-detail page or complete module catalogue was recovered in this inspection.",
+                "The claim preserves only the behavior and limits explicitly stated by MyTower Help; missing probability, rarity scaling, timing, caps, or trigger details are not inferred.",
+                "The pinned SDK is supporting software evidence only; differing source descriptions remain separate and unresolved.",
+                "The claim remains EXTERNAL-UNVERIFIED pending version-matched in-game evidence."
+              ],
+              "repository": "gamesloricca-afk/SamanthaTheTower",
+              "branch": "TestAccount",
+              "commit": "ff783d9bdddfc98c0760ad68c7951e8fe75e9a7c",
+              "sourceFile": "MyTower.App/Tools.md",
+              "sourceBlobSha": "90d6b166e6dfdcad8dbc5f8a7747fc00571f2724",
+              "additionalSourceFiles": [
+                {
+                  "path": "MyTower.App/Modules.md",
+                  "blobSha": "360ff12906ee6606b04ff718165e67a6cf03f27c"
+                }
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "SAME_SUBJECT_REVIEW — this describes the tool's autofill inputs only; it does not establish the in-game formula or the exact substat value-resolution behavior.",
+            "canonical": {
+              "claimId": "CLM-D09-MYTOWER-ADVANCED-ENEMY-STATS-GENERATOR-SUBSTATS-001",
+              "domain": "modules",
+              "subject": "module.inputs.advancedEnemyStats.generatorSubstats",
+              "claim": "MyTower's Advanced Enemy Stats autofill reads Generator module main substats, Generator assist substats, and substat efficiency.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower.App/Modules.md lines 9 and 34 and MyTower.App/Tools.md lines 41–42 and 186: Advanced Enemy Stats autofill reads Generator module main and assist substats and a substat-efficiency value. Modules blob 360ff12906ee6606b04ff718165e67a6cf03f27c; Tools blob 90d6b166e6dfdcad8dbc5f8a7747fc00571f2724.",
+              "relatedClaims": [
+                "CLM-D09-SDK-173",
+                "CLM-D09-SDK-219",
+                "CLM-D09-SDK-223"
+              ],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is an independent community reference, not developer-official and not independent proof of live-game behavior.",
+                "The source is an indexed Help transcription recorded in MyTower.App/Modules.md after inspection on 2026-12-05; applicable game release version is not stated.",
+                "No standalone module item-detail page or complete module catalogue was recovered in this inspection.",
+                "The claim preserves only the behavior and limits explicitly stated by MyTower Help; missing probability, rarity scaling, timing, caps, or trigger details are not inferred.",
+                "The pinned SDK is supporting software evidence only; differing source descriptions remain separate and unresolved.",
+                "The claim remains EXTERNAL-UNVERIFIED pending version-matched in-game evidence."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceId": "mytower-app",
+              "sourceName": "MyTower.app repository — ILM+ Path input evidence",
+              "sourceReference": "https://mytower.app/paths/ilm-plus",
+              "sourceVersion": "TestAccount commit ff783d9bdddfc98c0760ad68c7951e8fe75e9a7c; indexed ILM+ Path inspection 2026-12-05; game version unknown",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "evidence": "MyTower.App/Modules.md line 35 and MyTower.App/Paths.md lines 100–110: ILM+ Path exposes primary and assist Core substat selectors for ILM Damage and Quantity, plus substat efficiency. Modules blob 360ff12906ee6606b04ff718165e67a6cf03f27c; Paths blob 8199ef87817f6cce1b04895b2b74c17775fad21d.",
+              "limitations": [
+                "MyTower.app is an independent community reference, not developer-official and not independent proof of live-game behavior.",
+                "The source is an indexed Help transcription recorded in MyTower.App/Modules.md after inspection on 2026-12-05; applicable game release version is not stated.",
+                "No standalone module item-detail page or complete module catalogue was recovered in this inspection.",
+                "The claim preserves only the behavior and limits explicitly stated by MyTower Help; missing probability, rarity scaling, timing, caps, or trigger details are not inferred.",
+                "The pinned SDK is supporting software evidence only; differing source descriptions remain separate and unresolved.",
+                "The claim remains EXTERNAL-UNVERIFIED pending version-matched in-game evidence."
+              ],
+              "repository": "gamesloricca-afk/SamanthaTheTower",
+              "branch": "TestAccount",
+              "commit": "ff783d9bdddfc98c0760ad68c7951e8fe75e9a7c",
+              "sourceFile": "MyTower.App/Paths.md",
+              "sourceBlobSha": "8199ef87817f6cce1b04895b2b74c17775fad21d",
+              "additionalSourceFiles": [
+                {
+                  "path": "MyTower.App/Modules.md",
+                  "blobSha": "360ff12906ee6606b04ff718165e67a6cf03f27c"
+                }
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "SAME_SUBJECT_REVIEW — this records exposed planner inputs only; it does not prove that every selected substat is owned, unlocked, or active in a live run.",
+            "canonical": {
+              "claimId": "CLM-D09-MYTOWER-ILM-PLUS-CORE-SUBSTAT-INPUTS-001",
+              "domain": "modules",
+              "subject": "module.inputs.ilmPlusPath.coreSubstats",
+              "claim": "MyTower's ILM+ Path exposes Core substat selectors for ILM Damage and ILM Quantity in both primary and assist slots, together with a substat-efficiency input.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower.App/Modules.md line 35 and MyTower.App/Paths.md lines 100–110: ILM+ Path exposes primary and assist Core substat selectors for ILM Damage and Quantity, plus substat efficiency. Modules blob 360ff12906ee6606b04ff718165e67a6cf03f27c; Paths blob 8199ef87817f6cce1b04895b2b74c17775fad21d.",
+              "relatedClaims": [
+                "CLM-D09-SDK-169",
+                "CLM-D09-SDK-170",
+                "CLM-D09-SDK-219",
+                "CLM-D09-SDK-223"
+              ],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is an independent community reference, not developer-official and not independent proof of live-game behavior.",
+                "The source is an indexed Help transcription recorded in MyTower.App/Modules.md after inspection on 2026-12-05; applicable game release version is not stated.",
+                "No standalone module item-detail page or complete module catalogue was recovered in this inspection.",
+                "The claim preserves only the behavior and limits explicitly stated by MyTower Help; missing probability, rarity scaling, timing, caps, or trigger details are not inferred.",
+                "The pinned SDK is supporting software evidence only; differing source descriptions remain separate and unresolved.",
+                "The claim remains EXTERNAL-UNVERIFIED pending version-matched in-game evidence."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceId": "mytower-app",
+              "sourceName": "MyTower.app repository — Lab Damage Path Pulsar Harvester model",
+              "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/ff783d9bdddfc98c0760ad68c7951e8fe75e9a7c/MyTower.App/Paths.md",
+              "sourceVersion": "TestAccount commit ff783d9bdddfc98c0760ad68c7951e8fe75e9a7c; indexed Lab Damage Path inspection 2026-12-05; game version unknown",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "evidence": "MyTower.App/Paths.md lines 54 and 280 state configured Pulsar Harvester level-downs are applied to enemy health levels in the selected scenario only when Use enemy stats is enabled; when disabled, those level-downs do not affect damage evaluation. MyTower.App/Modules.md lines 25 and 58 give the associated module crosswalk. Paths blob 8199ef87817f6cce1b04895b2b74c17775fad21d; Modules blob 360ff12906ee6606b04ff718165e67a6cf03f27c.",
+              "limitations": [
+                "MyTower.app is an independent community reference, not developer-official and not independent proof of live-game behavior.",
+                "The source is an indexed Help transcription recorded in MyTower.App/Modules.md after inspection on 2026-12-05; applicable game release version is not stated.",
+                "No standalone module item-detail page or complete module catalogue was recovered in this inspection.",
+                "The claim preserves only the behavior and limits explicitly stated by MyTower Help; missing probability, rarity scaling, timing, caps, or trigger details are not inferred.",
+                "The pinned SDK is supporting software evidence only; differing source descriptions remain separate and unresolved.",
+                "The claim remains EXTERNAL-UNVERIFIED pending version-matched in-game evidence."
+              ],
+              "repository": "gamesloricca-afk/SamanthaTheTower",
+              "branch": "TestAccount",
+              "commit": "ff783d9bdddfc98c0760ad68c7951e8fe75e9a7c",
+              "sourceFile": "MyTower.App/Paths.md",
+              "sourceBlobSha": "8199ef87817f6cce1b04895b2b74c17775fad21d",
+              "additionalSourceFiles": [
+                {
+                  "path": "MyTower.App/Modules.md",
+                  "blobSha": "360ff12906ee6606b04ff718165e67a6cf03f27c"
+                }
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "SAME_SUBJECT_REVIEW — this is a selected-scenario planner behavior, not a universal proc rate or a general enemy-level rule.",
+            "canonical": {
+              "claimId": "CLM-D09-MYTOWER-PULSAR-HARVESTER-LAB-EHP-LEVELDOWNS-001",
+              "domain": "modules",
+              "subject": "module.interaction.pulsarHarvester.labDamagePath",
+              "claim": "MyTower's Lab Damage Path applies configured Pulsar Harvester level-downs to every enemy in the selected scenario when Use enemy stats is enabled. When Use enemy stats is disabled, those level-downs do not affect damage evaluation because the comparison is not evaluated against enemy health.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower.App/Paths.md lines 54 and 280 state configured Pulsar Harvester level-downs are applied to enemy health levels in the selected scenario only when Use enemy stats is enabled; when disabled, those level-downs do not affect damage evaluation. MyTower.App/Modules.md lines 25 and 58 give the associated module crosswalk. Paths blob 8199ef87817f6cce1b04895b2b74c17775fad21d; Modules blob 360ff12906ee6606b04ff718165e67a6cf03f27c.",
+              "relatedClaims": [
+                "CLM-D09-SDK-059",
+                "CLM-D09-SDK-060",
+                "CLM-D09-SDK-061",
+                "CLM-D09-SDK-062"
+              ],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is an independent community reference, not developer-official and not independent proof of live-game behavior.",
+                "The source is an indexed Help transcription recorded in MyTower.App/Modules.md after inspection on 2026-12-05; applicable game release version is not stated.",
+                "No standalone module item-detail page or complete module catalogue was recovered in this inspection.",
+                "The claim preserves only the behavior and limits explicitly stated by MyTower Help; missing probability, rarity scaling, timing, caps, or trigger details are not inferred.",
+                "The pinned SDK is supporting software evidence only; differing source descriptions remain separate and unresolved.",
+                "The claim remains EXTERNAL-UNVERIFIED pending version-matched in-game evidence."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceId": "mytower-app",
+              "sourceName": "MyTower.app repository — effective-damage model input evidence",
+              "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/ff783d9bdddfc98c0760ad68c7951e8fe75e9a7c/MyTower.App/Paths.md",
+              "sourceVersion": "TestAccount commit ff783d9bdddfc98c0760ad68c7951e8fe75e9a7c; indexed Paths inspection 2026-12-05; game version unknown",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "evidence": "MyTower.App/Paths.md lines 357–359: the effective-damage model includes module main/assist stats, module substats and unique effects alongside cards, perks, Dissonance, Workshop Enhancements, Vault key levels and weapon-specific calculations; the same file warns not to substitute this model for the selected-source Lab Damage Path objective. Paths blob 8199ef87817f6cce1b04895b2b74c17775fad21d.",
+              "limitations": [
+                "MyTower.app is an independent community reference, not developer-official and not independent proof of live-game behavior.",
+                "The source is an indexed Help transcription recorded in MyTower.App/Modules.md after inspection on 2026-12-05; applicable game release version is not stated.",
+                "No standalone module item-detail page or complete module catalogue was recovered in this inspection.",
+                "The claim preserves only the behavior and limits explicitly stated by MyTower Help; missing probability, rarity scaling, timing, caps, or trigger details are not inferred.",
+                "The pinned SDK is supporting software evidence only; differing source descriptions remain separate and unresolved.",
+                "The claim remains EXTERNAL-UNVERIFIED pending version-matched in-game evidence."
+              ],
+              "repository": "gamesloricca-afk/SamanthaTheTower",
+              "branch": "TestAccount",
+              "commit": "ff783d9bdddfc98c0760ad68c7951e8fe75e9a7c",
+              "sourceFile": "MyTower.App/Paths.md",
+              "sourceBlobSha": "8199ef87817f6cce1b04895b2b74c17775fad21d"
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "SAME_SUBJECT_REVIEW — preserve this as MyTower's model-input declaration; do not substitute it for the SDK's separate effective-damage workbook or claim formula equivalence.",
+            "canonical": {
+              "claimId": "CLM-D09-MYTOWER-EFFECTIVE-DAMAGE-MODULE-INPUTS-001",
+              "domain": "modules",
+              "subject": "module.inputs.effectiveDamageModel",
+              "claim": "MyTower describes its effective-damage model as including module main/assist stats, module substats, and module unique effects alongside cards, perks, Dissonance, Workshop Enhancements, Vault key levels, and weapon-specific calculations.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower.App/Paths.md lines 357–359: the effective-damage model includes module main/assist stats, module substats and unique effects alongside cards, perks, Dissonance, Workshop Enhancements, Vault key levels and weapon-specific calculations; the same file warns not to substitute this model for the selected-source Lab Damage Path objective. Paths blob 8199ef87817f6cce1b04895b2b74c17775fad21d.",
+              "relatedClaims": [
+                "CLM-D09-SDK-165",
+                "CLM-D09-SDK-166",
+                "CLM-D09-SDK-169",
+                "CLM-D09-SDK-170",
+                "CLM-D09-SDK-219",
+                "CLM-D09-SDK-223"
+              ],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is an independent community reference, not developer-official and not independent proof of live-game behavior.",
+                "The source is an indexed Help transcription recorded in MyTower.App/Modules.md after inspection on 2026-12-05; applicable game release version is not stated.",
+                "No standalone module item-detail page or complete module catalogue was recovered in this inspection.",
+                "The claim preserves only the behavior and limits explicitly stated by MyTower Help; missing probability, rarity scaling, timing, caps, or trigger details are not inferred.",
+                "The pinned SDK is supporting software evidence only; differing source descriptions remain separate and unresolved.",
+                "The claim remains EXTERNAL-UNVERIFIED pending version-matched in-game evidence."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceId": "mytower-app",
+              "sourceName": "MyTower.app repository — module data concept boundaries",
+              "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/ff783d9bdddfc98c0760ad68c7951e8fe75e9a7c/MyTower.App/Modules.md",
+              "sourceVersion": "TestAccount commit ff783d9bdddfc98c0760ad68c7951e8fe75e9a7c; Modules reference inspected 2026-12-05; game version unknown",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "evidence": "MyTower.App/Modules.md lines 68–70 explicitly separate module main effects, module substats and module rarity-dependent behavior, and warn that a named Help entry is not proof that the complete module catalogue has been captured. Modules blob 360ff12906ee6606b04ff718165e67a6cf03f27c.",
+              "limitations": [
+                "MyTower.app is an independent community reference, not developer-official and not independent proof of live-game behavior.",
+                "The source is an indexed Help transcription recorded in MyTower.App/Modules.md after inspection on 2026-12-05; applicable game release version is not stated.",
+                "No standalone module item-detail page or complete module catalogue was recovered in this inspection.",
+                "The claim preserves only the behavior and limits explicitly stated by MyTower Help; missing probability, rarity scaling, timing, caps, or trigger details are not inferred.",
+                "The pinned SDK is supporting software evidence only; differing source descriptions remain separate and unresolved.",
+                "The claim remains EXTERNAL-UNVERIFIED pending version-matched in-game evidence."
+              ],
+              "repository": "gamesloricca-afk/SamanthaTheTower",
+              "branch": "TestAccount",
+              "commit": "ff783d9bdddfc98c0760ad68c7951e8fe75e9a7c",
+              "sourceFile": "MyTower.App/Modules.md",
+              "sourceBlobSha": "360ff12906ee6606b04ff718165e67a6cf03f27c"
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "SAME_SUBJECT_REVIEW — this is a source-level data distinction used to prevent mixing main effects, substats, and rarity scaling into one unsupported claim.",
+            "canonical": {
+              "claimId": "CLM-D09-MYTOWER-MODULE-CONCEPT-SEPARATION-001",
+              "domain": "modules",
+              "subject": "module.dataConcepts.mainEffect.substats.rarityBehavior",
+              "claim": "MyTower's Modules reference treats module main effects, module substats, and module rarity-dependent behavior as separate data concepts.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower.App/Modules.md lines 68–70 explicitly separate module main effects, module substats and module rarity-dependent behavior, and warn that a named Help entry is not proof that the complete module catalogue has been captured. Modules blob 360ff12906ee6606b04ff718165e67a6cf03f27c.",
+              "relatedClaims": [
+                "CLM-D09-SDK-165",
+                "CLM-D09-SDK-166",
+                "CLM-D09-SDK-169",
+                "CLM-D09-SDK-170"
+              ],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is an independent community reference, not developer-official and not independent proof of live-game behavior.",
+                "The source is an indexed Help transcription recorded in MyTower.App/Modules.md after inspection on 2026-12-05; applicable game release version is not stated.",
+                "No standalone module item-detail page or complete module catalogue was recovered in this inspection.",
+                "The claim preserves only the behavior and limits explicitly stated by MyTower Help; missing probability, rarity scaling, timing, caps, or trigger details are not inferred.",
+                "The pinned SDK is supporting software evidence only; differing source descriptions remain separate and unresolved.",
+                "The claim remains EXTERNAL-UNVERIFIED pending version-matched in-game evidence."
+              ]
+            }
+          }
+        }
+      ],
+      "publishAuthorization": {
+        "format": "SAMANTHA_GKB_EXPLICIT_PUBLISH_AUTHORIZATION",
+        "formatVersion": 1,
+        "repository": "gamesloricca-afk/SamanthaTheTower",
+        "branch": "GKB",
+        "batchKey": "d09-mytower-module-help-path-reviewed-2026-12-08",
+        "claimCount": 33,
+        "claimIds": [
+          "CLM-D09-MYTOWER-MODULE-TACTICAL-BARRAGE-HELP-001",
+          "CLM-D09-MYTOWER-MODULE-MULTIVERSE-NEXUS-HELP-001",
+          "CLM-D09-MYTOWER-MODULE-SPACE-DISPLACER-HELP-001",
+          "CLM-D09-MYTOWER-MODULE-MAGNETIC-HOOK-HELP-001",
+          "CLM-D09-MYTOWER-MODULE-PULSAR-HARVESTER-HELP-001",
+          "CLM-D09-MYTOWER-MODULE-ANTI-CUBE-PORTAL-GLOSSARY-001",
+          "CLM-D09-MYTOWER-MODULE-AMPLIFYING-STRIKE-GLOSSARY-001",
+          "CLM-D09-MYTOWER-MODULE-ASTRAL-DELIVERANCE-GLOSSARY-001",
+          "CLM-D09-MYTOWER-MODULE-BEING-ANNIHILATOR-GLOSSARY-001",
+          "CLM-D09-MYTOWER-MODULE-BLACK-HOLE-DIGESTOR-GLOSSARY-001",
+          "CLM-D09-MYTOWER-MODULE-DEATH-PENALTY-GLOSSARY-001",
+          "CLM-D09-MYTOWER-MODULE-GILDED-SNIPER-GLOSSARY-001",
+          "CLM-D09-MYTOWER-MODULE-HAVOC-BRINGER-GLOSSARY-001",
+          "CLM-D09-MYTOWER-MODULE-INFINITY-THRESHOLD-GLOSSARY-001",
+          "CLM-D09-MYTOWER-MODULE-NEGATIVE-MASS-PROJECTOR-GLOSSARY-001",
+          "CLM-D09-MYTOWER-MODULE-ORBITAL-AUGMENT-GLOSSARY-001",
+          "CLM-D09-MYTOWER-MODULE-PRIMORDIAL-COLLAPSE-GLOSSARY-001",
+          "CLM-D09-MYTOWER-MODULE-PROJECT-FUNDING-GLOSSARY-001",
+          "CLM-D09-MYTOWER-MODULE-RESTORATIVE-BONUS-GLOSSARY-001",
+          "CLM-D09-MYTOWER-MODULE-SHARP-FORTITUDE-GLOSSARY-001",
+          "CLM-D09-MYTOWER-MODULE-SINGULARITY-HARNESS-GLOSSARY-001",
+          "CLM-D09-MYTOWER-MODULE-SENTRY-PROTOCOL-GLOSSARY-001",
+          "CLM-D09-MYTOWER-MODULE-SHRINK-RAY-GLOSSARY-001",
+          "CLM-D09-MYTOWER-MODULE-WORMHOLE-REDIRECTOR-GLOSSARY-001",
+          "CLM-D09-MYTOWER-ASSIST-MODULE-EFFECT-SHARE-GLOSSARY-001",
+          "CLM-D09-MYTOWER-MODULE-PITY-THRESHOLDS-GLOSSARY-001",
+          "CLM-D09-MYTOWER-MODULE-RARITY-SEQUENCE-GLOSSARY-001",
+          "CLM-D09-MYTOWER-LAB-DAMAGE-PATH-MODULE-INPUTS-001",
+          "CLM-D09-MYTOWER-ADVANCED-ENEMY-STATS-GENERATOR-SUBSTATS-001",
+          "CLM-D09-MYTOWER-ILM-PLUS-CORE-SUBSTAT-INPUTS-001",
+          "CLM-D09-MYTOWER-PULSAR-HARVESTER-LAB-EHP-LEVELDOWNS-001",
+          "CLM-D09-MYTOWER-EFFECTIVE-DAMAGE-MODULE-INPUTS-001",
+          "CLM-D09-MYTOWER-MODULE-CONCEPT-SEPARATION-001"
+        ],
+        "authorizedBy": "Repository owner via explicit integration instruction",
+        "authorizedAt": "2026-12-08"
       }
     }
   ],
-  "authorizationRevision": 25,
-  "activePublishBatchKey": null
+  "authorizationRevision": 26,
+  "activePublishBatchKey": "d09-mytower-module-help-path-reviewed-2026-12-08"
 }
