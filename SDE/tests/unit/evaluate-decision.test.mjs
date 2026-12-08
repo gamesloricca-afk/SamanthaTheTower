@@ -215,9 +215,9 @@ test("CF same-snapshot comparison abstains when source-divergent Lab costs and e
       {ref:"fixture:SJI:coins",owner:"SJI",status:"verified"},
       {ref:"fixture:SJI:reserved",owner:"SJI",status:"verified"},
       {ref:"fixture:SJI:measured-cph",owner:"SJI",status:"verified"},
-      {ref:"fixture:GKB:cf-duration",owner:"GKB",status:"external-unverified"},
-      {ref:"fixture:GKB:cf-range",owner:"GKB",status:"external-unverified"},
-      {ref:"fixture:GKB:cf-dr",owner:"GKB",status:"external-unverified"}
+      {ref:"fixture:GKB:cf-duration",owner:"GKB",status:"unverified"},
+      {ref:"fixture:GKB:cf-range",owner:"GKB",status:"unverified"},
+      {ref:"fixture:GKB:cf-dr",owner:"GKB",status:"unverified"}
     ]
   };
   const result = evaluateDecision(request);
@@ -234,9 +234,9 @@ test("CF Lab cost with EXTERNAL-UNVERIFIED GKB provenance is rejected, not treat
   request.alternatives = [structuredClone(request.alternatives[0]),structuredClone(request.alternatives[1])];
   request.alternatives[0].costs = [{
     resource:"Coins",amount:496983,unit:"Coins",costType:"direct",
-    provenance:{ref:"fixture:GKB:cf-duration-towerhub",owner:"GKB",status:"external-unverified"}
+    provenance:{ref:"fixture:GKB:cf-duration-towerhub",owner:"GKB",status:"unverified"}
   }];
-  request.evidence.sources.push({ref:"fixture:GKB:cf-duration-towerhub",owner:"GKB",status:"external-unverified"});
+  request.evidence.sources.push({ref:"fixture:GKB:cf-duration-towerhub",owner:"GKB",status:"unverified"});
   const result = evaluateDecision(request);
   assert.equal(result.status,"invalid_input");
   assert.equal(result.recommendation,null);
