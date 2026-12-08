@@ -24,6 +24,17 @@ export function validateRequest(request){
  const sources=request.evidence?.sources;
  const evidenceIndex=buildEvidenceIndex(sources);
  errors.push(...evidenceIndex.errors);
+ const hasDirectCoinCost=(request.alternatives??[]).some(a=>(a.costs??[]).some(c=>c?.costType==="direct"&&/^coins?$/i.test(String(c?.resource??"").trim())));
+ if(hasDirectCoinCost){
+  const facts=Array.isArray(request.accountContext?.facts)?request.accountContext.facts:[];
+  for(const field of ["coins","coinBalance","reservedCoins","coinsReserved"]){
+   const matches=facts.filter(f=>f?.field===field);
+   if(matches.length>1)errors.push(`/accountContext/facts contains duplicate ${field} observations`);
+   for(const fact of matches){
+    if(fact.state==="known"&&(typeof fact.value!=="number"||!Number.isFinite(fact.value)||fact.value<0))errors.push(`/accountContext/facts/${field} must be a nonnegative finite number when known`);
+   }
+  }
+ }
  if(Array.isArray(request.alternatives)){
   const ids=new Set();
   for(const [i,a] of request.alternatives.entries()){
@@ -41,7 +52,8 @@ export function validateRequest(request){
     if(required||c?.evidenceRef)validateReference(evidenceIndex,c?.evidenceRef,`${base}/constraintChecks/${j}/evidenceRef`,errors,{required,requireEligible:required});
    }
    for(const [j,c] of (Array.isArray(a?.costs)?a.costs:[]).entries()){
-    validateReference(evidenceIndex,c?.provenance?.ref,`${base}/costs/${j}/provenance/ref`,errors,{required:true,requireEligible:true,provenance:c?.provenance});
+    validateReference(evidenceIndex,c?.provenance?.ref,`${base}/costs/${j}/provenance/ref`,errors,{required:true,requireEligible:true,allowedOwners:["GKB"],provenance:c?.provenance});
+    if(c?.costType==="direct"&&/^coins?$/i.test(String(c?.resource??"").trim())&&(typeof c?.amount!=="number"||!Number.isFinite(c.amount)||c.amount<0))errors.push(`${base}/costs/${j}/amount must be a nonnegative finite number for direct coin costs`);
    }
    for(const [j,b] of (Array.isArray(a?.benefits)?a.benefits:[]).entries()){
     const required=b?.state==="known";
