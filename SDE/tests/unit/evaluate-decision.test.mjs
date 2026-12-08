@@ -165,11 +165,13 @@ test("farm-time equivalent is not mislabeled as incremental economic payback", (
   request.alternatives[0].benefits = [{
     metric:"coins_per_hour",state:"known",baseline:100,expected:150,unit:"M/hour",
     formula:"matched_farming_runs_expected_minus_baseline",
-    provenance:{ref:"fixture:GKB:cph"}
+    provenance:{ref:"fixture:GKB:cph"},
+    baselineProvenance:{ref:"fixture:SJI:measured-cph"}
   }];
   request.evidence.sources.push(
     {ref:"fixture:GKB:cost",owner:"GKB",status:"verified"},
-    {ref:"fixture:GKB:cph",owner:"GKB",status:"supported"}
+    {ref:"fixture:GKB:cph",owner:"GKB",status:"supported"},
+    {ref:"fixture:SJI:measured-cph",owner:"SJI",status:"verified"}
   );
   const result = evaluateDecision(request);
   const recovery = result.alternatives[0].economicRecovery;
