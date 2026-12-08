@@ -363,3 +363,56 @@ Upgrade costs are universal knowledge and must be sourced to a pinned, applicabl
 Do not publish a cost as verified merely because it parses from an SDK catalog. Do not infer a missing level cost from a neighboring level without an evidenced formula. Do not mix base Workshop, Enhancement, Lab research, module, and Ultimate Weapon cost tracks.
 
 GKB does not convert Lab-slot time into coin cost. Lab-slot opportunity cost remains a separate time/resource dimension unless a supported, explicit conversion model is supplied.
+
+
+### CF source reconciliation — Tower Hub vs pinned TheTowerSDK
+
+The current CF research references must not be treated as one silently harmonized cost table. Tower Hub's Chrono Field page (last verified 2026-11-01) and the pinned TheTowerSDK 0.14.1 LAB_CATALOG snapshot (commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`, SDK read-against v28.3.0) differ in some displayed research costs and times. The first ten visible rows are compared below; this is a source comparison, not a universal game-version resolution.
+
+| Lab | Level | Tower Hub cost | SDK 0.14.1 cost | Comparison |
+|---|---:|---:|---:|---|
+| CF Duration | 1 | 250,000 | 250,000 | Cost agrees; time display differs by 1 minute |
+| CF Duration | 2 | 285,000 | 285,000 | Cost agrees |
+| CF Duration | 3 | 496,983 | 496,980 | Differs |
+| CF Duration | 4 | 1,451,215 | 1,450,000 | Differs |
+| CF Duration | 5 | 4,230,235 | 4,230,000 | Differs |
+| CF Duration | 6 | 10,504,107 | 10,500,000 | Differs |
+| CF Duration | 7 | 22,584,546 | 22,580,000 | Differs |
+| CF Duration | 8 | 43,469,902 | 43,470,000 | Differs |
+| CF Duration | 9 | 76,884,092 | 76,880,000 | Differs |
+| CF Duration | 10 | 127,311,123 | 127,310,000 | Differs |
+| CF Range | 1 | 250,000 | 250,000 | Cost agrees |
+| CF Range | 2 | 560,000 | 560,000 | Cost agrees |
+| CF Range | 3 | 1,101,067 | 1,100,000 | Differs |
+| CF Range | 4 | 2,804,299 | 2,800,000 | Differs |
+| CF Range | 5 | 7,753,460 | 7,750,000 | Differs |
+| CF Range | 6 | 19,541,418 | 19,540,000 | Differs |
+| CF Range | 7 | 43,583,965 | 43,580,000 | Differs |
+| CF Range | 8 | 87,406,201 | 87,410,000 | Differs |
+| CF Range | 9 | 160,909,043 | 160,910,000 | Differs |
+| CF Range | 10 | 276,620,352 | 276,620,000 | Differs |
+
+Source references:
+- Tower Hub CF page: https://www.tower-hub.com/wiki/uw/chrono-field (page reports its last verification date and exposes the CF Duration, Damage Reduction, Reduction %, and Range tables).
+- Pinned SDK Duration catalog claim: `CLM-D08-SDK-LAB-chrono_field_duration`.
+- Pinned SDK Range catalog claim: `CLM-D08-SDK-LAB-chrono_field_range`.
+- Pinned SDK Damage Reduction catalog claim: `CLM-D08-SDK-LAB-chrono_field_damage_reduction`.
+- Pinned SDK Reduction % catalog claim: `CLM-D08-SDK-LAB-chrono_field_reduction`.
+
+The SDK claims remain source-attributed third-party catalog observations, not independent proof of current live-game values. Tower Hub is also a community reference. Keep the differing values and source dates visible; do not average them, round one source into the other, or choose a winner without an applicable version/test basis. Only the first ten rows are compared here because those are the rows exposed in the retrieved page text; do not infer that the remaining rows were compared.
+
+### REL relationship contract for CF decisions
+
+REL is a logical relationship/retrieval capability, not a branch. The GKB claim schema already supports typed relationships: `GATES`, `SCALES`, `CAPS`, `INDEPENDENT_OF`, `SEPARATE_PURCHASE_FROM`, `DERIVED_FROM`, `MEMBER_OF`, and `APPLIED_BEFORE`.
+
+For CF-related decisions, relationship candidates may connect:
+- CF base Duration, Lab Duration, and UW cooldown.
+- CF Range and Tower Range / enemy position.
+- CF Damage Reduction and CF Reduction %.
+- CF speed reduction and Assist Module sub-effects.
+- CF effects and enemy classes / Battle Conditions.
+- CF Duration, cooldown, and actual uptime/activation timing.
+
+A relationship is usable only when its source, version/observation context, conditions, and verification status are recorded on the relationship/claims. Do not create an edge merely because two concepts share a name or appear in the same guide. Tower Hub reports, for example, a 90% CF speed-reduction cap with substats, different slow treatment for several enemy classes, and a shooter-inside-field condition for ranged-enemy damage reduction; retain these as scoped source reports until independently validated.
+
+SDE must not translate a relationship into a numeric survival benefit unless the relevant account configuration, target/enemy, Battle Condition, and source-supported effect are all present. Otherwise the relationship can inform the comparison, but the benefit remains UNKNOWN/INDETERMINATE.
