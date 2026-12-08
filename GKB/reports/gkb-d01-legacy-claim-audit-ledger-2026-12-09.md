@@ -243,3 +243,12 @@ Claims 1001–1100 were checked against the current Tower Hub Coins Per Kill Bon
 The ledger's FORMULA_RECALC_VERIFIED dispositions and canonical blob SHA values for 1041–1100 were already present and match the current GKB claim files; no CSV row or canonical JSON change was needed. This is source-text/formula correspondence only. The source is an unofficial community reference, no applicable game version is recorded, and all claims remain EXTERNAL-UNVERIFIED.
 
 Current source: https://www.tower-hub.com/wiki/workshop/coins-per-kill-bonus
+
+
+### 5.8 Coin Bonus enhancement multiplier formula — 1101–1160
+
+Claims 1101–1160 cover Coin Bonus enhancement levels 111–170. Each claim value was recalculated using the current Tower Hub rule (x1 on unlock plus 0.01x per level); all 60 values match. The cited page remains identified as last verified 2026-11-01 and was retrieved on 2026-12-09.
+
+The CSV already records all 60 rows as FORMULA_RECALC_VERIFIED and STRUCTURAL_REVIEWED. The endpoint canonical blob SHAs for claims 1101 and 1160 were re-fetched and match the ledger. No CSV or canonical claim JSON change was needed. These are formula/source correspondence findings only; no applicable game version is recorded and all claims remain EXTERNAL-UNVERIFIED.
+
+Current source: https://www.tower-hub.com/wiki/workshop/coins-per-kill-bonus
