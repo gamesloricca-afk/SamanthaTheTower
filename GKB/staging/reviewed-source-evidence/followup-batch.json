@@ -14598,8 +14598,123 @@
           }
         }
       ]
+    },
+    {
+      "domainNumber": 14,
+      "domainId": "relics",
+      "key": "d14-mytower-uw-relic-interaction-2026-12-09",
+      "publishAuthorization": {
+        "format": "SAMANTHA_GKB_EXPLICIT_PUBLISH_AUTHORIZATION",
+        "formatVersion": 1,
+        "repository": "gamesloricca-afk/SamanthaTheTower",
+        "branch": "GKB",
+        "baseCommit": "0f6dadb3820a2c28dfbfb9a0b5a42ab08eecee2c",
+        "batchKey": "d14-mytower-uw-relic-interaction-2026-12-09",
+        "claimCount": 2,
+        "claimIds": [
+          "CLM-D14-MYTOWER-UW-ULTIMATE-DAMAGE-SCOPE-001",
+          "CLM-D14-MYTOWER-UW-ULTIMATE-DAMAGE-ORDER-001"
+        ],
+        "authorizationNote": "One-time owner-authorized publication of two reviewed MyTower Relics/Ultimate Weapons source claims. COMMUNITY provenance is preserved and both claims remain EXTERNAL-UNVERIFIED. Publication is conditional on the existing reviewed-source normalizer, duplicate guard, canonical publisher, integrity audit, and full GKB validator."
+      },
+      "records": [
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "MyTower.app Relics audit",
+              "sourceReference": "https://github.com/gamesloricca-afk/SamanthaTheTower/blob/45c4992d5e696796e239b744304cb8472d8afba2/MyTower.App/Relics.md",
+              "sourceVersion": "TestAccount snapshot commit 45c4992d5e696796e239b744304cb8472d8afba2; file blob df70d0745def7f7718f107ca6f3a06f846636119; page publication date and game version not stated.",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-09",
+              "evidence": "MyTower.App/Relics.md, UW relic interaction note: Ultimate Damage relics multiply the damage stats of Chain Lightning, Smart Missiles, Death Wave, Inner Land Mines, Poison Swamp, and Spotlight Bonus.",
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official; this claim records its page statement, not independently verified game behavior.",
+                "The page publication date and applicable game version are not stated in the inspected snapshot.",
+                "No direct live-game capture is supplied by the source.",
+                "This is a MyTower audit note about UW damage interactions, not a numeric relic-value capture."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-09",
+            "note": "NEW_CANDIDATE — source-specific scope of Ultimate Damage relic application across six Ultimate Weapons.",
+            "canonical": {
+              "claimId": "CLM-D14-MYTOWER-UW-ULTIMATE-DAMAGE-SCOPE-001",
+              "domain": "relics",
+              "subject": "relic.ultimateDamage.affectedUltimateWeapons.mytower",
+              "claim": "The MyTower.app Relics audit reports that Ultimate Damage relics multiply the damage stats of Chain Lightning, Smart Missiles, Death Wave, Inner Land Mines, Poison Swamp, and Spotlight Bonus.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower.App/Relics.md, UW relic interaction note: Ultimate Damage relics multiply the damage stats of Chain Lightning, Smart Missiles, Death Wave, Inner Land Mines, Poison Swamp, and Spotlight Bonus.",
+              "relatedClaims": [
+                "CLM-D14-SDK-014"
+              ],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official; this claim records its page statement, not independently verified game behavior.",
+                "The page publication date and applicable game version are not stated in the inspected snapshot.",
+                "No direct live-game capture is supplied by the source.",
+                "This is a MyTower audit note about UW damage interactions, not a numeric relic-value capture."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "MyTower.app Help — Ultimate Weapons",
+              "sourceReference": "https://mytower.app/help/ultimate-weapons",
+              "sourceVersion": "TestAccount snapshot commit 45c4992d5e696796e239b744304cb8472d8afba2; MyTower.App/UltimateWeapons.md blob 4fca4f3b984f66cebfffa52785c7def58da0b8bc; page publication date and game version not stated.",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-09",
+              "evidence": "MyTower.App/UltimateWeapons.md, damage-stat calculation order: Ultimate Damage relics → Ultimate Damage Vault → weapon-specific damage Vault node → UW Dissonance boost → applicable weapon damage perk.",
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official; this claim records its page statement, not independently verified game behavior.",
+                "The page publication date and applicable game version are not stated in the inspected snapshot.",
+                "No direct live-game capture is supplied by the source.",
+                "The page states an ordering but does not supply a version-matched runtime trace or numerical test fixture."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-09",
+            "note": "NEW_CANDIDATE — explicit ordering of the Ultimate Damage relic within the MyTower damage-stat modifier sequence.",
+            "canonical": {
+              "claimId": "CLM-D14-MYTOWER-UW-ULTIMATE-DAMAGE-ORDER-001",
+              "domain": "relics",
+              "subject": "relic.ultimateDamage.applicationOrder.mytower",
+              "claim": "The MyTower.app Ultimate Weapons help page reports the following damage-stat application order: Ultimate Damage relics, Ultimate Damage Vault, the weapon-specific damage Vault node, UW Dissonance boost, and the applicable weapon damage perk.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower.App/UltimateWeapons.md, damage-stat calculation order: Ultimate Damage relics → Ultimate Damage Vault → weapon-specific damage Vault node → UW Dissonance boost → applicable weapon damage perk.",
+              "relatedClaims": [
+                "CLM-D14-SDK-014"
+              ],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official; this claim records its page statement, not independently verified game behavior.",
+                "The page publication date and applicable game version are not stated in the inspected snapshot.",
+                "No direct live-game capture is supplied by the source.",
+                "The page states an ordering but does not supply a version-matched runtime trace or numerical test fixture."
+              ]
+            }
+          }
+        }
+      ]
     }
   ],
   "authorizationRevision": 32,
-  "activePublishBatchKey": null
+  "activePublishBatchKey": "d14-mytower-uw-relic-interaction-2026-12-09"
 }
