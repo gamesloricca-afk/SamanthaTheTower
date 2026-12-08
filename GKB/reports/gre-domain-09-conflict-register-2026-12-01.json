@@ -104,6 +104,46 @@
       "guideSource": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/modules/merge.ts",
       "canonicalConflictClaim": "CLM-D09-GRE-010",
       "communityGuideTableClaim": "Preserved verbatim inside CLM-D09-GRE-010 conflict statement; no separate winner claim."
+    },
+    {
+      "conflictId": "CNF-D09-TOWERSTATS-UNIQUE-EFFECT-COUNT",
+      "status": "OPEN",
+      "canonicalClaims": [
+        "CLM-D09-TOWERSTATS-UNIQUE-CATALOG-COVERAGE-001"
+      ],
+      "stagedClaim": null,
+      "subject": "Unique module effect catalogue count and Tactical Barrage coverage",
+      "positions": [
+        {
+          "source": "Towerstats modules overview, updated 2026-11-19",
+          "detail": "Reports 27 unique effects: 7 Cannon, 7 Armor, 7 Generator, 6 Core. Its Browse all 29 Modules list does not include Tactical Barrage."
+        },
+        {
+          "source": "TheTowerSDK 0.14.1 src/data/modules/templates.ts at commit 9a95672578fa064d71ddd54fad2ce5027a310b3a",
+          "detail": "Contains 28 unique module templates; the Core family includes Tactical Barrage."
+        },
+        {
+          "source": "Canonical GKB/domains/modules-unique.json, blob f58874322f35cbd3ec6172c925b59905b4475d2f",
+          "detail": "Contains 28 module records including Tactical Barrage. Original source metadata remains unpinned (sourceRevision=main, sourceVersion=null, retrievedAt=null); its original derivation commit is not established."
+        },
+        {
+          "source": "MyTower Help — Ultimate Weapons, inspected 2026-12-05",
+          "detail": "Documents Tactical Barrage behavior; this is a module-specific Help statement, not a complete module catalogue."
+        }
+      ],
+      "evidence": [
+        "Towerstats overview states 'Unique effects 27' and the family breakdown 7 Cannon, 7 Armor, 7 Generator, 6 Core; the browse list contains 27 named module pages and omits Tactical Barrage. Source URL: https://towerstats.org/guide/modules/; page updated 2026-11-19.",
+        "The pinned SDK 0.14.1 templates.ts contains 28 unique module templates, including Tactical Barrage. Source commit: 9a95672578fa064d71ddd54fad2ce5027a310b3a; file blob: b1e351e0b4ec826a678ddea5c6475d76213ce322.",
+        "The canonical compact catalog contains 28 entries including Tactical Barrage, but its original source revision and retrieval date are not captured.",
+        "MyTower Help describes Tactical Barrage; the persisted MyTower claim is CLM-D09-MYTOWER-MODULE-TACTICAL-BARRAGE-HELP-001."
+      ],
+      "resolution": "OPEN — preserve Towerstats' 27 (7/7/7/6) count and omission separately from the pinned SDK and canonical 28-entry (7/7/7/7) catalogs. The Towerstats page omission does not prove Tactical Barrage is unavailable or absent in-game. The canonical catalog's original source provenance remains unknown. No source winner or game-availability conclusion is selected.",
+      "canonicalConflictRegister": true,
+      "claimLevelConflictMetadata": true,
+      "towerstatsClaim": "CLM-D09-TOWERSTATS-UNIQUE-CATALOG-COVERAGE-001",
+      "sdkSource": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/modules/templates.ts",
+      "canonicalSource": "GKB/domains/modules-unique.json",
+      "relatedMyTowerClaim": "CLM-D09-MYTOWER-MODULE-TACTICAL-BARRAGE-HELP-001"
     }
   ]
 }
