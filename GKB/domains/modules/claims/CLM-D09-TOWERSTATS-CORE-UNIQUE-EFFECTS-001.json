@@ -1,0 +1,88 @@
+{
+  "claimId": "CLM-D09-TOWERSTATS-CORE-UNIQUE-EFFECTS-001",
+  "domain": "modules",
+  "subject": "module.uniqueEffect.core.towerstats-2026-11-19",
+  "claim": "Towerstats' Core unique effects table lists 6 natural-epic module effects with these descriptions and values by rarity:\n\n| Module | Unique effect ([x] = value) | Epic | Legendary | Mythic | Ancestral |\n|---|---|---|---|---|---|\n| Om Chip | Spotlight locks onto a boss. Enemies near the boss take x[x] damage. | 2 | 4 | 7 | 15 |\n| Harmony Conductor | Poisoned enemies have a [x]% chance to miss their attack. Halved for bosses. | 15 | 20 | 25 | 30 |\n| Dimension Core | Chain Lightning has a 60% chance to hit the initial target. Shock chance and multiplier are doubled, and repeated shocks stack up to [x] times. | 5 | 10 | 15 | 20 |\n| Multiverse Nexus | Death Wave, Golden Tower and Black Hole always fire together. Their shared cooldown is the average of the three plus [x] seconds. | 20 | 10 | 1 | -10 |\n| Magnetic Hook | Fires [x] Inner Land Mines at each boss and fleet enemy entering tower range, and at 25% of elites. | 1 | 2 | 3 | 4 |\n| Primordial Collapse | Adds one extra Black Hole. Enemies inside a Black Hole deal [x]% less damage. | 60 | 65 | 75 | 90 |",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-12-08",
+  "provenance": [
+    {
+      "sourceType": "COMMUNITY",
+      "sourceName": "Towerstats — The Tower Modules: Substats, Assist & Uniques",
+      "sourceReference": "https://towerstats.org/guide/modules/",
+      "sourceVersion": "Updated November 19, 2026",
+      "sdkPackage": null,
+      "sdkVersion": null,
+      "publicationDate": null,
+      "retrievedAt": "2026-12-08",
+      "evidence": "The Towerstats page's Core unique effects table lists 6 natural-epic module effects with Epic, Legendary, Mythic, and Ancestral values. Effect wording and values are transcribed as displayed. Page updated November 19, 2026; retrieved December 8, 2026.",
+      "limitations": [
+        "Towerstats is a community-maintained source, not developer-official.",
+        "The page update date is not a verified game release/build identifier.",
+        "The page reports 27 unique effects overall (7 Cannon, 7 Armor, 7 Generator, 6 Core); its Core table does not list Tactical Barrage.",
+        "Displayed effect wording and rarity values are preserved as shown; no paraphrase normalization or unit conversion is applied.",
+        "Differences from the pinned SDK 0.14.1 templates and canonical GKB catalog remain source-scoped; this claim does not independently verify live-game behavior."
+      ]
+    }
+  ],
+  "relatedClaims": [],
+  "relationships": [],
+  "limitations": [
+    "Created from an explicitly reviewed external source evidence envelope.",
+    "Verification is scoped to the source and applicable version recorded here; later versions are not inferred.",
+    "Towerstats is a community-maintained source, not developer-official.",
+    "The page update date is not a verified game release/build identifier.",
+    "The page reports 27 unique effects overall (7 Cannon, 7 Armor, 7 Generator, 6 Core); its Core table does not list Tactical Barrage.",
+    "Displayed effect wording and rarity values are preserved as shown; no paraphrase normalization or unit conversion is applied.",
+    "Differences from the pinned SDK 0.14.1 templates and canonical GKB catalog remain source-scoped; this claim does not independently verify live-game behavior."
+  ],
+  "sourceRecord": {
+    "sourceEvidenceEnvelope": {
+      "formatVersion": 1,
+      "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+      "source": {
+        "sourceType": "COMMUNITY",
+        "sourceName": "Towerstats — The Tower Modules: Substats, Assist & Uniques",
+        "sourceReference": "https://towerstats.org/guide/modules/",
+        "sourceVersion": "Updated November 19, 2026",
+        "publicationDate": null,
+        "retrievedAt": "2026-12-08",
+        "evidence": "The Towerstats page's Core unique effects table lists 6 natural-epic module effects with Epic, Legendary, Mythic, and Ancestral values. Effect wording and values are transcribed as displayed. Page updated November 19, 2026; retrieved December 8, 2026.",
+        "limitations": [
+          "Towerstats is a community-maintained source, not developer-official.",
+          "The page update date is not a verified game release/build identifier.",
+          "The page reports 27 unique effects overall (7 Cannon, 7 Armor, 7 Generator, 6 Core); its Core table does not list Tactical Barrage.",
+          "Displayed effect wording and rarity values are preserved as shown; no paraphrase normalization or unit conversion is applied.",
+          "Differences from the pinned SDK 0.14.1 templates and canonical GKB catalog remain source-scoped; this claim does not independently verify live-game behavior."
+        ]
+      }
+    },
+    "reviewDecision": {
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-08",
+      "note": "NEW_CANDIDATE — preserve this complete Towerstats family table as a source-scoped assertion; retain exact wording and rarity values without normalizing differences against SDK or canonical data.",
+      "canonical": {
+        "claimId": "CLM-D09-TOWERSTATS-CORE-UNIQUE-EFFECTS-001",
+        "domain": "modules",
+        "subject": "module.uniqueEffect.core.towerstats-2026-11-19",
+        "claim": "Towerstats' Core unique effects table lists 6 natural-epic module effects with these descriptions and values by rarity:\n\n| Module | Unique effect ([x] = value) | Epic | Legendary | Mythic | Ancestral |\n|---|---|---|---|---|---|\n| Om Chip | Spotlight locks onto a boss. Enemies near the boss take x[x] damage. | 2 | 4 | 7 | 15 |\n| Harmony Conductor | Poisoned enemies have a [x]% chance to miss their attack. Halved for bosses. | 15 | 20 | 25 | 30 |\n| Dimension Core | Chain Lightning has a 60% chance to hit the initial target. Shock chance and multiplier are doubled, and repeated shocks stack up to [x] times. | 5 | 10 | 15 | 20 |\n| Multiverse Nexus | Death Wave, Golden Tower and Black Hole always fire together. Their shared cooldown is the average of the three plus [x] seconds. | 20 | 10 | 1 | -10 |\n| Magnetic Hook | Fires [x] Inner Land Mines at each boss and fleet enemy entering tower range, and at 25% of elites. | 1 | 2 | 3 | 4 |\n| Primordial Collapse | Adds one extra Black Hole. Enemies inside a Black Hole deal [x]% less damage. | 60 | 65 | 75 | 90 |",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "The Towerstats page's Core unique effects table lists 6 natural-epic module effects with Epic, Legendary, Mythic, and Ancestral values. Effect wording and values are transcribed as displayed. Page updated November 19, 2026; retrieved December 8, 2026.",
+        "relatedClaims": [],
+        "relationships": [],
+        "limitations": [
+          "Towerstats is a community-maintained source, not developer-official.",
+          "The page update date is not a verified game release/build identifier.",
+          "The page reports 27 unique effects overall (7 Cannon, 7 Armor, 7 Generator, 6 Core); its Core table does not list Tactical Barrage.",
+          "Displayed effect wording and rarity values are preserved as shown; no paraphrase normalization or unit conversion is applied.",
+          "Differences from the pinned SDK 0.14.1 templates and canonical GKB catalog remain source-scoped; this claim does not independently verify live-game behavior."
+        ]
+      }
+    }
+  }
+}
