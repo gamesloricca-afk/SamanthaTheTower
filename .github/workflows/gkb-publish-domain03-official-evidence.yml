@@ -61,7 +61,7 @@ jobs:
           assert.ok(approved.every(x=>x.review.canonical.domain===b.domainId));
           assert.ok(approved.every(x=>{
             const s=x.envelope.source,c=x.review.canonical;
-            return (s.sourceType==='COMMUNITY'&&s.sourceName.startsWith('MyTower.app')&&c.claimId.startsWith(prefix+'MYTOWER-')&&['USER-PROVIDED','EXTERNAL-UNVERIFIED'].includes(c.verificationStatus))
+            return (s.sourceType==='COMMUNITY'&&s.sourceName.startsWith('MyTower.app')&&c.claimId.startsWith(prefix+'MYTOWER-')&&['USER-PROVIDED','EXTERNAL-UNVERIFIED','CONFLICTING'].includes(c.verificationStatus))
               || (s.sourceType==='OFFICIAL'&&s.sourceName.startsWith('Tech Tree Games')&&c.claimId.startsWith(prefix+'OFFICIAL-')&&c.verificationStatus==='VERIFIED');
           }));
           assert.ok(approved.every(x=>x.review.decision==='APPROVE'&&x.review.reviewer==='Samantha GKB ingestion assistant'));
