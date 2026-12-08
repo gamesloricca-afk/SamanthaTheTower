@@ -208,3 +208,18 @@ test("official export adapter follows pinned SDK duration normalization for mill
   assert.deepEqual(adapted.history.map(run=>run.realTimeSeconds),[180,3600,9000,3600,7200]);
   assert.ok(adapted.sourceUrls.some(url=>url.endsWith("/src/save/battle/duration.ts")));
 });
+
+
+test("purchase CPH uses the mean of the ten newest eligible farming runs", () => {
+  const history = Array.from({length:12},(_,index)=>({
+    runId:`run-${index+1}`,runType:"FARMING",tier:10,
+    coinsEarned:(index+1)*3600,realTimeSeconds:3600,provenanceRef:"SJI:recent-history"
+  }));
+  const economy = calculateFarmingEconomy(history,{
+    evidenceSources:[{ref:"SJI:recent-history",owner:"SJI",status:"verified"}]
+  });
+  assert.equal(economy.historical.recent10.sampleCount,10);
+  assert.equal(economy.historical.recent10.mean,6.5*3600);
+  assert.deepEqual(economy.historical.recent10.runIds,history.slice(0,10).map(x=>x.runId));
+  assert.equal(economy.historical.recent10.statistic,"arithmetic_mean");
+});
