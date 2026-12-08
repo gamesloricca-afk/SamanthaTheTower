@@ -77,7 +77,7 @@ Missing `sourceVersion`, `publicationDate`, and `applicableGameVersion` are dist
 | Dissonance, Events, Guilds, and Tournaments claims 0731–0800 | 70 | All 70 claim texts match current source pages and tables |
 | Dissonance and Events detail claims 0801–0860 | 60 | All 60 claim texts match current Dissonance and Events pages, including exceptions, formulas, tables, shop, and relic rules |
 | Event, Gems, Cash, Coins, and Power Stones claims 0861–0920 | 60 | 58 claim texts match current sources; claims 0914–0915 are contradicted by the current Coin Bonus cap and require owner disposition |
-| Power Stones, Medals, Elite Cells, Bits, Milestones, and Profile claims 0921–0980 | 60 | 59 current-source matches; claim 0970 retains an unconfirmed v26.0 introduction detail; Milestones claims 0956–0962 revalidated |
+| Power Stones, Medals, Elite Cells, Bits, Milestones, and Profile claims 0921–0980 | 60 | 59 current-source matches; claim 0970 retains an unconfirmed v26.0 introduction detail; Milestones claims 0956–0962 already used the current snapshot and were semantically rechecked |
 | Elite Cell, Coin Bonus level 1–10, and Cash enemy-value claims 0981–1000 | 20 | All 20 values/claims match the current Currency and Cash tables |
 | Coin Bonus table costs, levels 1–10 (1291–1300) | 10 | Values and cumulative totals match the cited Tower Hub table |
 | Formula-derived enhancement multipliers | 1,040 | All recalculated values match the stated 1.00x base plus 0.01x per level |
