@@ -961,3 +961,12 @@ The follow-up source trace in `TestAccount/SJI-staging/SJI-STATIC-FIELD-CATALOG-
 | SOP decision gates | SOP | DOCUMENTED | Runtime enforcement and trace capture |
 | Full account-analysis acceptance | AUDIT | OPEN | Real/minimized export + reservation + eligible GKB/REL evidence |
 | Samantha operational readiness | AUDIT | NOT OPERATIONAL | Complete end-to-end runtime acceptance |
+
+
+## 2026-12-09 — Duration normalization follow-up
+
+| Item | Owner | Status | Closure condition |
+|---|---|---|---|
+| Match pinned TowerSDK BattleHistory duration reader | SJI | IMPLEMENTED / 13-TEST PASS | Validate against authorized official export |
+| Re-run SJI → SDE module integration on latest SJI HEAD | SDE | PENDING | Completed CI run, inspect test count and trace |
+| Full account decision acceptance | AUDIT | OPEN | Real export, verified reservation, version-eligible costs and survival evidence |
