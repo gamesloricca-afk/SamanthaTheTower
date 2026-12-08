@@ -2,42 +2,55 @@
   "claimId": "GKB-GAME-FUNDAMENTALS-0216",
   "domain": "game-fundamentals",
   "subject": "milestone.tier-4.wave-40.standard-reward",
-  "claim": "Tower Hub's Milestones table lists 25 Gems as the Standard reward for Tier 4, Wave 40.",
+  "claim": "Tower Hub's current Milestones table lists Cells Card as the Standard reward for Tier 4, Wave 40; Tech Tree Games' v29 patch notes independently state that the Cells card unlocks at Tier 4, Wave 40.",
   "classification": "OBJECTIVE",
   "verificationStatus": "EXTERNAL-UNVERIFIED",
   "applicableGameVersion": null,
-  "lastReviewedAt": "2026-11-30",
+  "lastReviewedAt": "2026-12-09",
   "provenance": [
     {
       "sourceType": "COMMUNITY",
-      "sourceName": "Tower Hub",
+      "sourceName": "Tower Hub — Milestones",
       "sourceId": "tower-hub",
       "sourceReference": "https://www.tower-hub.com/wiki/guide/milestones",
       "sourceVersion": null,
       "sdkPackage": null,
       "sdkVersion": null,
       "publicationDate": null,
-      "retrievedAt": "2026-11-30",
-      "evidence": "Tiers 4, 5 and 6 reward table, Tier 4, Wave 40, Standard column. The page snapshot marks the Milestones page last verified 2026-07-29.",
+      "retrievedAt": "2026-12-09",
+      "evidence": "Current English Tiers 4–6 table lists Card: Cells at Tier 4, Wave 40, Standard column.",
       "limitations": [
-        "Tower Hub is an unofficial community source, not a developer-official publication.",
-        "The milestone page snapshot states last verified 2026-07-29; applicable game version is not specified.",
-        "These reward-table entries are source-attributed and have not been independently tested in the live game."
+        "Community/source documentation; no independent in-game verification performed."
+      ]
+    },
+    {
+      "sourceType": "OFFICIAL",
+      "sourceName": "Tech Tree Games — v29 Patch Notes",
+      "sourceId": "tech-tree-games",
+      "sourceReference": "https://www.techtreegames.com/post/v29-patch-notes-august-25-2026",
+      "sourceVersion": null,
+      "sdkPackage": null,
+      "sdkVersion": null,
+      "publicationDate": null,
+      "retrievedAt": "2026-12-09",
+      "evidence": "Developer patch notes introduce the new Rare Cells card and state it unlocks at Tier 4, Wave 40.",
+      "limitations": [
+        "Developer patch note supports the card unlock and introduction; it does not itself reproduce the Milestones Standard/Premium table."
       ]
     }
   ],
   "relatedClaims": [],
   "relationships": [],
   "limitations": [
-    "Applicable game version is unknown.",
-    "Preserve the table's Standard/Premium labels; do not infer eligibility beyond the source table.",
-    "External claim only; no independent in-game verification."
+    "Cells Card was introduced in v29; the older 25 Gems entry belongs to an earlier source snapshot and is not the current reward listing.",
+    "Tower Hub provides the Standard-column table entry; Tech Tree Games confirms the card unlock at the same tier/wave.",
+    "This record is an externally sourced claim. GKB does not have an independent game-truth verifier; retain EXTERNAL-UNVERIFIED."
   ],
   "sourceRecord": {
     "intake": "MANUAL_SOURCE_REVIEW",
-    "reviewedAt": "2026-11-30",
-    "reviewDecision": "ACCEPT_AS_EXTERNAL_UNVERIFIED",
+    "reviewedAt": "2026-12-09",
+    "reviewDecision": "CORRECTED_TO_CURRENT_SOURCE_WITH_DEVELOPER_CORROBORATION",
     "reviewer": "Samantha GKB",
-    "note": "Atomic reward-table entry; source wording and track preserved."
+    "note": "Corrected old 25 Gems snapshot to Cells Card. Current Tower Hub Milestones table and Tech Tree Games v29 patch notes support the new card at Tier 4 Wave 40. Verification remains EXTERNAL-UNVERIFIED."
   }
 }
