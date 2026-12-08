@@ -117,10 +117,13 @@ test("official TowerSDK export adapter maps exact BattleHistory fields and exclu
   assert.equal(adapted.history[0].coinsEarned,1000);
   assert.equal(adapted.history[0].realTimeSeconds,3600);
   assert.equal(adapted.history[1].coinsEarned,3000);
-  assert.equal(adapted.history[1].realTimeSeconds,7200);\n  assert.equal(adapted.history[3].realTimeSeconds,180);\n  assert.equal(adapted.history[3].sourceFields.realTime,"realTimeThisRound");
+  assert.equal(adapted.history[1].realTimeSeconds,7200);
+  assert.equal(adapted.history[3].realTimeSeconds,180);
+  assert.equal(adapted.history[3].sourceFields.realTime,"realTimeThisRound");
   assert.equal(adapted.accountFacts[0].value,900);
   assert.equal(adapted.accountFacts[1].state,"missing");
-  assert.equal(adapted.rawPreserved,true);\n  assert.equal(adapted.raw.battleHistory._items.length,5);
+  assert.equal(adapted.rawPreserved,true);
+  assert.equal(adapted.raw.battleHistory._items.length,5);
   const economy = calculateFarmingEconomy(adapted.history,{evidenceSources:adapted.evidenceSources});
   assert.equal(economy.historical.sampleCount,2);
   assert.equal(economy.historical.median,1250);
