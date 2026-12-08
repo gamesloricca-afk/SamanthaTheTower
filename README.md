@@ -85,3 +85,21 @@ The SJI owner branch now contains reusable account-evidence and farming-economy 
 - Synthetic regression tests live under `SJI/tests/`.
 
 **Boundary:** These utilities consume normalized BattleHistory records and explicit versioned field mappings. Field and Lab mappings must resolve to registered eligible GKB evidence; each measured BattleHistory run must resolve to eligible SJI evidence. They do not claim that every raw save/SDK field has been mapped, that a live account has been parsed in this commit, or that SJI is a player-facing runtime. Exact TowerSDK field-path reconciliation and live attachment acceptance remain separate gates.
+
+
+## TowerSDK official-export adapter — 2026-12-09
+
+`SJI/src/account-evidence.mjs` now exports `adaptTheTowerSdkOfficialExport(parsedRoot, options)`. It consumes the parsed root returned by the pinned TheTowerSDK 0.14.1 official External Tools JSON decoder; it does not decrypt private saves or claim to be an independent decoder.
+
+The adapter maps the exact SDK BattleHistory fields:
+- `battleHistory` list; for serialized List objects, only `_items[0.._size)` is read. Missing/invalid `_size` fails closed to avoid importing stale capacity.
+- Coins: `coinsEarned`, falling back to `coinsEarnedThisRound`.
+- Real time: `realTime`, falling back to `realTimeThisRound`, then `gameplayTimeThisRound`.
+- Run classification: `isTournament === true` → Tournament; `isTournament === false` → Farming; absent/non-boolean → UNKNOWN and excluded from the farming baseline.
+- Tier and `battleDate` are retained where available.
+
+The SDK's player-data catalog defines `coins` and `versionNumber`, but does not define `reservedCoins`. SJI therefore reports a missing reservation fact rather than assuming zero. `versionNumber` is preserved as the save's internal format/version field; it is not silently translated into a semantic game version.
+
+The adapter pins SDK 0.14.1 at commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`. The SDK's built-in CPH is a mean of the three best runs; SJI does not use that peak metric as the sustained farming baseline. It calculates median/mean/dispersion from all eligible classified farming runs.
+
+**Acceptance:** synthetic adapter regression checks exact raw-key mapping, list-capacity truncation, Tournament exclusion, unclassified-run exclusion, and missing reservation behavior. It does not establish that a live player export has been attached or executed in the ChatGPT runtime.
