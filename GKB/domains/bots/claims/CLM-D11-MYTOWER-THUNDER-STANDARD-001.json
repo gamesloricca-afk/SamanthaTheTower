@@ -1,0 +1,106 @@
+{
+  "claimId": "CLM-D11-MYTOWER-THUNDER-STANDARD-001",
+  "domain": "bots",
+  "subject": "bot.ThunderBot.standardProgression.mytower-2026-12-05",
+  "claim": "MyTower.app's indexed Thunder Bot Standard table reports Duration 5.0–15.0 s across levels 0–20 (+0.5 s/level), Cooldown 120–75 s across levels 0–15 (−3 s/level), Linger 20–80% across levels 0–20 (+3 percentage points/level), and Range 25–70 m across levels 0–15 (+3 m/level). It reports per-track medal totals of 9,600, 5,700, 9,600 and 5,700 respectively (30,600 combined). Its separate Estimated coverage column runs from 9.3% at level 0 to 73.2% at level 15; coverage is not displayed above level 15 and the calculation is undisclosed.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "USER-PROVIDED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-12-08",
+  "provenance": [
+    {
+      "sourceType": "COMMUNITY",
+      "sourceName": "MyTower.app",
+      "sourceReference": "https://mytower.app/bots/Thunder%20Bot",
+      "sourceVersion": "Indexed Bot Standard tables captured 2026-12-05; direct route retry on 2026-12-07 did not return readable page content; Plus tables not extracted.",
+      "sdkPackage": null,
+      "sdkVersion": null,
+      "publicationDate": null,
+      "retrievedAt": "2026-12-08",
+      "evidence": "MyTower.App/Bots.md, section “MyTower indexed full Standard tables — complete rows captured (2026-12-05)”, records the complete Thunder Bot Standard table for levels 0–20. Duration is 5.0–15.0 s (+0.5/level; max 20); Cooldown is 120–75 s (−3/level; max 15); Linger is 20–80% (+3 percentage points/level; max 20); Range is 25–70 m (+3 m/level; max 15). Track medal totals are 9,600, 5,700, 9,600 and 5,700, respectively (30,600 combined). MyTower displays Estimated coverage from 9.3% at level 0 to 73.2% at level 15; it does not display coverage above that level and does not disclose the calculation. Source route: https://mytower.app/bots/Thunder%20Bot.",
+      "limitations": [
+        "MyTower.app is an independent fan-made community reference, not developer-official; the source requests visible credit/linkback and its reuse license has not been assessed.",
+        "The evidence is a historical indexed Standard-table capture dated 2026-12-05, not a successful interactive page session; the direct page reader returned access errors on 2026-12-07.",
+        "Only Golden Bot and Thunder Bot Standard tables were extracted. No numeric Plus-mode table was recovered for any Bot, and no Plus values are inferred.",
+        "The Estimated coverage values are reproduced as MyTower-displayed outputs; the captured source does not disclose their calculation. They must not be equated with the SDK spatial-coverage model.",
+        "No applicable game release version is stated; this source snapshot is not live-game verification."
+      ]
+    }
+  ],
+  "relatedClaims": [
+    "CLM-D11-SDK-007",
+    "CLM-D11-SDK-008",
+    "CLM-D11-SDK-009",
+    "CLM-D11-SDK-019",
+    "CLM-D11-TOWERHUB-THUNDER-001"
+  ],
+  "relationships": [],
+  "limitations": [
+    "Created from an explicitly reviewed external source evidence envelope.",
+    "Verification is scoped to the source and applicable version recorded here; later versions are not inferred.",
+    "MyTower.app is an independent fan-made community reference, not developer-official; the source requests visible credit/linkback and its reuse license has not been assessed.",
+    "The evidence is a historical indexed Standard-table capture dated 2026-12-05, not a successful interactive page session; the direct page reader returned access errors on 2026-12-07.",
+    "Only Golden Bot and Thunder Bot Standard tables were extracted. No numeric Plus-mode table was recovered for any Bot, and no Plus values are inferred.",
+    "The Estimated coverage values are reproduced as MyTower-displayed outputs; the captured source does not disclose their calculation. They must not be equated with the SDK spatial-coverage model.",
+    "No applicable game release version is stated; this source snapshot is not live-game verification."
+  ],
+  "sourceRecord": {
+    "sourceEvidenceEnvelope": {
+      "formatVersion": 1,
+      "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+      "source": {
+        "sourceType": "COMMUNITY",
+        "sourceId": "mytower-app",
+        "sourceName": "MyTower.app",
+        "sourceVersion": "Indexed Bot Standard tables captured 2026-12-05; direct route retry on 2026-12-07 did not return readable page content; Plus tables not extracted.",
+        "publicationDate": null,
+        "retrievedAt": "2026-12-08",
+        "repository": "gamesloricca-afk/SamanthaTheTower",
+        "branch": "TestAccount",
+        "commit": "ce5f1e503da4491eb02f9961458bc1daa410e155",
+        "sourceFile": "MyTower.App/Bots.md",
+        "sourceBlobSha": "2b78f3cedb18283c89d6e89d6798d4524a393c69",
+        "limitations": [
+          "MyTower.app is an independent fan-made community reference, not developer-official; the source requests visible credit/linkback and its reuse license has not been assessed.",
+          "The evidence is a historical indexed Standard-table capture dated 2026-12-05, not a successful interactive page session; the direct page reader returned access errors on 2026-12-07.",
+          "Only Golden Bot and Thunder Bot Standard tables were extracted. No numeric Plus-mode table was recovered for any Bot, and no Plus values are inferred.",
+          "The Estimated coverage values are reproduced as MyTower-displayed outputs; the captured source does not disclose their calculation. They must not be equated with the SDK spatial-coverage model.",
+          "No applicable game release version is stated; this source snapshot is not live-game verification."
+        ],
+        "sourceReference": "https://mytower.app/bots/Thunder%20Bot",
+        "evidence": "MyTower.App/Bots.md, section “MyTower indexed full Standard tables — complete rows captured (2026-12-05)”, records the complete Thunder Bot Standard table for levels 0–20. Duration is 5.0–15.0 s (+0.5/level; max 20); Cooldown is 120–75 s (−3/level; max 15); Linger is 20–80% (+3 percentage points/level; max 20); Range is 25–70 m (+3 m/level; max 15). Track medal totals are 9,600, 5,700, 9,600 and 5,700, respectively (30,600 combined). MyTower displays Estimated coverage from 9.3% at level 0 to 73.2% at level 15; it does not display coverage above that level and does not disclose the calculation. Source route: https://mytower.app/bots/Thunder%20Bot."
+      }
+    },
+    "reviewDecision": {
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-08",
+      "note": "SAME_SUBJECT_REVIEW — the Standard stat curves, per-stat limits and medal totals align with the pinned SDK 0.14.1 catalog. Preserve this MyTower indexed snapshot and its separate Estimated coverage outputs; do not infer the undisclosed coverage formula or Plus values.",
+      "canonical": {
+        "claimId": "CLM-D11-MYTOWER-THUNDER-STANDARD-001",
+        "domain": "bots",
+        "subject": "bot.ThunderBot.standardProgression.mytower-2026-12-05",
+        "claim": "MyTower.app's indexed Thunder Bot Standard table reports Duration 5.0–15.0 s across levels 0–20 (+0.5 s/level), Cooldown 120–75 s across levels 0–15 (−3 s/level), Linger 20–80% across levels 0–20 (+3 percentage points/level), and Range 25–70 m across levels 0–15 (+3 m/level). It reports per-track medal totals of 9,600, 5,700, 9,600 and 5,700 respectively (30,600 combined). Its separate Estimated coverage column runs from 9.3% at level 0 to 73.2% at level 15; coverage is not displayed above level 15 and the calculation is undisclosed.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "USER-PROVIDED",
+        "applicableGameVersion": null,
+        "evidence": "MyTower.App/Bots.md, section “MyTower indexed full Standard tables — complete rows captured (2026-12-05)”, records the complete Thunder Bot Standard table for levels 0–20. Duration is 5.0–15.0 s (+0.5/level; max 20); Cooldown is 120–75 s (−3/level; max 15); Linger is 20–80% (+3 percentage points/level; max 20); Range is 25–70 m (+3 m/level; max 15). Track medal totals are 9,600, 5,700, 9,600 and 5,700, respectively (30,600 combined). MyTower displays Estimated coverage from 9.3% at level 0 to 73.2% at level 15; it does not display coverage above that level and does not disclose the calculation. Source route: https://mytower.app/bots/Thunder%20Bot.",
+        "relatedClaims": [
+          "CLM-D11-SDK-007",
+          "CLM-D11-SDK-008",
+          "CLM-D11-SDK-009",
+          "CLM-D11-SDK-019",
+          "CLM-D11-TOWERHUB-THUNDER-001"
+        ],
+        "relationships": [],
+        "limitations": [
+          "MyTower.app is an independent fan-made community reference, not developer-official; the source requests visible credit/linkback and its reuse license has not been assessed.",
+          "The evidence is a historical indexed Standard-table capture dated 2026-12-05, not a successful interactive page session; the direct page reader returned access errors on 2026-12-07.",
+          "Only Golden Bot and Thunder Bot Standard tables were extracted. No numeric Plus-mode table was recovered for any Bot, and no Plus values are inferred.",
+          "The Estimated coverage values are reproduced as MyTower-displayed outputs; the captured source does not disclose their calculation. They must not be equated with the SDK spatial-coverage model.",
+          "No applicable game release version is stated; this source snapshot is not live-game verification."
+        ]
+      }
+    }
+  }
+}
