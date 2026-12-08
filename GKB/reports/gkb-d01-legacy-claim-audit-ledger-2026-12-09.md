@@ -72,6 +72,7 @@ Missing `sourceVersion`, `publicationDate`, and `applicableGameVersion` are dist
 | Game Speed, Currency, Shards, Cash, Milestones, and Tournaments claims 0053–0100 | 48 | 46 source-text matches including one scope-qualified match; 0061 remains a source-scope review item; 0062 is contradicted by the current page and requires owner disposition; Milestones snapshot revalidated for 0076–0090 |
 | Milestones totals/reward patterns and Copper tournament rewards, claims 0485–0520 | 36 | All 36 claim texts match current source tables and descriptions; 16 Milestones records revalidated against the current page |
 | Silver, Gold, Platinum, Champion, and Legend tournament reward claims 0521–0620 | 100 | All 100 values match the current Tower Hub tournament reward tables |
+| Legend tournament remainder and Daily Missions rewards, claims 0621–0680 | 60 | All 60 claim texts match current Legend rewards and Daily Missions tables |
 | Coin Bonus table costs, levels 1–10 (1291–1300) | 10 | Values and cumulative totals match the cited Tower Hub table |
 | Formula-derived enhancement multipliers | 1,040 | All recalculated values match the stated 1.00x base plus 0.01x per level |
 | SDK Coin Bonus costs, levels 11–300 (2051–2340) | 290 | Every per-level cost and cumulative sum matches the pinned SDK data file |
@@ -119,6 +120,12 @@ One hundred claim records were checked against the current Silver, Gold, Platinu
 
 Source: https://www.tower-hub.com/wiki/system/tournaments (page last verified 2026-11-01; Silver through Legend reward tables lines 96–173).
 
+### 4.5 Current-source review — claims 0621–0680
+
+Sixty claims were checked against current source tables. Claims 0621–0630 match the remaining Legend league rewards (rank 11–12 through 23–30), including Keys. Claims 0631–0665 match all seven weekly Daily Missions reward milestones (5 through 35 completions) across Coins multiplier, Gems, Medals, Power Stones, and Tokens. Claims 0666–0680 match the Daily Missions per-mission Coins and Shards rows for highest unlocked Tiers 1–8.
+
+Sources: Tournaments https://www.tower-hub.com/wiki/system/tournaments (last verified 2026-11-01; Legend table lines 160–174); Daily Missions https://www.tower-hub.com/wiki/system/daily-missions (last verified 2026-11-01; per-mission rows lines 28–44 and weekly reward rows lines 45–57).
+
 ## 5. Source drift and record-level exceptions
 
 ### 5.1 Milestones snapshot freshness
@@ -162,7 +169,7 @@ All 2,340 canonical records have now received structural and provenance-field in
 
 | Follow-up | Count |
 |---|---:|
-| Manual semantic review still pending | 762 |
+| Manual semantic review still pending | 702 |
 | Milestones source-snapshot revalidation required | 384 |
 | Missing `sourceRecord` envelope | 4 |
 | Current-source drift owner review (claim 0062) | 1 |
