@@ -1,0 +1,81 @@
+{
+  "claimId": "CLM-D09-MYTOWER-OM-CHIP-HELP-001",
+  "domain": "modules",
+  "subject": "module.uniqueEffect.omChip.spotlightBossLock.mytower-help-2026-12-05",
+  "claim": "MyTower Help states that Om Chip locks a Spotlight beam onto a spawned Boss until the Boss dies; nearby enemies receive additional damage, listed as ×2–×15 according to rarity.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-12-08",
+  "provenance": [
+    {
+      "sourceType": "COMMUNITY",
+      "sourceName": "MyTower.app — Help: Ultimate Weapons",
+      "sourceReference": "https://mytower.app/help/ultimate-weapons",
+      "sourceVersion": "Indexed Help content rechecked 2026-12-05; applicable game version not stated",
+      "sdkPackage": null,
+      "sdkVersion": null,
+      "publicationDate": null,
+      "retrievedAt": "2026-12-05",
+      "evidence": "MyTower Help lines 180 and 316, https://mytower.app/help/ultimate-weapons.",
+      "limitations": [
+        "The ×2–×15 range is preserved as the Help article's rarity-dependent display; the excerpt does not map each value to a specific rarity. This is not independent game-code verification.",
+        "MyTower.app is an independent fan-made reference, not developer-official; preserve visible linkback attribution."
+      ]
+    }
+  ],
+  "relatedClaims": [],
+  "relationships": [],
+  "limitations": [
+    "Created from an explicitly reviewed external source evidence envelope.",
+    "Verification is scoped to the source and applicable version recorded here; later versions are not inferred.",
+    "The ×2–×15 range is preserved as the Help article's rarity-dependent display; the excerpt does not map each value to a specific rarity. This is not independent game-code verification.",
+    "No live-game verification or applicable game version is established."
+  ],
+  "sourceRecord": {
+    "sourceEvidenceEnvelope": {
+      "formatVersion": 1,
+      "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+      "source": {
+        "sourceType": "COMMUNITY",
+        "sourceName": "MyTower.app — Help: Ultimate Weapons",
+        "sourceReference": "https://mytower.app/help/ultimate-weapons",
+        "sourceVersion": "Indexed Help content rechecked 2026-12-05; applicable game version not stated",
+        "publicationDate": null,
+        "retrievedAt": "2026-12-05",
+        "evidence": "MyTower Help lines 180 and 316, https://mytower.app/help/ultimate-weapons.",
+        "limitations": [
+          "The ×2–×15 range is preserved as the Help article's rarity-dependent display; the excerpt does not map each value to a specific rarity. This is not independent game-code verification.",
+          "MyTower.app is an independent fan-made reference, not developer-official; preserve visible linkback attribution."
+        ],
+        "repository": "gamesloricca-afk/SamanthaTheTower",
+        "branch": "TestAccount",
+        "commit": "ff783d9bdddfc98c0760ad68c7951e8fe75e9a7c",
+        "sourceFile": "MyTower.App/Help.md",
+        "sourceBlobSha": "89e951460ffbaa628633924de0a33d5799bb735d"
+      }
+    },
+    "reviewDecision": {
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-08",
+      "note": "SAME_SUBJECT_REVIEW where the SDK or existing canonical record covers the same module concept: preserve this independent MyTower Help statement as a separate source assertion; do not merge or select a winning source. Source-specific detail and limitations are retained.",
+      "canonical": {
+        "claimId": "CLM-D09-MYTOWER-OM-CHIP-HELP-001",
+        "domain": "modules",
+        "subject": "module.uniqueEffect.omChip.spotlightBossLock.mytower-help-2026-12-05",
+        "claim": "MyTower Help states that Om Chip locks a Spotlight beam onto a spawned Boss until the Boss dies; nearby enemies receive additional damage, listed as ×2–×15 according to rarity.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "MyTower Help lines 180 and 316, https://mytower.app/help/ultimate-weapons.",
+        "relatedClaims": [],
+        "relationships": [],
+        "limitations": [
+          "The ×2–×15 range is preserved as the Help article's rarity-dependent display; the excerpt does not map each value to a specific rarity. This is not independent game-code verification.",
+          "No live-game verification or applicable game version is established."
+        ]
+      }
+    }
+  }
+}

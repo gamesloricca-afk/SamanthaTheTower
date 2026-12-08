@@ -1,0 +1,81 @@
+{
+  "claimId": "CLM-D09-MYTOWER-GALAXY-COMPRESSOR-HELP-001",
+  "domain": "modules",
+  "subject": "module.uniqueEffect.galaxyCompressor.recoveryPackageCooldownReduction.mytower-help-2026-12-05",
+  "claim": "MyTower Help states that collecting a Recovery Package reduces applicable cooldown timers by 10, 13, 17, or 20 seconds according to rarity. Poison Swamp is explicitly excluded. The Help article also states that The Dome timer is affected by Galaxy Compressor.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-12-08",
+  "provenance": [
+    {
+      "sourceType": "COMMUNITY",
+      "sourceName": "MyTower.app — Help: Ultimate Weapons",
+      "sourceReference": "https://mytower.app/help/ultimate-weapons",
+      "sourceVersion": "Indexed Help content rechecked 2026-12-05; applicable game version not stated",
+      "sdkPackage": null,
+      "sdkVersion": null,
+      "publicationDate": null,
+      "retrievedAt": "2026-12-05",
+      "evidence": "MyTower Help lines 63, 299, and 1349, https://mytower.app/help/ultimate-weapons.",
+      "limitations": [
+        "The source excerpt does not provide a complete mapping from the four reduction amounts to rarity labels. The Poison Swamp exclusion is explicit; do not generalize the reduction to every timer. Third-party Help statement, not independent game-code verification.",
+        "MyTower.app is an independent fan-made reference, not developer-official; preserve visible linkback attribution."
+      ]
+    }
+  ],
+  "relatedClaims": [],
+  "relationships": [],
+  "limitations": [
+    "Created from an explicitly reviewed external source evidence envelope.",
+    "Verification is scoped to the source and applicable version recorded here; later versions are not inferred.",
+    "The source excerpt does not provide a complete mapping from the four reduction amounts to rarity labels. The Poison Swamp exclusion is explicit; do not generalize the reduction to every timer. Third-party Help statement, not independent game-code verification.",
+    "No live-game verification or applicable game version is established."
+  ],
+  "sourceRecord": {
+    "sourceEvidenceEnvelope": {
+      "formatVersion": 1,
+      "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+      "source": {
+        "sourceType": "COMMUNITY",
+        "sourceName": "MyTower.app — Help: Ultimate Weapons",
+        "sourceReference": "https://mytower.app/help/ultimate-weapons",
+        "sourceVersion": "Indexed Help content rechecked 2026-12-05; applicable game version not stated",
+        "publicationDate": null,
+        "retrievedAt": "2026-12-05",
+        "evidence": "MyTower Help lines 63, 299, and 1349, https://mytower.app/help/ultimate-weapons.",
+        "limitations": [
+          "The source excerpt does not provide a complete mapping from the four reduction amounts to rarity labels. The Poison Swamp exclusion is explicit; do not generalize the reduction to every timer. Third-party Help statement, not independent game-code verification.",
+          "MyTower.app is an independent fan-made reference, not developer-official; preserve visible linkback attribution."
+        ],
+        "repository": "gamesloricca-afk/SamanthaTheTower",
+        "branch": "TestAccount",
+        "commit": "ff783d9bdddfc98c0760ad68c7951e8fe75e9a7c",
+        "sourceFile": "MyTower.App/Help.md",
+        "sourceBlobSha": "89e951460ffbaa628633924de0a33d5799bb735d"
+      }
+    },
+    "reviewDecision": {
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-08",
+      "note": "SAME_SUBJECT_REVIEW where the SDK or existing canonical record covers the same module concept: preserve this independent MyTower Help statement as a separate source assertion; do not merge or select a winning source. Source-specific detail and limitations are retained.",
+      "canonical": {
+        "claimId": "CLM-D09-MYTOWER-GALAXY-COMPRESSOR-HELP-001",
+        "domain": "modules",
+        "subject": "module.uniqueEffect.galaxyCompressor.recoveryPackageCooldownReduction.mytower-help-2026-12-05",
+        "claim": "MyTower Help states that collecting a Recovery Package reduces applicable cooldown timers by 10, 13, 17, or 20 seconds according to rarity. Poison Swamp is explicitly excluded. The Help article also states that The Dome timer is affected by Galaxy Compressor.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "MyTower Help lines 63, 299, and 1349, https://mytower.app/help/ultimate-weapons.",
+        "relatedClaims": [],
+        "relationships": [],
+        "limitations": [
+          "The source excerpt does not provide a complete mapping from the four reduction amounts to rarity labels. The Poison Swamp exclusion is explicit; do not generalize the reduction to every timer. Third-party Help statement, not independent game-code verification.",
+          "No live-game verification or applicable game version is established."
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "claimId": "CLM-D09-MYTOWER-TACTICAL-BARRAGE-HELP-001",
+  "domain": "modules",
+  "subject": "module.uniqueEffect.tacticalBarrage.smartMissileHoming.mytower-help-2026-12-05",
+  "claim": "MyTower Help states that Tactical Barrage doubles the Smart Missile Radius and Missile Amplifier bonuses. Its periodic homing missile targets the enemy with the most Smart Missile hits; ties are resolved by target priority and then nearest distance. On impact, Smart Missiles already in flight switch to that target.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-12-08",
+  "provenance": [
+    {
+      "sourceType": "COMMUNITY",
+      "sourceName": "MyTower.app — Help: Ultimate Weapons",
+      "sourceReference": "https://mytower.app/help/ultimate-weapons",
+      "sourceVersion": "Indexed Help content rechecked 2026-12-05; applicable game version not stated",
+      "sdkPackage": null,
+      "sdkVersion": null,
+      "publicationDate": null,
+      "retrievedAt": "2026-12-05",
+      "evidence": "MyTower Help line 253, https://mytower.app/help/ultimate-weapons. The same Help article describes the module's targeting and in-flight missile redirection.",
+      "limitations": [
+        "The statement is an indexed third-party Help description, not independent game-code verification. The excerpt does not establish the complete rarity-to-timing table or every Smart Missile interaction.",
+        "MyTower.app is an independent fan-made reference, not developer-official; preserve visible linkback attribution."
+      ]
+    }
+  ],
+  "relatedClaims": [],
+  "relationships": [],
+  "limitations": [
+    "Created from an explicitly reviewed external source evidence envelope.",
+    "Verification is scoped to the source and applicable version recorded here; later versions are not inferred.",
+    "The statement is an indexed third-party Help description, not independent game-code verification. The excerpt does not establish the complete rarity-to-timing table or every Smart Missile interaction.",
+    "No live-game verification or applicable game version is established."
+  ],
+  "sourceRecord": {
+    "sourceEvidenceEnvelope": {
+      "formatVersion": 1,
+      "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+      "source": {
+        "sourceType": "COMMUNITY",
+        "sourceName": "MyTower.app — Help: Ultimate Weapons",
+        "sourceReference": "https://mytower.app/help/ultimate-weapons",
+        "sourceVersion": "Indexed Help content rechecked 2026-12-05; applicable game version not stated",
+        "publicationDate": null,
+        "retrievedAt": "2026-12-05",
+        "evidence": "MyTower Help line 253, https://mytower.app/help/ultimate-weapons. The same Help article describes the module's targeting and in-flight missile redirection.",
+        "limitations": [
+          "The statement is an indexed third-party Help description, not independent game-code verification. The excerpt does not establish the complete rarity-to-timing table or every Smart Missile interaction.",
+          "MyTower.app is an independent fan-made reference, not developer-official; preserve visible linkback attribution."
+        ],
+        "repository": "gamesloricca-afk/SamanthaTheTower",
+        "branch": "TestAccount",
+        "commit": "ff783d9bdddfc98c0760ad68c7951e8fe75e9a7c",
+        "sourceFile": "MyTower.App/Help.md",
+        "sourceBlobSha": "89e951460ffbaa628633924de0a33d5799bb735d"
+      }
+    },
+    "reviewDecision": {
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-08",
+      "note": "SAME_SUBJECT_REVIEW where the SDK or existing canonical record covers the same module concept: preserve this independent MyTower Help statement as a separate source assertion; do not merge or select a winning source. Source-specific detail and limitations are retained.",
+      "canonical": {
+        "claimId": "CLM-D09-MYTOWER-TACTICAL-BARRAGE-HELP-001",
+        "domain": "modules",
+        "subject": "module.uniqueEffect.tacticalBarrage.smartMissileHoming.mytower-help-2026-12-05",
+        "claim": "MyTower Help states that Tactical Barrage doubles the Smart Missile Radius and Missile Amplifier bonuses. Its periodic homing missile targets the enemy with the most Smart Missile hits; ties are resolved by target priority and then nearest distance. On impact, Smart Missiles already in flight switch to that target.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "MyTower Help line 253, https://mytower.app/help/ultimate-weapons. The same Help article describes the module's targeting and in-flight missile redirection.",
+        "relatedClaims": [],
+        "relationships": [],
+        "limitations": [
+          "The statement is an indexed third-party Help description, not independent game-code verification. The excerpt does not establish the complete rarity-to-timing table or every Smart Missile interaction.",
+          "No live-game verification or applicable game version is established."
+        ]
+      }
+    }
+  }
+}

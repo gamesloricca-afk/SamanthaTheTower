@@ -1,0 +1,81 @@
+{
+  "claimId": "CLM-D09-MYTOWER-DIMENSION-CORE-HELP-001",
+  "domain": "modules",
+  "subject": "module.uniqueEffect.dimensionCore.chainLightningInteraction.mytower-help-2026-12-05",
+  "claim": "MyTower Help describes Dimension Core as giving each Chain Lightning cast a 60% chance to also strike the enemy hit by the triggering projectile. It doubles the Shock Chance and Shock Multiplier bonus and allows Shock stacks, with the stated stack range varying from 5 to 20 by rarity.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-12-08",
+  "provenance": [
+    {
+      "sourceType": "COMMUNITY",
+      "sourceName": "MyTower.app — Help: Ultimate Weapons",
+      "sourceReference": "https://mytower.app/help/ultimate-weapons",
+      "sourceVersion": "Indexed Help content rechecked 2026-12-05; applicable game version not stated",
+      "sdkPackage": null,
+      "sdkVersion": null,
+      "publicationDate": null,
+      "retrievedAt": "2026-12-05",
+      "evidence": "MyTower Help lines 241 and 243, https://mytower.app/help/ultimate-weapons. The article says the initially hit enemy is not itself damaged by Chain Lightning unless Dimension Core is equipped; it also notes that if this is the only enemy present, the cast does nothing even with Dimension Core.",
+      "limitations": [
+        "The Help article's 60% and 5–20 stack range are third-party indexed descriptions, not independent game-code verification. The source does not provide the complete rarity-to-stack mapping in this excerpt. Do not infer other Chain Lightning behavior from this module statement.",
+        "MyTower.app is an independent fan-made reference, not developer-official; preserve visible linkback attribution."
+      ]
+    }
+  ],
+  "relatedClaims": [],
+  "relationships": [],
+  "limitations": [
+    "Created from an explicitly reviewed external source evidence envelope.",
+    "Verification is scoped to the source and applicable version recorded here; later versions are not inferred.",
+    "The Help article's 60% and 5–20 stack range are third-party indexed descriptions, not independent game-code verification. The source does not provide the complete rarity-to-stack mapping in this excerpt. Do not infer other Chain Lightning behavior from this module statement.",
+    "No live-game verification or applicable game version is established."
+  ],
+  "sourceRecord": {
+    "sourceEvidenceEnvelope": {
+      "formatVersion": 1,
+      "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+      "source": {
+        "sourceType": "COMMUNITY",
+        "sourceName": "MyTower.app — Help: Ultimate Weapons",
+        "sourceReference": "https://mytower.app/help/ultimate-weapons",
+        "sourceVersion": "Indexed Help content rechecked 2026-12-05; applicable game version not stated",
+        "publicationDate": null,
+        "retrievedAt": "2026-12-05",
+        "evidence": "MyTower Help lines 241 and 243, https://mytower.app/help/ultimate-weapons. The article says the initially hit enemy is not itself damaged by Chain Lightning unless Dimension Core is equipped; it also notes that if this is the only enemy present, the cast does nothing even with Dimension Core.",
+        "limitations": [
+          "The Help article's 60% and 5–20 stack range are third-party indexed descriptions, not independent game-code verification. The source does not provide the complete rarity-to-stack mapping in this excerpt. Do not infer other Chain Lightning behavior from this module statement.",
+          "MyTower.app is an independent fan-made reference, not developer-official; preserve visible linkback attribution."
+        ],
+        "repository": "gamesloricca-afk/SamanthaTheTower",
+        "branch": "TestAccount",
+        "commit": "ff783d9bdddfc98c0760ad68c7951e8fe75e9a7c",
+        "sourceFile": "MyTower.App/Help.md",
+        "sourceBlobSha": "89e951460ffbaa628633924de0a33d5799bb735d"
+      }
+    },
+    "reviewDecision": {
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-08",
+      "note": "SAME_SUBJECT_REVIEW where the SDK or existing canonical record covers the same module concept: preserve this independent MyTower Help statement as a separate source assertion; do not merge or select a winning source. Source-specific detail and limitations are retained.",
+      "canonical": {
+        "claimId": "CLM-D09-MYTOWER-DIMENSION-CORE-HELP-001",
+        "domain": "modules",
+        "subject": "module.uniqueEffect.dimensionCore.chainLightningInteraction.mytower-help-2026-12-05",
+        "claim": "MyTower Help describes Dimension Core as giving each Chain Lightning cast a 60% chance to also strike the enemy hit by the triggering projectile. It doubles the Shock Chance and Shock Multiplier bonus and allows Shock stacks, with the stated stack range varying from 5 to 20 by rarity.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "MyTower Help lines 241 and 243, https://mytower.app/help/ultimate-weapons. The article says the initially hit enemy is not itself damaged by Chain Lightning unless Dimension Core is equipped; it also notes that if this is the only enemy present, the cast does nothing even with Dimension Core.",
+        "relatedClaims": [],
+        "relationships": [],
+        "limitations": [
+          "The Help article's 60% and 5–20 stack range are third-party indexed descriptions, not independent game-code verification. The source does not provide the complete rarity-to-stack mapping in this excerpt. Do not infer other Chain Lightning behavior from this module statement.",
+          "No live-game verification or applicable game version is established."
+        ]
+      }
+    }
+  }
+}
