@@ -1,0 +1,109 @@
+{
+  "format": "SAMANTHA_GKB_CANONICAL_PUBLISH_REPORT",
+  "formatVersion": 1,
+  "publishedAt": "2026-12-08T14:22:03.191Z",
+  "previewFormat": "SAMANTHA_GKB_GRE_CONTROLLED_IMPORT_PREVIEW",
+  "summary": {
+    "created": 1,
+    "skipped": 9,
+    "rejected": 0,
+    "exactSemanticDuplicatesRejected": 0
+  },
+  "records": [
+    {
+      "index": 0,
+      "status": "SKIPPED_DUPLICATE",
+      "claimId": "CLM-D09-GRE-001",
+      "domain": "modules",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/modules/claims/CLM-D09-GRE-001.json",
+      "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
+    },
+    {
+      "index": 1,
+      "status": "SKIPPED_DUPLICATE",
+      "claimId": "CLM-D09-GRE-002",
+      "domain": "modules",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/modules/claims/CLM-D09-GRE-002.json",
+      "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
+    },
+    {
+      "index": 2,
+      "status": "SKIPPED_DUPLICATE",
+      "claimId": "CLM-D09-GRE-003",
+      "domain": "modules",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/modules/claims/CLM-D09-GRE-003.json",
+      "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
+    },
+    {
+      "index": 3,
+      "status": "SKIPPED_DUPLICATE",
+      "claimId": "CLM-D09-GRE-004",
+      "domain": "modules",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/modules/claims/CLM-D09-GRE-004.json",
+      "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
+    },
+    {
+      "index": 4,
+      "status": "SKIPPED_DUPLICATE",
+      "claimId": "CLM-D09-GRE-005",
+      "domain": "modules",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/modules/claims/CLM-D09-GRE-005.json",
+      "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
+    },
+    {
+      "index": 5,
+      "status": "SKIPPED_DUPLICATE",
+      "claimId": "CLM-D09-GRE-006",
+      "domain": "modules",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/modules/claims/CLM-D09-GRE-006.json",
+      "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
+    },
+    {
+      "index": 6,
+      "status": "SKIPPED_DUPLICATE",
+      "claimId": "CLM-D09-GRE-007",
+      "domain": "modules",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/modules/claims/CLM-D09-GRE-007.json",
+      "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
+    },
+    {
+      "index": 7,
+      "status": "SKIPPED_DUPLICATE",
+      "claimId": "CLM-D09-GRE-008",
+      "domain": "modules",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/modules/claims/CLM-D09-GRE-008.json",
+      "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
+    },
+    {
+      "index": 8,
+      "status": "SKIPPED_DUPLICATE",
+      "claimId": "CLM-D09-GRE-009",
+      "domain": "modules",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/modules/claims/CLM-D09-GRE-009.json",
+      "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
+    },
+    {
+      "index": 9,
+      "status": "CREATED",
+      "claimId": "CLM-D09-GRE-010",
+      "domain": "modules",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/modules/claims/CLM-D09-GRE-010.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D09-GRE-010",
+        "domainCandidates": [
+          "modules"
+        ],
+        "subject": "SDK module merge model versus community-guide table",
+        "claim": "The pinned TheTowerSDK 0.14.1 preserves two non-reconciling module-merge source models. Its nine-row MODULE_MERGE_RECIPES code model includes Legendary -> Legendary+ using one Epic+ same-template fodder, then Legendary+ -> Mythic using one Legendary+ same-type fodder with uniqueOnly=true; its derived helper counts that Legendary+ as eight drawn Epics. The separate MODULE_MERGE_COST_PER_COMMUNITY_GUIDE table records: Epic -> Legendary: 2 duplicates, 0 rares; Legendary -> Legendary +: 2 duplicates, 36 rares; Legendary + -> Mythic: 4 duplicates, 36 rares; Mythic -> Mythic +: 4 duplicates, 108 rares; Mythic + -> Ancestral: 4 duplicates, 180 rares; Ancestral, final step: 8 duplicates, 180 rares. The SDK source says the Legendary -> Legendary+ row agrees but the Legendary+ -> Mythic row does not reconcile, and explicitly says not to adjust either side to fit. This is an OPEN discrepancy between source representations, not proof of conflicting live-game behavior; no winner is selected.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "modules": "947a111cbe786f3957dc56e7484e96760d73ab11ed0bc4ecc77ff0e65ac30a52"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 6
+      }
+    }
+  ]
+}
