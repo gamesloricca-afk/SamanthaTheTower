@@ -2,18 +2,18 @@
 
 ## Current state
 
-- Status: **IN PROGRESS — Domains 01–12 completed for their inspected source snapshots with documented evidence gaps; Domain 13 Perks is now active. A targeted Domain 13 evidence-maintenance batch was published earlier, but Domain 13 has not yet been fully re-reconciled or closed.**
+- Status: **IN PROGRESS — Domains 01–13 completed for their inspected source snapshots with documented evidence gaps; Domain 14 Relics is now active.**
 - Last checked: 2026-12-08
 - Canonical target: GKB branch only
-- Completed domains: **12/20**
-- Current domain: **Perks (Domain 13)**
+- Completed domains: **13/20**
+- Current domain: **Relics (Domain 14)**
 - Current publishing batch: none active.
-- Current canonical inventory: **5,466 claim files**. Domain 09 Modules: **328**; Domain 10 Cards and Masteries: **186**; Domain 11 Bots: **46**; Domain 12 Guardians: **61**; Domain 13 Perks: **134**. Domain 11 added three persisted claims; Domain 12 revalidation added none. No existing canonical claim file was overwritten or deleted.
+- Current canonical inventory: **5,489 claim files**. Domain 11 Bots: **46**; Domain 12 Guardians: **61**; Domain 13 Perks: **157** (19 GRE, 112 SDK, 2 existing GKB-PERKS conflicts, 1 USER-PROVIDED, 23 MyTower); Domain 14 Relics: **36**; Domain 15 Vault: **40**. Domain 13 added 23 persisted source claims; no existing claim file was overwritten or deleted.
 
 
 ## Current repository and source heads
 - Repository: `gamesloricca-afk/SamanthaTheTower`
-- Current pre-progress-update heads: GKB 046874859f148739fc0bf251bb4486b7cca88532; TestAccount 45c4992d5e696796e239b744304cb8472d8afba2; main eecda8f5d782496286fc04be671e586ca962ff0f (not modified). SDK remains pinned to thetowersdk@0.14.1, commit 9a95672578fa064d71ddd54fad2ce5027a310b3a.
+- Current pre-progress-update heads: GKB 22d34d3e15880373cdaf32e61ce3ee03ab16af0d; TestAccount 45c4992d5e696796e239b744304cb8472d8afba2; main eecda8f5d782496286fc04be671e586ca962ff0f (not modified). SDK remains pinned to thetowersdk@0.14.1, commit 9a95672578fa064d71ddd54fad2ce5027a310b3a.
 - `GKB` HEAD at the start of the targeted Perks maintenance: `9b6edda7d30a69e34808bfa0550bad98ecd5bd9b`. Workflow extension commit: `e239ef75a75f920b5e3679e80d738596f861a48b`; reviewed-source preview commit: `9a43a0953af3514590c6a2857ab12317aeded1b2`; publication-authorization commit: `15f2f25f9729b03701d6363780b9921c9e242719`; canonical claim publication commit: `881f7a573a5e3389b246a2370d0cdb97cb2389f9`. Active batch selection was then cleared; `GKB` HEAD immediately before this progress update: `93b7a1abb94de9bad451000b85f07425bbd1dc79`.
 - `TestAccount` HEAD: `ff783d9bdddfc98c0760ad68c7951e8fe75e9a7c`
 - `TestAccount` advanced from `ec648d4ebbb9f24de01d656df867b4360f0736ff` during this review; the intervening commit changed only `SJI-staging/UO-11-UAP-GOLDEN-OUTPUT-001/`. No GRE, MyTower.App, or SDK snapshot paths in scope changed.
@@ -802,4 +802,20 @@ Domain 09 — Modules has now been re-reviewed, populated where evidence permits
 - **Validation:** saved D12 integrity audit PASSED_WITH_WARNINGS, 0 errors, 6,416 warnings, 3,988 info. The subsequent full GKB validator at 5,466 claims passed 49/49 with 0 failed; no D12 claim files changed during that run.
 - **Counts:** D12 61 → 61; total GKB 5,466 → 5,466; net new persisted D12 claims 0.
 - **Next action:** begin Domain 13 Perks. Reconcile the existing 134 claims against current GRE, MyTower, and pinned SDK evidence, including the previously targeted user-provided Perks claim and any outstanding post-closure source additions.
+
+
+
+## Domain 13 — Perks — final MyTower source integration closure — 2026-12-08
+
+- **Disposition:** CLOSED for the inspected MyTower, GRE, and pinned SDK source snapshots, with four open conflict groups and version/verification gaps documented. The historical closure report GKB/reports/domain-13-perks-closure-2026-12-01.md now includes the final integration addendum.
+- **Heads:** GKB before documentation c19ba940afd2aaeb81a51ffcdaa0cf45cd8f03cd; TestAccount 45c4992d5e696796e239b744304cb8472d8afba2; main eecda8f5d782496286fc04be671e586ca962ff0f (not modified); SDK thetowersdk@0.14.1 commit 9a95672578fa064d71ddd54fad2ce5027a310b3a.
+- **Sources:** MyTower Perks.md blob 57bf1c2b7861efbb618a41a9a9b81625f58c4a1f; GRE JSON blob 0dfbc592dec429c7ef46371d9c9a5e451a4fe5bc; GRE Audit 30 blob 4d21176b864f4c448c77d3de2fdfbf0ef6302b69; SDK perks data blob ec4e483edc63ee075ee9a2670d0b4d7f1bce91a2, save catalog blob acb07678ff9f2c0212a13f813420eea92db14c1a, and mechanics benefit blob 2e1dd8e926199bbdb05eceee731dbdb4e897a6d5.
+- **Existing pipeline reused:** existing reviewed-source normalizer, reviewed-source preview, pre-ingestion duplicate guard, canonical publisher, and GKB validator. Existing workflow extended for Domain 13/CONFLICTING; no new adapter, schema, or staging file.
+- **Batch 1:** 17/17 NEW_CANDIDATE, exact duplicates 0, publisher created 17, skipped 0, rejected 0; run 48121397671 SUCCESS; commit 8ac87a27410181ff1747ae283bb07f50c5d9e451.
+- **Batch 2:** 6/6 NEW_CANDIDATE, exact duplicates 0, publisher created 6, skipped 0, rejected 0; run 48122195680 SUCCESS; commit 32a2306e230712cce06dd5206f1156c6f4626b05.
+- **Phase counts:** EXTRACTED=23, STAGED=23, REVIEWED=23, VALIDATED=23, PUBLISHED=23, PERSISTED=23. All 23 files were fetched from GKB. The active reviewed-source batch selection was cleared.
+- **Validation:** both publication runs passed 49/49 GKB tests, 0 failed. Final repository integrity audit PASSED_WITH_WARNINGS at sourceCount 5,489: 12,982 findings (0 errors, 7,752 warnings, 5,230 info). GKB PR Regression 48122530777 SUCCESS; Origin/SDK Compatibility 48122530824 SUCCESS; GRE Structural Metadata Inventory 48122530778 SUCCESS.
+- **Canonical inventory:** 5,466 → 5,489 total; Domain 13 134 → 157 (+23). Domain 13 composition: 19 GRE, 112 SDK, 2 existing GKB-PERKS conflict claims, 1 USER-PROVIDED, 23 MyTower. No existing claim ID/file overwritten.
+- **Conflicts:** PWR application classification, pool draw sequence, UW perk count (10 MyTower vs 9 SDK), and First Perk Choice lab levels (3 MyTower vs 1 SDK) remain OPEN. The existing user-provided PWR observation remains USER-PROVIDED. No source winner selected.
+- **Next action:** begin Domain 14 Relics from the current source heads; inspect all 36 existing canonical claims and recheck GRE, MyTower, and pinned SDK coverage before staging.
 
