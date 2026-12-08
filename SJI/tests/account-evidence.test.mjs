@@ -21,6 +21,17 @@ test("mapped extraction preserves zero, null, missing, and original unknown fiel
   assert.equal(result.rawPreserved,true);
 });
 
+
+test("unregistered field mapping provenance is unsupported, not trusted", () => {
+  const result = extractMappedFacts(
+    {saveVersion:"v1",coins:500},
+    [{field:"coins",path:"coins",unit:"Coins",saveVersion:"v1",provenance:{ref:"GKB:missing",status:"supported"}}],
+    {evidenceSources:[]}
+  );
+  assert.equal(result.facts[0].state,"unsupported");
+  assert.equal(result.facts[0].value,500);
+});
+
 test("declared and observed values remain explicitly conflicting", () => {
   const result = reconcileDeclaredValue({
     field:"coins",declaredPresent:true,declaredValue:120,
@@ -61,14 +72,15 @@ test("farming CPH excludes tournament and invalid runs and reports median, mean,
     {runId:"farm-b",runType:"FARMING",tier:10,coinsEarned:3000,realTimeSeconds:3600,provenanceRef:"SJI:battle-history"},
     {runId:"tourney",runType:"TOURNAMENT",tier:10,coinsEarned:9000,realTimeSeconds:3600},
     {runId:"zero-time",runType:"FARMING",tier:10,coinsEarned:100,realTimeSeconds:0,provenanceRef:"SJI:battle-history"},
-    {runId:"unknown",runType:"UNKNOWN",tier:10,coinsEarned:200,realTimeSeconds:3600}
+    {runId:"unknown",runType:"UNKNOWN",tier:10,coinsEarned:200,realTimeSeconds:3600},
+    {runId:"unverified-history",runType:"FARMING",tier:10,coinsEarned:500,realTimeSeconds:3600,provenanceRef:"SJI:missing-history"}
   ],{evidenceSources:[{ref:"SJI:battle-history",owner:"SJI",status:"verified"}]});
   const h = result.historical;
   assert.equal(h.sampleCount,2);
   assert.equal(h.median,2000);
   assert.equal(h.mean,2000);
   assert.equal(h.standardDeviation,1000);
-  assert.equal(h.excludedRunCount,3);
+  assert.equal(h.excludedRunCount,4);
   assert.equal(h.baselineStatistic,"median");
 });
 
