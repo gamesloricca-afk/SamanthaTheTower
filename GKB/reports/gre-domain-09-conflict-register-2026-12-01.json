@@ -243,9 +243,11 @@
       "evidence": [
         "Towerstats Cannon table is preserved in CLM-D09-TOWERSTATS-CANNON-SUBSTATS-001; the 40-row Tower Hub capture in MyTower.App/Modules.md agrees with the overlapping Cannon rows.",
         "Pinned SDK substats.ts preserves the distinct values and raw unit strings; its source blob is eaddb95f5562ed0b8b9d8e186b061dc76b20f136.",
-        "The GRE structural audit records SubstatsCluster identifiers but does not establish live-game numeric values."
+        "The GRE structural audit records SubstatsCluster identifiers but does not establish live-game numeric values.",
+        "Full 73-row Towerstats-to-SDK value comparison is recorded in top-level towerstatsSdkSubstatCrosswalk; raw source tables remain in the four existing Towerstats canonical claims and SDK substats.ts."
       ],
-      "resolution": "OPEN — preserve each community-table and SDK value/availability position. Damage/Meter is also a unit/scale representation issue and must not be normalized without a source-backed conversion contract. No source winner is selected."
+      "resolution": "OPEN — preserve each community-table and SDK value/availability position. Damage/Meter is also a unit/scale representation issue and must not be normalized without a source-backed conversion contract. No source winner is selected.",
+      "valueCrosswalkReview": "Expanded comparison of all 17 Towerstats Cannon rows against SDK 0.14.1 identifies Critical Chance Epic/Legendary/Mythic 4/6/8% versus 6/8/10%, Critical Factor Epic 6 versus +5x, Damage/Meter unit/scale mismatch, Multishot Chance Common unavailable versus SDK +0.3, Bounce Shot Range Mythic 1.8m versus +1.6m, and Max Rend Armor Multi percentage versus x representation. Other plus-sign/unit-suffix differences are preserved as formatting, not normalized."
     },
     {
       "conflictId": "CNF-D09-SUBSTATS-ARMOR-CROSS-SOURCE",
@@ -268,9 +270,11 @@
       "evidence": [
         "Towerstats Armor table is preserved in CLM-D09-TOWERSTATS-ARMOR-SUBSTATS-001; Tower Hub's overlapping rows agree with the captured values.",
         "Pinned SDK source blob eaddb95f5562ed0b8b9d8e186b061dc76b20f136 preserves the distinct Wall Rebuild value and raw multiplier strings.",
-        "The percent-versus-x representations may encode a scale conversion; no conversion is assumed. The '+-3' SDK string is retained as a source literal."
+        "The percent-versus-x representations may encode a scale conversion; no conversion is assumed. The '+-3' SDK string is retained as a source literal.",
+        "Full 73-row Towerstats-to-SDK value comparison is recorded in top-level towerstatsSdkSubstatCrosswalk; raw source tables remain in the four existing Towerstats canonical claims and SDK substats.ts."
       ],
-      "resolution": "OPEN — Wall Rebuild Mythic is a direct value discrepancy (-80s versus -60s). Percentage versus x-multiplier fields and the '+-3' formatting remain source representation issues, not auto-normalized conflicts. No source winner is selected."
+      "resolution": "OPEN — Wall Rebuild Mythic is a direct value discrepancy (-80s versus -60s). Percentage versus x-multiplier fields and the '+-3' formatting remain source representation issues, not auto-normalized conflicts. No source winner is selected.",
+      "valueCrosswalkReview": "Expanded comparison of all 17 Towerstats Armor rows against SDK 0.14.1 preserves Health Regen, Defense Absolute, Land Mine Damage and Wall Health percentage-versus-x representations; Wall Rebuild Mythic -80s versus -60s; and the SDK Shockwave Frequency Mythic '+-3' literal. No unit conversion or source winner is selected."
     },
     {
       "conflictId": "CNF-D09-SUBSTATS-CORE-CROSS-SOURCE",
@@ -296,9 +300,11 @@
         "GRE SubstatsCluster enum in TestAccount blob 016cc346998a2c3fafcc945ca0d01308a74e66d5 has 75 fields including None=0; all 74 non-None identifiers and decoded candidate values match the 74 SDK MODULE_SUBSTATS_CLUSTER rows one-to-one.",
         "SDK enum/data exceptions remain: Poison Swamp - Chance in the display catalog versus Poison Swamp - Cooldown in the save/effect registry; Death Wave - Quantity is data-only/not in the published chart; Spotlight Quantity has an enum row but no value definition in substats.ts.",
         "Pinned SDK test module-substats-complete.test.ts blob bf44dec5620e46ee1c1e232bbb74f06094cf5e08 explicitly pins the Poison Swamp chart/registry label exception and rarity-specific catalog/registry gaps.",
-        "Towerstats and SDK values remain distinct source assertions; enum identity mapping does not reconcile numeric values, rarity availability, or unit representations."
+        "Towerstats and SDK values remain distinct source assertions; enum identity mapping does not reconcile numeric values, rarity availability, or unit representations.",
+        "Full 73-row Towerstats-to-SDK value comparison is recorded in top-level towerstatsSdkSubstatCrosswalk; raw source tables remain in the four existing Towerstats canonical claims and SDK substats.ts."
       ],
-      "resolution": "OPEN — preserve each community and SDK row, label, rarity position, and raw value. The separate identifier layer is now reconciled: all 74 non-None GRE SubstatsCluster identifiers match the 74 pinned SDK MODULE_SUBSTATS_CLUSTER names and values one-to-one (the GRE count of 75 includes None=0). This does not resolve the value-catalog differences. The SDK display catalog labels the Poison Swamp slot 'Chance' while its effect/save registry labels it 'Cooldown'; Death Wave - Quantity is maintained separately from the published chart; Spotlight Quantity has an enum identifier but no value definition in substats.ts. Numeric and availability differences remain OPEN; no source winner is selected."
+      "resolution": "OPEN — preserve each community and SDK row, label, rarity position, and raw value. The separate identifier layer is now reconciled: all 74 non-None GRE SubstatsCluster identifiers match the 74 pinned SDK MODULE_SUBSTATS_CLUSTER names and values one-to-one (the GRE count of 75 includes None=0). This does not resolve the value-catalog differences. The SDK display catalog labels the Poison Swamp slot 'Chance' while its effect/save registry labels it 'Cooldown'; Death Wave - Quantity is maintained separately from the published chart; Spotlight Quantity has an enum identifier but no value definition in substats.ts. Numeric and availability differences remain OPEN; no source winner is selected.",
+      "valueCrosswalkReview": "Expanded comparison of all 26 Towerstats Core rows against SDK 0.14.1 preserves Golden Tower Cooldown Legendary -5s versus -6s; Chrono Field Duration Legendary +4s versus raw SDK 43s; Death Wave Quantity rarity availability and value differences (SDK data-only definition); Inner Land Mines Damage and Poison Swamp Damage numeric differences; Poison Swamp Duration differences; and the Poison Swamp Cooldown versus SDK chart Chance/save registry Cooldown label discrepancy. No source winner is selected."
     }
   ],
   "substatIdentifierCrosswalk": {
@@ -942,5 +948,183 @@
     "visibleRows": 40,
     "unexposedRows": 33,
     "disposition": "NOT_OBSERVED — no Tower Hub values have been inferred from SDK rows or filled into the 33 unexposed positions."
+  },
+  "towerstatsSdkSubstatCrosswalk": {
+    "reviewedAt": "2026-12-08",
+    "sourceScope": "Towerstats family tables in the four canonical Towerstats claims, page updated 2026-11-19 and retrieved 2026-12-08; TheTowerSDK 0.14.1 pinned commit.",
+    "sourceRefs": {
+      "towerstatsClaims": [
+        "CLM-D09-TOWERSTATS-CANNON-SUBSTATS-001",
+        "CLM-D09-TOWERSTATS-ARMOR-SUBSTATS-001",
+        "CLM-D09-TOWERSTATS-GENERATOR-SUBSTATS-001",
+        "CLM-D09-TOWERSTATS-CORE-SUBSTATS-001"
+      ],
+      "towerstatsClaimBlobs": [
+        "4fbf949e4b1bba0c433422526fa4460a88db9fc3",
+        "4d20130b0b8e66d5a82a3abbd2b3d38b75ac377c",
+        "8dfaa6a508d105c114edca9579cec12a1578aba8",
+        "0f26dbcbea4a59156682dbca233de0b49a3dacda"
+      ],
+      "sdkPackage": "thetowersdk",
+      "sdkVersion": "0.14.1",
+      "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+      "sdkFile": "src/data/modules/substats.ts",
+      "sdkBlobSha": "eaddb95f5562ed0b8b9d8e186b061dc76b20f136"
+    },
+    "summary": {
+      "towerstatsRows": 73,
+      "sdkValueDefinitions": 73,
+      "matchedRows": 73,
+      "labelAliasUsed": [
+        "Poison Swamp: Cooldown → Poison Swamp - Chance (SDK chart; SDK save/effect registry labels the slot Cooldown)"
+      ],
+      "rowsWithNumericDifferences": 17,
+      "rowsWithAvailabilityDifferences": 2,
+      "rowsWithUnitRepresentationDifferences": 11,
+      "rowsWithFormattingDifferences": 33,
+      "rowsByFamily": {
+        "CANNON": 17,
+        "ARMOR": 17,
+        "GENERATOR": 13,
+        "CORE": 26
+      },
+      "note": "Row-level categories are non-mutually-exclusive. Numeric differences include some cross-unit/scale representations and are not all directly comparable without a unit contract."
+    },
+    "notableDifferences": [
+      {
+        "family": "Cannon",
+        "substat": "Critical Chance",
+        "towerstats": "Epic/Legendary/Mythic 4/6/8%",
+        "sdk": "Epic/Legendary/Mythic +6/+8/+10%",
+        "kind": "SAME_UNIT_NUMERIC_DIFFERENCE"
+      },
+      {
+        "family": "Cannon",
+        "substat": "Critical Factor",
+        "towerstats": "Epic 6",
+        "sdk": "Epic +5x",
+        "kind": "VALUE_DIFFERENCE_UNIT_CONTRACT_UNRESOLVED"
+      },
+      {
+        "family": "Cannon",
+        "substat": "Damage / Meter",
+        "towerstats": "0.005/0.01/0.025/0.04/0.075/0.15 under (m) label",
+        "sdk": "+3/+5/+7/+14/+20/+30%",
+        "kind": "UNIT_AND_SCALE_UNRESOLVED"
+      },
+      {
+        "family": "Cannon",
+        "substat": "Multishot Chance",
+        "towerstats": "Common unavailable",
+        "sdk": "Common +0.3",
+        "kind": "AVAILABILITY_DIFFERENCE"
+      },
+      {
+        "family": "Cannon",
+        "substat": "Bounce Shot Range",
+        "towerstats": "Mythic 1.8m",
+        "sdk": "Mythic +1.6m",
+        "kind": "SAME_UNIT_NUMERIC_DIFFERENCE"
+      },
+      {
+        "family": "Cannon",
+        "substat": "Max Rend Armor Multi",
+        "towerstats": "Legendary/Mythic/Ancestral 200/300/500%",
+        "sdk": "Legendary/Mythic/Ancestral +2x/+3x/+5x",
+        "kind": "UNIT_AND_SCALE_UNRESOLVED"
+      },
+      {
+        "family": "Armor",
+        "substat": "Health Regen",
+        "towerstats": "20/40/60/100/200/400 (%)",
+        "sdk": "+0.2x/+0.4x/+0.6x/+1x/+2x/+4x",
+        "kind": "UNIT_AND_SCALE_UNRESOLVED"
+      },
+      {
+        "family": "Armor",
+        "substat": "Defense Absolute",
+        "towerstats": "15/25/40/100/500/1000 (%)",
+        "sdk": "0.15x/0.25x/+0.4x/+1x/+5x/+10x",
+        "kind": "UNIT_AND_SCALE_UNRESOLVED"
+      },
+      {
+        "family": "Armor",
+        "substat": "Land Mine Damage",
+        "towerstats": "30/50/150/500/800 (%) from Rare–Ancestral",
+        "sdk": "+0.3x/+0.5x/+1.5x/+5x/+8x",
+        "kind": "UNIT_AND_SCALE_UNRESOLVED"
+      },
+      {
+        "family": "Armor",
+        "substat": "Wall Health",
+        "towerstats": "20/40/90/120 (%) from Epic–Ancestral",
+        "sdk": "+0.2x/+0.4x/+0.9x/+1.2x",
+        "kind": "UNIT_AND_SCALE_UNRESOLVED"
+      },
+      {
+        "family": "Armor",
+        "substat": "Wall Rebuild",
+        "towerstats": "Mythic -80s",
+        "sdk": "Mythic -60s",
+        "kind": "SAME_UNIT_NUMERIC_DIFFERENCE"
+      },
+      {
+        "family": "Core",
+        "substat": "Golden Tower Cooldown",
+        "towerstats": "Legendary -5s",
+        "sdk": "Legendary -6s",
+        "kind": "SAME_UNIT_NUMERIC_DIFFERENCE"
+      },
+      {
+        "family": "Core",
+        "substat": "Chrono Field Duration",
+        "towerstats": "Legendary +4s",
+        "sdk": "Legendary 43s (raw SDK literal)",
+        "kind": "SAME_UNIT_NUMERIC_DIFFERENCE_SDK_LITERAL_ANOMALY"
+      },
+      {
+        "family": "Core",
+        "substat": "Death Wave Quantity",
+        "towerstats": "Epic unavailable; Legendary/Mythic/Ancestral +1/+2/+3",
+        "sdk": "Separate data-only definition Epic/Legendary/Mythic/Ancestral +1/+2/+3/+4",
+        "kind": "AVAILABILITY_AND_VALUE_DIFFERENCE"
+      },
+      {
+        "family": "Core",
+        "substat": "Inner Land Mines Damage",
+        "towerstats": "8/15/25/50/100/250x",
+        "sdk": "+2/+5/+15/+40/+100/+150x",
+        "kind": "SAME_UNIT_NUMERIC_DIFFERENCE"
+      },
+      {
+        "family": "Core",
+        "substat": "Poison Swamp Damage",
+        "towerstats": "8/15/25/50/100/250x",
+        "sdk": "+0.5/+0.8/+1.5/+4/+10/+20x",
+        "kind": "SAME_UNIT_NUMERIC_DIFFERENCE"
+      },
+      {
+        "family": "Core",
+        "substat": "Poison Swamp Duration",
+        "towerstats": "Legendary/Mythic/Ancestral +2/+5/+10s",
+        "sdk": "+5/+10/+13s",
+        "kind": "SAME_UNIT_NUMERIC_DIFFERENCE"
+      },
+      {
+        "family": "Core",
+        "substat": "Poison Swamp label",
+        "towerstats": "Poison Swamp - Cooldown",
+        "sdk": "Chart label Chance; SDK save/effect registry label Cooldown",
+        "kind": "LABEL_DISCREPANCY"
+      },
+      {
+        "family": "Armor",
+        "substat": "Shockwave Frequency",
+        "towerstats": "Mythic -3",
+        "sdk": "Mythic '+-3' (literal)",
+        "kind": "SDK_LITERAL_FORMAT_ANOMALY"
+      }
+    ],
+    "interpretation": "The 73 Towerstats rows map to 73 SDK value definitions when the documented Poison Swamp chart-label alias is retained. This does not validate either source against live gameplay. Formatting-only differences are kept as source presentation; percentage/x or meter/percent scale differences are not converted. Same-unit numeric and availability differences remain open. The SDK Death Wave Quantity definition is separate from its published display chart."
   }
 }
