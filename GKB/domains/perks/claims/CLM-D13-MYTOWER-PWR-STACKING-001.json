@@ -1,0 +1,124 @@
+{
+  "claimId": "CLM-D13-MYTOWER-PWR-STACKING-001",
+  "domain": "perks",
+  "subject": "perk.waveRequirement.perCopyReduction (MyTower Help source report)",
+  "claim": "The MyTower.app Perks Help page reports that Perk Wave Requirement reduces each pick interval by 20% per copy; Standard Perks Bonus raises this to 25% per copy at maximum, and three copies therefore reduce the interval by 75%. The page says each resulting step is rounded down to whole waves.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "CONFLICTING",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-12-08",
+  "provenance": [
+    {
+      "sourceType": "COMMUNITY",
+      "sourceName": "MyTower.app Help — Perks",
+      "sourceReference": "https://mytower.app/help/perks",
+      "sourceVersion": "MyTower.App TestAccount snapshot at commit 45c4992d5e696796e239b744304cb8472d8afba2; file blob 57bf1c2b7861efbb618a41a9a9b81625f58c4a1f; page publication date and game version not stated.",
+      "sdkPackage": null,
+      "sdkVersion": null,
+      "publicationDate": null,
+      "retrievedAt": "2026-12-08",
+      "evidence": "MyTower Help, Pick schedule: Perk Wave Requirement cuts each step by 20% per copy, raised to 25% per copy with Standard Perks Bonus maxed; all three copies are described as 75%; each step is rounded down to whole waves.",
+      "limitations": [
+        "MyTower.app is an independent fan-made reference, not developer-official; this claim records its page statement, not independently verified game behavior.",
+        "The page publication date and applicable game version are not stated in the inspected snapshot.",
+        "The source snapshot is MyTower.App/Files/Perks.md on TestAccount; later page revisions are not inferred.",
+        "This source report supports an additive per-copy reduction reading but does not prove how the live game applies the resulting benefit to the interval.",
+        "The existing PWR conflict remains OPEN; exact floating-point behavior and recalculation order are not independently verified."
+      ]
+    }
+  ],
+  "relatedClaims": [
+    "GKB-PERKS-0001",
+    "GKB-PERKS-0002",
+    "CLM-D13-SDK-019",
+    "CLM-D13-SDK-WAVE-060",
+    "CLM-D13-SDK-CAT-049"
+  ],
+  "relationships": [],
+  "limitations": [
+    "Created from an explicitly reviewed external source evidence envelope.",
+    "Verification is scoped to the source and applicable version recorded here; later versions are not inferred.",
+    "MyTower.app is an independent fan-made reference, not developer-official; this claim records its page statement, not independently verified game behavior.",
+    "The page publication date and applicable game version are not stated in the inspected snapshot.",
+    "The source snapshot is MyTower.App/Files/Perks.md on TestAccount; later page revisions are not inferred.",
+    "This source report supports an additive per-copy reduction reading but does not prove how the live game applies the resulting benefit to the interval.",
+    "The existing PWR conflict remains OPEN; exact floating-point behavior and recalculation order are not independently verified."
+  ],
+  "sourceRecord": {
+    "sourceEvidenceEnvelope": {
+      "formatVersion": 1,
+      "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+      "source": {
+        "sourceType": "COMMUNITY",
+        "sourceName": "MyTower.app Help — Perks",
+        "sourceReference": "https://mytower.app/help/perks",
+        "sourceVersion": "MyTower.App TestAccount snapshot at commit 45c4992d5e696796e239b744304cb8472d8afba2; file blob 57bf1c2b7861efbb618a41a9a9b81625f58c4a1f; page publication date and game version not stated.",
+        "publicationDate": null,
+        "retrievedAt": "2026-12-08",
+        "evidence": "MyTower Help, Pick schedule: Perk Wave Requirement cuts each step by 20% per copy, raised to 25% per copy with Standard Perks Bonus maxed; all three copies are described as 75%; each step is rounded down to whole waves.",
+        "limitations": [
+          "MyTower.app is an independent fan-made reference, not developer-official; this claim records its page statement, not independently verified game behavior.",
+          "The page publication date and applicable game version are not stated in the inspected snapshot.",
+          "The source snapshot is MyTower.App/Files/Perks.md on TestAccount; later page revisions are not inferred.",
+          "This source report supports an additive per-copy reduction reading but does not prove how the live game applies the resulting benefit to the interval.",
+          "The existing PWR conflict remains OPEN; exact floating-point behavior and recalculation order are not independently verified."
+        ]
+      }
+    },
+    "reviewDecision": {
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-08",
+      "note": "CONFLICT — add the distinct MyTower source report to the existing Perk Wave Requirement conflict group. Preserve the SDK code/wiki assertions and the owner-reported run; do not select a winner.",
+      "canonical": {
+        "claimId": "CLM-D13-MYTOWER-PWR-STACKING-001",
+        "domain": "perks",
+        "subject": "perk.waveRequirement.perCopyReduction (MyTower Help source report)",
+        "claim": "The MyTower.app Perks Help page reports that Perk Wave Requirement reduces each pick interval by 20% per copy; Standard Perks Bonus raises this to 25% per copy at maximum, and three copies therefore reduce the interval by 75%. The page says each resulting step is rounded down to whole waves.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "CONFLICTING",
+        "applicableGameVersion": null,
+        "evidence": "MyTower Help, Pick schedule: Perk Wave Requirement cuts each step by 20% per copy, raised to 25% per copy with Standard Perks Bonus maxed; all three copies are described as 75%; each step is rounded down to whole waves.",
+        "relatedClaims": [
+          "GKB-PERKS-0001",
+          "GKB-PERKS-0002",
+          "CLM-D13-SDK-019",
+          "CLM-D13-SDK-WAVE-060",
+          "CLM-D13-SDK-CAT-049"
+        ],
+        "relationships": [],
+        "limitations": [
+          "MyTower.app is an independent fan-made reference, not developer-official; this claim records its page statement, not independently verified game behavior.",
+          "The page publication date and applicable game version are not stated in the inspected snapshot.",
+          "The source snapshot is MyTower.App/Files/Perks.md on TestAccount; later page revisions are not inferred.",
+          "This source report supports an additive per-copy reduction reading but does not prove how the live game applies the resulting benefit to the interval.",
+          "The existing PWR conflict remains OPEN; exact floating-point behavior and recalculation order are not independently verified."
+        ],
+        "conflict": {
+          "conflictId": "GKB-CONFLICT-PERKS-WAVE-REQUIREMENT-001",
+          "relatedClaimIds": [
+            "GKB-PERKS-0001",
+            "GKB-PERKS-0002",
+            "CLM-D13-SDK-019",
+            "CLM-D13-SDK-WAVE-060",
+            "CLM-D13-SDK-CAT-049"
+          ],
+          "status": "OPEN",
+          "note": "The MyTower page describes a 20% per-copy reduction, increased to 25% per copy by maximum Standard Perks Bonus, which supports the additive-per-copy interpretation. The pinned SDK preserves multiply/add classifications and competing formula exports. This source report does not settle the exact runtime application order; retain all source assertions and keep the conflict OPEN."
+        }
+      }
+    }
+  },
+  "conflict": {
+    "conflictId": "GKB-CONFLICT-PERKS-WAVE-REQUIREMENT-001",
+    "relatedClaimIds": [
+      "GKB-PERKS-0001",
+      "GKB-PERKS-0002",
+      "CLM-D13-SDK-019",
+      "CLM-D13-SDK-WAVE-060",
+      "CLM-D13-SDK-CAT-049"
+    ],
+    "status": "OPEN",
+    "note": "The MyTower page describes a 20% per-copy reduction, increased to 25% per copy by maximum Standard Perks Bonus, which supports the additive-per-copy interpretation. The pinned SDK preserves multiply/add classifications and competing formula exports. This source report does not settle the exact runtime application order; retain all source assertions and keep the conflict OPEN."
+  }
+}

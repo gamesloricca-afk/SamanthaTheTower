@@ -1,0 +1,124 @@
+{
+  "claimId": "CLM-D13-MYTOWER-POOL-DRAW-SEQUENCE-001",
+  "domain": "perks",
+  "subject": "perk.pool.drawSequence (MyTower Help source report)",
+  "claim": "The MyTower.app Perks Help page describes a sequential offer-group draw: an option first has a 20% chance to be an Ultimate Weapon perk; if that misses, a 15% chance selects a trade-off perk; otherwise the option is standard. If no standard perk remains, the page says empty options receive another pass from remaining Ultimate Weapon and trade-off perks.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "CONFLICTING",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-12-08",
+  "provenance": [
+    {
+      "sourceType": "COMMUNITY",
+      "sourceName": "MyTower.app Help — Perks",
+      "sourceReference": "https://mytower.app/help/perks",
+      "sourceVersion": "MyTower.App TestAccount snapshot at commit 45c4992d5e696796e239b744304cb8472d8afba2; file blob 57bf1c2b7861efbb618a41a9a9b81625f58c4a1f; page publication date and game version not stated.",
+      "sdkPackage": null,
+      "sdkVersion": null,
+      "publicationDate": null,
+      "retrievedAt": "2026-12-08",
+      "evidence": "MyTower Help, Offers: 20% chance for an Ultimate Weapon perk; if that misses or no UW perk is left, 15% chance for a trade-off perk; otherwise standard; empty options are retried from remaining UW and trade-off perks if no standard remains.",
+      "limitations": [
+        "MyTower.app is an independent fan-made reference, not developer-official; this claim records its page statement, not independently verified game behavior.",
+        "The page publication date and applicable game version are not stated in the inspected snapshot.",
+        "The source snapshot is MyTower.App/Files/Perks.md on TestAccount; later page revisions are not inferred.",
+        "The 12% trade-off and 68% standard shares are mathematical implications of a conditional 15% roll after an 80% UW miss; they are not quoted MyTower percentages.",
+        "The source page does not state an applicable game version or expose the game's random-selection implementation."
+      ]
+    }
+  ],
+  "relatedClaims": [
+    "CLM-D13-SDK-016",
+    "CLM-D13-SDK-017",
+    "CLM-D13-SDK-018",
+    "CLM-D13-SDK-032",
+    "CLM-D13-SDK-033"
+  ],
+  "relationships": [],
+  "limitations": [
+    "Created from an explicitly reviewed external source evidence envelope.",
+    "Verification is scoped to the source and applicable version recorded here; later versions are not inferred.",
+    "MyTower.app is an independent fan-made reference, not developer-official; this claim records its page statement, not independently verified game behavior.",
+    "The page publication date and applicable game version are not stated in the inspected snapshot.",
+    "The source snapshot is MyTower.App/Files/Perks.md on TestAccount; later page revisions are not inferred.",
+    "The 12% trade-off and 68% standard shares are mathematical implications of a conditional 15% roll after an 80% UW miss; they are not quoted MyTower percentages.",
+    "The source page does not state an applicable game version or expose the game's random-selection implementation."
+  ],
+  "sourceRecord": {
+    "sourceEvidenceEnvelope": {
+      "formatVersion": 1,
+      "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+      "source": {
+        "sourceType": "COMMUNITY",
+        "sourceName": "MyTower.app Help — Perks",
+        "sourceReference": "https://mytower.app/help/perks",
+        "sourceVersion": "MyTower.App TestAccount snapshot at commit 45c4992d5e696796e239b744304cb8472d8afba2; file blob 57bf1c2b7861efbb618a41a9a9b81625f58c4a1f; page publication date and game version not stated.",
+        "publicationDate": null,
+        "retrievedAt": "2026-12-08",
+        "evidence": "MyTower Help, Offers: 20% chance for an Ultimate Weapon perk; if that misses or no UW perk is left, 15% chance for a trade-off perk; otherwise standard; empty options are retried from remaining UW and trade-off perks if no standard remains.",
+        "limitations": [
+          "MyTower.app is an independent fan-made reference, not developer-official; this claim records its page statement, not independently verified game behavior.",
+          "The page publication date and applicable game version are not stated in the inspected snapshot.",
+          "The source snapshot is MyTower.App/Files/Perks.md on TestAccount; later page revisions are not inferred.",
+          "The 12% trade-off and 68% standard shares are mathematical implications of a conditional 15% roll after an 80% UW miss; they are not quoted MyTower percentages.",
+          "The source page does not state an applicable game version or expose the game's random-selection implementation."
+        ]
+      }
+    },
+    "reviewDecision": {
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-08",
+      "note": "CONFLICT — preserve the MyTower sequential draw description alongside the SDK direct 65/20/15 catalog model. Effective 20/12/68 shares are derived only under the stated conditional interpretation.",
+      "canonical": {
+        "claimId": "CLM-D13-MYTOWER-POOL-DRAW-SEQUENCE-001",
+        "domain": "perks",
+        "subject": "perk.pool.drawSequence (MyTower Help source report)",
+        "claim": "The MyTower.app Perks Help page describes a sequential offer-group draw: an option first has a 20% chance to be an Ultimate Weapon perk; if that misses, a 15% chance selects a trade-off perk; otherwise the option is standard. If no standard perk remains, the page says empty options receive another pass from remaining Ultimate Weapon and trade-off perks.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "CONFLICTING",
+        "applicableGameVersion": null,
+        "evidence": "MyTower Help, Offers: 20% chance for an Ultimate Weapon perk; if that misses or no UW perk is left, 15% chance for a trade-off perk; otherwise standard; empty options are retried from remaining UW and trade-off perks if no standard remains.",
+        "relatedClaims": [
+          "CLM-D13-SDK-016",
+          "CLM-D13-SDK-017",
+          "CLM-D13-SDK-018",
+          "CLM-D13-SDK-032",
+          "CLM-D13-SDK-033"
+        ],
+        "relationships": [],
+        "limitations": [
+          "MyTower.app is an independent fan-made reference, not developer-official; this claim records its page statement, not independently verified game behavior.",
+          "The page publication date and applicable game version are not stated in the inspected snapshot.",
+          "The source snapshot is MyTower.App/Files/Perks.md on TestAccount; later page revisions are not inferred.",
+          "The 12% trade-off and 68% standard shares are mathematical implications of a conditional 15% roll after an 80% UW miss; they are not quoted MyTower percentages.",
+          "The source page does not state an applicable game version or expose the game's random-selection implementation."
+        ],
+        "conflict": {
+          "conflictId": "GKB-CONFLICT-PERKS-POOL-RATES-001",
+          "relatedClaimIds": [
+            "CLM-D13-SDK-016",
+            "CLM-D13-SDK-017",
+            "CLM-D13-SDK-018",
+            "CLM-D13-SDK-032",
+            "CLM-D13-SDK-033"
+          ],
+          "status": "OPEN",
+          "note": "The MyTower page describes a sequential conditional draw, while SDK 0.14.1 records direct pool shares of 65% Standard, 20% Ultimate Weapon, and 15% Trade-off. Under a literal conditional reading with all pools available, the MyTower sequence implies 20% Ultimate Weapon, 12% Trade-off, and 68% Standard; 12/68 are arithmetic implications, not percentages quoted by the page. No source is selected as correct."
+        }
+      }
+    }
+  },
+  "conflict": {
+    "conflictId": "GKB-CONFLICT-PERKS-POOL-RATES-001",
+    "relatedClaimIds": [
+      "CLM-D13-SDK-016",
+      "CLM-D13-SDK-017",
+      "CLM-D13-SDK-018",
+      "CLM-D13-SDK-032",
+      "CLM-D13-SDK-033"
+    ],
+    "status": "OPEN",
+    "note": "The MyTower page describes a sequential conditional draw, while SDK 0.14.1 records direct pool shares of 65% Standard, 20% Ultimate Weapon, and 15% Trade-off. Under a literal conditional reading with all pools available, the MyTower sequence implies 20% Ultimate Weapon, 12% Trade-off, and 68% Standard; 12/68 are arithmetic implications, not percentages quoted by the page. No source is selected as correct."
+  }
+}

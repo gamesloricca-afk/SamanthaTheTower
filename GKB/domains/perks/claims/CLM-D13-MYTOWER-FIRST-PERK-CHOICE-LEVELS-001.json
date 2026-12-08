@@ -1,0 +1,116 @@
+{
+  "claimId": "CLM-D13-MYTOWER-FIRST-PERK-CHOICE-LEVELS-001",
+  "domain": "perks",
+  "subject": "perk.lab.firstPerkChoice.levelCount (MyTower Help source report)",
+  "claim": "The MyTower.app Perks Help page describes First Perk Choice as a three-level lab: level 1 sets the first offer's first option, level 2 adds a slot for the second offer, and level 3 adds a slot for the third offer.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "CONFLICTING",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-12-08",
+  "provenance": [
+    {
+      "sourceType": "COMMUNITY",
+      "sourceName": "MyTower.app Help — Perks",
+      "sourceReference": "https://mytower.app/help/perks",
+      "sourceVersion": "MyTower.App TestAccount snapshot at commit 45c4992d5e696796e239b744304cb8472d8afba2; file blob 57bf1c2b7861efbb618a41a9a9b81625f58c4a1f; page publication date and game version not stated.",
+      "sdkPackage": null,
+      "sdkVersion": null,
+      "publicationDate": null,
+      "retrievedAt": "2026-12-08",
+      "evidence": "MyTower Help, First Perk Choice: the lab has three levels; level 2 adds the second offer slot and level 3 adds the third.",
+      "limitations": [
+        "MyTower.app is an independent fan-made reference, not developer-official; this claim records its page statement, not independently verified game behavior.",
+        "The page publication date and applicable game version are not stated in the inspected snapshot.",
+        "The source snapshot is MyTower.App/Files/Perks.md on TestAccount; later page revisions are not inferred.",
+        "MyTower does not state the page publication date or applicable game version.",
+        "SDK PERK_LABS is a third-party data catalog and does not independently prove live lab levels."
+      ]
+    }
+  ],
+  "relatedClaims": [
+    "CLM-D13-SDK-CAT-038",
+    "CLM-D13-SDK-CAT-045",
+    "CLM-D13-SDK-CAT-047"
+  ],
+  "relationships": [],
+  "limitations": [
+    "Created from an explicitly reviewed external source evidence envelope.",
+    "Verification is scoped to the source and applicable version recorded here; later versions are not inferred.",
+    "MyTower.app is an independent fan-made reference, not developer-official; this claim records its page statement, not independently verified game behavior.",
+    "The page publication date and applicable game version are not stated in the inspected snapshot.",
+    "The source snapshot is MyTower.App/Files/Perks.md on TestAccount; later page revisions are not inferred.",
+    "MyTower does not state the page publication date or applicable game version.",
+    "SDK PERK_LABS is a third-party data catalog and does not independently prove live lab levels."
+  ],
+  "sourceRecord": {
+    "sourceEvidenceEnvelope": {
+      "formatVersion": 1,
+      "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+      "source": {
+        "sourceType": "COMMUNITY",
+        "sourceName": "MyTower.app Help — Perks",
+        "sourceReference": "https://mytower.app/help/perks",
+        "sourceVersion": "MyTower.App TestAccount snapshot at commit 45c4992d5e696796e239b744304cb8472d8afba2; file blob 57bf1c2b7861efbb618a41a9a9b81625f58c4a1f; page publication date and game version not stated.",
+        "publicationDate": null,
+        "retrievedAt": "2026-12-08",
+        "evidence": "MyTower Help, First Perk Choice: the lab has three levels; level 2 adds the second offer slot and level 3 adds the third.",
+        "limitations": [
+          "MyTower.app is an independent fan-made reference, not developer-official; this claim records its page statement, not independently verified game behavior.",
+          "The page publication date and applicable game version are not stated in the inspected snapshot.",
+          "The source snapshot is MyTower.App/Files/Perks.md on TestAccount; later page revisions are not inferred.",
+          "MyTower does not state the page publication date or applicable game version.",
+          "SDK PERK_LABS is a third-party data catalog and does not independently prove live lab levels."
+        ]
+      }
+    },
+    "reviewDecision": {
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-08",
+      "note": "CONFLICT — preserve the three-level MyTower description alongside the one-level SDK PERK_LABS catalog record.",
+      "canonical": {
+        "claimId": "CLM-D13-MYTOWER-FIRST-PERK-CHOICE-LEVELS-001",
+        "domain": "perks",
+        "subject": "perk.lab.firstPerkChoice.levelCount (MyTower Help source report)",
+        "claim": "The MyTower.app Perks Help page describes First Perk Choice as a three-level lab: level 1 sets the first offer's first option, level 2 adds a slot for the second offer, and level 3 adds a slot for the third offer.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "CONFLICTING",
+        "applicableGameVersion": null,
+        "evidence": "MyTower Help, First Perk Choice: the lab has three levels; level 2 adds the second offer slot and level 3 adds the third.",
+        "relatedClaims": [
+          "CLM-D13-SDK-CAT-038",
+          "CLM-D13-SDK-CAT-045",
+          "CLM-D13-SDK-CAT-047"
+        ],
+        "relationships": [],
+        "limitations": [
+          "MyTower.app is an independent fan-made reference, not developer-official; this claim records its page statement, not independently verified game behavior.",
+          "The page publication date and applicable game version are not stated in the inspected snapshot.",
+          "The source snapshot is MyTower.App/Files/Perks.md on TestAccount; later page revisions are not inferred.",
+          "MyTower does not state the page publication date or applicable game version.",
+          "SDK PERK_LABS is a third-party data catalog and does not independently prove live lab levels."
+        ],
+        "conflict": {
+          "conflictId": "GKB-CONFLICT-PERKS-FIRST-PERK-CHOICE-LEVELS-001",
+          "relatedClaimIds": [
+            "CLM-D13-SDK-CAT-038",
+            "CLM-D13-SDK-CAT-045",
+            "CLM-D13-SDK-CAT-047"
+          ],
+          "status": "OPEN",
+          "note": "The MyTower page describes three lab levels and three offer slots. SDK 0.14.1 PERK_LABS records one level and describes only the first offering. The page version is unstated and the SDK package carries a v28.3.0 marker; retain the source difference without assuming which version is current."
+        }
+      }
+    }
+  },
+  "conflict": {
+    "conflictId": "GKB-CONFLICT-PERKS-FIRST-PERK-CHOICE-LEVELS-001",
+    "relatedClaimIds": [
+      "CLM-D13-SDK-CAT-038",
+      "CLM-D13-SDK-CAT-045",
+      "CLM-D13-SDK-CAT-047"
+    ],
+    "status": "OPEN",
+    "note": "The MyTower page describes three lab levels and three offer slots. SDK 0.14.1 PERK_LABS records one level and describes only the first offering. The page version is unstated and the SDK package carries a v28.3.0 marker; retain the source difference without assuming which version is current."
+  }
+}

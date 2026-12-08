@@ -1,0 +1,96 @@
+{
+  "claimId": "CLM-D13-MYTOWER-PWR-SCHEDULE-RESET-001",
+  "domain": "perks",
+  "subject": "perk.waveRequirement.scheduleRecalculation (MyTower Help source report)",
+  "claim": "The MyTower.app Perks Help page reports that the pick schedule is recalculated from pick 1 whenever a Perk Wave Requirement copy is taken, moving forward every pick that is still due later in the run.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-12-08",
+  "provenance": [
+    {
+      "sourceType": "COMMUNITY",
+      "sourceName": "MyTower.app Help — Perks",
+      "sourceReference": "https://mytower.app/help/perks",
+      "sourceVersion": "MyTower.App TestAccount snapshot at commit 45c4992d5e696796e239b744304cb8472d8afba2; file blob 57bf1c2b7861efbb618a41a9a9b81625f58c4a1f; page publication date and game version not stated.",
+      "sdkPackage": null,
+      "sdkVersion": null,
+      "publicationDate": null,
+      "retrievedAt": "2026-12-08",
+      "evidence": "MyTower Help, Pick schedule: the whole schedule is worked out again from pick 1 each time a Perk Wave Requirement copy is taken, pulling forward every pick still to come.",
+      "limitations": [
+        "MyTower.app is an independent fan-made reference, not developer-official; this claim records its page statement, not independently verified game behavior.",
+        "The page publication date and applicable game version are not stated in the inspected snapshot.",
+        "The source snapshot is MyTower.App/Files/Perks.md on TestAccount; later page revisions are not inferred.",
+        "The source does not provide a version-matched run log or exact pick-by-pick trace."
+      ]
+    }
+  ],
+  "relatedClaims": [
+    "CLM-D13-SDK-WAVE-060",
+    "CLM-D13-SDK-WAVE-061",
+    "CLM-D13-SDK-WAVE-062",
+    "GKB-PERKS-0001",
+    "GKB-PERKS-0002"
+  ],
+  "relationships": [],
+  "limitations": [
+    "Created from an explicitly reviewed external source evidence envelope.",
+    "Verification is scoped to the source and applicable version recorded here; later versions are not inferred.",
+    "MyTower.app is an independent fan-made reference, not developer-official; this claim records its page statement, not independently verified game behavior.",
+    "The page publication date and applicable game version are not stated in the inspected snapshot.",
+    "The source snapshot is MyTower.App/Files/Perks.md on TestAccount; later page revisions are not inferred.",
+    "The source does not provide a version-matched run log or exact pick-by-pick trace."
+  ],
+  "sourceRecord": {
+    "sourceEvidenceEnvelope": {
+      "formatVersion": 1,
+      "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+      "source": {
+        "sourceType": "COMMUNITY",
+        "sourceName": "MyTower.app Help — Perks",
+        "sourceReference": "https://mytower.app/help/perks",
+        "sourceVersion": "MyTower.App TestAccount snapshot at commit 45c4992d5e696796e239b744304cb8472d8afba2; file blob 57bf1c2b7861efbb618a41a9a9b81625f58c4a1f; page publication date and game version not stated.",
+        "publicationDate": null,
+        "retrievedAt": "2026-12-08",
+        "evidence": "MyTower Help, Pick schedule: the whole schedule is worked out again from pick 1 each time a Perk Wave Requirement copy is taken, pulling forward every pick still to come.",
+        "limitations": [
+          "MyTower.app is an independent fan-made reference, not developer-official; this claim records its page statement, not independently verified game behavior.",
+          "The page publication date and applicable game version are not stated in the inspected snapshot.",
+          "The source snapshot is MyTower.App/Files/Perks.md on TestAccount; later page revisions are not inferred.",
+          "The source does not provide a version-matched run log or exact pick-by-pick trace."
+        ]
+      }
+    },
+    "reviewDecision": {
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-08",
+      "note": "NEW_CANDIDATE — distinct schedule-recalculation statement not separately represented by the existing SDK bracket and formula claims.",
+      "canonical": {
+        "claimId": "CLM-D13-MYTOWER-PWR-SCHEDULE-RESET-001",
+        "domain": "perks",
+        "subject": "perk.waveRequirement.scheduleRecalculation (MyTower Help source report)",
+        "claim": "The MyTower.app Perks Help page reports that the pick schedule is recalculated from pick 1 whenever a Perk Wave Requirement copy is taken, moving forward every pick that is still due later in the run.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "MyTower Help, Pick schedule: the whole schedule is worked out again from pick 1 each time a Perk Wave Requirement copy is taken, pulling forward every pick still to come.",
+        "relatedClaims": [
+          "CLM-D13-SDK-WAVE-060",
+          "CLM-D13-SDK-WAVE-061",
+          "CLM-D13-SDK-WAVE-062",
+          "GKB-PERKS-0001",
+          "GKB-PERKS-0002"
+        ],
+        "relationships": [],
+        "limitations": [
+          "MyTower.app is an independent fan-made reference, not developer-official; this claim records its page statement, not independently verified game behavior.",
+          "The page publication date and applicable game version are not stated in the inspected snapshot.",
+          "The source snapshot is MyTower.App/Files/Perks.md on TestAccount; later page revisions are not inferred.",
+          "The source does not provide a version-matched run log or exact pick-by-pick trace."
+        ]
+      }
+    }
+  }
+}

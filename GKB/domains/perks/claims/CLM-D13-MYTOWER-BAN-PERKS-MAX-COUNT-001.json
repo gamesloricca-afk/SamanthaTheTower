@@ -1,0 +1,88 @@
+{
+  "claimId": "CLM-D13-MYTOWER-BAN-PERKS-MAX-COUNT-001",
+  "domain": "perks",
+  "subject": "perk.ban.maximumCount (MyTower Help source report)",
+  "claim": "The MyTower.app Perks Help page reports that the Ban Perks lab allows up to nine perks to be banned.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-12-08",
+  "provenance": [
+    {
+      "sourceType": "COMMUNITY",
+      "sourceName": "MyTower.app Help — Perks",
+      "sourceReference": "https://mytower.app/help/perks",
+      "sourceVersion": "MyTower.App TestAccount snapshot at commit 45c4992d5e696796e239b744304cb8472d8afba2; file blob 57bf1c2b7861efbb618a41a9a9b81625f58c4a1f; page publication date and game version not stated.",
+      "sdkPackage": null,
+      "sdkVersion": null,
+      "publicationDate": null,
+      "retrievedAt": "2026-12-08",
+      "evidence": "MyTower Help, Perk labs and Bans: Ban Perks sets how many perks can be banned, up to nine.",
+      "limitations": [
+        "MyTower.app is an independent fan-made reference, not developer-official; this claim records its page statement, not independently verified game behavior.",
+        "The page publication date and applicable game version are not stated in the inspected snapshot.",
+        "The source snapshot is MyTower.App/Files/Perks.md on TestAccount; later page revisions are not inferred.",
+        "The SDK PERK_LABS catalog's eight lab levels are a different field and are not silently equated with maximum ban slots."
+      ]
+    }
+  ],
+  "relatedClaims": [
+    "CLM-D13-SDK-CAT-042"
+  ],
+  "relationships": [],
+  "limitations": [
+    "Created from an explicitly reviewed external source evidence envelope.",
+    "Verification is scoped to the source and applicable version recorded here; later versions are not inferred.",
+    "MyTower.app is an independent fan-made reference, not developer-official; this claim records its page statement, not independently verified game behavior.",
+    "The page publication date and applicable game version are not stated in the inspected snapshot.",
+    "The source snapshot is MyTower.App/Files/Perks.md on TestAccount; later page revisions are not inferred.",
+    "The SDK PERK_LABS catalog's eight lab levels are a different field and are not silently equated with maximum ban slots."
+  ],
+  "sourceRecord": {
+    "sourceEvidenceEnvelope": {
+      "formatVersion": 1,
+      "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+      "source": {
+        "sourceType": "COMMUNITY",
+        "sourceName": "MyTower.app Help — Perks",
+        "sourceReference": "https://mytower.app/help/perks",
+        "sourceVersion": "MyTower.App TestAccount snapshot at commit 45c4992d5e696796e239b744304cb8472d8afba2; file blob 57bf1c2b7861efbb618a41a9a9b81625f58c4a1f; page publication date and game version not stated.",
+        "publicationDate": null,
+        "retrievedAt": "2026-12-08",
+        "evidence": "MyTower Help, Perk labs and Bans: Ban Perks sets how many perks can be banned, up to nine.",
+        "limitations": [
+          "MyTower.app is an independent fan-made reference, not developer-official; this claim records its page statement, not independently verified game behavior.",
+          "The page publication date and applicable game version are not stated in the inspected snapshot.",
+          "The source snapshot is MyTower.App/Files/Perks.md on TestAccount; later page revisions are not inferred.",
+          "The SDK PERK_LABS catalog's eight lab levels are a different field and are not silently equated with maximum ban slots."
+        ]
+      }
+    },
+    "reviewDecision": {
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-08",
+      "note": "NEW_CANDIDATE — records the maximum ban count separately from the SDK catalog's count of Ban Perks lab levels.",
+      "canonical": {
+        "claimId": "CLM-D13-MYTOWER-BAN-PERKS-MAX-COUNT-001",
+        "domain": "perks",
+        "subject": "perk.ban.maximumCount (MyTower Help source report)",
+        "claim": "The MyTower.app Perks Help page reports that the Ban Perks lab allows up to nine perks to be banned.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "MyTower Help, Perk labs and Bans: Ban Perks sets how many perks can be banned, up to nine.",
+        "relatedClaims": [
+          "CLM-D13-SDK-CAT-042"
+        ],
+        "relationships": [],
+        "limitations": [
+          "MyTower.app is an independent fan-made reference, not developer-official; this claim records its page statement, not independently verified game behavior.",
+          "The page publication date and applicable game version are not stated in the inspected snapshot.",
+          "The source snapshot is MyTower.App/Files/Perks.md on TestAccount; later page revisions are not inferred.",
+          "The SDK PERK_LABS catalog's eight lab levels are a different field and are not silently equated with maximum ban slots."
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "claimId": "CLM-D13-MYTOWER-BANS-FIRST-CHOICE-INTERACTION-001",
+  "domain": "perks",
+  "subject": "perk.bans.firstPerkChoiceInteraction (MyTower Help source report)",
+  "claim": "The MyTower.app Perks Help page reports that banned perks are never offered and cannot be placed by First Perk Choice; banning a perk also shrinks its group so remaining perks in that group occur more often. A First Perk Choice slot is skipped when its perk is banned or already at maximum quantity, and the same perk may fill multiple slots up to its copy limit.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-12-08",
+  "provenance": [
+    {
+      "sourceType": "COMMUNITY",
+      "sourceName": "MyTower.app Help — Perks",
+      "sourceReference": "https://mytower.app/help/perks",
+      "sourceVersion": "MyTower.App TestAccount snapshot at commit 45c4992d5e696796e239b744304cb8472d8afba2; file blob 57bf1c2b7861efbb618a41a9a9b81625f58c4a1f; page publication date and game version not stated.",
+      "sdkPackage": null,
+      "sdkVersion": null,
+      "publicationDate": null,
+      "retrievedAt": "2026-12-08",
+      "evidence": "MyTower Help, Bans and First Perk Choice: banned perks are never offered or placed by First Perk Choice; bans shrink their pool; slots skip banned/maxed perks; one perk can fill multiple slots up to its maximum copies.",
+      "limitations": [
+        "MyTower.app is an independent fan-made reference, not developer-official; this claim records its page statement, not independently verified game behavior.",
+        "The page publication date and applicable game version are not stated in the inspected snapshot.",
+        "The source snapshot is MyTower.App/Files/Perks.md on TestAccount; later page revisions are not inferred.",
+        "The page does not provide a version-matched run trace for the interaction rules."
+      ]
+    }
+  ],
+  "relatedClaims": [
+    "CLM-D13-SDK-CAT-038",
+    "CLM-D13-SDK-CAT-042",
+    "CLM-D13-SDK-CAT-045",
+    "CLM-D13-SDK-CAT-048"
+  ],
+  "relationships": [],
+  "limitations": [
+    "Created from an explicitly reviewed external source evidence envelope.",
+    "Verification is scoped to the source and applicable version recorded here; later versions are not inferred.",
+    "MyTower.app is an independent fan-made reference, not developer-official; this claim records its page statement, not independently verified game behavior.",
+    "The page publication date and applicable game version are not stated in the inspected snapshot.",
+    "The source snapshot is MyTower.App/Files/Perks.md on TestAccount; later page revisions are not inferred.",
+    "The page does not provide a version-matched run trace for the interaction rules."
+  ],
+  "sourceRecord": {
+    "sourceEvidenceEnvelope": {
+      "formatVersion": 1,
+      "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+      "source": {
+        "sourceType": "COMMUNITY",
+        "sourceName": "MyTower.app Help — Perks",
+        "sourceReference": "https://mytower.app/help/perks",
+        "sourceVersion": "MyTower.App TestAccount snapshot at commit 45c4992d5e696796e239b744304cb8472d8afba2; file blob 57bf1c2b7861efbb618a41a9a9b81625f58c4a1f; page publication date and game version not stated.",
+        "publicationDate": null,
+        "retrievedAt": "2026-12-08",
+        "evidence": "MyTower Help, Bans and First Perk Choice: banned perks are never offered or placed by First Perk Choice; bans shrink their pool; slots skip banned/maxed perks; one perk can fill multiple slots up to its maximum copies.",
+        "limitations": [
+          "MyTower.app is an independent fan-made reference, not developer-official; this claim records its page statement, not independently verified game behavior.",
+          "The page publication date and applicable game version are not stated in the inspected snapshot.",
+          "The source snapshot is MyTower.App/Files/Perks.md on TestAccount; later page revisions are not inferred.",
+          "The page does not provide a version-matched run trace for the interaction rules."
+        ]
+      }
+    },
+    "reviewDecision": {
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-08",
+      "note": "NEW_CANDIDATE — distinct ban-pool and First Perk Choice interactions not separately captured by existing catalog records.",
+      "canonical": {
+        "claimId": "CLM-D13-MYTOWER-BANS-FIRST-CHOICE-INTERACTION-001",
+        "domain": "perks",
+        "subject": "perk.bans.firstPerkChoiceInteraction (MyTower Help source report)",
+        "claim": "The MyTower.app Perks Help page reports that banned perks are never offered and cannot be placed by First Perk Choice; banning a perk also shrinks its group so remaining perks in that group occur more often. A First Perk Choice slot is skipped when its perk is banned or already at maximum quantity, and the same perk may fill multiple slots up to its copy limit.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "MyTower Help, Bans and First Perk Choice: banned perks are never offered or placed by First Perk Choice; bans shrink their pool; slots skip banned/maxed perks; one perk can fill multiple slots up to its maximum copies.",
+        "relatedClaims": [
+          "CLM-D13-SDK-CAT-038",
+          "CLM-D13-SDK-CAT-042",
+          "CLM-D13-SDK-CAT-045",
+          "CLM-D13-SDK-CAT-048"
+        ],
+        "relationships": [],
+        "limitations": [
+          "MyTower.app is an independent fan-made reference, not developer-official; this claim records its page statement, not independently verified game behavior.",
+          "The page publication date and applicable game version are not stated in the inspected snapshot.",
+          "The source snapshot is MyTower.App/Files/Perks.md on TestAccount; later page revisions are not inferred.",
+          "The page does not provide a version-matched run trace for the interaction rules."
+        ]
+      }
+    }
+  }
+}

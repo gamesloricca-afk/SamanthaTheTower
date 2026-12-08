@@ -1,0 +1,90 @@
+{
+  "claimId": "CLM-D13-MYTOWER-DEFENSE-PERCENT-OFFER-CAP-001",
+  "domain": "perks",
+  "subject": "perk.defensePercent.offerCap (MyTower Help source report)",
+  "claim": "The MyTower.app Perks Help page reports that Defense Percent is no longer offered when total Defense Percent reaches 98% or more, counting all sources together: workshop, labs, cards, relics, and copies already held.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-12-08",
+  "provenance": [
+    {
+      "sourceType": "COMMUNITY",
+      "sourceName": "MyTower.app Help — Perks",
+      "sourceReference": "https://mytower.app/help/perks",
+      "sourceVersion": "MyTower.App TestAccount snapshot at commit 45c4992d5e696796e239b744304cb8472d8afba2; file blob 57bf1c2b7861efbb618a41a9a9b81625f58c4a1f; page publication date and game version not stated.",
+      "sdkPackage": null,
+      "sdkVersion": null,
+      "publicationDate": null,
+      "retrievedAt": "2026-12-08",
+      "evidence": "MyTower Help, Offers and Perk effects: Defense Percent is excluded when total Defense Percent from workshop, labs, cards, relics and held copies is at least 98%.",
+      "limitations": [
+        "MyTower.app is an independent fan-made reference, not developer-official; this claim records its page statement, not independently verified game behavior.",
+        "The page publication date and applicable game version are not stated in the inspected snapshot.",
+        "The source snapshot is MyTower.App/Files/Perks.md on TestAccount; later page revisions are not inferred.",
+        "The page does not provide an independent runtime capture at the 98% threshold."
+      ]
+    }
+  ],
+  "relatedClaims": [
+    "CLM-D13-SDK-CAT-010",
+    "CLM-D13-SDK-029"
+  ],
+  "relationships": [],
+  "limitations": [
+    "Created from an explicitly reviewed external source evidence envelope.",
+    "Verification is scoped to the source and applicable version recorded here; later versions are not inferred.",
+    "MyTower.app is an independent fan-made reference, not developer-official; this claim records its page statement, not independently verified game behavior.",
+    "The page publication date and applicable game version are not stated in the inspected snapshot.",
+    "The source snapshot is MyTower.App/Files/Perks.md on TestAccount; later page revisions are not inferred.",
+    "The page does not provide an independent runtime capture at the 98% threshold."
+  ],
+  "sourceRecord": {
+    "sourceEvidenceEnvelope": {
+      "formatVersion": 1,
+      "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+      "source": {
+        "sourceType": "COMMUNITY",
+        "sourceName": "MyTower.app Help — Perks",
+        "sourceReference": "https://mytower.app/help/perks",
+        "sourceVersion": "MyTower.App TestAccount snapshot at commit 45c4992d5e696796e239b744304cb8472d8afba2; file blob 57bf1c2b7861efbb618a41a9a9b81625f58c4a1f; page publication date and game version not stated.",
+        "publicationDate": null,
+        "retrievedAt": "2026-12-08",
+        "evidence": "MyTower Help, Offers and Perk effects: Defense Percent is excluded when total Defense Percent from workshop, labs, cards, relics and held copies is at least 98%.",
+        "limitations": [
+          "MyTower.app is an independent fan-made reference, not developer-official; this claim records its page statement, not independently verified game behavior.",
+          "The page publication date and applicable game version are not stated in the inspected snapshot.",
+          "The source snapshot is MyTower.App/Files/Perks.md on TestAccount; later page revisions are not inferred.",
+          "The page does not provide an independent runtime capture at the 98% threshold."
+        ]
+      }
+    },
+    "reviewDecision": {
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-08",
+      "note": "NEW_CANDIDATE — source-specific Defense Percent offer gate and all-source aggregation.",
+      "canonical": {
+        "claimId": "CLM-D13-MYTOWER-DEFENSE-PERCENT-OFFER-CAP-001",
+        "domain": "perks",
+        "subject": "perk.defensePercent.offerCap (MyTower Help source report)",
+        "claim": "The MyTower.app Perks Help page reports that Defense Percent is no longer offered when total Defense Percent reaches 98% or more, counting all sources together: workshop, labs, cards, relics, and copies already held.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "MyTower Help, Offers and Perk effects: Defense Percent is excluded when total Defense Percent from workshop, labs, cards, relics and held copies is at least 98%.",
+        "relatedClaims": [
+          "CLM-D13-SDK-CAT-010",
+          "CLM-D13-SDK-029"
+        ],
+        "relationships": [],
+        "limitations": [
+          "MyTower.app is an independent fan-made reference, not developer-official; this claim records its page statement, not independently verified game behavior.",
+          "The page publication date and applicable game version are not stated in the inspected snapshot.",
+          "The source snapshot is MyTower.App/Files/Perks.md on TestAccount; later page revisions are not inferred.",
+          "The page does not provide an independent runtime capture at the 98% threshold."
+        ]
+      }
+    }
+  }
+}
