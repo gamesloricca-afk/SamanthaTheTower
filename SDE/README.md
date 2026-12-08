@@ -77,4 +77,4 @@ The regression deliberately does **not** promote the current Tower Hub / TheTowe
 
 The SJI adapter's current account context also preserves `reservedCoins` as missing because the pinned SDK player-data catalog does not define that field. SDE therefore cannot independently pass a direct coin-affordability check until a separate verified reservation observation is supplied.
 
-**Validation:** 58/58 SDE standalone tests pass on the current CF regression commit. This is a synthetic module-level test, not proof of a complete cross-branch runtime invocation.
+**Validation:** 59/59 SDE tests pass on the current owner-branch commit, including a GitHub Actions cross-branch test that checks out SJI and invokes the actual SJI adapter, farming-economy calculator, SDE account-context projection, and SDE v3 evaluator in one synthetic trace. This validates module-to-module compatibility and abstention behavior, not a player-facing runtime.
