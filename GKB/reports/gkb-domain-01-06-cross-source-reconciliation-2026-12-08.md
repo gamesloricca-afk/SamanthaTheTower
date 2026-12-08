@@ -2,7 +2,7 @@
 
 - **Work ID:** `GKB-DOMAIN-01-06-CROSS-SOURCE-RECONCILIATION-001`
 - **Authorization:** Authorized by project owner on 2026-12-08
-- **Status:** IN PROGRESS — baseline inventory captured; cross-source semantic reconciliation underway
+- **Status:** DOMAIN-LEVEL PASS COMPLETE — documented evidence gaps and follow-up items remain
 - **Report date:** 2026-12-08
 - **Owner branch:** `GKB`
 - **Report location:** `GKB/reports/`
@@ -93,23 +93,19 @@ No canonical GKB claims or source artifacts have been changed.
 
 ## 6. Work currently in progress
 
-- Build a domain-by-domain crosswalk from canonical GKB claim IDs to GRE evidence records and MyTower.App sections.
-- Check whether the cited sources support the same predicate, unit, version, and scope—not merely whether they mention the same subject.
-- Re-open existing conflict and deferred registers for D01–D06 and verify that MyTower/GRE evidence has not been incorrectly treated as conflict resolution.
-- Compare prior integrity and publish reports with current claim inventories, recording stale-snapshot/count differences.
-- Separate coverage gaps from verification gaps. A subject may be documented while its live behavior remains unverified.
+The domain-level cross-source pass is complete and no repository write operation is currently running. The following deeper follow-up reviews remain open and are explicitly not represented as completed:
+- Full individual provenance/semantic review of the 2,340 legacy D01 records.
+- Claim-by-claim source-envelope and conflict-link audit for all new D02–D06 additions (the commit delta and representative records were checked, but not every new JSON claim was individually reopened).
+- Detailed review of every MyTower claim in D04–D06, beyond the source-group inventory and targeted samples.
+- Reconciliation or repair of the malformed D05/D06 integrity-report artifacts, which requires a separate authorized write scope.
 
-## 7. Planned work
+## 7. Planned follow-up work
 
-1. Complete D01 crosswalk: fundamentals, stats, initialization/tracking, game speed and version/context boundaries.
-2. Complete D02 crosswalk: enemy types, enemy status/effects, damage reduction, waves/spawns and the canonical enemy-mechanics reference.
-3. Complete D03 crosswalk: condition catalogue/effects, levels/labs, farm/tournament contexts, Heat/Overheat and Dissonance.
-4. Complete D04 crosswalk: damage pipeline, Tower/Card/Bot/UW interactions, status effects, formulas, and cross-domain claim routing.
-5. Complete D05 crosswalk: all nine UW systems, UW+ declarations/upgrades, unlock/stone tables, and open UW conflicts.
-6. Complete D06 crosswalk: Workshop upgrade catalog, levels/costs/discounts, multi-buy, respec, presets and runtime gaps.
-7. Produce a discrepancy register with severity, affected claim IDs, source references, recommended disposition, and whether owner authorization is needed.
-8. Produce final per-domain status and an overall reconciliation conclusion.
-9. Verify this report and its links against the repository after each material checkpoint.
+1. If the owner wants deeper assurance, authorize a separate D01 legacy-record audit (2,340 records); do not infer that a file-count inventory is a semantic review.
+2. Authorize a separate claim-level provenance/conflict-link review of the 7 D02, 9 D03, 27 D04, 23 D05, and 16 D06 post-snapshot additions.
+3. Review the full D04–D06 MyTower claim sets, prioritizing source-origin differences, formulas/order, UW upgrade-table completeness, and Workshop numeric gaps.
+4. Decide whether to authorize repair/regeneration of the D05/D06 integrity reports and follow-up of the 22 conflict-link warnings.
+5. Any canonical claim, source document, schema, adapter, or workflow change must be proposed separately and approved before implementation.
 
 ## 8. Explicit exclusions and safeguards
 
@@ -314,4 +310,43 @@ This is an evidence-coverage assessment, not a declaration that the domains are 
 | 2026-12-08 | FIRST CROSS-SOURCE PASS | Source-group composition and initial D01–D06 mapping recorded. |
 | 2026-12-08 | DELTA VERIFIED | Commit comparison confirms all D02–D06 post-closure claim additions; no claim files in D01–D06 were modified/removed in the compared interval. |
 | 2026-12-08 | INTEGRITY ARTIFACT REVIEW | Existing integrity reports inspected; D05/D06 contain trailing literal `\\n` and fail strict JSON parsing as stored. |
-| 2026-12-08 | IN PROGRESS | Claim-level lineage, conflict links, and final discrepancy dispositions remain open. |
+| 2026-12-08 | DOMAIN-LEVEL PASS COMPLETE | Six-domain crosswalk, source-boundary findings, commit-level deltas, key conflicts, integrity-report caveats, and follow-up actions recorded. Detailed claim-by-claim legacy/new-claim reviews remain separate follow-ups. |
+
+
+## 19. Closure of the authorized domain-level pass
+
+**Disposition:** `COMPLETED WITH DOCUMENTED OPEN ITEMS`.
+
+The authorized comparison of GKB D01–D06 against the inspected GRE and MyTower.App snapshots is complete at the domain/source-group level. The following are the main results:
+
+- **D01:** GKB contains 2,362 claims, including 2,340 legacy records not individually reopened in the prior D01 checkpoint. GRE offers 53 structural records; MyTower's inspected source-notes folder has no dedicated D01 catalogue. Treat D01's broad legacy population as a priority for any deeper provenance audit.
+- **D02:** The current population is 1,408, with seven post-closure additions verified by commit comparison. MyTower provides useful per-enemy/wave/effect documentation. Fleet Thorns remains an unresolved 85%/90% source disagreement; the official v28.3 patch-note statement is a distinct remaining-health/effectiveness statement and must not be converted into an unsupported resistance percentage.
+- **D03:** The current population is 43, with nine post-closure additions verified by commit comparison. MyTower provides condition explanations and selected indexed data, but the Tournament Heat transcription contains internal row-count and Enemy Speed value discrepancies. Official claims are version-scoped to v28.0.0/v28.3.0.
+- **D04:** The current population is 99, with 27 MyTower additions after the earlier closure snapshot. MyTower adds substantial player-facing mechanics detail. Owner-provided Tower Stats transcriptions are correctly distinguished from independent retrieval; Protector Thorns is explicitly retained as CONFLICTING rather than resolved.
+- **D05:** The current population is 148, with 23 MyTower additions after the earlier completion snapshot. MyTower offers useful UW behavior and calculation-order references, but the numeric upgrade-table capture is explicitly incomplete. UW+ row/tier and Golden Combo disagreements remain open.
+- **D06:** The current population is 28, with 16 MyTower additions after the earlier progress snapshot. The 48 base Workshop and 18 Enhancement route crosswalk is broad, but the latest direct MyTower route audit produced no readable numeric tables. The EHLS 6,000-level control is not evidence by itself of a 6,000-purchase cap.
+
+### What this pass establishes
+
+- The D01–D06 current claim counts are reproducible from the GKB tree at the inspected HEAD.
+- The post-closure file additions for D02–D06 are explained by commit-level deltas; no D01–D06 claim files were modified or removed in that interval.
+- The reviewed source types and version boundaries are distinct and must remain distinct in Samantha answers.
+- Existing closures/completion reports describe earlier ingestion passes; they do not mean all mechanics are live-game verified or all numeric data is complete.
+- Existing integrity reports are historical artifacts; D05/D06 strict JSON parsing currently fails due to trailing literal escaped newline characters.
+
+### What this pass does not establish
+
+- It does not individually re-audit all 2,340 legacy D01 records.
+- It does not individually reopen every one of the 82 post-snapshot D02–D06 claims.
+- It does not establish that GRE metadata declarations are runtime behavior.
+- It does not establish that SDK or MyTower statements are live-game truth.
+- It does not resolve the existing Fleet Thorns, Protector Thorns, Damage Reduction, UW+ tier/row, or Golden Combo conflicts.
+- It does not repair any integrity report or alter any canonical claim.
+
+### Final progress status
+
+| Work state | Items |
+|---|---|
+| **Done** | Authorization, branch snapshot, claim counts, six GRE inventories, MyTower domain mapping, commit-level deltas, representative claim provenance checks, key source conflicts, integrity report syntax check, report verification |
+| **Still open** | Full D01 legacy semantic/provenance audit; exhaustive claim-level review of all D02–D06 additions; detailed complete MyTower claim review; integrity report repair/regeneration |
+| **Next** | Obtain separate owner authorization for whichever deeper review or repository repair is selected. No further files or claims will be changed under this completed domain-level pass. |
