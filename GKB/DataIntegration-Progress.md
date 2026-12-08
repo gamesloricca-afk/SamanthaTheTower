@@ -1135,3 +1135,29 @@ Validated commit `78dbec685790584c4cb82ea5af6fdac9476bf76d`, which includes the 
 - Canonical claim count re-fetched from branch `GKB`: **5,535**. No claim files were changed. Current branches at this check: GKB `78dbec685790584c4cb82ea5af6fdac9476bf76d`; TestAccount `45c4992d5e696796e239b744304cb8472d8afba2`; main `eecda8f5d782496286fc04be671e586ca962ff0f` (untouched).
 
 **Governance outcome:** source identity registration is complete and CI-validated. The remaining potential work is not registry setup; it is a separately bounded, historical evidence review of selected toolkit code/formula assertions against existing Domain 17 claims, with the 2023 snapshot version kept explicit and no assumption of current-game validity.
+
+
+### Historical toolkit formula review — no claim publication — 2026-12-09
+
+Reviewed exact source files at Tower Idle Toolkit commit `fc58d3e493487d7396f199577d2a942bc9c5fd6a`:
+- `src/utils/statFormula.ts`: `getStats(tier, wave, tournament)` computes base Basic-enemy HP and DAMAGE with tier/tournament-dependent power-law-plus-linear terms, wave-step adjustment multipliers, tier adjustments, and final flooring. Its header says the implementation is “more or less copy pasted” from code the author says was sent by the developer, with translation/updates and some changes. The developer-supplied origin is a statement in the toolkit's own comment, not an independently inspectable developer artifact.
+- `src/utils/spawnFormula.ts`: `waveSpawns` predicts average spawns at 5x game speed and 60 fps; its own comment says game speed and device FPS can change the result, and protectors are omitted. `totalSpawns` aggregates wave-spawn estimates across thresholds.
+- `src/utils/damageFormula.ts`: computes Land Mine / Ultimate Weapon damage from displayed damage, damage percent, critical chance/factor, and super-critical values using the source's exact expression.
+- `src/utils/plusFormulas.ts`: defines `goldenComboBonus = (1 + bonus/100)^combo - 1` and `getMineCharge = 1 + bonus * seconds`.
+- `src/utils/formatTime.ts`: general duration-formatting utility, not a game-mechanics claim.
+- The package's Workshop, Perks, and Labs constants/tables were part of the prior source inspection; no new direct game-version mapping or independent runtime validation was found in this review.
+
+### Reconciliation disposition
+- Candidate source-level subjects: enemy base wave-stat model; enemy spawn-rate/composition model; Land Mine/UW damage calculation; Golden Combo bonus formula; Inner Land Mine charge multiplier; duration formatting.
+- **Canonical claim publication: 0.** These functions prove what this historical toolkit snapshot implements, not that the game used those exact formulas in a specified release or still uses them now. The package version `0.21.21-1` follows game-version naming with an extra iteration digit, but no independent game build/release binding or test evidence was established here. The `statFormula.ts` header's developer-origin statement is not a substitute for the original developer source.
+- Reconciliation: the existing Domain 17 SDK claims on critical chance/factor/super-critical values are related inputs/context to the toolkit's damage formula, but are not exact duplicates of the whole function. No source-level assertion was forced into an atomic game-mechanics claim; no unsupported conflict or relationship was created. The exact formula candidates remain **INSUFFICIENT_EVIDENCE for universal GKB publication** pending version-matched official, MyTower, GRE runtime, or independently reproducible evidence.
+- `formatTime.ts` is outside the GKB's universal game-mechanics scope and is not a claim candidate.
+- No D02 or D17 publishing batch was opened; no existing domain was reopened for canonical publication. Keep the toolkit registered for provenance only, and use its files as historical supporting context when corroborating evidence becomes available.
+
+### Final status for this continuation
+- Source registry: 11 identities, with `tower-idle-toolkit` registered and validated.
+- Canonical claim files: 5,535; net new claims from this continuation: 0.
+- No claim IDs, canonical claim files, schemas, adapters, or workflows were changed.
+- Branches checked before this progress update: GKB `da3a4f422947e70eb46a11173325ce96ab7dbe2b`; TestAccount `45c4992d5e696796e239b744304cb8472d8afba2`; main `eecda8f5d782496286fc04be671e586ca962ff0f` (untouched).
+- The three CI workflows for the preceding source-governance commit `da3a4f422947e70eb46a11173325ce96ab7dbe2b` all completed SUCCESS: GKB PR Regression `48184810898`; GKB Origin and SDK Compatibility `48184810944`; GRE Structural Metadata Inventory `48184810846`.
+- The source-registry change is persisted; no historical formula candidate was promoted beyond the evidence supported by the source.
