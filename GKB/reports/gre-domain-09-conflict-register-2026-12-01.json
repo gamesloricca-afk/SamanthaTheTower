@@ -78,7 +78,9 @@
         "CLM-D09-SDK-251",
         "CLM-D09-SDK-252",
         "CLM-D09-SDK-253",
-        "CLM-D09-TOWERLOOP-MERGE-001"
+        "CLM-D09-TOWERLOOP-MERGE-001",
+        "CLM-D09-TOWERHUB-MODULE-MERGE-RARITY-CEILINGS-001",
+        "CLM-D09-TOWERHUB-MODULE-MERGE-MATERIAL-ICONS-001"
       ],
       "stagedClaim": null,
       "subject": "SDK module merge recipes versus community-guide merge cost table",
@@ -95,6 +97,16 @@
           "claimId": "CLM-D09-TOWERLOOP-MERGE-001",
           "source": "TowerLoop — The Tower Modules: Every Unique Effect and Substat; retrieved 2026-12-03",
           "detail": "TowerLoop's current Modules guide exposes all nine merge recipes, matching the pinned SDK MODULE_MERGE_RECIPES rows one-by-one: Rare + 2 same-name Rare -> Rare+; Rare+ + 2 same-type Rare+ -> Epic; Epic + 1 same-name Epic -> Epic+; Epic+ + 2 same-type Epic+ -> Legendary; Legendary + 1 same-name Epic+ -> Legendary+; Legendary+ + 1 same-type Legendary+ -> Mythic (naturally Epic unique base); Mythic + 1 same-type Legendary+ -> Mythic+ (naturally Epic unique base); Mythic+ + 2 same-name Epic+ -> Ancestral (naturally Epic unique base); Ancestral + 1 same-name Epic+ -> one additional Ancestral star (naturally Epic unique base). The existing canonical TowerLoop claim CLM-D09-TOWERLOOP-MERGE-001 persists the disputed Legendary+ -> Mythic row; the full nine-row table was rechecked from the same page on 2026-12-08."
+        },
+        {
+          "claimId": "CLM-D09-TOWERHUB-MODULE-MERGE-RARITY-CEILINGS-001",
+          "source": "Tower Hub Modules page; page last verified 2026-10-28",
+          "detail": "Tower Hub states that Common modules cannot be merged; Rare modules can reach Legendary+; Epic modules can reach Ancestral 5-star; and only Ancestral uses stars. This corroborates rarity ceilings but does not provide cumulative material counts."
+        },
+        {
+          "claimId": "CLM-D09-TOWERHUB-MODULE-MERGE-MATERIAL-ICONS-001",
+          "source": "Tower Hub Modules page; page last verified 2026-10-28",
+          "detail": "Tower Hub describes the merge UI: primary module at left; each item after '+' is a material cost; module icon means same-name module at displayed rarity; wildcard/orb icon means any module of the same type and rarity. It does not publish the full cumulative cost schedule."
         }
       ],
       "evidence": [
@@ -103,9 +115,10 @@
         "The SDK source comments that the Legendary -> Legendary+ row agrees, but the Legendary+ -> Mythic row does not reconcile: the code model wants one Legendary+ module, described by its helper as eight drawn epics, while the guide records four duplicates plus 36 rares.",
         "The source explicitly says not to reconcile by adjusting either side; it calls for a third source. The wiki's Merging Modules section confirms the three rarity ceilings but does not provide total costs.",
         "TowerLoop's merge table independently states that a naturally Epic unique module upgrades from Legendary+ to Mythic using one additional Legendary+ same-type module. Canonical source claim: CLM-D09-TOWERLOOP-MERGE-001; source URL: https://tower-loop.com/the-tower/modules/; retrieved 2026-12-03.",
-        "TowerLoop Modules guide full merge-recipe table, https://tower-loop.com/the-tower/modules/, search-indexed and rechecked 2026-12-08: all nine rows match the pinned SDK code-model recipe structure and fodder restrictions. The table does not publish the six-row cumulative duplicates-plus-rares community cost schedule."
+        "TowerLoop Modules guide full merge-recipe table, https://tower-loop.com/the-tower/modules/, search-indexed and rechecked 2026-12-08: all nine rows match the pinned SDK code-model recipe structure and fodder restrictions. The table does not publish the six-row cumulative duplicates-plus-rares community cost schedule.",
+        "Tower Hub Modules page, https://www.tower-hub.com/wiki/module/modules, search-indexed page last verified 2026-10-28, retrieved 2026-12-08. Canonical source claims CLM-D09-TOWERHUB-MODULE-MERGE-RARITY-CEILINGS-001 and CLM-D09-TOWERHUB-MODULE-MERGE-MATERIAL-ICONS-001 preserve its rarity-ceiling and material-icon statements."
       ],
-      "resolution": "OPEN — preserve three source positions: (1) SDK code model contains nine merge recipes; (2) the separate SDK community-guide table records six cumulative duplicates-plus-rares rows; (3) TowerLoop's full nine-row merge recipe table matches the SDK code-model recipe structure, including one Legendary+ same-type fodder for Legendary+ -> Mythic. TowerLoop does not provide the cumulative material-count schedule needed to reconcile all six community-guide rows against all nine code-model recipes. This additional support does not prove live-game behavior or select a source winner.",
+      "resolution": "OPEN — preserve the SDK code model's nine recipes, the separate SDK community-guide six-row cumulative duplicates-plus-rares schedule, and TowerLoop's nine-row recipe table that matches the SDK code model. Tower Hub adds corroborating rarity ceilings and explains same-name versus wildcard material icons, but it does not publish the cumulative material-count schedule. The remaining mismatch between the SDK community-guide totals and the nine-row code-model recipes is unresolved; no source winner is selected.",
       "canonicalConflictRegister": true,
       "claimLevelConflictMetadata": true,
       "canonicalCodeModelClaims": [
