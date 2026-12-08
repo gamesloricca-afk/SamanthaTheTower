@@ -1121,3 +1121,17 @@ These workflows validate the documentation/intake commit and current pipeline ch
 - No claim-level reconciliation classifications are asserted because no atomic toolkit claims were submitted to the existing duplicate guard or review pipeline.
 - Branches rechecked before this progress update: GKB `2cf0d59aa66ca3b6274bd68452d11d5d5c26ae2a`; TestAccount `45c4992d5e696796e239b744304cb8472d8afba2`; main `eecda8f5d782496286fc04be671e586ca962ff0f` (not modified).
 - Next step: wait for the source-registry CI and source-provenance audit outcome. If they pass, a later separately reviewed historical formula batch may be evaluated against Domain 17 and existing canonical claims; do not infer current-game validity from the 2023 toolkit snapshot.
+
+
+### Source-registry CI and canonical audit outcome — 2026-12-09
+
+Validated commit `78dbec685790584c4cb82ea5af6fdac9476bf76d`, which includes the new source identity and this governance record:
+
+- GKB PR Regression run `48184513357`: **SUCCESS**. Consolidated GKB validation: **49 passed, 0 failed**. The `test:source-provenance-audit` check passed with registry schema valid; report: 11 sources, 9 snapshots, 5,681 provenance records, 3,612 already linked source IDs, 2,069 missing source-ID gaps reported. Source selection/ranking remains disabled; the audit performed no canonical claim mutation and assigned no source IDs.
+- Canonical integrity audit in the same regression run: **PASSED_WITH_WARNINGS**, 0 errors, 7,814 warnings, 5,276 informational findings (13,090 total). Findings include 98 duplicate-subject warnings, 7,602 provenance-completeness warnings, 6 date/version warnings, and 108 conflict-group consistency warnings. These pre-existing/aggregate diagnostics are preserved, not represented as zero and not silently repaired in this source-governance change.
+- GKB Origin and SDK Compatibility run `48184513202`: **SUCCESS**.
+- GRE Structural Metadata Inventory run `48184513088`: **SUCCESS**.
+- No toolkit-specific claims were extracted, staged, reconciled, or published. The source registry addition is not a claim-level verification.
+- Canonical claim count re-fetched from branch `GKB`: **5,535**. No claim files were changed. Current branches at this check: GKB `78dbec685790584c4cb82ea5af6fdac9476bf76d`; TestAccount `45c4992d5e696796e239b744304cb8472d8afba2`; main `eecda8f5d782496286fc04be671e586ca962ff0f` (untouched).
+
+**Governance outcome:** source identity registration is complete and CI-validated. The remaining potential work is not registry setup; it is a separately bounded, historical evidence review of selected toolkit code/formula assertions against existing Domain 17 claims, with the 2023 snapshot version kept explicit and no assumption of current-game validity.
