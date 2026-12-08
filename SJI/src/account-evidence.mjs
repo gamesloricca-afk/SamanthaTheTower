@@ -10,7 +10,7 @@ function getPath(source, path) {
   return { present: true, value };
 }
 
-export function extractMappedFacts(rawAccount, fieldMappings, { saveVersion = null } = {}) {
+export function extractMappedFacts(rawAccount, fieldMappings, { saveVersion = rawAccount?.saveVersion ?? null } = {}) {
   if (!rawAccount || typeof rawAccount !== "object" || Array.isArray(rawAccount)) {
     return { raw: rawAccount ?? null, facts: [], errors: ["account_snapshot_must_be_an_object"] };
   }
@@ -30,27 +30,35 @@ export function extractMappedFacts(rawAccount, fieldMappings, { saveVersion = nu
     }
     seen.add(mapping.field);
 
-    if (mapping.saveVersion && saveVersion && mapping.saveVersion !== saveVersion) {
+    const observed = getPath(rawAccount, mapping.path);
+    const mappingStatus = mapping.provenance?.status;
+    const mappingEligible = typeof mapping.provenance?.ref === "string" &&
+      mapping.provenance.ref.trim().length > 0 &&
+      ["verified", "supported"].includes(mappingStatus);
+    const versionMatches = typeof saveVersion === "string" && saveVersion.length > 0 &&
+      mapping.saveVersion === saveVersion;
+    if (!mappingEligible || !versionMatches) {
       facts.push({
         field: mapping.field,
         state: "unsupported",
-        value: null,
+        value: observed.present ? observed.value : null,
         unit: mapping.unit ?? null,
         rawPath: mapping.path,
         provenance: mapping.provenance ?? null,
-        reason: "mapping_save_version_does_not_match_snapshot"
+        reason: !mappingEligible
+          ? "field_mapping_requires_registered_eligible_provenance"
+          : "field_mapping_save_version_missing_or_mismatched"
       });
       continue;
     }
 
-    const observed = getPath(rawAccount, mapping.path);
     facts.push({
       field: mapping.field,
       state: !observed.present ? "missing" : observed.value === null ? "null" : "known",
       value: observed.present ? observed.value : null,
       unit: mapping.unit ?? null,
       rawPath: mapping.path,
-      provenance: mapping.provenance ?? null
+      provenance: mapping.provenance
     });
   }
 
@@ -91,7 +99,8 @@ export function reconcileCfDuration({
   totalSeconds,
   declaredLabLevel = null,
   labContributionSeconds = null,
-  labContributionByLevel = null,
+  labContributionMapping = null,
+  saveVersion = null,
   toleranceSeconds = 0.001
 }) {
   const validBase = Number.isFinite(baseSeconds) && baseSeconds >= 0;
@@ -115,9 +124,15 @@ export function reconcileCfDuration({
 
   let mappedContribution = null;
   let mappingAvailable = false;
-  if (declaredLabLevel !== null && labContributionByLevel &&
-      Object.hasOwn(labContributionByLevel, String(declaredLabLevel))) {
-    mappedContribution = labContributionByLevel[String(declaredLabLevel)];
+  const mappingEligible = typeof labContributionMapping?.provenance?.ref === "string" &&
+    labContributionMapping.provenance.ref.trim().length > 0 &&
+    ["verified", "supported"].includes(labContributionMapping.provenance.status) &&
+    typeof saveVersion === "string" && saveVersion.length > 0 &&
+    labContributionMapping.applicableGameVersion === saveVersion;
+  const levelMap = labContributionMapping?.byLevel;
+  if (mappingEligible && declaredLabLevel !== null && levelMap &&
+      Object.hasOwn(levelMap, String(declaredLabLevel))) {
+    mappedContribution = levelMap[String(declaredLabLevel)];
     mappingAvailable = Number.isFinite(mappedContribution) && mappedContribution >= 0;
   }
 
@@ -141,6 +156,8 @@ export function reconcileCfDuration({
     derivedLabContributionSeconds: derived,
     declaredLabLevel,
     mappedLabContributionSeconds: mappingAvailable ? mappedContribution : null,
+    labMappingProvenance: mappingEligible ? labContributionMapping.provenance : null,
+    labMappingVersion: mappingEligible ? labContributionMapping.applicableGameVersion : null,
     labLevelMappingStatus,
     arithmeticConsistent: durationConsistent,
     note: labLevelMappingStatus === "unresolved"
