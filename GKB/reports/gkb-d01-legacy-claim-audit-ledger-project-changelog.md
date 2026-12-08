@@ -202,3 +202,15 @@
 - Re-fetched canonical JSON records 1581 and 1640; endpoint blob SHAs match the CSV ledger and both remain EXTERNAL-UNVERIFIED with the expected source reference.
 - No CSV or canonical claim JSON change was needed. Cash Bonus cap divergence (current Tower Hub 600 / 7x versus Fandom 400 / 5x) remains open for Owner review.
 - Manual semantic-review pending count remains 382.
+
+
+## 2026-12-09 — Final continuation review, claims 1641–2340
+
+- Closed the remaining review of the 2,340-claim legacy population by reviewing the final 700 ledger rows.
+- Recalculated 260 Cash Bonus and 150 Free Upgrades multiplier claims; all 410 matched the 1.00x unlock base plus 0.01x-per-level formula.
+- Compared 290 Coin Bonus per-level costs and cumulative totals (levels 11–300) against TheTowerSDK `enhancement-costs.json` at pinned commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`; all matched using integer arithmetic.
+- Re-fetched 12 canonical JSON endpoint records (1641, 1700, 1701, 1760, 1801, 1820, 1821, 2000, 2001, 2051, 2061, 2340); their blob SHAs matched the existing CSV ledger. This does not claim all 700 JSON records were individually re-fetched.
+- Confirmed the 700 rows were already STRUCTURAL_REVIEWED and retained EXTERNAL-UNVERIFIED status. No CSV or canonical claim JSON edits were needed.
+- Clarified Cash Bonus source drift: current Tower Hub Cash, Utility, and v29.0.5 overview pages state 600 / 7x; Fandom and TowerStats retain 400 / 5x. Some canonical limitation text's attribution of 400 / 5x to an older Tower Hub Utility page is stale and remains for Owner review.
+- Final CSV count remains 2,340 claims, IDs 0001–2340. Manual semantic-review queue remains 382 PENDING_MANUAL; existing source-drift, source-scope, snapshot, duplicate-owner, and missing-sourceRecord items remain open.
+- No canonical claim was promoted or modified. No new branch, folder, or report file was created; only the four existing GKB report documents were updated.
