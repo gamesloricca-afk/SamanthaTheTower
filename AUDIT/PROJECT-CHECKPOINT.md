@@ -1546,7 +1546,7 @@ Next gate: authorized official-export sample + explicit reservation evidence + v
 
 ### GKB head reconciliation at checkpoint closure
 
-GKB advanced after code validation from `57a701bf033b2415392667cbcad79c7e48f5ffd1` to current HEAD `d0a7e3b9bdf1d5987508ac4fc81153320f434a98` through two documentation-only commits (Tournament reward changelog and review-progress ledger). GKB current HEAD subsequently advanced to `a104b86c2568eb31917de1e1107fade19bab7f19` with a CSV-only currency/Event evidence-review ledger update; CF claims and adapter code are unchanged. Latest checked workflow status on the preceding docs-only head was two SUCCESS and PR Regression cancelled; the complete three-workflow SUCCESS set remains on code head `57a701b`.
+GKB advanced after code validation from `57a701bf033b2415392667cbcad79c7e48f5ffd1` to current HEAD `d0a7e3b9bdf1d5987508ac4fc81153320f434a98` through two documentation-only commits (Tournament reward changelog and review-progress ledger). GKB subsequently advanced to current HEAD `5f20bef08de8cff7156eebfdfc73c62e98827ad8` with a CSV-only Cash Bonus source-review ledger update; CF claims and adapter code are unchanged. Latest checked workflow status on the preceding docs-only head was two SUCCESS and PR Regression cancelled; the complete three-workflow SUCCESS set remains on code head `57a701b`.
 
 
 ## Checkpoint — 2026-12-09 — TowerSDK duration parity
