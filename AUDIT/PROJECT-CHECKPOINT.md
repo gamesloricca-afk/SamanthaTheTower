@@ -1546,4 +1546,4 @@ Next gate: authorized official-export sample + explicit reservation evidence + v
 
 ### GKB head reconciliation at checkpoint closure
 
-GKB advanced after code validation from `57a701bf033b2415392667cbcad79c7e48f5ffd1` to `cc58fe0b48da2ec5e0ce499de3a47a4be7b05fa4` via a changelog-only Tournament reward review entry. The three SUCCESS workflows were on `57a701b`; latest-head CI was still in progress / one run cancelled when checked. No CF cost claim or adapter code changed in that intervening commit.
+GKB advanced after code validation from `57a701bf033b2415392667cbcad79c7e48f5ffd1` to current HEAD `d0a7e3b9bdf1d5987508ac4fc81153320f434a98` through two documentation-only commits (Tournament reward changelog and review-progress ledger). The three SUCCESS workflows were on `57a701b`; a completed rerun on current HEAD was not confirmed. No CF cost claim or adapter code changed in those commits.
