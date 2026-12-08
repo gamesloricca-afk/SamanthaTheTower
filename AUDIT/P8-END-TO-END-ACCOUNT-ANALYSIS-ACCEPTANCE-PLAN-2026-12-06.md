@@ -326,7 +326,7 @@ The new SJI and SDE tests are synthetic module-level regressions. They establish
 | SOP enforcement | DOCUMENTED | v1.8 addendum records adapter and source-eligibility stop conditions |
 | Live ChatGPT + GitHub runtime | NOT TESTED | No live export or supported runtime bridge was available in this acceptance pass |
 
-SJI tests: 10/10 PASS (run 48121195919). SDE tests: 58/58 PASS (run 48121286774).
+SJI tests: 10/10 PASS (run 48122102048). SDE tests: 58/58 PASS (run 48121508172).
 
 ### Acceptance disposition
 
