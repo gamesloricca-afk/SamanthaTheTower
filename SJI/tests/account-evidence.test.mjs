@@ -4,11 +4,11 @@ import { extractMappedFacts, reconcileDeclaredValue, reconcileCfDuration } from 
 import { calculateFarmingEconomy } from "../src/farming-economy.mjs";
 
 test("mapped extraction preserves zero, null, missing, and original unknown fields", () => {
-  const raw = { coins: 0, reservedCoins: null, extraFutureField: { keep: true } };
+  const raw = { saveVersion:"v1", coins: 0, reservedCoins: null, extraFutureField: { keep: true } };
   const result = extractMappedFacts(raw, [
-    {field:"coins",path:"coins",unit:"Coins"},
-    {field:"reservedCoins",path:"reservedCoins",unit:"Coins"},
-    {field:"gems",path:"gems",unit:"Gems"}
+    {field:"coins",path:"coins",unit:"Coins",saveVersion:"v1",provenance:{ref:"GKB:field-map:coins",status:"supported"}},
+    {field:"reservedCoins",path:"reservedCoins",unit:"Coins",saveVersion:"v1",provenance:{ref:"GKB:field-map:reserved",status:"supported"}},
+    {field:"gems",path:"gems",unit:"Gems",saveVersion:"v1",provenance:{ref:"GKB:field-map:gems",status:"supported"}}
   ]);
   assert.deepEqual(result.facts.map(x=>x.state),["known","null","missing"]);
   assert.equal(result.facts[0].value,0);
@@ -35,11 +35,14 @@ test("CF base 5 and total 18 derives 13 seconds without misreading Lab level 14"
 });
 
 test("CF Lab level mapping can reconcile or expose a real mismatch", () => {
+  const mapping = {provenance:{ref:"GKB:claim:cf-duration-level-values",status:"supported"},applicableGameVersion:"v29.0"};
   const consistent = reconcileCfDuration({
-    baseSeconds:5,totalSeconds:18,declaredLabLevel:13,labContributionByLevel:{"13":13}
+    baseSeconds:5,totalSeconds:18,declaredLabLevel:13,saveVersion:"v29.0",
+    labContributionMapping:{...mapping,byLevel:{"13":13}}
   });
   const mismatch = reconcileCfDuration({
-    baseSeconds:5,totalSeconds:18,declaredLabLevel:14,labContributionByLevel:{"14":14}
+    baseSeconds:5,totalSeconds:18,declaredLabLevel:14,saveVersion:"v29.0",
+    labContributionMapping:{...mapping,byLevel:{"14":14}}
   });
   assert.equal(consistent.status,"consistent");
   assert.equal(mismatch.status,"conflicting");
