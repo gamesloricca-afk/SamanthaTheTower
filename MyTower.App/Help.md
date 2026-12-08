@@ -485,13 +485,13 @@ The user supplied the following exact MyTower Help URLs for this copy task. Each
 |---|---|---|---|
 | Help index | https://mytower.app/help | Direct page reader inaccessible; no rendered article list returned | NOT COPIED; catalogue remains unknown |
 | Ultimate Weapons | https://mytower.app/help/ultimate-weapons | Indexed article text available; existing notes rechecked against it | Existing notes retained; recheck complete |
-| Perks | https://mytower.app/help/perks | Direct page reader inaccessible; exact route known from user | NOT COPIED; content not available |
+| Perks | https://mytower.app/help/perks | Live reader inaccessible; owner-provided article text supplied in conversation | Detailed structured summary captured in Help.md; not a direct live-page capture |
 | Enemies and Waves | https://mytower.app/help/enemies-and-waves | Live reader inaccessible; owner-provided article text received 2026-12-08 | Detailed structured summary captured below; not a direct live-page capture |
 | Tower Stats | https://mytower.app/help/tower-stats | Live reader inaccessible; owner-provided article text received 2026-12-08 | Detailed structured summary captured below; not a direct live-page capture |
 | Builds | https://mytower.app/help/builds | Direct page reader inaccessible; exact route known from user | NOT COPIED; content not available |
-| Glossary | https://mytower.app/help/glossary | Direct page reader inaccessible; exact route known from user | NOT COPIED; content not available |
+| Glossary | https://mytower.app/help/glossary | Live reader inaccessible; owner-provided glossary text supplied in conversation | Structured glossary captured in Help.md; not a direct live-page capture |
 
-No article contents, headings, definitions, or mechanics have been inferred for inaccessible pages. The five identified child routes are now tracked explicitly so they are not lost as generic “unknown Help pages.” The public reader's failure is an access limitation, not evidence that the pages are empty or absent. These URLs are user-supplied source references; only Ultimate Weapons has readable article content in this inspection pass.
+No content has been inferred for pages without supplied text. The Help index and Builds article remain without readable or owner-supplied content. Ultimate Weapons has indexed article text; Perks, Enemies and Waves, Tower Stats and Glossary have owner-provided text summarized in this file. The public reader's failure is an access limitation, not evidence that the pages are empty or absent. These URLs are source references; the owner-provided summaries are not direct live-page captures.
 
 **Next action:** obtain readable rendered content for remaining gaps such as Builds and the Help index. Enemies and Waves and Tower Stats owner-provided article text has since been summarized in the sections below; neither summary is a direct live-page capture. Preserve MyTower's attribution/linkback and keep all statements classified as third-party documentation unless independently verified.
 
