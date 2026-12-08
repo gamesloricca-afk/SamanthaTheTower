@@ -4,7 +4,7 @@
 - Date: 2026-12-09
 - Branch: GKB
 - Status: STRUCTURAL AND PROVENANCE REVIEW COMPLETE — 2,340 / 2,340
-- Semantic/owner follow-up: OPEN
+- Semantic/owner follow-up: OPEN — 945 manual reviews pending
 - Location: Existing `GKB/reports/` only
 - Canonical claim write boundary: Read-only
 
@@ -15,6 +15,7 @@
 - Separated 22 files from the `CLM-D01-GF` and `CLM-D01-SDK-GF` namespaces; they are not canonical D01 duplicates.
 - Completed structural review of all 2,340 canonical records.
 - Completed provenance-field presence review for all 2,340 records.
+- Completed current-source text comparison for claims 0013–0052 (40 records): Gameplay 0013–0034, Game Speed 0035–0042, Tiers 0043–0046 and 0051, Milestones 0047–0050.
 - Rebuilt the CSV ledger with one populated row per canonical claim, including SHA-1 Git blob identifiers and exact paths.
 - Recalculated 1,040 formula-derived enhancement multipliers; all matched the stated formula.
 - Cross-checked 10 Tower Hub Coin Bonus cost rows for levels 1–10.
@@ -38,13 +39,19 @@
 
 ## Open follow-up
 
-- 419 Milestones claims carry an older 2026-07-29 evidence snapshot; current page last-verified date is 2026-11-19.
-- 984 claims remain in manual semantic review.
+- 415 Milestones claims remain in the snapshot-revalidation queue; claims 0047–0050 were revalidated against the current page (last verified 2026-11-19).
+- 945 claims remain in manual semantic review.
 - Owner disposition is required for exact duplicate candidate IDs 0230/0231.
 - Owner disposition is required for same-subject, different-source-scope IDs 0026/0061.
 - Four records (0367–0370) lack a `sourceRecord` review envelope.
 - Ten cost claims have a Fandom secondary reference that could not be revalidated; their primary pinned SDK values were checked.
 - Claim 0046 should be reviewed for scope completeness because the current Tiers page describes the 300-wave threshold through Tier 24, while the claim states Tier 16–21.
+
+## Latest semantic-review qualifications
+
+- Claim 0026's text matches the Gameplay source, but its shared subject with 0061 remains a source-scope owner-review item.
+- Claim 0046 is supported for the narrower Tier 16–21 range; current Tiers documentation describes Tier 16–24.
+- All 40 reviewed claims remain `EXTERNAL-UNVERIFIED`; this review establishes source-text correspondence, not official game truth.
 
 ## Safeguards
 
