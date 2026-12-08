@@ -3,7 +3,7 @@
   "formatVersion": 1,
   "domain": "modules",
   "domainLabel": "09 — Modules",
-  "reviewedAt": "2026-12-01",
+  "reviewedAt": "2026-12-08",
   "status": "CLOSED_WITH_DOCUMENTED_OPEN_CONFLICTS_AND_CATALOG_RECONCILIATION_GAPS",
   "inspection": {
     "canonicalBranch": "GKB",
@@ -14,27 +14,38 @@
     "sdkVersion": "0.14.1",
     "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
     "canonicalModuleClaimFilesBefore": 108,
-    "canonicalModuleClaimFilesAfter": 264,
-    "canonicalCommitAtFinalD09Publication": "d23f8e6e1fc429b1e85fa46e34675102a08b2f04"
+    "canonicalModuleClaimFilesAfter": 328,
+    "canonicalCommitAtFinalD09Publication": "b082e96d4c1c44f66d1ec1716dae568677addae7",
+    "canonicalModuleClaimFilesAtPriorClosure": 264,
+    "canonicalCommitAtClosureReview": "5325bcd9a43a8b10ed58470e0b89f7e80d9c3655",
+    "currentSourceHeads": {
+      "testAccount": "e363ec2140384c580921d303db2f68f4a062b103",
+      "main": "eecda8f5d782496286fc04be671e586ca962ff0f",
+      "sdkMain": "9a95672578fa064d71ddd54fad2ce5027a310b3a"
+    }
   },
   "sources": [
     "GRE Domain 09 source snapshot and audit evidence at TestAccount d1918c66c4a2d88656800515ef648124816680ec",
     "TheTowerSDK 0.14.1 knowledge graph and module source files at commit 9a95672578fa064d71ddd54fad2ce5027a310b3a",
     "Pinned SDK module templates at src/data/modules/templates.ts",
-    "Pinned SDK merge model at src/data/modules/merge.ts and tests/data/module-merge.test.ts"
+    "Pinned SDK merge model at src/data/modules/merge.ts and tests/data/module-merge.test.ts",
+    "MyTower.App/Help.md, Modules.md, and TowerHub.md at TestAccount e363ec2140384c580921d303db2f68f4a062b103",
+    "Towerstats unique-effects and substats pages, updated 2026-11-19; source-specific canonical claims retain raw rarity values and provenance.",
+    "Tower Hub Sub-Module Effects page https://www.tower-hub.com/wiki/module/sub-module-effects; retrieved 2026-12-08, search-indexed verification date 2026-10-28 and open-page extract date 2026-07-29.",
+    "Tower Hub Modules page https://www.tower-hub.com/wiki/module/modules; page last verified 2026-10-28; module slot thresholds and merge UI semantics.",
+    "Tower Hub Module Labs page https://www.tower-hub.com/wiki/module/module-labs; page last verified 2026-11-01; unmerge behavior source statement.",
+    "TowerLoop merge recipe table; source-specific claim CLM-D09-TOWERLOOP-MERGE-001."
   ],
   "reconciliation": {
     "gre": {
       "staged": 10,
-      "published": 9,
-      "deferred": 1,
+      "published": 10,
+      "deferred": 0,
       "rejected": 0,
       "claimIdsPublished": [
-        "CLM-D09-GRE-001 through CLM-D09-GRE-009"
+        "CLM-D09-GRE-001 through CLM-D09-GRE-010"
       ],
-      "deferredClaimIds": [
-        "CLM-D09-GRE-010"
-      ]
+      "deferredClaimIds": []
     },
     "sdkGraph": {
       "totalAssertions": 310,
@@ -46,10 +57,80 @@
       "mergeModelAssertionsDeferred": 0,
       "exactRepeatedAssertionRejected": 1
     },
-    "dispositionsTotal": 310
+    "dispositionsTotal": 310,
+    "towerstatsUniqueEffects": {
+      "towerstatsRows": 27,
+      "semanticallyAligned": 25,
+      "openSourceDifferences": 2,
+      "scopeOmissions": 1,
+      "notCoveredByTowerstats": [
+        "Tactical Barrage"
+      ],
+      "sdkBaseEffectFieldsReviewed": 6,
+      "openConflictIds": [
+        "CNF-D09-ORBITAL-AUGMENT-DAMAGE-BASIS",
+        "CNF-D09-GALAXY-COMPRESSOR-POISON-SWAMP-EXCLUSION"
+      ]
+    },
+    "towerstatsSubstats": {
+      "towerstatsRows": 73,
+      "sdkValueDefinitions": 73,
+      "matchedRows": 73,
+      "labelAliasUsed": [
+        "Poison Swamp: Cooldown → Poison Swamp - Chance (SDK chart; SDK save/effect registry labels the slot Cooldown)"
+      ],
+      "rowsWithNumericDifferences": 17,
+      "rowsWithAvailabilityDifferences": 2,
+      "rowsWithUnitRepresentationDifferences": 11,
+      "rowsWithFormattingDifferences": 33,
+      "rowsByFamily": {
+        "CANNON": 17,
+        "ARMOR": 17,
+        "GENERATOR": 13,
+        "CORE": 26
+      },
+      "note": "Row-level categories are non-mutually-exclusive. Numeric differences include some cross-unit/scale representations and are not all directly comparable without a unit contract."
+    },
+    "sdkSubstatIdentifiers": {
+      "greFieldsIncludingNone": 75,
+      "greNoneSentinel": {
+        "identifier": "None",
+        "decodedValueCandidate": 0
+      },
+      "greNonNoneIdentifiers": 74,
+      "sdkEnumRows": 74,
+      "exactIdentifierNameMatches": 74,
+      "exactDecodedCandidateToSdkValueMatches": 74,
+      "sdkMainChartRows": 72,
+      "sdkSeparateMissingFromChartRows": 1,
+      "sdkTotalValueDefinitions": 73,
+      "mainChartExactLabelMatches": 71,
+      "chartLabelDiscrepancies": 1,
+      "separateMissingFromChart": 1,
+      "enumOnlyWithoutValueDefinition": 1
+    },
+    "towerHubCoverage": {
+      "substatRowsDeclared": 73,
+      "rowsVisible": 40,
+      "rowsUnexposed": 33,
+      "spotlightQuantity": "enum-only; no SDK value definition",
+      "deathWaveQuantity": "SDK data-only definition outside the main display chart"
+    },
+    "uniqueCatalogSourceHistory": {
+      "pinnedSdkVersion": "0.14.1",
+      "pinnedSdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+      "currentSdkMainHead": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
+      "currentMainMatchesPinnedCommit": true,
+      "canonicalCatalogSourceRevision": "main",
+      "canonicalCatalogSourceVersion": null,
+      "canonicalCatalogRetrievedAt": null,
+      "historicalRetrievalCommitProven": false,
+      "historicalRetrievalDateProven": false,
+      "disposition": "Preserve sourceRevision/sourceVersion/retrievedAt as currently recorded; the current main head matches the pinned SDK but does not prove which commit was fetched during the original catalog import."
+    }
   },
   "newKnowledge": {
-    "newCanonicalClaims": 156,
+    "newCanonicalClaims": 220,
     "sdkClaimIds": [
       "CLM-D09-SDK-099 through CLM-D09-SDK-253"
     ],
@@ -74,14 +155,33 @@
       "sdkCommit": "9a95672578fa064d71ddd54fad2ce5027a310b3a"
     },
     "greClaimIds": [
-      "CLM-D09-GRE-009"
+      "CLM-D09-GRE-001 through CLM-D09-GRE-010"
     ],
     "canonicalModuleComposition": {
+      "total": 328,
       "sdkClaims": 253,
-      "greClaims": 9,
+      "greClaims": 10,
+      "myTowerClaims": 48,
+      "towerstatsClaims": 10,
+      "towerHubClaims": 4,
+      "towerLoopClaims": 1,
       "legacyRecords": 2,
-      "totalFiles": 264
-    }
+      "totalFiles": 328
+    },
+    "newCanonicalClaimsAtPriorClosure": 156,
+    "additionalClaimsSincePriorClosure": 64,
+    "towerHubClaimIds": [
+      "CLM-D09-TOWERHUB-MODULE-SLOT-LEVELS-001",
+      "CLM-D09-TOWERHUB-MODULE-MERGE-RARITY-CEILINGS-001",
+      "CLM-D09-TOWERHUB-MODULE-MERGE-MATERIAL-ICONS-001",
+      "CLM-D09-TOWERHUB-MODULE-UNMERGE-RESULTS-001"
+    ],
+    "towerstatsUniqueEffectClaimIds": [
+      "CLM-D09-TOWERSTATS-CANNON-UNIQUE-EFFECTS-001",
+      "CLM-D09-TOWERSTATS-ARMOR-UNIQUE-EFFECTS-001",
+      "CLM-D09-TOWERSTATS-GENERATOR-UNIQUE-EFFECTS-001",
+      "CLM-D09-TOWERSTATS-CORE-UNIQUE-EFFECTS-001"
+    ]
   },
   "conflicts": [
     {
@@ -110,7 +210,7 @@
   ],
   "implementation": {
     "branch": "GKB",
-    "canonicalCommitAtLastPublisherWrite": "d23f8e6e1fc429b1e85fa46e34675102a08b2f04",
+    "canonicalCommitAtLastPublisherWrite": "b082e96d4c1c44f66d1ec1716dae568677addae7",
     "publisherBatches": [
       {
         "batch": "unique-catalog-05",
@@ -153,6 +253,38 @@
         "skipped": 8,
         "rejected": 0,
         "run": "https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/46598752716"
+      },
+      {
+        "batch": "d09-towerstats-unique-effects-2026-12-08",
+        "created": 4,
+        "skipped": 0,
+        "rejected": 0,
+        "commit": "ef584203fda317d3b2d659406637551092cbc838",
+        "run": "https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/48093341413"
+      },
+      {
+        "batch": "d09-towerhub-module-slot-levels-2026-12-08",
+        "created": 1,
+        "skipped": 0,
+        "rejected": 0,
+        "commit": "f3a4f517b30093c2633c1942a4bc33677aeb1533",
+        "run": "https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/48098040749"
+      },
+      {
+        "batch": "d09-towerhub-module-merge-semantics-2026-12-08",
+        "created": 2,
+        "skipped": 0,
+        "rejected": 0,
+        "commit": "9b269e4651ef27f6e7afe13c920e86f8187ad7b3",
+        "run": "https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/48098756796"
+      },
+      {
+        "batch": "d09-towerhub-module-unmerge-2026-12-08",
+        "created": 1,
+        "skipped": 0,
+        "rejected": 0,
+        "commit": "b082e96d4c1c44f66d1ec1716dae568677addae7",
+        "run": "https://github.com/gamesloricca-afk/SamanthaTheTower/actions/runs/48099335441"
       }
     ],
     "reportArchives": [
@@ -184,13 +316,79 @@
       "warnings": 7213,
       "info": 4796,
       "note": "The file is large; use its Git blob rather than the contents endpoint when retrieving it."
+    },
+    "finalD09Review": {
+      "reviewedAt": "2026-12-08",
+      "publisherRuns": [
+        {
+          "id": 48093341413,
+          "conclusion": "success",
+          "created": 4,
+          "skipped": 0,
+          "rejected": 0
+        },
+        {
+          "id": 48098040749,
+          "conclusion": "success",
+          "created": 1,
+          "skipped": 0,
+          "rejected": 0
+        },
+        {
+          "id": 48098756796,
+          "conclusion": "success",
+          "created": 2,
+          "skipped": 0,
+          "rejected": 0
+        },
+        {
+          "id": 48099335441,
+          "conclusion": "success",
+          "created": 1,
+          "skipped": 0,
+          "rejected": 0
+        }
+      ],
+      "latestPublisherCommit": "b082e96d4c1c44f66d1ec1716dae568677addae7",
+      "npmRunValidateGkb": "PASSED",
+      "canonicalIntegrityAudit": {
+        "status": "PASSED_WITH_WARNINGS",
+        "errors": 0,
+        "warnings": 7661
+      },
+      "fullTestSuite": {
+        "passed": 49,
+        "failed": 0
+      },
+      "gkbPrRegression": {
+        "run": 48099056257,
+        "conclusion": "success",
+        "headSha": "ad2cf40d0e3f4a92d4c68b8b4d2e1a8f7e0d9f30"
+      },
+      "originSdkCompatibility": {
+        "run": 48099056204,
+        "conclusion": "success",
+        "headSha": "ad2cf40d0e3f4a92d4c68b8b4d2e1a8f7e0d9f30"
+      },
+      "note": "The publisher workflow for the final unmerge claim ran validate:gkb and the full test suite after publication. Later commits only cleared the batch selector and updated reports/progress; no claim or schema content changed."
     }
   },
   "remainingGaps": [
     "CLM-D09-GRE-010 remains deferred because the merge-model discrepancy lacks independent game-side evidence or a third source that reconciles the complete progression costs. The 17 code-model assertions are canonical as EXTERNAL-UNVERIFIED; no source winner is selected.",
-    "GKB/domains/modules-unique.json retains sourceRevision=main, sourceVersion=null and retrievedAt=null. Its 28 identity fields match the pinned SDK; 26/28 rarity-bonus arrays match exactly, Gilded Sniper appears to use a different numeric scale, Multiverse Nexus has an additional Ancestral -10 row absent from the SDK, and 24/28 effect descriptions are paraphrased. These differences are documented in the catalog reconciliation report; no values or provenance were overwritten."
+    "GKB/domains/modules-unique.json retains sourceRevision=main, sourceVersion=null and retrievedAt=null. Its 28 identity fields match the pinned SDK; 26/28 rarity-bonus arrays match exactly, Gilded Sniper appears to use a different numeric scale, Multiverse Nexus has an additional Ancestral -10 row absent from the SDK, and 24/28 effect descriptions are paraphrased. These differences are documented in the catalog reconciliation report; no values or provenance were overwritten.",
+    "CNF-D09-MODULE-SUBEFFECT-SLOT8-LEVEL remains OPEN: SDK code/reference model says 241, SDK community-guide table says 242; Towerstats says 241 and Tower Hub lists 241 among thresholds but does not explicitly number the slot.",
+    "CNF-D09-MODULE-MERGE-MODEL remains OPEN: nine-row SDK code model/TowerLoop table versus six-row SDK community-guide cumulative cost schedule; Tower Hub explains rarity ceilings and material icons but not the full cost schedule.",
+    "CNF-D09-TOWERSTATS-UNIQUE-EFFECT-COVERAGE remains OPEN: Towerstats has 27 rows versus 28 canonical/SDK unique modules; Tactical Barrage is absent from Towerstats.",
+    "CNF-D09-ORBITAL-AUGMENT-DAMAGE-BASIS remains OPEN: SDK/canonical 10% wave-health basis versus Towerstats 15% enemy remaining-health basis with boss/fleet reduction; MyTower glossary provides no numeric value.",
+    "CNF-D09-GALAXY-COMPRESSOR-POISON-SWAMP-EXCLUSION remains OPEN: SDK/canonical says all Ultimate Weapons while Towerstats and MyTower explicitly exclude Poison Swamp.",
+    "Cannon, Armor, and Core Towerstats/SDK substat value, rarity-availability, unit/scale, and label differences remain documented in towerstatsSdkSubstatCrosswalk; no unit conversion or source winner is selected.",
+    "Tower Hub substat page declares 73 rows but only 40 were exposed in retrieved text; 33 remain NOT OBSERVED.",
+    "Spotlight_Quantity exists as a GRE/SDK enum identifier but has no SDK value definition; Death Wave Quantity is data-only outside the main display chart; Poison Swamp label differs between SDK chart and save/effect registry.",
+    "The unique-module catalog's original SDK retrieval commit and retrieval date remain unproven; current main matches the pinned SDK 0.14.1 commit but does not prove historical retrieval.",
+    "Tower Hub Sub-Module Effects page verification date differs between search-indexed text (2026-10-28) and open-page extract (2026-07-29); both observations are retained.",
+    "Tower Hub Module Labs page also reports the Unmerge Module lab unlock at Tier 8 Wave 20 with one level; this is a Research Domain 08 backfill candidate and was not imported into Domain 09."
   ],
-  "nextPriority": "D09 has been reviewed, populated where supported, validated, and its remaining gaps are documented. Proceed to Domain 10 Cards and Masteries. Keep the D09 merge-model and unique-catalog discrepancies open for future independent evidence.",
+  "nextPriority": "Domain 09 is CLOSED_WITH_DOCUMENTED_OPEN_CONFLICTS_AND_CATALOG_RECONCILIATION_GAPS. Proceed to Domain 10 Cards and Masteries. Preserve all eight OPEN source conflicts and the listed source-coverage/provenance gaps; do not silently select winning sources.",
   "catalogReconciliation": {
     "report": "GKB/reports/domain-09-modules-unique-catalog-reconciliation-2026-12-01.json",
     "sdkMainHeadAtReview": "9a95672578fa064d71ddd54fad2ce5027a310b3a",
@@ -205,5 +403,130 @@
     "effectTemplateWordingDifferences": 24,
     "sdkBaseEffectFields": 6,
     "provenanceUpdated": false
+  },
+  "conflictsAtFinalReview": [
+    {
+      "id": "CNF-D09-MODULE-SUBEFFECT-SLOT8-LEVEL",
+      "status": "OPEN",
+      "subject": "Module sub-effect slot 8 unlock level",
+      "canonicalClaims": [
+        "CLM-D09-SDK-001",
+        "CLM-D09-SDK-002",
+        "CLM-D09-TOWERSTATS-SLOT8-001",
+        "CLM-D09-TOWERHUB-MODULE-SLOT-LEVELS-001"
+      ],
+      "resolution": "OPEN — preserve four source positions without selecting a winner: pinned SDK code/reference model states 241; pinned SDK community-guide table states 242; Towerstats states slot 8 is 241 (with its own presentation inconsistency); Tower Hub lists 241 among additional slot unlock thresholds but does not explicitly identify the slot number. No live-game capture or version-matched in-game test resolves the SDK's internal 241/242 difference."
+    },
+    {
+      "id": "CNF-D09-MODULE-MERGE-MODEL",
+      "status": "OPEN",
+      "subject": "SDK module merge recipes versus community-guide merge cost table",
+      "canonicalClaims": [
+        "CLM-D09-GRE-010",
+        "CLM-D09-SDK-237",
+        "CLM-D09-SDK-238",
+        "CLM-D09-SDK-239",
+        "CLM-D09-SDK-240",
+        "CLM-D09-SDK-241",
+        "CLM-D09-SDK-242",
+        "CLM-D09-SDK-243",
+        "CLM-D09-SDK-244",
+        "CLM-D09-SDK-245",
+        "CLM-D09-SDK-246",
+        "CLM-D09-SDK-247",
+        "CLM-D09-SDK-248",
+        "CLM-D09-SDK-249",
+        "CLM-D09-SDK-250",
+        "CLM-D09-SDK-251",
+        "CLM-D09-SDK-252",
+        "CLM-D09-SDK-253",
+        "CLM-D09-TOWERLOOP-MERGE-001",
+        "CLM-D09-TOWERHUB-MODULE-MERGE-RARITY-CEILINGS-001",
+        "CLM-D09-TOWERHUB-MODULE-MERGE-MATERIAL-ICONS-001"
+      ],
+      "resolution": "OPEN — preserve the SDK code model's nine recipes, the separate SDK community-guide six-row cumulative duplicates-plus-rares schedule, and TowerLoop's nine-row recipe table that matches the SDK code model. Tower Hub adds corroborating rarity ceilings and explains same-name versus wildcard material icons, but it does not publish the cumulative material-count schedule. The remaining mismatch between the SDK community-guide totals and the nine-row code-model recipes is unresolved; no source winner is selected."
+    },
+    {
+      "id": "CNF-D09-TOWERSTATS-UNIQUE-EFFECT-COUNT",
+      "status": "OPEN",
+      "subject": "Unique module effect catalogue count and Tactical Barrage coverage",
+      "canonicalClaims": [
+        "CLM-D09-TOWERSTATS-UNIQUE-CATALOG-COVERAGE-001"
+      ],
+      "resolution": "OPEN — preserve Towerstats' 27 (7/7/7/6) count and omission separately from the pinned SDK and canonical 28-entry (7/7/7/7) catalogs. The Towerstats page omission does not prove Tactical Barrage is unavailable or absent in-game. The canonical catalog's original source provenance remains unknown. No source winner or game-availability conclusion is selected."
+    },
+    {
+      "id": "CNF-D09-ORBITAL-AUGMENT-DAMAGE-BASIS",
+      "status": "OPEN",
+      "subject": "Orbital Augment Electron damage basis",
+      "canonicalClaims": [
+        "CLM-D09-TOWERSTATS-ARMOR-UNIQUE-EFFECTS-001",
+        "CLM-D09-MYTOWER-MODULE-ORBITAL-AUGMENT-GLOSSARY-001"
+      ],
+      "resolution": "OPEN — preserve the SDK/canonical 10%-of-wave-health representation separately from Towerstats' 15%-of-enemy-remaining-health representation and the MyTower glossary's less-specific remaining-health description. No source winner or live-game formula is selected."
+    },
+    {
+      "id": "CNF-D09-GALAXY-COMPRESSOR-POISON-SWAMP-EXCLUSION",
+      "status": "OPEN",
+      "subject": "Galaxy Compressor Ultimate Weapon cooldown scope",
+      "canonicalClaims": [
+        "CLM-D09-TOWERSTATS-GENERATOR-UNIQUE-EFFECTS-001",
+        "CLM-D09-MYTOWER-MODULE-GALAXY-COMPRESSOR-HELP-001",
+        "CLM-D09-MYTOWER-GALAXY-COMPRESSOR-HELP-001"
+      ],
+      "resolution": "OPEN — two community-source positions explicitly exclude Poison Swamp, while the pinned SDK template and canonical effectTemplate say all Ultimate Weapons. Preserve the differing scope and MyTower's additional The Dome statement; no source winner or runtime behavior is selected."
+    },
+    {
+      "id": "CNF-D09-SUBSTATS-CANNON-CROSS-SOURCE",
+      "status": "OPEN",
+      "subject": "Cannon substat values and availability across community tables and SDK",
+      "canonicalClaims": [
+        "CLM-D09-TOWERSTATS-CANNON-SUBSTATS-001",
+        "CLM-D09-GRE-006"
+      ],
+      "resolution": "OPEN — preserve each community-table and SDK value/availability position. Damage/Meter is also a unit/scale representation issue and must not be normalized without a source-backed conversion contract. No source winner is selected."
+    },
+    {
+      "id": "CNF-D09-SUBSTATS-ARMOR-CROSS-SOURCE",
+      "status": "OPEN",
+      "subject": "Armor substat values and unit representations across community tables and SDK",
+      "canonicalClaims": [
+        "CLM-D09-TOWERSTATS-ARMOR-SUBSTATS-001",
+        "CLM-D09-GRE-006"
+      ],
+      "resolution": "OPEN — Wall Rebuild Mythic is a direct value discrepancy (-80s versus -60s). Percentage versus x-multiplier fields and the '+-3' formatting remain source representation issues, not auto-normalized conflicts. No source winner is selected."
+    },
+    {
+      "id": "CNF-D09-SUBSTATS-CORE-CROSS-SOURCE",
+      "status": "OPEN",
+      "subject": "Core substat values, labels, and rarity availability across community tables and SDK",
+      "canonicalClaims": [
+        "CLM-D09-TOWERSTATS-CORE-SUBSTATS-001",
+        "CLM-D09-GRE-006"
+      ],
+      "resolution": "OPEN — preserve each community and SDK row, label, rarity position, and raw value. The separate identifier layer is now reconciled: all 74 non-None GRE SubstatsCluster identifiers match the 74 pinned SDK MODULE_SUBSTATS_CLUSTER names and values one-to-one (the GRE count of 75 includes None=0). This does not resolve the value-catalog differences. The SDK display catalog labels the Poison Swamp slot 'Chance' while its effect/save registry labels it 'Cooldown'; Death Wave - Quantity is maintained separately from the published chart; Spotlight Quantity has an enum identifier but no value definition in substats.ts. Numeric and availability differences remain OPEN; no source winner is selected."
+    }
+  ],
+  "closureRefresh": {
+    "reviewedAt": "2026-12-08",
+    "status": "CLOSED_WITH_DOCUMENTED_OPEN_CONFLICTS_AND_CATALOG_RECONCILIATION_GAPS",
+    "canonicalBranch": "GKB",
+    "canonicalHeadAtReview": "5325bcd9a43a8b10ed58470e0b89f7e80d9c3655",
+    "moduleClaimCounts": {
+      "total": 328,
+      "sdkClaims": 253,
+      "greClaims": 10,
+      "myTowerClaims": 48,
+      "towerstatsClaims": 10,
+      "towerHubClaims": 4,
+      "towerLoopClaims": 1,
+      "legacyRecords": 2
+    },
+    "additionalCanonicalClaimsSincePriorClosure": 64,
+    "newTowerHubClaims": 4,
+    "newTowerstatsUniqueEffectClaims": 4,
+    "openConflictCount": 8,
+    "activeDomainAfterClosure": "cards-and-masteries",
+    "nextDomainNumber": 10
   }
 }
