@@ -102,4 +102,4 @@ The SDK's player-data catalog defines `coins` and `versionNumber`, but does not 
 
 The adapter pins SDK 0.14.1 at commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`. The SDK's built-in CPH is a mean of the three best runs; SJI does not use that peak metric as the sustained farming baseline. It calculates median/mean/dispersion from all eligible classified farming runs.
 
-**Acceptance:** synthetic adapter regression checks exact raw-key mapping, list-capacity truncation, Tournament exclusion, unclassified-run exclusion, and missing reservation behavior. It does not establish that a live player export has been attached or executed in the ChatGPT runtime.
+buildDecisionAccountContext returns the SDE v3 account facts together with the evidence registry needed to resolve their provenance. **Acceptance:** synthetic adapter regression checks exact raw-key mapping, list-capacity truncation, Tournament exclusion, unclassified-run exclusion, missing reservation behavior, and the SDE context projection. It does not establish that a live player export has been attached or executed in the ChatGPT runtime.
