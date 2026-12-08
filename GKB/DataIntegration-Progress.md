@@ -593,3 +593,15 @@
 - **Preflight:** GKB HEAD before these writes: `820a633495e687ac3b2d0fa9780221a7f62d9cde`; TestAccount HEAD: `e363ec2140384c580921d303db2f68f4a062b103`; main HEAD: `eecda8f5d782496286fc04be671e586ca962ff0f` (not modified); SDK main and pinned 0.14.1 remain `9a95672578fa064d71ddd54fad2ce5027a310b3a`. Unique-catalog source-history reconciliation remains as documented in continuation 14; original retrieval commit/date are still not proven.
 - **Validation:** GKB PR Regression and Origin/SDK Compatibility workflows are triggered by the conflict-register update. Their final results are pending at this progress write; do not claim validation success until the exact latest-head runs complete.
 - **Domain status:** Domain 09 remains IN PROGRESS — NOT CLOSED. Remaining gaps: numeric/availability/unit conflicts in Cannon/Armor/Core; Tower Hub's 33 unexposed rows; Spotlight Quantity's enum-only/no-value-definition status; source-provenance retrieval timestamp/commit gap; OPEN slot-8, merge, unique-effect coverage, Orbital Augment, and Galaxy Compressor conflicts. Do not advance to Domain 10.
+
+
+## Domain 09 — Modules — 2026-12-08 continuation 17 — validation results
+
+- **Validated commit:** `b52325587d9b0abcc7df1412d0966e69ac37d33a` (the full Towerstats substat crosswalk and progress record).
+- **GKB PR Regression:** run `48097188592` — SUCCESS. The consolidated `npm run validate:gkb` step passed; canonical integrity/duplicate-subject audit passed; origin compatibility, TypeScript origin parsing, source-origin mapping, SDK schema inspection, and actual SDK knowledge-graph validation all passed.
+- **Origin and SDK Compatibility:** run `48097188919` — SUCCESS. All steps passed, including SDK import-manifest checks, unique-module comparison and schema tests, source-comparison validation, canonical claim schema, SDK data catalog crosswalk, and SDK knowledge-graph validation.
+- **GRE Structural Metadata Inventory:** run `48097188587` — SUCCESS.
+- **Validation scope:** these are repository-level CI checks; they do not independently validate Towerstats or SDK values as live-game behavior and do not resolve the eight OPEN source conflicts.
+- **Persistence/counts:** branch `GKB`; overall canonical claims 5,440; Modules claims 324; net new claims 0. No claim files or schemas were changed by the substat comparison.
+- **Next action:** continue resolving Domain 09 evidence gaps. Do not advance to Domain 10 until remaining source gaps and conflicts have been reviewed and the domain is explicitly closed.
+- **Progress-only commit note:** this validation record is appended after the validated commit; the new progress-only commit will trigger the same CI workflows again. The result above is tied to the exact validated SHA, not pre-claimed for a later commit.
