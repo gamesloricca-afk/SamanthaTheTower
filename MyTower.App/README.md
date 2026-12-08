@@ -618,3 +618,17 @@ The Owner has declared the remaining 211 P1–P3 MyTower route checks complete a
 [Help.md](Help.md#tower-stats--detailed-owner-provided-help-summary--2026-12-08) expands the earlier condensed Tower Stats notes with attack/defense formulas, targeting, crits, range, DPM, projectiles, Rend, orbs, mines, thorns, knockback, shockwave, frame rate, health, mitigation order, Defense %, wall, lifesteal, packages, life savers and eHP/eRec. [Data.md](Data.md#enemies-and-waves--help-reference-update--2026-12-08) indexes both.
 
 Provenance: both article texts were supplied by the repository owner on 2026-12-08; live pages were not independently retrieved. USER-PROVIDED / EXTERNAL-UNVERIFIED; no game version is inferred. Protector Thorns and Damage Taken order remain unresolved source-specific reports. No canonical GKB publication is implied.
+
+## Enemy mechanics — cross-category index
+
+The new [Enemies and Mechanics](Files/Enemies-Mechanics.md) reference consolidates all 13 enemy types and 30 interaction mechanics into one per-enemy matrix with baseline and enemy-specific Ultimate-condition notes.
+
+| Category | Mechanics | Category reference |
+|---|---|---|
+| Tower | Tower shots, Knockback, Rend Armor, Thorns, Shockwave push, Land Mines | [Tower stats](Files/Tower-Stats.md) |
+| Cards | Orbs, Death Ray, Nuke, Plasma Cannon, Energy Net, Land Mine Stun, Slow Aura | [Cards](Files/Cards.md) |
+| Ultimate Weapons | Chain Lightning, Smart Missiles, Death Wave, Chrono Field, Inner Land Mines, Inner Mine Stun, Poison Swamp, Swamp Stun, Black Hole, The Dome | [Ultimate Weapons](UltimateWeapons.md) |
+| Bots | Flame Bot, Thunder Bot stun, Thunder Bot slow, Amplify Bot | [Bots](Files/Bots.md) |
+| Guardian | Guardian Attack, Guardian Ally, Guardian Bounty | [Unified enemy mechanics](Files/Enemies-Mechanics.md#guardian) |
+
+**Indexing rule:** category files provide the category context; Files/Enemies-Mechanics.md is the canonical source for per-enemy ✓ / ◐ / ✕ statuses and enemy-Ultimate exceptions. The • symbol is only a source detail marker. Golden Tower, Golden Bot, Bot Bot, chips, and module effects are outside the supplied 30-mechanic matrix and must not be assigned matrix statuses.
