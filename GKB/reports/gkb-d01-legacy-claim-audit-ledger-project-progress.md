@@ -16,16 +16,21 @@
 | Game Speed / Currency / Shards / Cash / Milestones / Tournaments source-text checks (0053–0100; 48) | COMPLETE WITH EXCEPTIONS |
 | Milestones / Copper tournament source checks (0485–0520; 36) | COMPLETE |
 | Silver / Gold / Platinum / Champion / Legend tournament reward checks (0521–0620; 100) | COMPLETE |
+| Legend / Daily Missions reward checks (0621–0680; 60) | COMPLETE |
 | Tower Hub Coin Bonus level 1–10 cost transcription (10) | COMPLETE |
 | Formula-derived enhancement multiplier recalculation (1,040) | COMPLETE |
 | SDK Coin Bonus costs and cumulative totals, levels 11–300 (290) | COMPLETE |
-| Manual semantic review | OPEN — 762 pending; 224 additional claims source-text checked or qualified |
+| Manual semantic review | OPEN — 702 pending; 284 additional claims source-text checked or qualified |
 | Milestones evidence snapshot revalidation | OPEN — 384 flagged; claims 0047–0050, 0076–0090, and 0485–0500 revalidated |
 | Exact duplicate owner disposition (0230/0231) | OPEN |
 | Same-subject source-scope disposition (0026/0061) | OPEN |
 | Missing sourceRecord envelope follow-up (0367–0370) | OPEN — 4 records |
 | Fandom secondary corroboration revalidation | OPEN — 10 references |
 | Claim 0046 scope completeness review | OPEN |
+
+## Latest review block — 0621–0680
+
+Sixty claims were checked against the current Tower Hub Tournaments and Daily Missions pages. The remaining Legend reward rows, all weekly mission reward milestones, and per-mission rewards for Tiers 1–8 match the current tables.
 
 ## Latest review block — 0521–0620
 
