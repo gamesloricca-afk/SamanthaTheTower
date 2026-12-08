@@ -1,0 +1,104 @@
+{
+  "claimId": "CLM-D11-MYTOWER-ECHOING-SHOT-INTERACTIONS-001",
+  "domain": "bots",
+  "subject": "bot.AmplifyBot.EchoingShot.repeatedUWEvents.mytower-help-2026-12-08",
+  "claim": "MyTower Help reports that Amplify Bot+'s Echoing Shot repeats Death Wave tags and Smart Missile and Inner Land Mine hits on enemies inside its aura. For Chain Lightning, MyTower states that without Light Speed Shots, each hit rolls separately and Echoing Shot repeats count as additional hits; with Light Speed Shots, hits on the same enemy in one frame are grouped into one roll, with at most one cast per enemy per frame, while the cast carries the grouped hit damage.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "USER-PROVIDED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-12-08",
+  "provenance": [
+    {
+      "sourceType": "COMMUNITY",
+      "sourceName": "MyTower.app",
+      "sourceReference": "https://mytower.app/help/ultimate-weapons",
+      "sourceVersion": "Ultimate Weapons Help page retrieved 2026-12-08; applicable game version not stated.",
+      "sdkPackage": null,
+      "sdkVersion": null,
+      "publicationDate": null,
+      "retrievedAt": "2026-12-08",
+      "evidence": "MyTower Help — Ultimate Weapons page, retrieved 2026-12-08: the Death Wave section states that Amplify Bot's Echoing Shot (Bot+) repeats each Death Wave tag on enemies in its aura; the Black Hole section states that Echoing Shot repeats Smart Missile and Inner Land Mine hits on enemies in its aura. The Chain Lightning section states that without Light Speed Shots, each hit rolls separately and bounce hits plus Echoing Shot repeats count as additional hits; with Light Speed Shots, hits on the same enemy in one frame are grouped into one roll with at most one cast for that enemy in that frame, while the cast carries the grouped hit damage. The local TestAccount Help.md transcription at the pinned source commit independently preserves the Chain Lightning hit-handling distinction.",
+      "limitations": [
+        "MyTower.app is an independent fan-made community reference, not developer-official; the source requests visible credit/linkback and its reuse license has not been assessed.",
+        "The page does not state an applicable game release version; the claim preserves MyTower's source statement and is not independent live-game verification.",
+        "The repeated-hit/tag behavior is scoped to enemies inside Amplify Bot's aura; this claim does not infer effects on Ultimate Weapons or enemies outside that aura.",
+        "The Chain Lightning roll distinction is conditional on Light Speed Shots: per-hit rolls without the lab versus one grouped roll per enemy per frame with the lab."
+      ]
+    }
+  ],
+  "relatedClaims": [
+    "CLM-D11-SDK-014",
+    "CLM-D11-SDK-016",
+    "CLM-D11-SDK-017",
+    "CLM-D05-MYTOWER-CHAIN-LIGHTNING-KILL-TRIGGER-001",
+    "CLM-D05-MYTOWER-SMART-MISSILE-CAP-001",
+    "CLM-D05-MYTOWER-DEATH-WAVE-OVERLAP-001"
+  ],
+  "relationships": [],
+  "limitations": [
+    "Created from an explicitly reviewed external source evidence envelope.",
+    "Verification is scoped to the source and applicable version recorded here; later versions are not inferred.",
+    "MyTower.app is an independent fan-made community reference, not developer-official; the source requests visible credit/linkback and its reuse license has not been assessed.",
+    "The page does not state an applicable game release version; the claim preserves MyTower's source statement and is not independent live-game verification.",
+    "The repeated-hit/tag behavior is scoped to enemies inside Amplify Bot's aura; this claim does not infer effects on Ultimate Weapons or enemies outside that aura.",
+    "The Chain Lightning roll distinction is conditional on Light Speed Shots: per-hit rolls without the lab versus one grouped roll per enemy per frame with the lab."
+  ],
+  "sourceRecord": {
+    "sourceEvidenceEnvelope": {
+      "formatVersion": 1,
+      "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+      "source": {
+        "sourceType": "COMMUNITY",
+        "sourceId": "mytower-app",
+        "sourceName": "MyTower.app",
+        "sourceReference": "https://mytower.app/help/ultimate-weapons",
+        "sourceVersion": "Ultimate Weapons Help page retrieved 2026-12-08; applicable game version not stated.",
+        "publicationDate": null,
+        "retrievedAt": "2026-12-08",
+        "repository": "gamesloricca-afk/SamanthaTheTower",
+        "branch": "TestAccount",
+        "commit": "45c4992d5e696796e239b744304cb8472d8afba2",
+        "sourceFile": "MyTower.App/Help.md",
+        "sourceBlobSha": "89e951460ffbaa628633924de0a33d5799bb735d",
+        "evidence": "MyTower Help — Ultimate Weapons page, retrieved 2026-12-08: the Death Wave section states that Amplify Bot's Echoing Shot (Bot+) repeats each Death Wave tag on enemies in its aura; the Black Hole section states that Echoing Shot repeats Smart Missile and Inner Land Mine hits on enemies in its aura. The Chain Lightning section states that without Light Speed Shots, each hit rolls separately and bounce hits plus Echoing Shot repeats count as additional hits; with Light Speed Shots, hits on the same enemy in one frame are grouped into one roll with at most one cast for that enemy in that frame, while the cast carries the grouped hit damage. The local TestAccount Help.md transcription at the pinned source commit independently preserves the Chain Lightning hit-handling distinction.",
+        "limitations": [
+          "MyTower.app is an independent fan-made community reference, not developer-official; the source requests visible credit/linkback and its reuse license has not been assessed.",
+          "The page does not state an applicable game release version; the claim preserves MyTower's source statement and is not independent live-game verification.",
+          "The repeated-hit/tag behavior is scoped to enemies inside Amplify Bot's aura; this claim does not infer effects on Ultimate Weapons or enemies outside that aura.",
+          "The Chain Lightning roll distinction is conditional on Light Speed Shots: per-hit rolls without the lab versus one grouped roll per enemy per frame with the lab."
+        ]
+      }
+    },
+    "reviewDecision": {
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-08",
+      "note": "NEW_CANDIDATE — this is a Bot+ effect statement not present in the existing D05 MyTower UW claims. Preserve the source's aura boundary and Light Speed Shots conditional; do not infer beyond the listed repeats.",
+      "canonical": {
+        "claimId": "CLM-D11-MYTOWER-ECHOING-SHOT-INTERACTIONS-001",
+        "domain": "bots",
+        "subject": "bot.AmplifyBot.EchoingShot.repeatedUWEvents.mytower-help-2026-12-08",
+        "claim": "MyTower Help reports that Amplify Bot+'s Echoing Shot repeats Death Wave tags and Smart Missile and Inner Land Mine hits on enemies inside its aura. For Chain Lightning, MyTower states that without Light Speed Shots, each hit rolls separately and Echoing Shot repeats count as additional hits; with Light Speed Shots, hits on the same enemy in one frame are grouped into one roll, with at most one cast per enemy per frame, while the cast carries the grouped hit damage.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "USER-PROVIDED",
+        "applicableGameVersion": null,
+        "evidence": "MyTower Help — Ultimate Weapons page, retrieved 2026-12-08: the Death Wave section states that Amplify Bot's Echoing Shot (Bot+) repeats each Death Wave tag on enemies in its aura; the Black Hole section states that Echoing Shot repeats Smart Missile and Inner Land Mine hits on enemies in its aura. The Chain Lightning section states that without Light Speed Shots, each hit rolls separately and bounce hits plus Echoing Shot repeats count as additional hits; with Light Speed Shots, hits on the same enemy in one frame are grouped into one roll with at most one cast for that enemy in that frame, while the cast carries the grouped hit damage. The local TestAccount Help.md transcription at the pinned source commit independently preserves the Chain Lightning hit-handling distinction.",
+        "relatedClaims": [
+          "CLM-D11-SDK-014",
+          "CLM-D11-SDK-016",
+          "CLM-D11-SDK-017",
+          "CLM-D05-MYTOWER-CHAIN-LIGHTNING-KILL-TRIGGER-001",
+          "CLM-D05-MYTOWER-SMART-MISSILE-CAP-001",
+          "CLM-D05-MYTOWER-DEATH-WAVE-OVERLAP-001"
+        ],
+        "relationships": [],
+        "limitations": [
+          "MyTower.app is an independent fan-made community reference, not developer-official; the source requests visible credit/linkback and its reuse license has not been assessed.",
+          "The page does not state an applicable game release version; the claim preserves MyTower's source statement and is not independent live-game verification.",
+          "The repeated-hit/tag behavior is scoped to enemies inside Amplify Bot's aura; this claim does not infer effects on Ultimate Weapons or enemies outside that aura.",
+          "The Chain Lightning roll distinction is conditional on Light Speed Shots: per-hit rolls without the lab versus one grouped roll per enemy per frame with the lab."
+        ]
+      }
+    }
+  }
+}
