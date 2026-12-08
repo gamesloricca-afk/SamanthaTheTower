@@ -72,3 +72,13 @@
 ## Safeguards
 
 No canonical claim JSON was changed. No missing metadata was inferred or backfilled. No claim was promoted from `EXTERNAL-UNVERIFIED`. No new branch or folder was created.
+
+
+## Additional source review — 2026-12-09 — Coin Bonus multipliers 1001–1100
+
+- Compared claims 1001–1100 with the current Tower Hub Coins Per Kill Bonus page.
+- All 100 values (levels 11–110) match the page's x1 unlock plus 0.01x-per-level rule; the 60 claims 1041–1100 cover levels 51–110.
+- The page reports Last verified 2026-11-01; it was retrieved during this review on 2026-12-09.
+- CSV semantic dispositions were already FORMULA_RECALC_VERIFIED; the 1041 and 1100 canonical blob SHAs were re-fetched and matched the ledger. No CSV or canonical claim JSON change was required.
+- No applicable game version was inferred. All canonical verification statuses remain EXTERNAL-UNVERIFIED.
+- Manual semantic-review pending count remains 382; this batch was already represented among the formula-derived checks and does not reduce that queue.
