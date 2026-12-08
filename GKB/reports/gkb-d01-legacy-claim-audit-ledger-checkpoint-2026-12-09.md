@@ -143,3 +143,13 @@ No canonical claim JSON was changed. No missing metadata was inferred or backfil
 - All 60 CSV rows were already FORMULA_RECALC_VERIFIED / STRUCTURAL_REVIEWED. Canonical endpoint blob SHAs for claims 1401 and 1460 match.
 - No CSV or canonical claim JSON change was needed. The Cash Bonus cap/source-scope divergence recorded in the preceding review remains open; this batch asserts only levels 101–160.
 - All claims remain EXTERNAL-UNVERIFIED.
+
+
+## Additional source review — 2026-12-09 — Cash Bonus multipliers 1461–1520
+
+- Compared claims 1461–1520 (levels 161–220) with the current Tower Hub Cash page.
+- Recalculated all 60 values using x1 on unlock plus 0.01x per level; all matched.
+- Source page reports Last verified 2026-11-01; retrieval date was 2026-12-09.
+- All 60 CSV rows were already FORMULA_RECALC_VERIFIED / STRUCTURAL_REVIEWED. Canonical endpoint blob SHAs for claims 1461 and 1520 match.
+- No CSV or canonical claim JSON change was needed. The Cash Bonus cap/source-scope divergence recorded earlier remains open; this batch asserts only levels 161–220.
+- All claims remain EXTERNAL-UNVERIFIED.
