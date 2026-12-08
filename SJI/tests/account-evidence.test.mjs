@@ -192,3 +192,19 @@ test("official export adapter does not assume an unclassified run is farming", (
   assert.equal(economy.historical.sampleCount,0);
   assert.equal(economy.historical.excludedRuns[0].reason,"run_type_missing_or_unclassified");
 });
+
+test("official export adapter follows pinned SDK duration normalization for milliseconds and TimeSpan ticks", () => {
+  const adapted = adaptTheTowerSdkOfficialExport({
+    versionNumber:39,
+    battleHistory:[
+      {isTournament:false,coinsEarned:100,realTime:180000},
+      {isTournament:false,coinsEarned:100,realTime:3600},
+      {isTournament:false,coinsEarned:100,realTime:{typeName:"System.TimeSpan",value__:"90000000000"}},
+      {isTournament:false,coinsEarned:100,realTime:{__type:"BigInt",__value:"36000000000"}},
+      {isTournament:false,coinsEarned:100,realTime:{totalSeconds:7200}}
+    ]
+  },{snapshotRef:"SJI:fixture:duration-units"});
+  assert.equal(adapted.status,"adapted");
+  assert.deepEqual(adapted.history.map(run=>run.realTimeSeconds),[180,3600,9000,3600,7200]);
+  assert.ok(adapted.sourceUrls.some(url=>url.endsWith("/src/save/battle/duration.ts")));
+});
