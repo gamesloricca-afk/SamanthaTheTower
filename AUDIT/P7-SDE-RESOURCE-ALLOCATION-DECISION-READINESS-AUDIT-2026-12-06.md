@@ -374,3 +374,64 @@ Run these at unit, contract, and end-to-end levels. Record runtime version, exac
 SDE has a useful decision-evaluation foundation, but the inspected implementation does not prove that SAVE, SPEND NOW, or PARTIAL SAVE is evaluated against the player's actual economic capacity. SJI's inspected protocol also explicitly remains unverified as an implementation. The critical work is to establish a validated economic handoff and require SDE to verify affordability and horizon constraints before it can accept a resource-consuming alternative as feasible.
 
 **Status remains NOT READY for economic resource-allocation decisions until the economic packet, affordability verification, horizon enforcement, calculation trace, and ECO acceptance tests are implemented and executed.**
+
+
+---
+
+## 14. Follow-up finding — CF/CPH decision must be evidence- and economy-gated
+
+- Follow-up date: 2026-12-08
+- Related acceptance case: `CF-ECON-REGRESSION-001` in P8.
+- Status: AUDIT FINDING / REQUIRED DESIGN CHANGE / NOT IMPLEMENTED OR EXECUTED.
+
+### 14.1 Specific failure mode
+
+The CF/CPH discussion demonstrates that a plausible mechanical recommendation can still be invalid when the account's actual economic state and source values have not been reconstructed first. The failure sequence included premature cost characterization and Duration/Range prioritization before validating BattleHistory, CPH, base-versus-total Duration, Lab-level interpretation, and competing survival alternatives.
+
+Required decision order: Observe → Validate → Reconstruct → Calculate → Evaluate → Compare → Recommend.
+
+### 14.2 SDE must independently verify economic sufficiency
+
+The inspected SDE evaluator and feasibility layer provide useful downstream decision machinery, but caller-supplied `constraintChecks.status = pass` is not proof of affordability. Provenance eligibility proves that a referenced item is available under the evidence policy; it does not prove that the referenced evidence supports the economic claim or that the arithmetic is correct.
+
+For every resource-consuming alternative, SDE must require and verify:
+- Observed balance, timestamp, source, and resource unit.
+- Reserved/committed balance and known obligations.
+- Candidate cost and version-applicable source.
+- Net income rate, measurement window, sample quality, and uncertainty.
+- Shortfall and time/run-to-afford calculation.
+- Applicable saving horizon.
+- Reproducible calculation trace.
+- Explicit unknown/conflict/stale state handling.
+
+A resource-consuming alternative with absent economic checks, an empty hard-constraint list, or only a caller-provided PASS must not be accepted as economically feasible. SDE must distinguish structurally valid evidence from semantically sufficient evidence for the exact claim.
+
+### 14.3 Distinguish the economic quantities
+
+`SpendableBalance = ObservedBalance - ReservedBalance`
+
+`AffordableNow = SpendableBalance >= CandidateCost`
+
+`FarmTimeEquivalent = CandidateCost / NetCPH`
+
+`EconomicPaybackTime = CandidateCost / IncrementalCPH`
+
+These quantities are not interchangeable. Farm-time equivalent estimates the time needed to generate an amount equal to a cost under a defined net income rate. Economic payback estimates recovery through incremental income and is UNKNOWN if incremental income is not evidenced. A generic Coins-per-hour rate does not prove that an upgrade pays for itself.
+
+For CF Labs, Coin affordability and research-slot opportunity cost are separate dimensions. Do not convert Lab time to Coins or label a research as expensive without an explicit, supported comparison.
+
+### 14.4 Required cross-module responsibilities
+
+- SJI: validate and reconstruct account observations, BattleHistory, resource balances, units, timestamps, freshness, contradictions, and CPH evidence.
+- GKB: supply versioned universal upgrade costs, research duration, formulas, and mechanics with provenance. Do not store Player-specific CPH as canonical knowledge.
+- REL: explain conditional relationships among Duration, Cooldown, Range, Damage Reduction, modules, UW, and Battle Conditions. Do not invent survival benefit.
+- SDE: independently validate economic packet completeness, recalculate affordability and time-to-afford, compare alternatives and opportunity costs, and abstain when material inputs are unknown.
+- SOP: block unsupported priority recommendations while permitting clearly bounded partial analysis.
+- AUDIT: retain decision trace and verify regression evidence.
+
+### 14.5 Required acceptance delta
+
+P8 test case `CF-ECON-REGRESSION-001` is the authoritative regression specification for this failure pattern. P7 ECO-01..ECO-20 remain required where applicable. The CF-specific assertions must additionally cover Duration reconstruction, Lab-level conflict handling, farming/Tournament separation, median versus mean, CPH sample quality, independent affordability, Coin versus Lab-slot cost, FarmTimeEquivalent versus EconomicPaybackTime, CF alternative comparison, and UNKNOWN survival benefit.
+
+**Disposition:** P0 cross-module requirement. SDE remains NOT READY for economic resource-allocation decisions until independent affordability verification and its acceptance evidence are implemented and executed. The CF regression plan itself is PROPOSED, not a test result.
+
