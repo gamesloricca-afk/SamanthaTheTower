@@ -70,3 +70,15 @@ The 27 Towerstats effect descriptions have been stored as four source-scoped tab
 A direct reinspection of the exact pinned SDK source block found that Multiverse Nexus does contain an Ancestral rarity bonus of -10. The earlier reconciliation text incorrectly stated that the SDK template stopped at Mythic. The correction is recorded in the JSON report under CORR-D09-MODULES-MVN-ANCESTRAL-001.
 
 Updated result: rarity arrays match for 27/28 modules. Multiverse Nexus is removed from the exception list. Gilded Sniper remains the sole SAME_SUBJECT_REVIEW because the canonical/Towerstats values are percentages (10/20/30/40) while the SDK stores probability fractions (0.1/0.2/0.3/0.4) and multiplies by 100 when rendering. No canonical values were changed.
+
+
+## Towerstats rarity-array crosswalk (2026-12-08)
+
+A row-by-row comparison of all 27 Towerstats unique-effect rarity arrays against the canonical catalog and pinned SDK 0.14.1 is now complete:
+
+- Towerstats ↔ canonical: **27/27 exact array matches**.
+- Towerstats ↔ SDK raw stored values: **26/27 exact matches**.
+- Sole raw representation difference: **Gilded Sniper**. Towerstats and canonical store 10/20/30/40; the SDK stores 0.1/0.2/0.3/0.4 and its description multiplies by 100 when displaying the percentage. This is a documented representation difference; no normalization or canonical overwrite is made.
+- **Multiverse Nexus** 20/10/1/-10 matches across Towerstats, canonical, and pinned SDK.
+
+The remaining unique-catalog questions are the 27-versus-28 page coverage (Tactical Barrage omitted by Towerstats), the original canonical catalog's unpinned source provenance, and the semantic crosswalk of 24 wording variants / six SDK baseEffect fields. These are separate from the rarity-array comparison.
