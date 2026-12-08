@@ -106,3 +106,11 @@
 - Kept claim 0970's v26.0 introduction detail unconfirmed because the current Profile page does not repeat that version history.
 - Reduced manual semantic review pending from 464 to 404 and Milestones snapshot revalidation queue from 384 to 377.
 - No canonical claim JSON was edited or promoted.
+
+
+## 2026-12-09 — Source review block 0981–1000
+
+- Compared 20 claims with current Tower Hub Currency and Cash pages.
+- Matched Tier 21 Elite Cell average / Cells-Kill enhancement statements, Coin Bonus levels 1–10, and enemy base Cash values through wave 40.
+- Reduced manual semantic review pending from 404 to 384.
+- No canonical claim JSON was edited or promoted.
