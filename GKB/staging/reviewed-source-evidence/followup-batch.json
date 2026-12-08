@@ -3804,7 +3804,6 @@
               "domain": "workshop",
               "subject": "workshop.attack.speed.opening.mytower-indexed-2026-12-05",
               "claim": "The MyTower.app indexed Attack Speed Workshop page reports 99 purchasable levels. Its displayed table has level 0 value 1.00 and level 1 value 1.05, with the level-1 purchase costing 30 coins and 5 cash; the captured early rows reach value 1.30 at level 6. The source capture does not establish a complete current live-page table.",
-              "claimType": "OBJECTIVE",
               "verificationStatus": "EXTERNAL-UNVERIFIED",
               "applicableGameVersion": null,
               "evidence": "MyTower.App/Workshop.md lines 43–57 and 570–615; route https://mytower.app/workshop/upgrade/attack/Attack%20Speed.",
@@ -3821,7 +3820,8 @@
                 "Per-level prices are source-visible table values; no universal cost formula, discount formula, or missing level is inferred.",
                 "Page-state remaining balances and player-specific progress are excluded from universal GKB claims.",
                 "All statements remain EXTERNAL-UNVERIFIED pending independent version-matched in-game confirmation."
-              ]
+              ],
+              "classification": "OBJECTIVE"
             }
           }
         },
@@ -3858,7 +3858,6 @@
               "domain": "workshop",
               "subject": "workshop.critical.chance.opening.mytower-indexed-2026-12-05",
               "claim": "The MyTower.app indexed Critical Chance Workshop page reports a maximum of 79 purchases. It displays level 1 value 2 with a purchase cost of 50 coins and 4 cash; the visible levels 1–5 progress to value 6, with level-5 cost 206 coins and 18 cash.",
-              "claimType": "OBJECTIVE",
               "verificationStatus": "EXTERNAL-UNVERIFIED",
               "applicableGameVersion": null,
               "evidence": "MyTower.App/Workshop.md lines 213–224 and 570–615; route https://mytower.app/workshop/upgrade/attack/Critical%20Chance.",
@@ -3875,7 +3874,8 @@
                 "Per-level prices are source-visible table values; no universal cost formula, discount formula, or missing level is inferred.",
                 "Page-state remaining balances and player-specific progress are excluded from universal GKB claims.",
                 "All statements remain EXTERNAL-UNVERIFIED pending independent version-matched in-game confirmation."
-              ]
+              ],
+              "classification": "OBJECTIVE"
             }
           }
         },
@@ -3912,7 +3912,6 @@
               "domain": "workshop",
               "subject": "workshop.health.cap.opening.mytower-indexed-2026-12-05",
               "claim": "The MyTower.app indexed Health Workshop page reports a 6,000-purchase maximum and explicitly states that levels above 6,000 cannot be bought. Its level-1 row displays value 10 and a purchase cost of 30 coins and 10 cash.",
-              "claimType": "OBJECTIVE",
               "verificationStatus": "EXTERNAL-UNVERIFIED",
               "applicableGameVersion": null,
               "evidence": "MyTower.App/Workshop.md lines 59–67 and 570–615; route https://mytower.app/workshop/upgrade/defense/Health.",
@@ -3929,7 +3928,8 @@
                 "Per-level prices are source-visible table values; no universal cost formula, discount formula, or missing level is inferred.",
                 "Page-state remaining balances and player-specific progress are excluded from universal GKB claims.",
                 "All statements remain EXTERNAL-UNVERIFIED pending independent version-matched in-game confirmation."
-              ]
+              ],
+              "classification": "OBJECTIVE"
             }
           }
         },
@@ -3967,7 +3967,6 @@
               "domain": "workshop",
               "subject": "workshop.health.regen.opening.mytower-indexed-2026-12-05",
               "claim": "The MyTower.app indexed Health Regen Workshop page reports a 6,000-purchase maximum and states that levels above 6,000 cannot be bought. The displayed level-1 value is 0.04 and its purchase costs 30 coins and 5 cash; the indexed excerpt exposes levels 0–12.",
-              "claimType": "OBJECTIVE",
               "verificationStatus": "EXTERNAL-UNVERIFIED",
               "applicableGameVersion": null,
               "evidence": "MyTower.App/Workshop.md lines 303–325 and 570–615; route https://mytower.app/workshop/upgrade/defense/Health%20Regen.",
@@ -3985,7 +3984,8 @@
                 "Page-state remaining balances and player-specific progress are excluded from universal GKB claims.",
                 "All statements remain EXTERNAL-UNVERIFIED pending independent version-matched in-game confirmation.",
                 "The MyTower display precision is coarser than the pinned SDK raw decimal for the cited value; do not convert the rounded display into exact underlying precision."
-              ]
+              ],
+              "classification": "OBJECTIVE"
             }
           }
         },
@@ -4023,7 +4023,6 @@
               "domain": "workshop",
               "subject": "workshop.defense.absolute.opening.mytower-indexed-2026-12-05",
               "claim": "The MyTower.app indexed Defense Absolute Workshop page reports a maximum of 5,000 purchases. Its displayed level-1 value is 0.5 at a cost of 50 coins and 3 cash; level 2 is displayed as 1.52 at a cost of 75 coins and 5 cash. The displayed value is rounded: the pinned SDK raw table stores 0.505 for the post-level-1 value.",
-              "claimType": "OBJECTIVE",
               "verificationStatus": "EXTERNAL-UNVERIFIED",
               "applicableGameVersion": null,
               "evidence": "MyTower.App/Workshop.md lines 236–245 and 570–615; route https://mytower.app/workshop/upgrade/defense/Defense%20Absolute.",
@@ -4041,7 +4040,8 @@
                 "Page-state remaining balances and player-specific progress are excluded from universal GKB claims.",
                 "All statements remain EXTERNAL-UNVERIFIED pending independent version-matched in-game confirmation.",
                 "The MyTower display precision is coarser than the pinned SDK raw decimal for the cited value; do not convert the rounded display into exact underlying precision."
-              ]
+              ],
+              "classification": "OBJECTIVE"
             }
           }
         },
@@ -4079,7 +4079,6 @@
               "domain": "workshop",
               "subject": "workshop.lifesteal.opening.mytower-indexed-2026-12-05",
               "claim": "The MyTower.app indexed Lifesteal Workshop page reports a maximum of 80 purchases. Its displayed level-1 value is approximately 0.10 at a cost of 60 coins and 10 cash; level 5 is displayed as 0.48. The displayed value is rounded: the pinned SDK raw table stores 0.09927235544 after level 1.",
-              "claimType": "OBJECTIVE",
               "verificationStatus": "EXTERNAL-UNVERIFIED",
               "applicableGameVersion": null,
               "evidence": "MyTower.App/Workshop.md lines 246–254 and 570–615; route https://mytower.app/workshop/upgrade/defense/Lifesteal.",
@@ -4097,7 +4096,8 @@
                 "Page-state remaining balances and player-specific progress are excluded from universal GKB claims.",
                 "All statements remain EXTERNAL-UNVERIFIED pending independent version-matched in-game confirmation.",
                 "The MyTower display precision is coarser than the pinned SDK raw decimal for the cited value; do not convert the rounded display into exact underlying precision."
-              ]
+              ],
+              "classification": "OBJECTIVE"
             }
           }
         },
@@ -4134,7 +4134,6 @@
               "domain": "workshop",
               "subject": "workshop.thorns.opening.mytower-indexed-2026-12-05",
               "claim": "The MyTower.app indexed Thorns Workshop page reports a maximum of 99 purchases. It displays level 1 value 1 at a cost of 60 coins and 10 cash, and level 5 value 5. The SDK's selected terminal-value claim separately records 99 as the pinned SDK table's terminal value.",
-              "claimType": "OBJECTIVE",
               "verificationStatus": "EXTERNAL-UNVERIFIED",
               "applicableGameVersion": null,
               "evidence": "MyTower.App/Workshop.md lines 255–263 and 570–615; route https://mytower.app/workshop/upgrade/defense/Thorns.",
@@ -4152,7 +4151,8 @@
                 "Per-level prices are source-visible table values; no universal cost formula, discount formula, or missing level is inferred.",
                 "Page-state remaining balances and player-specific progress are excluded from universal GKB claims.",
                 "All statements remain EXTERNAL-UNVERIFIED pending independent version-matched in-game confirmation."
-              ]
+              ],
+              "classification": "OBJECTIVE"
             }
           }
         },
@@ -4189,7 +4189,6 @@
               "domain": "workshop",
               "subject": "workshop.land.mine.damage.opening.mytower-indexed-2026-12-05",
               "claim": "The MyTower.app indexed Land Mine Damage Workshop page reports a maximum of 200 purchases. The displayed base value is 100; level 1 is 110 and costs 500 coins and 25 cash. The visible level-12 value is 220, consistent with the captured +10-per-level display through that checkpoint.",
-              "claimType": "OBJECTIVE",
               "verificationStatus": "EXTERNAL-UNVERIFIED",
               "applicableGameVersion": null,
               "evidence": "MyTower.App/Workshop.md lines 327–350 and 570–615; route https://mytower.app/workshop/upgrade/defense/Land%20Mine%20Damage.",
@@ -4206,7 +4205,8 @@
                 "Per-level prices are source-visible table values; no universal cost formula, discount formula, or missing level is inferred.",
                 "Page-state remaining balances and player-specific progress are excluded from universal GKB claims.",
                 "All statements remain EXTERNAL-UNVERIFIED pending independent version-matched in-game confirmation."
-              ]
+              ],
+              "classification": "OBJECTIVE"
             }
           }
         },
@@ -4243,7 +4243,6 @@
               "domain": "workshop",
               "subject": "workshop.multishot.chance.opening.mytower-indexed-2026-12-05",
               "claim": "The MyTower.app indexed Multishot Chance Workshop page reports a maximum of 99 purchases. Its displayed level-1 value is 0.5 at a cost of 60 coins and 10 cash; the visible level-11 value is 5.5. The excerpt does not contain the full level schedule.",
-              "claimType": "OBJECTIVE",
               "verificationStatus": "EXTERNAL-UNVERIFIED",
               "applicableGameVersion": null,
               "evidence": "MyTower.App/Workshop.md lines 280–302 and 570–615; route https://mytower.app/workshop/upgrade/attack/Multishot%20Chance.",
@@ -4260,7 +4259,8 @@
                 "Per-level prices are source-visible table values; no universal cost formula, discount formula, or missing level is inferred.",
                 "Page-state remaining balances and player-specific progress are excluded from universal GKB claims.",
                 "All statements remain EXTERNAL-UNVERIFIED pending independent version-matched in-game confirmation."
-              ]
+              ],
+              "classification": "OBJECTIVE"
             }
           }
         },
@@ -4297,7 +4297,6 @@
               "domain": "workshop",
               "subject": "workshop.coins.kill.bonus.opening.mytower-indexed-2026-12-05",
               "claim": "The MyTower.app indexed Coins / Kill Bonus Workshop page reports a maximum of 149 purchases. It displays level 0 value 1.00, level 1 value 1.01 at a cost of 50 coins and 10 cash, and level 10 value 1.10. These are selected indexed rows; no cost formula is inferred.",
-              "claimType": "OBJECTIVE",
               "verificationStatus": "EXTERNAL-UNVERIFIED",
               "applicableGameVersion": null,
               "evidence": "MyTower.App/Workshop.md lines 170–187 and 570–615; route https://mytower.app/workshop/upgrade/utility/Coins%20%2F%20Kill%20Bonus.",
@@ -4314,7 +4313,8 @@
                 "Per-level prices are source-visible table values; no universal cost formula, discount formula, or missing level is inferred.",
                 "Page-state remaining balances and player-specific progress are excluded from universal GKB claims.",
                 "All statements remain EXTERNAL-UNVERIFIED pending independent version-matched in-game confirmation."
-              ]
+              ],
+              "classification": "OBJECTIVE"
             }
           }
         },
@@ -4352,7 +4352,6 @@
               "domain": "workshop",
               "subject": "workshop.recovery.amount.opening.mytower-indexed-2026-12-05",
               "claim": "The MyTower.app indexed Recovery Amount Workshop page reports a maximum of 300 purchases. The displayed level-1 value rounds to 0.14 and its purchase costs 1,000 coins and 30 cash; subsequent visible values include 0.15 and 0.16. The pinned SDK raw table stores 0.144 after level 1, so the MyTower display is rounded.",
-              "claimType": "OBJECTIVE",
               "verificationStatus": "EXTERNAL-UNVERIFIED",
               "applicableGameVersion": null,
               "evidence": "MyTower.App/Workshop.md lines 59–67, 140–145, and 570–615; route https://mytower.app/workshop/upgrade/utility/Recovery%20Amount.",
@@ -4370,7 +4369,8 @@
                 "Page-state remaining balances and player-specific progress are excluded from universal GKB claims.",
                 "All statements remain EXTERNAL-UNVERIFIED pending independent version-matched in-game confirmation.",
                 "The MyTower display precision is coarser than the pinned SDK raw decimal for the cited value; do not convert the rounded display into exact underlying precision."
-              ]
+              ],
+              "classification": "OBJECTIVE"
             }
           }
         },
@@ -4407,7 +4407,6 @@
               "domain": "workshop",
               "subject": "workshop.max.recovery.opening.mytower-indexed-2026-12-05",
               "claim": "The MyTower.app indexed Max Recovery Workshop page reports a maximum of 500 purchases. Its displayed starting value is 1.5; level 1 is 1.53 at a cost of 1,000 coins and 30 cash, and level 12 is displayed as 1.86.",
-              "claimType": "OBJECTIVE",
               "verificationStatus": "EXTERNAL-UNVERIFIED",
               "applicableGameVersion": null,
               "evidence": "MyTower.App/Workshop.md lines 134–139 and 570–615; route https://mytower.app/workshop/upgrade/utility/Max%20Recovery.",
@@ -4424,7 +4423,8 @@
                 "Per-level prices are source-visible table values; no universal cost formula, discount formula, or missing level is inferred.",
                 "Page-state remaining balances and player-specific progress are excluded from universal GKB claims.",
                 "All statements remain EXTERNAL-UNVERIFIED pending independent version-matched in-game confirmation."
-              ]
+              ],
+              "classification": "OBJECTIVE"
             }
           }
         },
@@ -4462,7 +4462,6 @@
               "domain": "workshop",
               "subject": "workshop.free.utility.upgrade.mytower-indexed-2026-12-05",
               "claim": "The corrected MyTower.app indexed Free Utility Upgrade capture reports 99 purchasable levels, with level 1 value 0.5 and level 99 value 49.5. Its default indexed snapshot reports 4.05M coins and 506.57K cash to reach the maximum. The source's earlier provisional 56-level interpretation is superseded by the later corrected 0–99 capture. The pinned SDK table sum is 4,051,023.92 coins and 506,575 cash, which agrees with the displayed totals to rounding; this does not establish every MyTower row independently.",
-              "claimType": "OBJECTIVE",
               "verificationStatus": "EXTERNAL-UNVERIFIED",
               "applicableGameVersion": null,
               "evidence": "MyTower.App/Workshop.md lines 112–130, 570–615, and 682–694; route https://mytower.app/workshop/upgrade/utility/Free%20Utility%20Upgrade.",
@@ -4480,7 +4479,8 @@
                 "Page-state remaining balances and player-specific progress are excluded from universal GKB claims.",
                 "All statements remain EXTERNAL-UNVERIFIED pending independent version-matched in-game confirmation.",
                 "The earlier MyTower note of a 56-level cap is superseded by the later corrected 99-purchase indexed capture; retain the chronology without treating both as current."
-              ]
+              ],
+              "classification": "OBJECTIVE"
             }
           }
         },
@@ -4518,7 +4518,6 @@
               "domain": "workshop",
               "subject": "workshop.rend.armor.mult.opening.mytower-indexed-2026-12-05",
               "claim": "The MyTower.app indexed Rend Armor Mult Workshop page reports a maximum of 299 purchases. Its level-1 purchase costs 600M coins and 200 cash. The displayed value rounds to 0 at levels 0–3 and 0.01 at level 4; the source explicitly warns that this display precision is too coarse to infer the underlying early increments.",
-              "claimType": "OBJECTIVE",
               "verificationStatus": "EXTERNAL-UNVERIFIED",
               "applicableGameVersion": null,
               "evidence": "MyTower.App/Workshop.md lines 226–235 and 570–615; route https://mytower.app/workshop/upgrade/attack/Rend%20Armor%20Mult.",
@@ -4536,13 +4535,14 @@
                 "Page-state remaining balances and player-specific progress are excluded from universal GKB claims.",
                 "All statements remain EXTERNAL-UNVERIFIED pending independent version-matched in-game confirmation.",
                 "The MyTower display precision is coarser than the pinned SDK raw decimal for the cited value; do not convert the rounded display into exact underlying precision."
-              ]
+              ],
+              "classification": "OBJECTIVE"
             }
           }
         }
       ]
     }
   ],
-  "authorizationRevision": 20,
+  "authorizationRevision": 21,
   "activePublishBatchKey": "d06-mytower-base-workshop-indexed-samples"
 }
