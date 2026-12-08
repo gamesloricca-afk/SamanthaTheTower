@@ -1565,3 +1565,11 @@ GKB advanced after code validation from `57a701bf033b2415392667cbcad79c7e48f5ffd
 - This heuristic is independent of wallet balance/reservations and is not investment payback. Missing data makes only this assessment unavailable, not the entire decision.
 - SDE latest run head 70f1cbeb098ca773d7e08bca295442f7e9c73e99 pending final CI confirmation at checkpoint writing.
 - No main/TestAccount writes and no new files/branches. Live account acceptance remains open; Samantha remains NOT OPERATIONAL.
+
+
+### Final CI reconciliation — 2026-12-09
+
+- SJI 5a7e4323ad72b9824a5c505ec5a42cd71e346e7a: **14/14 PASS**, run 48132082594.
+- SDE c5f8686c05602ab1df5dfd20847b4fc8085cef0a: **62/62 PASS**, run 48133243973.
+- SDE cross-branch test verifies ten-run SJI CPH → GKB Lab price ratio → alternative suggestion. Unverified GKB costs remain hypotheses and are not treated as verified/affordable.
+- This closes module-level CI for the simplified Lab heuristic only. Live export, production integration, and Samantha operational acceptance remain OPEN; status remains NOT OPERATIONAL.
