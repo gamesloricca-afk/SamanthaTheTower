@@ -77,6 +77,7 @@ Missing `sourceVersion`, `publicationDate`, and `applicableGameVersion` are dist
 | Dissonance, Events, Guilds, and Tournaments claims 0731–0800 | 70 | All 70 claim texts match current source pages and tables |
 | Dissonance and Events detail claims 0801–0860 | 60 | All 60 claim texts match current Dissonance and Events pages, including exceptions, formulas, tables, shop, and relic rules |
 | Event, Gems, Cash, Coins, and Power Stones claims 0861–0920 | 60 | 58 claim texts match current sources; claims 0914–0915 are contradicted by the current Coin Bonus cap and require owner disposition |
+| Power Stones, Medals, Elite Cells, Bits, Milestones, and Profile claims 0921–0980 | 60 | 59 current-source matches; claim 0970 retains an unconfirmed v26.0 introduction detail; Milestones claims 0956–0962 revalidated |
 | Coin Bonus table costs, levels 1–10 (1291–1300) | 10 | Values and cumulative totals match the cited Tower Hub table |
 | Formula-derived enhancement multipliers | 1,040 | All recalculated values match the stated 1.00x base plus 0.01x per level |
 | SDK Coin Bonus costs, levels 11–300 (2051–2340) | 290 | Every per-level cost and cumulative sum matches the pinned SDK data file |
@@ -154,6 +155,12 @@ Sixty claims were compared against current Events, Currency, Cash, and Coin sour
 
 Sources: Events https://www.tower-hub.com/wiki/system/events (last verified 2026-11-01; lines 125–131); Currency https://www.tower-hub.com/wiki/currency/currency (last verified 2026-11-01; lines 90–98 and 67–73); Cash https://www.tower-hub.com/wiki/currency/currency-cash (last verified 2026-11-01; lines 25–70).
 
+### 4.10 Current-source review — claims 0921–0980
+
+Sixty claims were checked against current Currency, Milestones, and Profile pages. Claims 0921–0927 match Power Stone, Medal, and Elite Cell source/sink descriptions. Claims 0928–0940 and 0971–0980 match the current Tier 14–21 base Elite Cell table. Claims 0941–0955 match Bits use, sources, weekly totals, Guild Store purchase prices/quantities, Chip slot costs, and Token sources. Claims 0956–0962 match the current Milestones page's reward nature, claim interface, and Tier 23 Fleet lab / unknown-order note; these seven Milestones records were revalidated. Claims 0963–0969 match Profile access and display details. Claim 0970's statement that the guild display began in v26.0 is not repeated on the current Profile page, although the page still shows the current guild field; its version-introduction detail remains unconfirmed rather than being inferred.
+
+Sources: Currency https://www.tower-hub.com/wiki/currency/currency (last verified 2026-11-01; lines 94–125 and 126–156); Milestones https://www.tower-hub.com/wiki/guide/milestones (last verified 2026-11-19; lines 9–13, 26–32, 155–160); Profile https://www.tower-hub.com/wiki/system/profile (last verified 2026-07-29; lines 10–30).
+
 ## 5. Source drift and record-level exceptions
 
 ### 5.1 Milestones snapshot freshness
@@ -201,8 +208,8 @@ All 2,340 canonical records have now received structural and provenance-field in
 
 | Follow-up | Count |
 |---|---:|
-| Manual semantic review still pending | 464 |
-| Milestones source-snapshot revalidation required | 384 |
+| Manual semantic review still pending | 404 |
+| Milestones source-snapshot revalidation required | 377 |
 | Missing `sourceRecord` envelope | 4 |
 | Current-source drift owner review (claims 0062, 0914, 0915) | 3 |
 | Exact duplicate owner disposition | 2 |
