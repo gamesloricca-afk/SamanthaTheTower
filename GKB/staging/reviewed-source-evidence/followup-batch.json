@@ -12506,8 +12506,245 @@
         "authorizedBy": "Repository owner via explicit integration instruction",
         "authorizedAt": "2026-12-08"
       }
+    },
+    {
+      "domainNumber": 10,
+      "domainId": "cards-and-masteries",
+      "key": "d10-towerhub-card-reference-2026-12-08",
+      "records": [
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceId": "tower-hub",
+              "sourceName": "Tower Hub",
+              "sourceReference": "https://www.tower-hub.com/wiki/card",
+              "sourceVersion": "Current indexed Cards master page last verified 2026-10-13; transcribed in MyTower.App/Cards.md updated through 2026-12-07.",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "repository": "gamesloricca-afk/SamanthaTheTower",
+              "branch": "TestAccount",
+              "commit": "85df9cfea6fe6c8233b9a84358be2ed8602095b1",
+              "sourceFile": "MyTower.App/Cards.md",
+              "sourceBlobSha": "227bd787df58aeaf088cb7cd69ffd2d17defe73f",
+              "evidence": "Tower Hub's current indexed Cards master table, last verified 2026-10-13, lists the following 32 card mastery unlock costs:\n\n| Card | Mastery unlock cost (stones) |\n|---|---:|\n| Damage | 750 |\n| Attack Speed | 750 |\n| Health | 750 |\n| Health Regen | 750 |\n| Range | 750 |\n| Cash | 500 |\n| Coins | 1,250 |\n| Slow Aura | 1,000 |\n| Critical Chance | 750 |\n| Enemy Balance | 1,000 |\n| Extra Defense | 1,000 |\n| Fortress | 750 |\n| Free Upgrades | 500 |\n| Extra Orb | 750 |\n| Plasma Cannon | 1,250 |\n| Critical Coin | 1,000 |\n| Wave Skip | 1,000 |\n| Intro Sprint | 1,250 |\n| Land Mine Stun | 1,000 |\n| Recovery Package Chance | 1,000 |\n| Cells | 1,000 |\n| Death Ray | 750 |\n| Energy Net | 750 |\n| Super Tower | 1,000 |\n| Second Wind | 1,000 |\n| Demon Mode | 1,000 |\n| Energy Shield | 1,000 |\n| Wave Accelerator | 1,000 |\n| Berserker | 750 |\n| Ultimate Crit | 750 |\n| Nuke | 750 |\n| Area of Effect | 1,000 |\n\nThe table includes Cells and uses the card name Recovery Package Chance. The pinned SDK map uses the alias Package Chance for Recovery Package Chance.",
+              "limitations": [
+                "Tower Hub is an unofficial community reference and is not developer-official.",
+                "Page last-verified dates are source-page metadata, not applicable game-version identifiers.",
+                "The values are source statements, not independent live-game verification.",
+                "No applicable game version is stated.",
+                "The older opened Tower Hub HTML snapshot last verified 2026-07-29 contains 31 cards and 31 mastery rows; preserve that older snapshot separately rather than treating the 32-row indexed table as the same page version."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "APPROVE — retain the complete 32-row indexed Tower Hub table as EXTERNAL-UNVERIFIED; the values align with the pinned SDK CARD_MASTERY_STONE_COST map, but remain a separate source record.",
+            "canonical": {
+              "claimId": "CLM-D10-TOWERHUB-CARD-MASTERY-COSTS-001",
+              "domain": "cards-and-masteries",
+              "subject": "card.masteryStoneCosts.towerhub-indexed-master-table.2026-10-13",
+              "claim": "Tower Hub's current indexed Cards master table lists mastery unlock costs for 32 cards:\n\n| Card | Mastery unlock cost (stones) |\n|---|---:|\n| Damage | 750 |\n| Attack Speed | 750 |\n| Health | 750 |\n| Health Regen | 750 |\n| Range | 750 |\n| Cash | 500 |\n| Coins | 1,250 |\n| Slow Aura | 1,000 |\n| Critical Chance | 750 |\n| Enemy Balance | 1,000 |\n| Extra Defense | 1,000 |\n| Fortress | 750 |\n| Free Upgrades | 500 |\n| Extra Orb | 750 |\n| Plasma Cannon | 1,250 |\n| Critical Coin | 1,000 |\n| Wave Skip | 1,000 |\n| Intro Sprint | 1,250 |\n| Land Mine Stun | 1,000 |\n| Recovery Package Chance | 1,000 |\n| Cells | 1,000 |\n| Death Ray | 750 |\n| Energy Net | 750 |\n| Super Tower | 1,000 |\n| Second Wind | 1,000 |\n| Demon Mode | 1,000 |\n| Energy Shield | 1,000 |\n| Wave Accelerator | 1,000 |\n| Berserker | 750 |\n| Ultimate Crit | 750 |\n| Nuke | 750 |\n| Area of Effect | 1,000 |",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "Tower Hub's current indexed Cards master table, last verified 2026-10-13, lists the following 32 card mastery unlock costs:\n\n| Card | Mastery unlock cost (stones) |\n|---|---:|\n| Damage | 750 |\n| Attack Speed | 750 |\n| Health | 750 |\n| Health Regen | 750 |\n| Range | 750 |\n| Cash | 500 |\n| Coins | 1,250 |\n| Slow Aura | 1,000 |\n| Critical Chance | 750 |\n| Enemy Balance | 1,000 |\n| Extra Defense | 1,000 |\n| Fortress | 750 |\n| Free Upgrades | 500 |\n| Extra Orb | 750 |\n| Plasma Cannon | 1,250 |\n| Critical Coin | 1,000 |\n| Wave Skip | 1,000 |\n| Intro Sprint | 1,250 |\n| Land Mine Stun | 1,000 |\n| Recovery Package Chance | 1,000 |\n| Cells | 1,000 |\n| Death Ray | 750 |\n| Energy Net | 750 |\n| Super Tower | 1,000 |\n| Second Wind | 1,000 |\n| Demon Mode | 1,000 |\n| Energy Shield | 1,000 |\n| Wave Accelerator | 1,000 |\n| Berserker | 750 |\n| Ultimate Crit | 750 |\n| Nuke | 750 |\n| Area of Effect | 1,000 |\n\nThe table includes Cells and uses the card name Recovery Package Chance. The pinned SDK map uses the alias Package Chance for Recovery Package Chance.",
+              "relatedClaims": [],
+              "relationships": [],
+              "limitations": [
+                "Tower Hub is an unofficial community reference and is not developer-official.",
+                "Page last-verified dates are source-page metadata, not applicable game-version identifiers.",
+                "The values are source statements, not independent live-game verification.",
+                "No applicable game version is stated.",
+                "The older opened Tower Hub HTML snapshot last verified 2026-07-29 contains 31 cards and 31 mastery rows; preserve that older snapshot separately rather than treating the 32-row indexed table as the same page version."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceId": "tower-hub",
+              "sourceName": "Tower Hub",
+              "sourceReference": "https://www.tower-hub.com/wiki/card/cards",
+              "sourceVersion": "Opened Cards HTML snapshot last verified 2026-07-29; transcribed in MyTower.App/Cards.md updated through 2026-12-07.",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "repository": "gamesloricca-afk/SamanthaTheTower",
+              "branch": "TestAccount",
+              "commit": "85df9cfea6fe6c8233b9a84358be2ed8602095b1",
+              "sourceFile": "MyTower.App/Cards.md",
+              "sourceBlobSha": "227bd787df58aeaf088cb7cd69ffd2d17defe73f",
+              "evidence": "Tower Hub's opened Cards HTML page, last verified 2026-07-29, states that all card Mastery Labs share these nine research times and coin costs:\n\n| Mastery Lab level | Research time | Coin cost |\n|---:|---|---:|\n| 1 | 20d 20h | 1.10q |\n| 2 | 31d 6h | 1.30q |\n| 3 | 41d 16h | 2.00q |\n| 4 | 52d 2h | 3.40q |\n| 5 | 62d 12h | 5.60q |\n| 6 | 72d 22h | 7.70q |\n| 7 | 83d 8h | 9.10q |\n| 8 | 93d 18h | 9.80q |\n| 9 | 104d 4h | 10.00q |",
+              "limitations": [
+                "Tower Hub is an unofficial community reference and is not developer-official.",
+                "Page last-verified dates are source-page metadata, not applicable game-version identifiers.",
+                "The values are source statements, not independent live-game verification.",
+                "No applicable game version is stated.",
+                "The SDK provides the corresponding nine research-time values as days rounded to two decimals, but does not provide these coin-cost values in the pinned source file. M0 is the mastery unlock and has no Mastery Lab research cost."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "APPROVE — preserve all nine time and coin rows as an external source table; do not derive coin costs from SDK timings.",
+            "canonical": {
+              "claimId": "CLM-D10-TOWERHUB-MASTERY-LAB-COSTS-001",
+              "domain": "cards-and-masteries",
+              "subject": "card.masteryLab.sharedResearchCosts.towerhub-html-snapshot.2026-07-29",
+              "claim": "Tower Hub's opened Cards HTML page reports that all Card Mastery Labs share the same nine research times and coin costs:\n\n| Mastery Lab level | Research time | Coin cost |\n|---:|---|---:|\n| 1 | 20d 20h | 1.10q |\n| 2 | 31d 6h | 1.30q |\n| 3 | 41d 16h | 2.00q |\n| 4 | 52d 2h | 3.40q |\n| 5 | 62d 12h | 5.60q |\n| 6 | 72d 22h | 7.70q |\n| 7 | 83d 8h | 9.10q |\n| 8 | 93d 18h | 9.80q |\n| 9 | 104d 4h | 10.00q |",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "Tower Hub's opened Cards HTML page, last verified 2026-07-29, states that all card Mastery Labs share these nine research times and coin costs:\n\n| Mastery Lab level | Research time | Coin cost |\n|---:|---|---:|\n| 1 | 20d 20h | 1.10q |\n| 2 | 31d 6h | 1.30q |\n| 3 | 41d 16h | 2.00q |\n| 4 | 52d 2h | 3.40q |\n| 5 | 62d 12h | 5.60q |\n| 6 | 72d 22h | 7.70q |\n| 7 | 83d 8h | 9.10q |\n| 8 | 93d 18h | 9.80q |\n| 9 | 104d 4h | 10.00q |",
+              "relatedClaims": [],
+              "relationships": [],
+              "limitations": [
+                "Tower Hub is an unofficial community reference and is not developer-official.",
+                "Page last-verified dates are source-page metadata, not applicable game-version identifiers.",
+                "The values are source statements, not independent live-game verification.",
+                "No applicable game version is stated.",
+                "The SDK provides the corresponding nine research-time values as days rounded to two decimals, but does not provide these coin-cost values in the pinned source file. M0 is the mastery unlock and has no Mastery Lab research cost."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceId": "tower-hub",
+              "sourceName": "Tower Hub",
+              "sourceReference": "https://www.tower-hub.com/wiki/card/cards-cells",
+              "sourceVersion": "Current indexed Cells page result retrieved 2026-12-07; no explicit page verification date or game version captured.",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "repository": "gamesloricca-afk/SamanthaTheTower",
+              "branch": "TestAccount",
+              "commit": "85df9cfea6fe6c8233b9a84358be2ed8602095b1",
+              "sourceFile": "MyTower.App/Cards.md",
+              "sourceBlobSha": "227bd787df58aeaf088cb7cd69ffd2d17defe73f",
+              "evidence": "Tower Hub's current indexed Cells detail page, retrieved 2026-12-07, states: Rare; unlock Tier 4 Wave 40; card values +2 through +14 Cells per Elite kill at levels 1–7 after all other multipliers; Cells+ Mastery cost 1,000 stones; mastery values 1.05× through 1.32× at levels 0–9.",
+              "limitations": [
+                "Tower Hub is an unofficial community reference and is not developer-official.",
+                "Page last-verified dates are source-page metadata, not applicable game-version identifiers.",
+                "The values are source statements, not independent live-game verification.",
+                "No applicable game version is stated.",
+                "This is a Tower Hub indexed-page observation; the MyTower direct Cells page was not captured. The pinned SDK card template independently contains the same card values and mastery values, but that does not verify live-game behavior."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "APPROVE — preserve the Tier 4 Wave 40 unlock and the full source table as EXTERNAL-UNVERIFIED; relate to the SDK Cells template without upgrading verification.",
+            "canonical": {
+              "claimId": "CLM-D10-TOWERHUB-CELLS-CARD-DETAIL-001",
+              "domain": "cards-and-masteries",
+              "subject": "card.cells.towerhub-indexed-detail.2026-12-07",
+              "claim": "Tower Hub's current indexed Cells page describes a Rare card unlocked at Tier 4, Wave 40. It reports a flat +2 to +14 Cells per Elite kill across card levels 1–7, applied after all other multipliers; Cells+ Mastery costs 1,000 stones and has values 1.05×, 1.08×, 1.11×, 1.14×, 1.17×, 1.20×, 1.23×, 1.26×, 1.29×, and 1.32× at mastery levels 0–9.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "Tower Hub's current indexed Cells detail page, retrieved 2026-12-07, states: Rare; unlock Tier 4 Wave 40; card values +2 through +14 Cells per Elite kill at levels 1–7 after all other multipliers; Cells+ Mastery cost 1,000 stones; mastery values 1.05× through 1.32× at levels 0–9.",
+              "relatedClaims": [
+                "CLM-D10-SDK-021"
+              ],
+              "relationships": [],
+              "limitations": [
+                "Tower Hub is an unofficial community reference and is not developer-official.",
+                "Page last-verified dates are source-page metadata, not applicable game-version identifiers.",
+                "The values are source statements, not independent live-game verification.",
+                "No applicable game version is stated.",
+                "This is a Tower Hub indexed-page observation; the MyTower direct Cells page was not captured. The pinned SDK card template independently contains the same card values and mastery values, but that does not verify live-game behavior."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceId": "tower-hub",
+              "sourceName": "Tower Hub",
+              "sourceReference": "https://www.tower-hub.com/wiki/card",
+              "sourceVersion": "Cards master page last verified 2026-10-13; transcribed in MyTower.App/Cards.md updated through 2026-12-07.",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "repository": "gamesloricca-afk/SamanthaTheTower",
+              "branch": "TestAccount",
+              "commit": "85df9cfea6fe6c8233b9a84358be2ed8602095b1",
+              "sourceFile": "MyTower.App/Cards.md",
+              "sourceBlobSha": "227bd787df58aeaf088cb7cd69ffd2d17defe73f",
+              "evidence": "Tower Hub's card reference records: card pull cost 20 gems; 80 copies to reach 7★; 1,600 gems represented by 80 pulls; 22 gem-purchased slots costing 58,400 gems; six additional Harmony Vault slots; maximum 28 slots; maxed cards leave the draw pool. The source note cautions that 1,600 gems is the value of 80 pulls, not a guarantee of 80 copies of one selected card while other cards remain unmaxed.",
+              "limitations": [
+                "Tower Hub is an unofficial community reference and is not developer-official.",
+                "Page last-verified dates are source-page metadata, not applicable game-version identifiers.",
+                "The values are source statements, not independent live-game verification.",
+                "No applicable game version is stated.",
+                "The 1,600-gem amount is 80 pulls × 20 gems, not a guarantee of obtaining 80 copies of one selected card while other cards remain unmaxed. The source note's 80/17/3 rarity split is attributed separately to SDK reference data and is not included in this Tower Hub claim."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "APPROVE — preserve the source's pull/slot economics and its explicit non-guarantee caveat; do not infer rarity probabilities from this page.",
+            "canonical": {
+              "claimId": "CLM-D10-TOWERHUB-CARD-SLOT-ECONOMICS-001",
+              "domain": "cards-and-masteries",
+              "subject": "card.acquisitionAndSlotEconomics.towerhub-reference.2026-10-13",
+              "claim": "Tower Hub's card reference reports a 20-gem card pull, 80 copies to reach 7★ (1,600 gems represented by 80 pulls), 22 gem-purchased card slots costing 58,400 gems in total, and six additional Harmony Vault slots for a maximum of 28 card slots. It also states that maxed cards leave the draw pool.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "Tower Hub's card reference records: card pull cost 20 gems; 80 copies to reach 7★; 1,600 gems represented by 80 pulls; 22 gem-purchased slots costing 58,400 gems; six additional Harmony Vault slots; maximum 28 slots; maxed cards leave the draw pool. The source note cautions that 1,600 gems is the value of 80 pulls, not a guarantee of 80 copies of one selected card while other cards remain unmaxed.",
+              "relatedClaims": [],
+              "relationships": [],
+              "limitations": [
+                "Tower Hub is an unofficial community reference and is not developer-official.",
+                "Page last-verified dates are source-page metadata, not applicable game-version identifiers.",
+                "The values are source statements, not independent live-game verification.",
+                "No applicable game version is stated.",
+                "The 1,600-gem amount is 80 pulls × 20 gems, not a guarantee of obtaining 80 copies of one selected card while other cards remain unmaxed. The source note's 80/17/3 rarity split is attributed separately to SDK reference data and is not included in this Tower Hub claim."
+              ]
+            }
+          }
+        }
+      ],
+      "publishAuthorization": {
+        "format": "SAMANTHA_GKB_EXPLICIT_PUBLISH_AUTHORIZATION",
+        "formatVersion": 1,
+        "repository": "gamesloricca-afk/SamanthaTheTower",
+        "branch": "GKB",
+        "batchKey": "d10-towerhub-card-reference-2026-12-08",
+        "claimCount": 4,
+        "claimIds": [
+          "CLM-D10-TOWERHUB-CARD-MASTERY-COSTS-001",
+          "CLM-D10-TOWERHUB-MASTERY-LAB-COSTS-001",
+          "CLM-D10-TOWERHUB-CELLS-CARD-DETAIL-001",
+          "CLM-D10-TOWERHUB-CARD-SLOT-ECONOMICS-001"
+        ],
+        "authorizedBy": "Repository owner via explicit integration instruction",
+        "authorizedAt": "2026-12-08"
+      }
     }
   ],
-  "authorizationRevision": 31,
-  "activePublishBatchKey": null
+  "authorizationRevision": 32,
+  "activePublishBatchKey": "d10-towerhub-card-reference-2026-12-08"
 }
