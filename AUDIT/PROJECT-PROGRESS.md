@@ -1260,7 +1260,7 @@ No player data or runtime change. Samantha remains NOT OPERATIONAL.
 | SJI account-to-SDE projection | IMPLEMENTED / SYNTHETIC PASS | Median CPH fact and missing reservation fact carried into v3 envelope | Separate verified reservation observation |
 | SJI sustained CPH | IMPLEMENTED / SYNTHETIC PASS | Median/mean/dispersion, exclusions, tier data | Real representative sample |
 | GKB CF cost evidence | BLOCKED / SOURCE DIVERGENCE | Four claims explicitly EXTERNAL-UNVERIFIED | Version resolution or independent validation |
-| SDE CF comparison | IMPLEMENTED / 58-TEST PASS | Same-snapshot Duration/Range/DR/Save; rejects unverified cost and abstains | Eligible costs and measurable candidate effects |
+| SDE CF comparison | IMPLEMENTED / 59-TEST PASS | Same-snapshot Duration/Range/DR/Save; rejects unverified cost and abstains | Eligible costs and measurable candidate effects |
 | SOP | DOCUMENTED | Official-export, CPH and CF source gates | Demonstrate runtime enforcement |
 | REL | PARTIAL | Logical capability and one attributed prerequisite relation | Broader dependency and survival-effect graph |
 | Live end-to-end | OPEN | No live export/runtime execution | Full account trace |
