@@ -55,3 +55,11 @@
 - All checked Gems, Power Stones, and Keys values matched the cited source table.
 - Reduced manual semantic review pending from 862 to 762.
 - No canonical claim JSON was edited or promoted; verification statuses remain `EXTERNAL-UNVERIFIED`.
+
+
+## 2026-12-09 — Tournament and Daily Missions review block 0621–0680
+
+- Compared 60 claims against current Tower Hub Tournaments and Daily Missions tables.
+- Matched the remaining Legend rewards, all seven weekly reward thresholds, and per-mission Coins / Shards values for Tiers 1–8.
+- Reduced manual semantic review pending from 762 to 702.
+- No canonical claim JSON was edited or promoted.
