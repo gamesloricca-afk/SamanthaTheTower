@@ -1547,3 +1547,11 @@ Next gate: authorized official-export sample + explicit reservation evidence + v
 ### GKB head reconciliation at checkpoint closure
 
 GKB advanced after code validation from `57a701bf033b2415392667cbcad79c7e48f5ffd1` to current HEAD `d0a7e3b9bdf1d5987508ac4fc81153320f434a98` through two documentation-only commits (Tournament reward changelog and review-progress ledger). GKB current HEAD subsequently advanced to `a104b86c2568eb31917de1e1107fade19bab7f19` with a CSV-only currency/Event evidence-review ledger update; CF claims and adapter code are unchanged. Latest checked workflow status on the preceding docs-only head was two SUCCESS and PR Regression cancelled; the complete three-workflow SUCCESS set remains on code head `57a701b`.
+
+
+## Checkpoint — 2026-12-09 — TowerSDK duration parity
+
+- SJI HEAD `c17187c7b42dc58b8b2a4ff4653cfac1cdb6a621`; CI **13/13 PASS**, run `48129323010`.
+- Adapter duration reader now follows pinned TowerSDK 0.14.1 duration normalization for raw seconds, milliseconds, TimeSpan ticks and BigInt ticks; source URL is retained.
+- SDE cross-branch rerun against latest SJI HEAD is pending; full integration status must not be advanced until verified.
+- No live account export was used. Samantha remains NOT OPERATIONAL.
