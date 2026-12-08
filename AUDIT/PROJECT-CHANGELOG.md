@@ -928,3 +928,14 @@ No live account JSON was used or committed. No main/TestAccount implementation c
 - SOP v1.8 received BattleHistory and CF source-eligibility gates.
 - All four GKB CF Lab claims remain EXTERNAL-UNVERIFIED with no applicable game version; no costs were promoted to SDE-eligible evidence.
 - No live player export, raw private save, or account identifier was used. No new files or branches were created. Full runtime integration remains OPEN.
+
+
+## 2026-12-09 — SJI adapter provenance hardening and numeric CF regression
+
+- SJI commit `d09faecfea4d6f10654466f2d934cb87d2f6d279`: added SDK-compatible numeric wrapper coercion, numeric Tournament flag normalization, actual source-key attribution, and snapshot reference propagation.
+- SJI commit `0697427e6b6e6774c347a39149ac10ac37169e2e`: requires explicit snapshot identity; no synthetic/default evidence ref is generated. SJI current head `ce10fa1969cf986f28e01fa101cc504e7c7e2fb2`; CI 12/12 PASS, run `48124661902`.
+- SDE commit `9ec0a4c2d0fea6df5b108ac84ee75936ff939e5c`: expanded cross-branch regression to exercise numeric independent affordability for Duration/Range/DR/Save using synthetic-only fixture costs and reservation.
+- SDE commit `7bff03b6ea2abde3be244d2200fecb8ca736632c`: corrected the fixture to update the existing reservation fact rather than create a duplicate. SDE current head `7bff03b6ea2abde3be244d2200fecb8ca736632c`; CI 59/59 PASS, run `48124427955`.
+- GKB current head `57a701bf033b2415392667cbcad79c7e48f5ffd1`; PR Regression, GRE Structural Metadata Inventory, and Origin/SDK Compatibility workflows all SUCCESS.
+- SDE regression proves that caller PASS does not override computed affordability. Synthetic spendable balance is 800M; synthetic Duration/Range/DR costs are 850M/750M/1.2B. The result is comparative_only, not a recommendation, because survival effects remain UNKNOWN.
+- Actual CF GKB claims remain EXTERNAL-UNVERIFIED; no live player export or verified reservation observation was used. No new files or branches were created. Full Samantha runtime remains NOT OPERATIONAL.
