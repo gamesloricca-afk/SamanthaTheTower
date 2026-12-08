@@ -1343,3 +1343,13 @@ No player data or runtime change. Samantha remains NOT OPERATIONAL.
 | SDE Lab price/CPH guidance | IMPLEMENTED / 62-TEST PASS | Rerun 48133792482; exact SJI HEAD 320675bd8e167c38f10211a5ebaf5013e7cb7146 checked out | Runtime/UI integration |
 | SJI → SDE handoff | SYNTHETIC CROSS-BRANCH PASS | SDE test consumes ten-run CPH and ordering quality | Real account acceptance |
 | Samantha operational readiness | NOT OPERATIONAL | No live end-to-end trace | Full upload-to-recommendation acceptance |
+
+
+### Latest Lab decision implementation boundary
+
+| Workstream | Status | Evidence | Remaining |
+|---|---|---|---|
+| SJI ten-run CPH | 14/14 PASS | Run 48134058668; actual battleDate sorting, unknown order disclosed | Live account validation |
+| SDE Lab decision recognition and price/CPH rule | 62/62 PASS | Run 48134713574; objective-driven Lab detection | GKB-to-Samantha request-builder wiring |
+| GKB price consumption | SDE request contract supported | GKB-sourced cost, provenance, and source status consumed | Runtime must retrieve applicable GKB rows |
+| Samantha end-to-end | OPEN / NOT OPERATIONAL | Synthetic cross-branch CI only | Live account and full recommendation trace |
