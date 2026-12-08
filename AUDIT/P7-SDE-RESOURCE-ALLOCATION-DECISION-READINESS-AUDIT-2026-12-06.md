@@ -533,3 +533,21 @@ A regression covers 180,000 ms → 180 seconds, ordinary 3,600-second values, Ti
 - SJI CI: **13/13 PASS**, run `48129323010`.
 - SDE cross-branch workflow rerun: **59/59 PASS**, run `48124427955`, attempt 2. Job log confirms it checked out exact SJI HEAD `c17187c7b42dc58b8b2a4ff4653cfac1cdb6a621` and passed the cross-branch SJI → SDE regression.
 - This remains synthetic adapter validation. No official player export was supplied.
+
+
+## 18. 2026-12-09 — Simplified Lab purchase decision rule (superseding clarification)
+
+The player clarified that Lab purchase guidance must not depend on a full balance/reservation reconstruction or an economic-payback model. For this specific decision, compare the GKB Lab Coin price directly with the SJI farming rate from the ten newest eligible farming runs.
+
+- Per-run CPH = CoinsEarned / RealTimeSeconds × 3600.
+- Purchase CPH = arithmetic mean of up to the ten newest eligible farming-run CPH values (BattleHistory source order is newest-first).
+- Purchase ratio = GKB Lab Coin cost / Purchase CPH.
+- If ratio is **10× or higher**, suggest another priced Lab alternative; if none is available, advise deferring/reviewing rather than inventing an alternative.
+- This ratio is a prioritization heuristic, not proof that the current wallet balance can pay the price and not an investment-payback calculation.
+- A missing Purchase CPH or missing Lab cost makes this particular comparison unavailable, but must not block unrelated decision analysis.
+- Provisional GKB costs with registered unverified source status may be used for explicitly provisional/hypothesis-based price comparisons. Preserve source status and disclose uncertainty; never relabel them verified.
+- Coin reservations and wallet affordability are not inputs to this ten-run Lab price/CPH heuristic. Keep any separate wallet-affordability feature separate and optional.
+
+Implementation recorded: SJI exposes coins_per_hour_10_run; SDE emits labPurchaseAssessment and accepts registered provisional GKB cost evidence for hypothesis evaluation. The assessment is guidance alongside the broader decision result; it does not assert strategic superiority from price alone.
+
+Validation: SJI CI run 48132082594 passed **14/14**. SDE CI run for latest validator/test commit 70f1cbeb098ca773d7e08bca295442f7e9c73e99 is recorded separately after completion. No live player export was used; no end-to-end Samantha runtime is claimed.
