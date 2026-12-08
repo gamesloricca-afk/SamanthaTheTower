@@ -63,3 +63,12 @@
 - Matched the remaining Legend rewards, all seven weekly reward thresholds, and per-mission Coins / Shards values for Tiers 1–8.
 - Reduced manual semantic review pending from 762 to 702.
 - No canonical claim JSON was edited or promoted.
+
+
+## 2026-12-09 — Source review block 0681–0730
+
+- Compared 50 claims with current Tower Hub Daily Missions, Tiers, Gameplay, and Guilds pages.
+- Matched the Daily Missions per-mission values for Tiers 8–10, mission cadence/rewards, Tier definitions and unlock rules, Gameplay wave/round mechanics, and Guilds rules.
+- Retained claim 0698 as a scope-limited statement for Tier 16–21 while current Tiers documentation covers Tier 16–24.
+- Reduced manual semantic review pending from 702 to 652.
+- No canonical claim JSON was edited or promoted.
