@@ -4,7 +4,7 @@
 - Authorization: Explicit owner authorization, 2026-12-09
 - Branch: GKB
 - Audit input: Owner-uploaded `GKB-game-fundamentals-claims.zip`
-- Status: **STRUCTURAL AND PROVENANCE REVIEW COMPLETE FOR ALL 2,340 CANONICAL RECORDS; MANUAL SEMANTIC AND OWNER DISPOSITIONS REMAIN OPEN**
+- Status: **FULL LEGACY CLAIM AUDIT COMPLETE FOR ALL 2,340 CANONICAL RECORDS; MANUAL SEMANTIC AND OWNER DISPOSITIONS REMAIN OPEN**
 - Location: Existing `GKB/reports/` only
 - Canonical claim write boundary: Read-only
 
@@ -338,3 +338,36 @@ Current sources:
 - https://www.tower-hub.com/wiki/currency/currency-cash
 - https://www.tower-hub.com/wiki/workshop/workshop-enhancement-utility
 - https://the-tower-idle-tower-defense.fandom.com/wiki/Currency/Cash
+
+
+### 5.17 Final continuation review — claims 1641–2340
+
+This final continuation closes the remaining review of the legacy claim population. Claims 1641–2340 were reviewed from the existing CSV ledger, with formula recalculation or source-data comparison according to claim type. No claim JSON or CSV row required correction.
+
+| Claim IDs | Subject group | Coverage | Result |
+|---|---|---|---|
+| 1641–1700 | Cash Bonus enhancement multiplier | Levels 341–400 | 60/60 formula values match x1 unlock plus 0.01x per level (4.41x–5.00x) |
+| 1701–1800 | Free Upgrades enhancement multiplier | Levels 1–100 | 100/100 formula values match (1.01x–2.00x) |
+| 1801–2000 | Cash Bonus enhancement multiplier | Levels 401–600 | 200/200 formula values match (5.01x–7.00x) |
+| 2001–2050 | Free Upgrades enhancement multiplier | Levels 101–150 | 50/50 formula values match (2.01x–2.50x) |
+| 2051–2340 | Coin Bonus enhancement costs | Levels 11–300 | 290/290 per-level costs and cumulative totals match pinned TheTowerSDK data |
+
+**Aggregate result:** 700 CSV rows reviewed; 410 multiplier claims recalculated (260 Cash Bonus + 150 Free Upgrades) and all matched; 290 Coin Bonus cost/cumulative claims compared against the pinned SDK dataset and all matched. All 700 rows were already marked `STRUCTURAL_REVIEWED` and all 700 canonical verification statuses remain `EXTERNAL-UNVERIFIED`.
+
+The 290 cost claims were compared to `src/data/workshop/enhancement-costs.json` from TheTowerSDK commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`. Cumulative sums were recomputed using integer arithmetic to avoid precision loss. The ten records 2051–2060 also list Fandom as a secondary source; the SDK primary dataset matches, while the Fandom corroboration remains separately unverified.
+
+Canonical JSON endpoint records re-fetched and matched their CSV blob SHA values: 1641, 1700, 1701, 1760, 1801, 1820, 1821, 2000, 2001, 2051, 2061, and 2340. This is an endpoint check, not a claim that every one of the 700 JSON files was individually re-fetched during this continuation.
+
+**Cash Bonus source clarification:** current Tower Hub Cash, Utility Enhancements, and Workshop Enhancements pages agree on the v29-era cap of level 600 / 7x. The current Utility Enhancements page says it was last verified 2026-11-01. Fandom and TowerStats pages still show level 400 / 5x; the Tower Hub v29.0.5 overview describes the cap increase from 400 to 600. Therefore, the earlier wording in some canonical limitations that attributes 400 / 5x to an older Tower Hub Utility Enhancements page is not supported by the current retrieved Tower Hub page; the 400 / 5x discrepancy is present in secondary community references. Preserve this as a stale limitation/source-attribution issue for Owner review. Do not rewrite canonical claim JSON or choose a source winner in this audit. The 1641–1700 claims assert per-level values only; claims 1801–2000 cover levels 401–600 and are supported by the current Tower Hub v29.0.5 source text.
+
+Sources:
+- https://www.tower-hub.com/wiki/currency/currency-cash
+- https://www.tower-hub.com/wiki/workshop/workshop-enhancement-utility
+- https://www.tower-hub.com/wiki/workshop/workshop-upgrades
+- https://the-tower-idle-tower-defense.fandom.com/wiki/Workshop_Enhancement/Utility
+- https://towerstats.org/workshop-enhancement/
+- https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/workshop/enhancement-costs.json
+
+**Final population status:** the CSV ledger contains exactly 2,340 rows, from claim 0001 through 2340. All 2,340 retain `EXTERNAL-UNVERIFIED`. Current audit-status counts are: 1,916 `STRUCTURAL_REVIEWED`; 35 `STRUCTURAL_AND_SOURCE_REVALIDATED`; 3 `SOURCE_DRIFT_REVALIDATION_REQUIRED`; 2 `SOURCE_SCOPE_REVIEW_REQUIRED`; 378 `SOURCE_SNAPSHOT_REVALIDATION_REQUIRED`; 2 `SOURCE_SNAPSHOT_REVALIDATION_AND_DUPLICATE_OWNER_REVIEW_REQUIRED`; and 4 `SOURCE_SNAPSHOT_REVALIDATION_AND_SOURCE_RECORD_MISSING`. The semantic-review queue remains 382 `PENDING_MANUAL`; duplicate-owner review remains open for claims 0230–0231; the four missing sourceRecord envelopes remain 0367–0370. These are not cleared by formula or structural checks.
+
+No canonical claim JSON, CSV classification, or verification status was changed. No branch or folder was created.
