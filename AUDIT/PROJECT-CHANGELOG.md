@@ -972,3 +972,7 @@ No live account JSON was used or committed. No main/TestAccount implementation c
 
 - Recency correctness follow-up: TowerSDK does not document BattleHistory array order, so SJI now sorts the ten-run CPH window by actual battleDate when available and marks source_order_unverified otherwise; import time is never substituted for battle date.
 - Latest rerun: SJI 320675bd8e167c38f10211a5ebaf5013e7cb7146, run 48134058668 **14/14 PASS**; SDE 819ae48c55554b23c907ba6f7fd0fb28bb244f39, rerun 48133792482 **62/62 PASS**, with exact SJI HEAD checkout confirmed in job log.
+
+
+- SDE now recognizes Lab-purchase tasks from the decision objective, so Lab alternatives need not repeat the word “Lab” in every display name. Latest SDE run 48134713574 passed **62/62** on HEAD cd954587cef9f20461df8aa7d09ddb27b64aa4f3; exact SJI HEAD 320675bd8e167c38f10211a5ebaf5013e7cb7146 was checked out.
+- Remaining integration boundary: Samantha's request builder must fetch applicable Lab prices from GKB and pass them to SDE. SDE's standalone module consumes GKB-sourced request data but does not fetch the branch directly.
