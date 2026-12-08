@@ -209,6 +209,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add GKB/domains/enemies/claims
+          DOMAIN_ID=$(node --input-type=module -e "import fs from 'node:fs'; const d=JSON.parse(fs.readFileSync('GKB/staging/reviewed-source-evidence/followup-batch.json','utf8')); const b=d.batches.find(x=>x.key===d.activePublishBatchKey); process.stdout.write(b.domainId)")
+          git add "GKB/domains/$DOMAIN_ID/claims"
           git commit -m "data(GKB): publish reviewed MyTower source batch"
           git push origin HEAD:GKB
