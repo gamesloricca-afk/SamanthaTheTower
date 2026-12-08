@@ -2,18 +2,18 @@
 
 ## Current state
 
-- Status: **IN PROGRESS — Domains 01–14 completed for their inspected source snapshots with documented evidence gaps; Domain 15 Vault is now active.**
+- Status: **IN PROGRESS — Domains 01–15 completed for their inspected source snapshots with documented evidence gaps; Domain 16 Economy and Progression is now active.**
 - Last checked: 2026-12-09
 - Canonical target: GKB branch only
-- Completed domains: **14/20**
-- Current domain: **Vault (Domain 15)**
+- Completed domains: **15/20**
+- Current domain: **Economy and Progression (Domain 16)**
 - Current publishing batch: none active.
-- Current canonical inventory: **5,498 claim files**. Domain 11 Bots: **46**; Domain 12 Guardians: **61**; Domain 13 Perks: **157**; Domain 14 Relics: **45**; Domain 15 Vault: **40**. Domain 14 added 9 persisted source claims; no existing claim file was overwritten or deleted.
+- Current canonical inventory: **5,505 claim files**. Domain 11 Bots: **46**; Domain 12 Guardians: **61**; Domain 13 Perks: **157**; Domain 14 Relics: **45**; Domain 15 Vault: **47**. Domain 14 added 9 persisted source claims; Domain 15 added 7; no existing claim file was overwritten or deleted.
 
 
 ## Current repository and source heads
 - Repository: `gamesloricca-afk/SamanthaTheTower`
-- Current pre-progress-update heads: GKB 68030028d99751c0d68e8974410493e2b0d66b5a; TestAccount 45c4992d5e696796e239b744304cb8472d8afba2; main eecda8f5d782496286fc04be671e586ca962ff0f (not modified). SDK remains pinned to thetowersdk@0.14.1, commit 9a95672578fa064d71ddd54fad2ce5027a310b3a.
+- Current pre-progress-update heads: GKB fb335c4321fd60fa27841624ac26b9688aca0838; TestAccount 45c4992d5e696796e239b744304cb8472d8afba2; main eecda8f5d782496286fc04be671e586ca962ff0f (not modified). SDK remains pinned to thetowersdk@0.14.1, commit 9a95672578fa064d71ddd54fad2ce5027a310b3a.
 - `GKB` HEAD at the start of the targeted Perks maintenance: `9b6edda7d30a69e34808bfa0550bad98ecd5bd9b`. Workflow extension commit: `e239ef75a75f920b5e3679e80d738596f861a48b`; reviewed-source preview commit: `9a43a0953af3514590c6a2857ab12317aeded1b2`; publication-authorization commit: `15f2f25f9729b03701d6363780b9921c9e242719`; canonical claim publication commit: `881f7a573a5e3389b246a2370d0cdb97cb2389f9`. Active batch selection was then cleared; `GKB` HEAD immediately before this progress update: `93b7a1abb94de9bad451000b85f07425bbd1dc79`.
 - `TestAccount` HEAD: `ff783d9bdddfc98c0760ad68c7951e8fe75e9a7c`
 - `TestAccount` advanced from `ec648d4ebbb9f24de01d656df867b4360f0736ff` during this review; the intervening commit changed only `SJI-staging/UO-11-UAP-GOLDEN-OUTPUT-001/`. No GRE, MyTower.App, or SDK snapshot paths in scope changed.
@@ -836,3 +836,18 @@ Domain 09 — Modules has now been re-reviewed, populated where evidence permits
 - **Open issue:** Lab Speed total conflict remains OPEN: Tower Hub 75% (2026-07-29) versus 79% (2026-11-27), SDK community-published 79% versus SDK template sum 92%. The Tower Hub 332 count and SDK 321 count are not assumed to be a complete row-level join; MyTower reports 11 Tower Hub-only rows but does not enumerate them.
 - **Next action:** begin Domain 15 Vault. Reconcile the existing 40 claims against current GRE, MyTower, and pinned SDK sources before staging.
 
+
+
+## Domain 15 — Vault — 2026-12-09 — CLOSED FOR INSPECTED SOURCE COVERAGE
+
+- **Disposition:** CLOSED for the inspected GRE, MyTower, and pinned SDK snapshots, with the generated-data verification flag, Tower Hub snapshot discrepancy, and GRE structural gaps documented. Full details are in `GKB/reports/domain-15-vault-contract-reconciliation-2026-12-02.md` (2026-12-09 addendum).
+- **Heads:** GKB before this progress update `fb335c4321fd60fa27841624ac26b9688aca0838`; TestAccount `45c4992d5e696796e239b744304cb8472d8afba2`; main `eecda8f5d782496286fc04be671e586ca962ff0f` (not modified); SDK `thetowersdk@0.14.1`, commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`.
+- **Sources:** GRE `GRE/2/15_vault.json` blob `7aaf028a1a0e65569940bc05be53d317b59a09ea`; GRE audit 32 blob `e0a2f194a6821a271509d0a019241b2a6660426f`; MyTower `MyTower.App/Vault.md` blob `77fd02ac0a235edfe78acbe5e1fe3bf05422217a`; SDK generated Vault data blob `003159e952af4a4f3f31ee07bf0c0e062da730d7`; SDK test blob `484ee81f0f8490950339182d89dfa8d0871edbf6`.
+- **Baseline and reconciliation:** 40 existing Vault claim files (1 GRE, 17 SDK graph claims, 22 legacy GKB pending records). All 40 were inspected. The 22 legacy records remain unchanged with `sourceRecord.decision=PENDING` and `sourceRecord.canonical=null`; no existing claim ID/file was overwritten or deleted.
+- **MyTower batch:** `d15-mytower-vault-node-samples-2026-12-09`; four direct node-page examples for Life Saving Ordering, Damage Cap Slider, Workshop Orb Adjuster, and Guardian Respec Discount. Duplicate guard: incoming 4; NEW_CANDIDATE 4; EXACT_DUPLICATE 0; VERSION_VARIANT 0; SAME_SUBJECT_REVIEW 0; POTENTIAL_TEXT_MATCH 0; existing 5,498. Publisher run `48126667223` SUCCESS, created 4 / skipped 0 / rejected 0 / exact semantic duplicates 0; commit `b8d6b66e1e89e6c2ba784a4758188ebdbf3bba5a`. All four persisted as EXTERNAL-UNVERIFIED.
+- **SDK v29 catalog batch:** `vault-catalog/decisions-01.json`; three raw tree-level claims: `CLM-D15-SDK-V29-POWER-001` (47 upgrades / 223 cost entries), `CLM-D15-SDK-V29-HARMONY-001` (33 / 65), and `CLM-D15-SDK-V29-ENEMY-001` (36 / 1,080). The full raw category and upgrade objects, IDs, dependencies, and per-level cost arrays are preserved in each claim's `sourceRecord.sourceCatalogRecord`; this is three tree-level claims, not 116 separate claim files. Duplicate guard: incoming 3; NEW_CANDIDATE 3; EXACT_DUPLICATE 0; VERSION_VARIANT 0; SAME_SUBJECT_REVIEW 0; POTENTIAL_TEXT_MATCH 0; existing 5,502. Publisher run `48127867825` SUCCESS, created 3 / skipped 0 / rejected 0 / exact semantic duplicates 0; commit `8c6092fd7efccc780d833155335cd3eb366380f2`. All three persisted as EXTERNAL-UNVERIFIED.
+- **Existing pipeline reuse:** extended the existing SDK domain catalog staging adapter and its tests; extended existing SDK structural audit and crosswalk with explicit Vault support; extended the existing SDK catalog publishing workflow. Vault tree-level records have no inferred ID/label mapping in the crosswalk. No new adapter, new workflow file, source registration, or schema change was created.
+- **Validation:** both publication workflows passed `npm run validate:gkb` 49/49, 0 failed. MyTower batch audit sourceCount 5,502 (0 errors, 7,765 warnings, 5,243 info). SDK batch audit sourceCount 5,505 (0 errors, 7,768 warnings, 5,246 info). GKB Origin and SDK Compatibility run `48128455625` SUCCESS; GRE Structural Metadata Inventory run `48128456023` SUCCESS. GKB PR Regression for the documentation/current-head commit is pending; it was triggered again by this progress update.
+- **Canonical inventory:** total 5,498 → 5,505 (+7); Vault 40 → 47 (+7). Current Vault composition: 1 GRE, 20 SDK (17 existing graph claims + 3 generated v29 tree catalogs), 4 MyTower, 22 legacy pending GKB records. Net new persisted Vault claims: +7.
+- **Open gaps:** SDK generated data labels itself v29.0.0 while the package-level marker is v28.3.0; `VAULT_V29_VERIFIED=false`, so no in-game verification is claimed. The 80 Power+Harmony nodes are cross-confirmed against fan-made MyTower data; the Enemy tree has only a limited Basic Attack level 1–3 spot-check. MyTower's four direct node pages are representative, not a full catalogue. MyTower notes a newer Tower Hub v29.0.1 total of 72,987 Keys / 65 Harmony levels while its glossary notes 73,022 / 67; the public Tower Hub page retrieved during this review still exposed an older 2026-07-29 snapshot, so no newer Tower Hub value was imported or selected. GRE field-type references remain 0/1,274 unresolved; method return refs 847/858 and parameter refs 324/404 resolved.
+- **Next action:** begin Domain 16 — Economy and Progression. Inspect the existing canonical claims and current GRE, MyTower, and pinned SDK sources before staging anything. Do not skip unresolved D15 evidence gaps; reopen D15 only when a newer Tower Hub snapshot or version-matched in-game evidence becomes available.
