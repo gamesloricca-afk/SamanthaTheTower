@@ -1,44 +1,135 @@
-# GKB D01 Legacy Claim Audit Ledger — Initial Checkpoint
+# GKB D01 Legacy Claim Audit Ledger — Full Population Review
 
 - Work ID: GKB-D01-LEGACY-CLAIM-AUDIT-LEDGER-001
 - Authorization: Explicit owner authorization, 2026-12-09
 - Branch: GKB
-- Inspected HEAD: efa7a5a2c017a054f20309705e849492d7f76392
-- Status: IN PROGRESS — ledger initialized; full audit not complete
-- Location: Existing GKB/reports/ only
+- Audit input: Owner-uploaded `GKB-game-fundamentals-claims.zip`
+- Status: **STRUCTURAL AND PROVENANCE REVIEW COMPLETE FOR ALL 2,340 CANONICAL RECORDS; MANUAL SEMANTIC AND OWNER DISPOSITIONS REMAIN OPEN**
+- Location: Existing `GKB/reports/` only
 - Canonical claim write boundary: Read-only
 
-## Population and current progress
+## 1. Population reconciliation
 
-A ledger row exists for every legacy D01 claim file. The CSV records claim ID, subject, claim text, provenance flags, game-version context, source-record decision, verification status, source names/references, manual semantic-review status, blob SHA, and exact path.
+The uploaded archive contained 2,362 JSON files. All 2,362 parsed as valid JSON.
 
-| Measure | Count |
+| Population | Count | Treatment |
+|---|---:|---|
+| Canonical `GKB-GAME-FUNDAMENTALS-0001` through `2340` | 2,340 | Full audit population |
+| `CLM-D01-GF-001` and `002` | 2 | Separate namespace; not canonical D01 IDs |
+| `CLM-D01-SDK-GF-001` through `020` | 20 | Separate namespace; not canonical D01 IDs |
+| Total JSON files | 2,362 | All parsed |
+
+Every canonical ID from 0001 through 2340 is present exactly once. There are no missing canonical IDs, no repeated canonical claim IDs, and no identical-file SHA-256 duplicates within the canonical population. The earlier apparent 20 duplicate IDs came from grouping by the numeric suffix and mixing the `GF`, `SDK-GF`, and `GKB-GAME-FUNDAMENTALS` namespaces. No files were deleted, merged, or changed.
+
+## 2. Structural audit — all 2,340 canonical records
+
+| Check | Result |
 |---|---:|
-| Legacy records in population | 2340 |
-| Structurally inspected in first batch (0001–0012) | 12 |
-| Awaiting structural inspection | 2328 |
-| First-batch claims missing source name | 0 |
-| First-batch claims missing source reference | 0 |
-| First-batch claims missing evidence | 0 |
-| First-batch claims missing sourceVersion | 12 |
-| First-batch claims missing publicationDate | 12 |
-| First-batch claims missing retrievedAt | 0 |
-| First-batch claims without explicit game-version context | 12 |
+| Valid JSON documents | 2,340 / 2,340 |
+| Exact canonical IDs present | 2,340 / 2,340 |
+| Domain equals `game-fundamentals` | 2,340 / 2,340 |
+| Non-empty subject and claim | 2,340 / 2,340 |
+| Classification populated | 2,340 / 2,340 |
+| Verification status populated | 2,340 / 2,340 |
+| Provenance is an array | 2,340 / 2,340 |
+| `relatedClaims`, `relationships`, `limitations` are arrays | 2,340 / 2,340 |
+| `sourceRecord` object absent | 4 |
 
-All counts labelled first-batch apply only to IDs 0001–0012. Other 2,328 rows are explicitly pending and are not counted as audited.
+The four records without a `sourceRecord` object are:
 
-## Interpretation and safeguards
+- `GKB-GAME-FUNDAMENTALS-0367`
+- `GKB-GAME-FUNDAMENTALS-0368`
+- `GKB-GAME-FUNDAMENTALS-0369`
+- `GKB-GAME-FUNDAMENTALS-0370`
 
-- Missing source reference/evidence is a traceability flag, not an adjudicated finding until source context is checked.
-- Missing sourceVersion/publicationDate is tracked separately from evidence absence.
-- Game version is never inferred from retrieval date, SDK package version, SDK readAgainstVersion, or metadata labels.
-- Every row's semantic review remains pending. Same subject or text similarity is not an automatic duplicate decision.
-- Known cases retained for manual review: 0026/0061 (source-scope difference) and 0230/0231 (previously identified exact duplicate candidate).
-- No canonical claim was edited, merged, deleted, or promoted.
+These four still contain populated provenance, source name, source reference, evidence, and retrieval date. The gap is in the source-record decision/review envelope, not in the provenance array itself. Their current cited Milestones page lists the corresponding Tier 17 and Tier 18 Wave 60 rewards; no canonical claim was modified to fill the missing envelope.
 
-## Next
-1. Continue structural review in batches, prioritizing missing source/evidence and ambiguous source identity.
-2. Validate evidence in source context.
-3. Review version metadata.
-4. Manually adjudicate exact-text and same-subject candidate groups.
-5. Update this report, checkpoint, progress and changelog as batches complete.
+## 3. Provenance and metadata audit
+
+The 2,340 canonical claims contain 2,350 provenance entries: 2,330 claims have one entry and 10 claims have two entries. The entries reference 20 distinct source URLs across five source-name labels.
+
+| Provenance field / context | Claims with a gap |
+|---|---:|
+| `sourceName` | 0 |
+| `sourceReference` | 0 |
+| `evidence` | 0 |
+| `retrievedAt` | 0 |
+| `sourceVersion` | 2,057 |
+| `publicationDate` | 2,060 |
+| `applicableGameVersion` | 2,090 |
+
+All 2,340 records retain `verificationStatus: EXTERNAL-UNVERIFIED`. No claim was promoted.
+
+Missing `sourceVersion`, `publicationDate`, and `applicableGameVersion` are distinct metadata gaps. A page's “last verified” date is not silently substituted for a publication date; an SDK package version, Git commit, metadata format, or `readAgainstVersion` is not silently substituted for the applicable game version. The CSV records the observed gaps without inventing values.
+
+## 4. Record groups with completed value/source checks
+
+| Group | Count | Result |
+|---|---:|---|
+| SDK README claims 0001–0002 | 2 | Claim text checked against the pinned SDK README |
+| Gameplay claims 0003–0012 | 10 | Claim text checked against the cited Gameplay page |
+| Coin Bonus table costs, levels 1–10 (1291–1300) | 10 | Values and cumulative totals match the cited Tower Hub table |
+| Formula-derived enhancement multipliers | 1,040 | All recalculated values match the stated 1.00x base plus 0.01x per level |
+| SDK Coin Bonus costs, levels 11–300 (2051–2340) | 290 | Every per-level cost and cumulative sum matches the pinned SDK data file |
+
+The 1,040 formula-derived records comprise Coin Bonus levels 11–300 (290), Cash Bonus levels 1–400 (400), Free Upgrades levels 1–100 (100), Cash Bonus levels 401–600 (200), and Free Upgrades levels 101–150 (50).
+
+The 290 SDK cost records were compared against `TheTowerSDK` file `src/data/workshop/enhancement-costs.json` at commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`. The per-level values and cumulative sums match for all 290 levels. Ten of these records also cite a Fandom page as secondary corroboration; that secondary page could not be independently re-opened during this audit. The primary pinned SDK data was accessible and matched.
+
+## 5. Source drift and record-level exceptions
+
+### 5.1 Milestones snapshot freshness
+
+There are 426 claims citing the Tower Hub Milestones page. Evidence on 419 of those records identifies the page as last verified on 2026-07-29, while the currently retrieved page identifies itself as last verified on 2026-11-19. The seven remaining records already cite the newer date.
+
+This is a source-snapshot freshness issue, not proof that the 419 claims are false. Those 419 records are flagged for revalidation against the current page. In the CSV, 413 carry the direct snapshot-revalidation status; four additionally carry the missing-`sourceRecord` status and two additionally carry the duplicate-owner-review status.
+
+Current source: https://www.tower-hub.com/wiki/guide/milestones
+
+### 5.2 Same subject, different source scope — 0026 and 0061
+
+Both records use subject `economy.coins.earning-sources`, but they are not interchangeable duplicates:
+
+- 0026 attributes a broader list of sources to the Gameplay page.
+- 0061 attributes a four-item list to the Currency page.
+
+The two pages describe different source scopes. Preserve both as separate source-attributed claims pending an owner decision; do not merge them merely because the subject key matches.
+
+Sources:
+- https://www.tower-hub.com/wiki/system/gameplay
+- https://www.tower-hub.com/wiki/currency/currency
+
+### 5.3 Exact duplicate candidate — 0230 and 0231
+
+These records have the same subject, claim text, provenance, and evidence; only `claimId` differs. They are an exact semantic duplicate candidate. Both remain intact and are flagged for owner disposition. No merge or deletion was performed.
+
+### 5.4 Tier unlock claim scope — 0046
+
+Claim 0046 records the 300-wave unlock threshold for Tiers 16–21 and cites a page snapshot last verified 2026-07-29. The currently retrieved Tiers page states that Tiers 16–24 require the preceding Tier's Wave 300 milestone and identifies its data as of v29.1.2. Claim 0046 is bounded to 16–21, so it is not automatically false, but it is no longer an exhaustive description of the current page's range. Revalidate/update scope only under a separate authorized claim edit.
+
+Current source: https://www.tower-hub.com/wiki/system/tiers
+
+## 6. Audit disposition and remaining work
+
+All 2,340 canonical records have now received structural and provenance-field inspection. The remaining statuses are dispositions or follow-up work, not unread canonical records.
+
+| Follow-up | Count |
+|---|---:|
+| Manual semantic review still pending | 984 |
+| Milestones source-snapshot revalidation required | 419 |
+| Missing `sourceRecord` envelope | 4 |
+| Exact duplicate owner disposition | 2 |
+| Same-subject source-scope disposition | 2 |
+| Formula-derived multiplier checks completed | 1,040 |
+| SDK cost and cumulative checks completed | 290 |
+| Tower Hub level 1–10 cost table checks completed | 10 |
+
+The manual semantic-review status is intentionally not treated as a game-truth verification. Tower Hub, TheTowerSDK, and Fandom are community sources, not official game authorities. All canonical verification statuses therefore remain `EXTERNAL-UNVERIFIED`.
+
+## 7. Safeguards
+
+- Canonical claim JSON files were read-only throughout this audit.
+- No claim was edited, merged, deleted, promoted, or assigned an inferred game version.
+- No new branch or folder was created.
+- Only existing report files under `GKB/reports/` were updated.
+- The CSV ledger contains one row for each of the 2,340 canonical claim IDs, including observed metadata flags, source references, computed Git blob SHA, and explicit audit/semantic-review dispositions.
