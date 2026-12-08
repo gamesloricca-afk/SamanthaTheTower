@@ -504,7 +504,7 @@ The supplied transcription covers:
 
 ## Tower Stats — Help reference
 
-The repository owner supplied condensed notes attributed to [MyTower Help — Tower Stats](https://mytower.app/help/tower-stats.md). The full working summary, including attack/defense formulas, numeric rules, hit-resolution order, frame-rate caveats and related pages, is recorded in [Help.md](Help.md#tower-stats--condensed-owner-provided-notes).
+The repository owner supplied the full article text attributed to [MyTower Help — Tower Stats](https://mytower.app/help/tower-stats). The earlier condensed notes remain in [Help.md](Help.md#tower-stats--condensed-owner-provided-notes); a detailed structured summary of the full supplied article is recorded in [Help.md](Help.md#tower-stats--detailed-owner-provided-help-summary--2026-12-08).
 
 **Provenance:** USER-PROVIDED / EXTERNAL-UNVERIFIED. The live URL was not independently retrieved during this update. This is not a direct page capture or independent gameplay verification. Preserve its formulas and numbers as source-attributed notes; do not substitute SDK/Tower Hub values or use these notes for account-specific save-derived outputs.
 
