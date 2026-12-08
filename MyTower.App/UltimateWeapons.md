@@ -1347,3 +1347,17 @@ Tower Hub values in this comparison are the newer indexed page snapshots dated 2
 **Tower Hub source links:** [Ultimate Weapons overview](https://www.tower-hub.com/wiki/uw); [Black Hole](https://www.tower-hub.com/wiki/uw/black-hole); [Chain Lightning](https://www.tower-hub.com/wiki/uw/chain-lightning); [Chrono Field](https://www.tower-hub.com/wiki/uw/chrono-field); [Death Wave](https://www.tower-hub.com/wiki/uw/death-wave); [Golden Tower](https://www.tower-hub.com/wiki/uw/golden-tower); [Inner Land Mines](https://www.tower-hub.com/wiki/uw/inner-land-mines); [Poison Swamp](https://www.tower-hub.com/wiki/uw/poison-swamp); [Smart Missiles](https://www.tower-hub.com/wiki/uw/smart-missiles); [Spotlight](https://www.tower-hub.com/wiki/uw/spotlight).
 
 **Use limitation:** these complete SDK ladders close the reference-data gap for this pinned SDK version, but they do not turn the seven unreadable MyTower pages or nine Plus tabs into direct MyTower captures. For any future version change, re-run the source comparison and retain a separate version snapshot rather than silently updating these rows.
+
+## Enemy interaction cross-reference — Ultimate Weapons
+
+This document's weapon descriptions explain weapon operation and upgrades. For enemy eligibility, immunity, partial effects, and enemy-Ultimate exceptions, use the canonical [Enemies and Mechanics matrix](Files/Enemies-Mechanics.md#ultimate-weapons).
+
+**Mechanics indexed here:** Chain Lightning; Smart Missiles; Death Wave; Chrono Field; Inner Land Mines; Inner Mine Stun; Poison Swamp; Swamp Stun; Black Hole; The Dome.
+
+**Enemy lookup terms:** Basic, Fast, Tank, Ranged, Protector, Boss, Vampire, Ray, Scatter, Scatter Child, Saboteur, Commander, Overcharge.
+
+**Scope boundary:** the enemy-interaction matrix covers the ten named mechanics above. Golden Tower and Spotlight are not interaction rows in that matrix; do not infer a ✓ / ◐ / ✕ status for them from this document. The Dome is included as a defensive interaction because it blocks enemy hits on the Tower and wall.
+
+**Important interpretation:** a weapon's ability to hit, capture, slow, stun, or block an enemy is not interchangeable with its damage effect. For example, Black Hole capture eligibility and Black Hole damage eligibility must be read separately. Consult the exact enemy row and Ultimate-condition notes before making a recommendation.
+
+**Canonical interaction source:** [Files/Enemies-Mechanics.md](Files/Enemies-Mechanics.md). Status symbols: ✓ affected, ◐ partly affected, ✕ not affected; • preserves a source detail marker.
