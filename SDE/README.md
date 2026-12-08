@@ -67,3 +67,14 @@ Sensitivity is descriptive robustness analysis only. It does not assign weights,
     const result = evaluateDecision(request);
 
 The caller must assemble and validate SJI/GKB/REL context before invoking SDE. Identical JSON input and policy version produce deterministic output.
+
+
+## CF same-snapshot regression — 2026-12-09
+
+The SDE regression suite now includes a four-way comparison envelope for CF Duration, CF Range, CF Damage Reduction, and Save/Defer. All alternatives share the same SJI account snapshot and farming median. Unknown survival effects remain UNKNOWN.
+
+The regression deliberately does **not** promote the current Tower Hub / TheTowerSDK CF Lab values into eligible cost evidence: the corresponding GKB claims remain EXTERNAL-UNVERIFIED and have no resolved applicable game version. Direct costs backed by an ineligible source are rejected as invalid input; alternatives whose affordability evidence is unresolved do not receive a recommendation. Save/Defer remains visible, but is not automatically declared strategically optimal.
+
+The SJI adapter's current account context also preserves `reservedCoins` as missing because the pinned SDK player-data catalog does not define that field. SDE therefore cannot independently pass a direct coin-affordability check until a separate verified reservation observation is supplied.
+
+**Validation:** 58/58 SDE standalone tests pass on the current CF regression commit. This is a synthetic module-level test, not proof of a complete cross-branch runtime invocation.
