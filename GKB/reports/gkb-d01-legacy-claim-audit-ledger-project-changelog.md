@@ -192,3 +192,13 @@
 - Confirmed all 60 CSV rows were already FORMULA_RECALC_VERIFIED / STRUCTURAL_REVIEWED; canonical endpoint blob SHA values for claims 1521 and 1580 match.
 - No CSV or canonical claim JSON change was needed. The previously recorded 600 / 7x versus 400 / 5x cap source divergence remains open for Owner review; these claims assert only levels 221–280.
 - All claims remain EXTERNAL-UNVERIFIED.
+
+
+## 2026-12-09 — Source review block 1581–1640
+
+- Checked 60 Cash Bonus enhancement multiplier claims (levels 281–340) against Tower Hub's x1 unlock plus 0.01x-per-level rule; the claim texts follow the 3.81x–4.40x sequence.
+- Recorded source freshness: Tower Hub Utility Enhancements page last verified 2026-11-01; retrieved 2026-12-09.
+- Confirmed all 60 CSV rows were already FORMULA_RECALC_VERIFIED / STRUCTURAL_REVIEWED.
+- Re-fetched canonical JSON records 1581 and 1640; endpoint blob SHAs match the CSV ledger and both remain EXTERNAL-UNVERIFIED with the expected source reference.
+- No CSV or canonical claim JSON change was needed. Cash Bonus cap divergence (current Tower Hub 600 / 7x versus Fandom 400 / 5x) remains open for Owner review.
+- Manual semantic-review pending count remains 382.
