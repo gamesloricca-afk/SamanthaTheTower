@@ -1553,5 +1553,5 @@ GKB advanced after code validation from `57a701bf033b2415392667cbcad79c7e48f5ffd
 
 - SJI HEAD `c17187c7b42dc58b8b2a4ff4653cfac1cdb6a621`; CI **13/13 PASS**, run `48129323010`.
 - Adapter duration reader now follows pinned TowerSDK 0.14.1 duration normalization for raw seconds, milliseconds, TimeSpan ticks and BigInt ticks; source URL is retained.
-- SDE cross-branch rerun against latest SJI HEAD is pending; full integration status must not be advanced until verified.
+- SDE cross-branch rerun: **59/59 PASS**, run `48124427955`, attempt 2; job log confirms exact SJI HEAD `c17187c7b42dc58b8b2a4ff4653cfac1cdb6a621` was checked out.
 - No live account export was used. Samantha remains NOT OPERATIONAL.
