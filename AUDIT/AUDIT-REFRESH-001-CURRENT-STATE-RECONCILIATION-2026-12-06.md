@@ -295,3 +295,15 @@ After the three GKB validation workflows passed on code commit `57a701bf033b2415
 SJI adapter duration normalization has been aligned to pinned TowerSDK 0.14.1 `src/save/battle/duration.ts`, including milliseconds, TimeSpan ticks, and BigInt ticks. SJI CI run `48129323010` passed **13/13** on `c17187c7b42dc58b8b2a4ff4653cfac1cdb6a621`.
 
 This is synthetic adapter validation, not a live player import. The SDE was rerun (attempt 2) after the SJI update and passed **59/59** (run `48124427955`). Its job log explicitly records checkout of SJI HEAD `c17187c7b42dc58b8b2a4ff4653cfac1cdb6a621`; the cross-branch SJI → SDE regression passed.
+
+
+## 14. 2026-12-09 — Ten-run Lab purchase guidance implementation
+
+- SJI calculateFarmingEconomy now exposes historical.recent10: arithmetic mean CPH over up to ten newest eligible farming runs, with run IDs and sample count. Existing all-run median/mean statistics remain available for other analyses.
+- SJI buildDecisionAccountContext now emits coins_per_hour_10_run for SDE.
+- SDE evaluateLabPurchaseOptions compares GKB direct Coin Lab costs with this SJI CPH. A purchase ratio ≥10 produces a suggestion for the lowest-ratio other priced Lab; if no alternative exists, it suggests deferring. Missing CPH/cost does not block unrelated analysis.
+- SDE result contract now allows the optional labPurchaseAssessment field.
+- SDE request validation permits a registered GKB cost with unverified status to be used provisionally for hypothesis comparison; the original status remains visible and is not promoted to verified.
+- This rule is distinct from wallet affordability, reservations, and investment payback. No reservation data is required for the 10-run price/CPH heuristic.
+
+Validation evidence: SJI run 48132082594 **14/14 PASS**. SDE latest run must be confirmed against head 70f1cbeb098ca773d7e08bca295442f7e9c73e99. Live export and full Samantha runtime remain unverified.
