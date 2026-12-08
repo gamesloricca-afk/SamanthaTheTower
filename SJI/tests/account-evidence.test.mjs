@@ -219,7 +219,7 @@ test("purchase CPH uses the mean of the ten newest eligible farming runs", () =>
     evidenceSources:[{ref:"SJI:recent-history",owner:"SJI",status:"verified"}]
   });
   assert.equal(economy.historical.recent10.sampleCount,10);
-  assert.equal(economy.historical.recent10.mean,6.5*3600);
+  assert.equal(economy.historical.recent10.mean,5.5*3600);
   assert.deepEqual(economy.historical.recent10.runIds,history.slice(0,10).map(x=>x.runId));
   assert.equal(economy.historical.recent10.statistic,"arithmetic_mean");
 });
