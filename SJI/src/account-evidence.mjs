@@ -263,10 +263,10 @@ function firstPresentValue(record, keys) {
  */
 export function adaptTheTowerSdkOfficialExport(parsedRoot, {
   snapshotRef = "SJI:synthetic-or-user-snapshot",
-  observedAt = null,
-  sdkVersion = TOWER_SDK_VERSION,
-  sdkCommit = TOWER_SDK_COMMIT
+  observedAt = null
 } = {}) {
+  const sdkVersion = TOWER_SDK_VERSION;
+  const sdkCommit = TOWER_SDK_COMMIT;
   if (!parsedRoot || typeof parsedRoot !== "object" || Array.isArray(parsedRoot)) {
     return { status: "invalid_input", reason: "decoded_save_root_must_be_an_object", history: [], evidenceSources: [] };
   }
