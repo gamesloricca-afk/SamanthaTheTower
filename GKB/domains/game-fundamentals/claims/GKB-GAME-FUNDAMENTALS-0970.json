@@ -2,40 +2,54 @@
   "claimId": "GKB-GAME-FUNDAMENTALS-0970",
   "domain": "game-fundamentals",
   "subject": "profile.guild-v26",
-  "claim": "Since v26.0, the profile displays the guild the player is currently active in, according to Tower Hub.",
+  "claim": "Tower Hub and the Fandom Profile page both report that since v26.0, a player's profile displays the guild they are currently active in.",
   "classification": "OBJECTIVE",
   "verificationStatus": "EXTERNAL-UNVERIFIED",
   "applicableGameVersion": null,
-  "lastReviewedAt": "2026-11-30",
+  "lastReviewedAt": "2026-12-09",
   "provenance": [
     {
       "sourceType": "COMMUNITY",
-      "sourceName": "Tower Hub",
+      "sourceName": "Tower Hub — Profile",
       "sourceId": "tower-hub",
       "sourceReference": "https://www.tower-hub.com/wiki/system/profile",
       "sourceVersion": null,
       "sdkPackage": null,
       "sdkVersion": null,
       "publicationDate": null,
-      "retrievedAt": "2026-11-30",
-      "evidence": "Relevant section of the cited page. Page last verified 2026-07-29.",
+      "retrievedAt": "2026-12-09",
+      "evidence": "Profile Display section states: since v26.0, the profile shows the guild the player is currently active in.",
       "limitations": [
-        "Unofficial community source.",
-        "Applicable game version not specified by the page unless explicitly stated in the claim.",
-        "No independent in-game verification performed."
+        "Community/source documentation; no independent in-game verification performed."
+      ]
+    },
+    {
+      "sourceType": "COMMUNITY",
+      "sourceName": "The Tower Wiki — Fandom, Profile",
+      "sourceId": "the-tower-wiki-fandom",
+      "sourceReference": "https://the-tower-idle-tower-defense.fandom.com/wiki/Profile",
+      "sourceVersion": null,
+      "sdkPackage": null,
+      "sdkVersion": null,
+      "publicationDate": null,
+      "retrievedAt": "2026-12-09",
+      "evidence": "Profile Display section states that the active guild display was added in v26.0.",
+      "limitations": [
+        "Community/source documentation; no independent in-game verification performed."
       ]
     }
   ],
   "relatedClaims": [],
   "relationships": [],
   "limitations": [
-    "Retain EXTERNAL-UNVERIFIED until independently verified."
+    "Both cited community references state the v26.0 guild-display introduction.",
+    "This record is an externally sourced claim. GKB does not have an independent game-truth verifier; retain EXTERNAL-UNVERIFIED."
   ],
   "sourceRecord": {
     "intake": "MANUAL_SOURCE_REVIEW",
-    "reviewedAt": "2026-11-30",
-    "reviewDecision": "ACCEPT_AS_EXTERNAL_UNVERIFIED",
+    "reviewedAt": "2026-12-09",
+    "reviewDecision": "VERSION_INTRODUCTION_SOURCE_MATCHED",
     "reviewer": "Samantha GKB",
-    "note": "Atomic source-attributed statement; no verification promotion."
+    "note": "The v26.0 detail is present in both Tower Hub and Fandom Profile references. Applicable current game version remains unspecified; verification remains EXTERNAL-UNVERIFIED."
   }
 }
