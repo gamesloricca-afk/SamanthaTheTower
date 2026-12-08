@@ -276,6 +276,7 @@ test("CF Lab cost with EXTERNAL-UNVERIFIED GKB provenance remains usable as a pr
   assert.equal(accountContext.facts.find(x=>x.field==="reservedCoins").state,"missing");
   assert.equal(accountContext.facts.find(x=>x.field==="coins_per_hour").value,1500);
   assert.equal(accountContext.facts.find(x=>x.field==="coins_per_hour_10_run").value,4300/3);
+  assert.equal(accountContext.facts.find(x=>x.field==="coins_per_hour_10_run").ordering,"source_order_unverified");
 
   // Synthetic-only reservation observation: this is deliberately not attributed
   // to the TowerSDK save schema, which has no reservedCoins field.
