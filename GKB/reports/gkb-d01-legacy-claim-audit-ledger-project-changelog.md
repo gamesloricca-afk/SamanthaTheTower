@@ -156,3 +156,12 @@
 - Confirmed the existing CSV classifications: 50 FORMULA_RECALC_VERIFIED and 10 TOWER_HUB_COST_TABLE_TRANSCRIPTION_VERIFIED; all 60 STRUCTURAL_REVIEWED. Canonical blob SHAs for claims 1281, 1290, 1291, 1300, 1301, and 1340 match the CSV.
 - **Cash Bonus cap source divergence:** current Tower Hub Cash and Utility Enhancements pages both state 600 / 7x, while Fandom and TowerStats secondary community sources state 400 / 5x. Claims 1301–1340 only assert level values 1–40, which match. Their limitation text's description of 400 / 5x as an older Utility Enhancements page is stale against the currently retrieved Tower Hub Utility page. Recorded for Owner review; no canonical claim or source winner changed.
 - No CSV or canonical claim JSON change was needed. All remain EXTERNAL-UNVERIFIED. Manual semantic-review pending remains 382.
+
+
+## 2026-12-09 — Source review block 1341–1400
+
+- Recalculated 60 Cash Bonus enhancement multiplier claims (levels 41–100) against the current Tower Hub Cash page's x1 unlock plus 0.01x-per-level rule; all matched.
+- Recorded source freshness: page last verified 2026-11-01; retrieved 2026-12-09.
+- Confirmed all 60 CSV rows were already FORMULA_RECALC_VERIFIED / STRUCTURAL_REVIEWED; canonical endpoint blob SHA values for claims 1341 and 1400 match.
+- No CSV or canonical claim JSON change was needed. The previously recorded 600 / 7x versus 400 / 5x cap source divergence remains open for Owner review; these claims assert only levels 41–100.
+- All claims remain EXTERNAL-UNVERIFIED.
