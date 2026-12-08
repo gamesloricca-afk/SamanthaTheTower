@@ -11117,8 +11117,219 @@
         "authorizedBy": "Repository owner via explicit integration instruction",
         "authorizedAt": "2026-12-08"
       }
+    },
+    {
+      "domainNumber": 9,
+      "domainId": "modules",
+      "key": "d09-towerstats-substats-2026-12-08",
+      "records": [
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "Towerstats — The Tower Modules: Substats, Assist & Uniques",
+              "sourceReference": "https://towerstats.org/guide/modules/sub-effects/",
+              "sourceVersion": "Updated November 19, 2026",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "evidence": "The Towerstats page section for Cannon sub-effects displays 17 rows. Values are transcribed in the page's Common / Rare / Epic / Legendary / Mythic / Ancestral columns. The page note says a dash means the effect cannot roll at that rarity. Page updated November 19, 2026; retrieved December 8, 2026.",
+              "limitations": [
+                "Towerstats is a community-maintained source, not developer-official.",
+                "The page update date is not a verified game release/build identifier.",
+                "The table records Towerstats' displayed values and labels only; it does not independently verify live-game behavior.",
+                "Displayed units, signs, labels, and unavailable markers are preserved as shown; no unit conversion or normalization is applied.",
+                "Differences from TheTowerSDK 0.14.1 and Tower Hub are retained as separate source positions; no winning source is selected."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "NEW_CANDIDATE — preserve this complete family table as a Towerstats source assertion. Keep raw units and labels; the comparison with SDK and Tower Hub remains source-scoped and unresolved.",
+            "canonical": {
+              "claimId": "CLM-D09-TOWERSTATS-CANNON-SUBSTATS-001",
+              "domain": "modules",
+              "subject": "module.substats.cannon.towerstats-2026-11-19",
+              "claim": "Towerstats reports 17 Cannon sub-effects with the following values in Common / Rare / Epic / Legendary / Mythic / Ancestral order:\n\n| Sub-effect | Common | Rare | Epic | Legendary | Mythic | Ancestral |\n|---|---|---|---|---|---|---|\n| Attack Speed | 0.3 | 0.5 | 0.7 | 1 | 3 | 5 |\n| Crit Chance (%) | 2 | 3 | 4 | 6 | 8 | 10 |\n| Crit Factor | 2 | 4 | 6 | 8 | 12 | 15 |\n| Attack Range (m) | 2 | 4 | 8 | 12 | 20 | 30 |\n| Damage / Meter (m) | 0.005 | 0.01 | 0.025 | 0.04 | 0.075 | 0.15 |\n| Multishot Chance (%) | - | 3 | 5 | 7 | 10 | 13 |\n| Multishot Targets | - | - | 1 | 2 | 3 | 4 |\n| Rapid Fire Chance (%) | - | 2 | 4 | 6 | 9 | 12 |\n| Rapid Fire Duration | - | 0.4s | 0.8s | 1.4s | 2.5s | 3.5s |\n| Bounce Shot Chance | - | 2% | 3% | 5% | 9% | 12% |\n| Bounce Shot Targets | - | - | 1 | 2 | 3 | 4 |\n| Bounce Shot Range | - | 0.5m | 0.8m | 1.2m | 1.8m | 2.0m |\n| Super Crit Chance | - | - | 3% | 5% | 7% | 10% |\n| Super Crit Multi | - | - | 2 | 3 | 5 | 7 |\n| Rend Armor Chance | - | - | - | 2% | 5% | 8% |\n| Rend Armor Multi | - | - | - | 2% | 5% | 8% |\n| Max Rend Armor Multi | - | - | - | 200% | 300% | 500% |",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "The Towerstats page section for Cannon sub-effects displays 17 rows. Values are transcribed in the page's Common / Rare / Epic / Legendary / Mythic / Ancestral columns. The page note says a dash means the effect cannot roll at that rarity. Page updated November 19, 2026; retrieved December 8, 2026.",
+              "relatedClaims": [],
+              "relationships": [],
+              "limitations": [
+                "Towerstats is a community-maintained source, not developer-official.",
+                "The page update date is not a verified game release/build identifier.",
+                "The table records Towerstats' displayed values and labels only; it does not independently verify live-game behavior.",
+                "Displayed units, signs, labels, and unavailable markers are preserved as shown; no unit conversion or normalization is applied.",
+                "Differences from TheTowerSDK 0.14.1 and Tower Hub are retained as separate source positions; no winning source is selected."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "Towerstats — The Tower Modules: Substats, Assist & Uniques",
+              "sourceReference": "https://towerstats.org/guide/modules/sub-effects/",
+              "sourceVersion": "Updated November 19, 2026",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "evidence": "The Towerstats page section for Armor sub-effects displays 17 rows. Values are transcribed in the page's Common / Rare / Epic / Legendary / Mythic / Ancestral columns. The page note says a dash means the effect cannot roll at that rarity. Page updated November 19, 2026; retrieved December 8, 2026.",
+              "limitations": [
+                "Towerstats is a community-maintained source, not developer-official.",
+                "The page update date is not a verified game release/build identifier.",
+                "The table records Towerstats' displayed values and labels only; it does not independently verify live-game behavior.",
+                "Displayed units, signs, labels, and unavailable markers are preserved as shown; no unit conversion or normalization is applied.",
+                "Differences from TheTowerSDK 0.14.1 and Tower Hub are retained as separate source positions; no winning source is selected."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "NEW_CANDIDATE — preserve this complete family table as a Towerstats source assertion. Keep raw units and labels; the comparison with SDK and Tower Hub remains source-scoped and unresolved.",
+            "canonical": {
+              "claimId": "CLM-D09-TOWERSTATS-ARMOR-SUBSTATS-001",
+              "domain": "modules",
+              "subject": "module.substats.armor.towerstats-2026-11-19",
+              "claim": "Towerstats reports 17 Armor sub-effects with the following values in Common / Rare / Epic / Legendary / Mythic / Ancestral order:\n\n| Sub-effect | Common | Rare | Epic | Legendary | Mythic | Ancestral |\n|---|---|---|---|---|---|---|\n| Health Regen (%) | 20 | 40 | 60 | 100 | 200 | 400 |\n| Defense (%) | 1 | 2 | 3 | 5 | 6 | 8 |\n| Defense Absolute (%) | 15 | 25 | 40 | 100 | 500 | 1000 |\n| Thorns Damage | - | - | 2 | 4 | 7 | 10 |\n| Lifesteal (%) | - | - | 0.3 | 0.5 | 1.5 | 2.0 |\n| Knockback Chance (%) | - | - | 2 | 4 | 6 | 9 |\n| Knockback Force | - | - | 0.1 | 0.4 | 0.9 | 1.5 |\n| Orb Speed | - | - | 1 | 1.5 | 2 | 3 |\n| Orbs | - | - | - | - | 1 | 2 |\n| Shockwave Size | - | - | 0.1 | 0.3 | 0.7 | 1 |\n| Shockwave Frequency (s) | - | - | -1 | -2 | -3 | -4 |\n| Land Mine Damage (%) | - | 30 | 50 | 150 | 500 | 800 |\n| Land Mine Chance (%) | - | 1.5 | 3 | 6 | 9 | 12 |\n| Land Mine Radius | - | 0.1 | 0.15 | 0.3 | 0.75 | 1 |\n| Death Defy | - | - | - | 1.5% | 3.5% | 5% |\n| Wall Health (%) | - | - | 20 | 40 | 90 | 120 |\n| Wall Rebuild (s) | - | - | -20 | -40 | -80 | -100 |",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "The Towerstats page section for Armor sub-effects displays 17 rows. Values are transcribed in the page's Common / Rare / Epic / Legendary / Mythic / Ancestral columns. The page note says a dash means the effect cannot roll at that rarity. Page updated November 19, 2026; retrieved December 8, 2026.",
+              "relatedClaims": [],
+              "relationships": [],
+              "limitations": [
+                "Towerstats is a community-maintained source, not developer-official.",
+                "The page update date is not a verified game release/build identifier.",
+                "The table records Towerstats' displayed values and labels only; it does not independently verify live-game behavior.",
+                "Displayed units, signs, labels, and unavailable markers are preserved as shown; no unit conversion or normalization is applied.",
+                "Differences from TheTowerSDK 0.14.1 and Tower Hub are retained as separate source positions; no winning source is selected."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "Towerstats — The Tower Modules: Substats, Assist & Uniques",
+              "sourceReference": "https://towerstats.org/guide/modules/sub-effects/",
+              "sourceVersion": "Updated November 19, 2026",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "evidence": "The Towerstats page section for Generator sub-effects displays 13 rows. Values are transcribed in the page's Common / Rare / Epic / Legendary / Mythic / Ancestral columns. The page note says a dash means the effect cannot roll at that rarity. Page updated November 19, 2026; retrieved December 8, 2026.",
+              "limitations": [
+                "Towerstats is a community-maintained source, not developer-official.",
+                "The page update date is not a verified game release/build identifier.",
+                "The table records Towerstats' displayed values and labels only; it does not independently verify live-game behavior.",
+                "Displayed units, signs, labels, and unavailable markers are preserved as shown; no unit conversion or normalization is applied.",
+                "Differences from TheTowerSDK 0.14.1 and Tower Hub are retained as separate source positions; no winning source is selected."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "NEW_CANDIDATE — preserve this complete family table as a Towerstats source assertion. Keep raw units and labels; the comparison with SDK and Tower Hub remains source-scoped and unresolved.",
+            "canonical": {
+              "claimId": "CLM-D09-TOWERSTATS-GENERATOR-SUBSTATS-001",
+              "domain": "modules",
+              "subject": "module.substats.generator.towerstats-2026-11-19",
+              "claim": "Towerstats reports 13 Generator sub-effects with the following values in Common / Rare / Epic / Legendary / Mythic / Ancestral order:\n\n| Sub-effect | Common | Rare | Epic | Legendary | Mythic | Ancestral |\n|---|---|---|---|---|---|---|\n| Cash Bonus | 0.1 | 0.2 | 0.3 | 0.5 | 1.2 | 2.5 |\n| Cash / Wave | 30 | 50 | 100 | 200 | 500 | 1000 |\n| Coins / Kill Bonus | 0.1 | 0.2 | 0.3 | 0.4 | 0.5 | 0.6 |\n| Coins / Wave | 20 | 35 | 60 | 120 | 200 | 350 |\n| Free Attack Upgrade (%) | 2 | 4 | 6 | 8 | 10 | 12 |\n| Free Defense Upgrade (%) | 2 | 4 | 6 | 8 | 10 | 12 |\n| Free Utility Upgrade (%) | 2 | 4 | 6 | 8 | 10 | 12 |\n| Interest / Wave (%) | - | - | 2 | 4 | 6 | 8 |\n| Recovery Amount (%) | - | - | 3 | 5 | 7 | 10 |\n| Max Recovery | - | - | 0.4 | 0.7 | 1.0 | 1.5 |\n| Package Chance (%) | - | - | 5 | 8 | 11 | 15 |\n| Enemy Attack Level Skip (%) | - | - | 2 | 4 | 6 | 8 |\n| Enemy Health Level Skip (%) | - | - | 2 | 4 | 6 | 8 |",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "The Towerstats page section for Generator sub-effects displays 13 rows. Values are transcribed in the page's Common / Rare / Epic / Legendary / Mythic / Ancestral columns. The page note says a dash means the effect cannot roll at that rarity. Page updated November 19, 2026; retrieved December 8, 2026.",
+              "relatedClaims": [],
+              "relationships": [],
+              "limitations": [
+                "Towerstats is a community-maintained source, not developer-official.",
+                "The page update date is not a verified game release/build identifier.",
+                "The table records Towerstats' displayed values and labels only; it does not independently verify live-game behavior.",
+                "Displayed units, signs, labels, and unavailable markers are preserved as shown; no unit conversion or normalization is applied.",
+                "Differences from TheTowerSDK 0.14.1 and Tower Hub are retained as separate source positions; no winning source is selected."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "Towerstats — The Tower Modules: Substats, Assist & Uniques",
+              "sourceReference": "https://towerstats.org/guide/modules/sub-effects/",
+              "sourceVersion": "Updated November 19, 2026",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "evidence": "The Towerstats page section for Core sub-effects displays 26 rows. Values are transcribed in the page's Common / Rare / Epic / Legendary / Mythic / Ancestral columns. The page note says a dash means the effect cannot roll at that rarity. Page updated November 19, 2026; retrieved December 8, 2026.",
+              "limitations": [
+                "Towerstats is a community-maintained source, not developer-official.",
+                "The page update date is not a verified game release/build identifier.",
+                "The table records Towerstats' displayed values and labels only; it does not independently verify live-game behavior.",
+                "Displayed units, signs, labels, and unavailable markers are preserved as shown; no unit conversion or normalization is applied.",
+                "Differences from TheTowerSDK 0.14.1 and Tower Hub are retained as separate source positions; no winning source is selected."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "NEW_CANDIDATE — preserve this complete family table as a Towerstats source assertion. Keep raw units and labels; the comparison with SDK and Tower Hub remains source-scoped and unresolved.",
+            "canonical": {
+              "claimId": "CLM-D09-TOWERSTATS-CORE-SUBSTATS-001",
+              "domain": "modules",
+              "subject": "module.substats.core.towerstats-2026-11-19",
+              "claim": "Towerstats reports 26 Core sub-effects with the following values in Common / Rare / Epic / Legendary / Mythic / Ancestral order:\n\n| Sub-effect | Common | Rare | Epic | Legendary | Mythic | Ancestral |\n|---|---|---|---|---|---|---|\n| Golden Tower: Bonus | - | - | 1 | 2 | 3 | 4 |\n| Golden Tower: Duration (s) | - | - | - | 2 | 4 | 7 |\n| Golden Tower: Cooldown (s) | - | - | - | -5 | -8 | -12 |\n| Black Hole: Size (m) | 2 | 4 | 6 | 8 | 10 | 12 |\n| Black Hole: Duration (s) | - | - | - | 2 | 3 | 4 |\n| Black Hole: Cooldown (s) | - | - | - | -2 | -3 | -4 |\n| Spotlight: Bonus | 1.2 | 2.5 | 3.5 | 10 | 15 | 20 |\n| Spotlight: Angle | - | - | 3 | 6 | 11 | 15 |\n| Chrono Field: Duration (s) | - | - | - | 4 | 7 | 10 |\n| Chrono Field: Speed Reduction (%) | - | - | 3 | 8 | 11 | 15 |\n| Chrono Field: Cooldown (s) | - | - | - | -4 | -7 | -10 |\n| Death Wave: Damage (x) | 8 | 15 | 25 | 50 | 100 | 250 |\n| Death Wave: Quantity | - | - | - | 1 | 2 | 3 |\n| Death Wave: Cooldown (s) | - | - | - | -6 | -10 | -13 |\n| Smart Missiles: Damage | 8 | 15 | 25 | 50 | 100 | 250 |\n| Smart Missiles: Quantity | - | - | 1 | 2 | 4 | 5 |\n| Smart Missiles: Cooldown (s) | - | - | - | -2 | -4 | -6 |\n| Inner Land Mines: Damage (x) | 8 | 15 | 25 | 50 | 100 | 250 |\n| Inner Land Mines: Quantity | - | - | - | 1 | 2 | 3 |\n| Inner Land Mines: Cooldown (s) | - | - | -5 | -8 | -10 | -13 |\n| Poison Swamp: Damage (x) | 8 | 15 | 25 | 50 | 100 | 250 |\n| Poison Swamp: Duration (s) | - | - | - | 2 | 5 | 10 |\n| Poison Swamp: Cooldown (s) | - | -2 | -4 | -6 | -8 | -10 |\n| Chain Lightning: Damage (x) | 8 | 15 | 25 | 50 | 100 | 250 |\n| Chain Lightning: Quantity | - | - | 1 | 2 | 3 | 4 |\n| Chain Lightning: Chance (%) | 2 | 4 | 6 | 9 | 12 | 15 |",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "The Towerstats page section for Core sub-effects displays 26 rows. Values are transcribed in the page's Common / Rare / Epic / Legendary / Mythic / Ancestral columns. The page note says a dash means the effect cannot roll at that rarity. Page updated November 19, 2026; retrieved December 8, 2026.",
+              "relatedClaims": [],
+              "relationships": [],
+              "limitations": [
+                "Towerstats is a community-maintained source, not developer-official.",
+                "The page update date is not a verified game release/build identifier.",
+                "The table records Towerstats' displayed values and labels only; it does not independently verify live-game behavior.",
+                "Displayed units, signs, labels, and unavailable markers are preserved as shown; no unit conversion or normalization is applied.",
+                "Differences from TheTowerSDK 0.14.1 and Tower Hub are retained as separate source positions; no winning source is selected."
+              ]
+            }
+          }
+        }
+      ],
+      "publishAuthorization": {
+        "format": "SAMANTHA_GKB_EXPLICIT_PUBLISH_AUTHORIZATION",
+        "formatVersion": 1,
+        "repository": "gamesloricca-afk/SamanthaTheTower",
+        "branch": "GKB",
+        "batchKey": "d09-towerstats-substats-2026-12-08",
+        "claimCount": 4,
+        "claimIds": [
+          "CLM-D09-TOWERSTATS-CANNON-SUBSTATS-001",
+          "CLM-D09-TOWERSTATS-ARMOR-SUBSTATS-001",
+          "CLM-D09-TOWERSTATS-GENERATOR-SUBSTATS-001",
+          "CLM-D09-TOWERSTATS-CORE-SUBSTATS-001"
+        ],
+        "authorizedBy": "Repository owner via explicit integration instruction",
+        "authorizedAt": "2026-12-08"
+      }
     }
   ],
   "authorizationRevision": 26,
-  "activePublishBatchKey": null
+  "activePublishBatchKey": "d09-towerstats-substats-2026-12-08"
 }
