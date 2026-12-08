@@ -140,3 +140,8 @@ Sixty Cash Bonus multiplier claims for levels 161–220 were recalculated agains
 ## Latest review block — 1521–1580
 
 Sixty Cash Bonus multiplier claims for levels 221–280 were recalculated against the current Tower Hub Cash page's x1 unlock plus 0.01x-per-level rule. All 60 values match. The page self-reports last verification on 2026-11-01 and was retrieved on 2026-12-09. CSV dispositions were already FORMULA_RECALC_VERIFIED / STRUCTURAL_REVIEWED, and endpoint canonical blob hashes match; no CSV or claim JSON edit was needed. The Cash Bonus cap/source-scope divergence recorded earlier remains open; this batch asserts only per-level values, not a cap. All remain EXTERNAL-UNVERIFIED.
+
+
+## Latest review block — 1581–1640
+
+Sixty Cash Bonus enhancement multiplier claims for levels 281–340 were checked against Tower Hub's current x1 unlock plus 0.01x-per-level rule. Their claim texts follow the calculated 3.81x–4.40x sequence. The Tower Hub Utility Enhancements page self-reports last verification on 2026-11-01 and was retrieved on 2026-12-09. Existing CSV dispositions were already FORMULA_RECALC_VERIFIED / STRUCTURAL_REVIEWED. Canonical JSON endpoints 1581 and 1640 were re-fetched; blob SHAs match the ledger and both records remain EXTERNAL-UNVERIFIED. No CSV or canonical JSON edit was needed. Cash Bonus cap divergence (Tower Hub 600 / 7x versus Fandom 400 / 5x) remains an Owner-review issue; this batch does not resolve it. Manual semantic-review pending remains 382.
