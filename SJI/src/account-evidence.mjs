@@ -280,11 +280,11 @@ export function adaptTheTowerSdkOfficialExport(parsedRoot, {
   ];
   const historyKey = Object.keys(parsedRoot).find(key => key.toLowerCase() === "battlehistory");
   if (!historyKey) {
-    return { status: "partial", reason: "battle_history_missing_from_save", raw: structuredClone(parsedRoot), rawPreserved: true, saveFormatVersion, sdkVersion, sdkCommit, history: [], evidenceSources, accountEvidenceRef, sdkMappingRef };
+    return { status: "partial", reason: "battle_history_missing_from_save", snapshotRef, observedAt, raw: structuredClone(parsedRoot), rawPreserved: true, saveFormatVersion, sdkVersion, sdkCommit, history: [], evidenceSources, accountEvidenceRef, sdkMappingRef };
   }
   const live = readLiveList(parsedRoot[historyKey]);
   if (live.status !== "present") {
-    return { status: "indeterminate", reason: live.reason ?? "battle_history_shape_unrecognized", raw: structuredClone(parsedRoot), rawPreserved: true, saveFormatVersion, sdkVersion, sdkCommit, history: [], evidenceSources, accountEvidenceRef, sdkMappingRef };
+    return { status: "indeterminate", reason: live.reason ?? "battle_history_shape_unrecognized", snapshotRef, observedAt, raw: structuredClone(parsedRoot), rawPreserved: true, saveFormatVersion, sdkVersion, sdkCommit, history: [], evidenceSources, accountEvidenceRef, sdkMappingRef };
   }
   const history = live.items.map((raw, index) => {
     const entry = raw && typeof raw === "object" && !Array.isArray(raw) ? raw : {};
@@ -341,5 +341,40 @@ export function adaptTheTowerSdkOfficialExport(parsedRoot, {
     accountEvidenceRef,
     sdkMappingRef,
     rawPreserved: true
+  };
+}
+
+
+/** Build the SJI-owned accountContext envelope consumed by SDE request v3. */
+export function buildDecisionAccountContext(adaptedExport, farmingEconomy) {
+  if (!adaptedExport || !["adapted", "partial", "indeterminate"].includes(adaptedExport.status)) {
+    return { owner: "SJI", status: "unsupported", accountRef: null, observedAt: null, facts: [] };
+  }
+  const facts = structuredClone(adaptedExport.accountFacts ?? []);
+  const history = farmingEconomy?.historical;
+  const hasMeasuredCph = history?.status === "measured" &&
+    Number.isFinite(history.median) && history.median >= 0 && history.sampleCount > 0;
+  facts.push({
+    field: "coins_per_hour",
+    state: hasMeasuredCph ? "known" : "unknown",
+    value: hasMeasuredCph ? history.median : null,
+    unit: "Coins/hour",
+    provenance: hasMeasuredCph
+      ? { ref: adaptedExport.accountEvidenceRef, owner: "SJI", status: "verified" }
+      : null,
+    statistic: "median",
+    sampleCount: history?.sampleCount ?? 0,
+    excludedRunCount: history?.excludedRunCount ?? 0
+  });
+  const requiredFactsKnown = ["coins", "reservedCoins"].every(field =>
+    facts.some(fact => fact.field === field && fact.state === "known")
+  );
+  const status = adaptedExport.status !== "adapted" ? "partial" : requiredFactsKnown ? "validated" : "partial";
+  return {
+    owner: "SJI",
+    status,
+    accountRef: adaptedExport.snapshotRef ?? null,
+    observedAt: adaptedExport.observedAt ?? null,
+    facts
   };
 }
