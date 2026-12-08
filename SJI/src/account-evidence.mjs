@@ -178,7 +178,11 @@ export function reconcileCfDuration({
 
 const TOWER_SDK_VERSION = "0.14.1";
 const TOWER_SDK_COMMIT = "9a95672578fa064d71ddd54fad2ce5027a310b3a";
-const TOWER_SDK_SOURCE = "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/save/battle/history.ts";
+const TOWER_SDK_SOURCE_URLS = [
+  "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/save/battle/history.ts",
+  "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/save/battle/history-normalize.ts",
+  "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/player-stats/fields.data.ts"
+];
 
 function readLiveList(value) {
   if (Array.isArray(value)) return { status: "present", items: value };
@@ -200,30 +204,57 @@ function finiteSaveNumber(value) {
   return null;
 }
 
-// Mirrors the pinned SDK's common duration encodings; ambiguous objects are rejected.
+function normalizeSdkDurationMagnitude(abs, forceTicks = false) {
+  if (abs === 0) return 0;
+  if (forceTicks && abs >= 1) return abs / 10_000_000;
+  const candidates = [{seconds:abs,kind:"raw"},{seconds:abs/1000,kind:"ms"}];
+  if (abs >= 1_000_000_000) candidates.push({seconds:abs/10_000_000,kind:"ticks"});
+  const plausible = candidates.filter(x=>x.seconds>0&&x.seconds<=86_400*35);
+  if (!plausible.length) {
+    if (abs >= 1_000_000_000) return abs/10_000_000;
+    if (abs >= 1_000_000) return abs/1000;
+    return abs;
+  }
+  const raw = plausible.find(x=>x.kind==="raw");
+  const ms = plausible.find(x=>x.kind==="ms");
+  const ticks = plausible.find(x=>x.kind==="ticks");
+  if (ticks && (!raw || ticks.seconds >= raw.seconds/10)) return ticks.seconds;
+  if (raw && ms) {
+    if (Number.isInteger(abs) && abs%1000===0) return ms.seconds;
+    if (raw.seconds>=86_400 && ms.seconds<3_600 && abs<1_000_000) return raw.seconds;
+    if (raw.seconds<86_400 && ms.seconds<3_600 && raw.seconds>ms.seconds*10) return raw.seconds;
+  }
+  return Math.max(...plausible.map(x=>x.seconds));
+}
+
 function readSdkBattleSeconds(raw) {
   if (raw && typeof raw === "object") {
     const isTimeSpan = String(raw.typeName ?? "").toLowerCase().includes("timespan");
     if (raw.__type === "BigInt" && raw.__value != null) {
       const ticks = finiteSaveNumber(raw.__value);
-      return ticks !== null ? ticks / 10_000_000 : null;
+      return ticks !== null ? normalizeSdkDurationMagnitude(Math.abs(ticks), true) : null;
     }
     if (Object.hasOwn(raw, "value__")) {
       const inner = finiteSaveNumber(raw.value__);
-      if (inner === null) return null;
-      if (isTimeSpan && Math.abs(inner) >= 1_000_000_000) return Math.abs(inner) / 10_000_000;
-      return readSdkBattleSeconds(inner);
+      return inner === null ? null : normalizeSdkDurationMagnitude(Math.abs(inner), isTimeSpan && Math.abs(inner)>=1_000_000_000);
     }
-    if (typeof raw.totalSeconds === "number" && Number.isFinite(raw.totalSeconds)) return raw.totalSeconds;
-    if (typeof raw.seconds === "number" && Number.isFinite(raw.seconds)) return raw.seconds;
+    if (typeof raw.totalSeconds === "number" && Number.isFinite(raw.totalSeconds) && raw.totalSeconds>=0) return raw.totalSeconds;
+    if (typeof raw.seconds === "number" && Number.isFinite(raw.seconds) && raw.seconds>=0) return raw.seconds;
     return null;
   }
   const value = finiteSaveNumber(raw);
-  if (value === null || value < 0) return null;
-  if (value >= 1_000_000_000) return value / 10_000_000;
-  if (value >= 1_000_000) return value / 1000;
-  if (Number.isInteger(value) && value >= 100_000 && value % 1000 === 0 && value / 1000 < 3600) return value / 1000;
-  return value;
+  return value === null || value < 0 ? null : normalizeSdkDurationMagnitude(value);
+}
+
+function firstPresentValue(record, keys) {
+  for (const key of keys) {
+    const value = record[key];
+    if (value === null || value === undefined) continue;
+    if (typeof value === "string" && value.trim() === "") continue;
+    if (typeof value === "number" && !Number.isFinite(value)) continue;
+    return { key, value };
+  }
+  return { key: null, value: undefined };
 }
 
 /**
@@ -244,23 +275,23 @@ export function adaptTheTowerSdkOfficialExport(parsedRoot, {
   const sdkMappingRef = `external:TheTowerSDK@${sdkVersion}:${sdkCommit}:battleHistory-and-player-coins`;
   const accountEvidenceRef = `${snapshotRef}:battleHistory`;
   const evidenceSources = [
-    { ref: sdkMappingRef, owner: "external", status: "supported", source: "TheTowerSDK official-export field and BattleHistory reader", sdkVersion, sdkCommit, sourceUrl: TOWER_SDK_SOURCE },
+    { ref: sdkMappingRef, owner: "external", status: "supported", source: "TheTowerSDK official-export field and BattleHistory reader", sdkVersion, sdkCommit, sourceUrls: TOWER_SDK_SOURCE_URLS },
     { ref: accountEvidenceRef, owner: "SJI", status: "verified", source: "Observed decoded official-export snapshot", observedAt }
   ];
   const historyKey = Object.keys(parsedRoot).find(key => key.toLowerCase() === "battlehistory");
   if (!historyKey) {
-    return { status: "partial", reason: "battle_history_missing_from_save", saveFormatVersion, sdkVersion, sdkCommit, history: [], evidenceSources, accountEvidenceRef, sdkMappingRef };
+    return { status: "partial", reason: "battle_history_missing_from_save", raw: structuredClone(parsedRoot), rawPreserved: true, saveFormatVersion, sdkVersion, sdkCommit, history: [], evidenceSources, accountEvidenceRef, sdkMappingRef };
   }
   const live = readLiveList(parsedRoot[historyKey]);
   if (live.status !== "present") {
-    return { status: "indeterminate", reason: live.reason ?? "battle_history_shape_unrecognized", saveFormatVersion, sdkVersion, sdkCommit, history: [], evidenceSources, accountEvidenceRef, sdkMappingRef };
+    return { status: "indeterminate", reason: live.reason ?? "battle_history_shape_unrecognized", raw: structuredClone(parsedRoot), rawPreserved: true, saveFormatVersion, sdkVersion, sdkCommit, history: [], evidenceSources, accountEvidenceRef, sdkMappingRef };
   }
   const history = live.items.map((raw, index) => {
     const entry = raw && typeof raw === "object" && !Array.isArray(raw) ? raw : {};
-    const coinsRaw = Object.hasOwn(entry, "coinsEarned") ? entry.coinsEarned : entry.coinsEarnedThisRound;
-    const timeRaw = Object.hasOwn(entry, "realTime") ? entry.realTime
-      : Object.hasOwn(entry, "realTimeThisRound") ? entry.realTimeThisRound
-        : entry.gameplayTimeThisRound;
+    const coinsField = firstPresentValue(entry, ["coinsEarned", "coinsEarnedThisRound"]);
+    const timeField = firstPresentValue(entry, ["realTime", "realTimeThisRound", "gameplayTimeThisRound"]);
+    const coinsRaw = coinsField.value;
+    const timeRaw = timeField.value;
     const tournament = entry.isTournament;
     return {
       runId: entry.battleDate != null ? String(entry.battleDate) : `battleHistory:${index}`,
