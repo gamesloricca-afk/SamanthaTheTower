@@ -1,0 +1,102 @@
+{
+  "claimId": "CLM-D06-MYTOWER-HEALTH-CAP-OPENING-001",
+  "domain": "workshop",
+  "subject": "workshop.health.cap.opening.mytower-indexed-2026-12-05",
+  "claim": "The MyTower.app indexed Health Workshop page reports a 6,000-purchase maximum and explicitly states that levels above 6,000 cannot be bought. Its level-1 row displays value 10 and a purchase cost of 30 coins and 10 cash.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-12-08",
+  "provenance": [
+    {
+      "sourceType": "COMMUNITY",
+      "sourceName": "MyTower.app — Workshop indexed route captures",
+      "sourceReference": "https://mytower.app/workshop/upgrade/defense/Health",
+      "sourceVersion": "Indexed route capture inspected 2026-12-05; direct page recheck 2026-12-07; page publication date and game version unknown",
+      "sdkPackage": null,
+      "sdkVersion": null,
+      "publicationDate": null,
+      "retrievedAt": "2026-12-05",
+      "evidence": "MyTower.App/Workshop.md lines 59–67 and 570–615; route https://mytower.app/workshop/upgrade/defense/Health. The later 2026-12-07 direct-access audit records this route as inaccessible or without a readable table; only the historical indexed capture is used.",
+      "limitations": [
+        "Independent fan-made MyTower.app reference, not an official developer source or independent proof of live-game behavior.",
+        "Evidence is an indexed route capture summarized in TestAccount/MyTower.App/Workshop.md; direct route rechecks on 2026-12-07 returned inaccessible pages or page shells without readable numeric tables.",
+        "The route page publication date and applicable game version are unknown.",
+        "Displayed values may be rounded; the claim preserves MyTower's displayed precision and does not infer hidden precision.",
+        "Per-level prices are source-visible table values; no universal cost formula, discount formula, or missing level is inferred.",
+        "Page-state remaining balances and player-specific progress are excluded from universal GKB claims.",
+        "All statements remain EXTERNAL-UNVERIFIED pending independent version-matched in-game confirmation."
+      ]
+    }
+  ],
+  "relatedClaims": [
+    "CLM-D06-SDK-004",
+    "CLM-D06-SDK-005"
+  ],
+  "relationships": [],
+  "limitations": [
+    "Created from an explicitly reviewed external source evidence envelope.",
+    "Verification is scoped to the source and applicable version recorded here; later versions are not inferred.",
+    "Independent fan-made MyTower.app reference, not an official developer source or independent proof of live-game behavior.",
+    "Evidence is an indexed route capture summarized in TestAccount/MyTower.App/Workshop.md; direct route rechecks on 2026-12-07 returned inaccessible pages or page shells without readable numeric tables.",
+    "The route page publication date and applicable game version are unknown.",
+    "Displayed values may be rounded; the claim preserves MyTower's displayed precision and does not infer hidden precision.",
+    "Per-level prices are source-visible table values; no universal cost formula, discount formula, or missing level is inferred.",
+    "Page-state remaining balances and player-specific progress are excluded from universal GKB claims.",
+    "All statements remain EXTERNAL-UNVERIFIED pending independent version-matched in-game confirmation."
+  ],
+  "sourceRecord": {
+    "sourceEvidenceEnvelope": {
+      "formatVersion": 1,
+      "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+      "source": {
+        "sourceType": "COMMUNITY",
+        "sourceName": "MyTower.app — Workshop indexed route captures",
+        "sourceReference": "https://mytower.app/workshop/upgrade/defense/Health",
+        "sourceVersion": "Indexed route capture inspected 2026-12-05; direct page recheck 2026-12-07; page publication date and game version unknown",
+        "publicationDate": null,
+        "retrievedAt": "2026-12-05",
+        "evidence": "MyTower.App/Workshop.md lines 59–67 and 570–615; route https://mytower.app/workshop/upgrade/defense/Health. The later 2026-12-07 direct-access audit records this route as inaccessible or without a readable table; only the historical indexed capture is used.",
+        "limitations": [
+          "Independent fan-made MyTower.app reference, not an official developer source or independent proof of live-game behavior.",
+          "Evidence is an indexed route capture summarized in TestAccount/MyTower.App/Workshop.md; direct route rechecks on 2026-12-07 returned inaccessible pages or page shells without readable numeric tables.",
+          "The route page publication date and applicable game version are unknown.",
+          "Displayed values may be rounded; the claim preserves MyTower's displayed precision and does not infer hidden precision.",
+          "Per-level prices are source-visible table values; no universal cost formula, discount formula, or missing level is inferred.",
+          "Page-state remaining balances and player-specific progress are excluded from universal GKB claims.",
+          "All statements remain EXTERNAL-UNVERIFIED pending independent version-matched in-game confirmation."
+        ]
+      }
+    },
+    "reviewDecision": {
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-08",
+      "note": "SAME_SUBJECT_REVIEW — preserve this independent MyTower indexed route statement alongside the pinned SDK 0.14.1 table evidence. Compare only the cited levels/caps; retain display rounding and do not promote to live-game verification.",
+      "canonical": {
+        "claimId": "CLM-D06-MYTOWER-HEALTH-CAP-OPENING-001",
+        "domain": "workshop",
+        "subject": "workshop.health.cap.opening.mytower-indexed-2026-12-05",
+        "claim": "The MyTower.app indexed Health Workshop page reports a 6,000-purchase maximum and explicitly states that levels above 6,000 cannot be bought. Its level-1 row displays value 10 and a purchase cost of 30 coins and 10 cash.",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "MyTower.App/Workshop.md lines 59–67 and 570–615; route https://mytower.app/workshop/upgrade/defense/Health.",
+        "relatedClaims": [
+          "CLM-D06-SDK-004",
+          "CLM-D06-SDK-005"
+        ],
+        "relationships": [],
+        "limitations": [
+          "Independent fan-made MyTower.app reference, not an official developer source or independent proof of live-game behavior.",
+          "Evidence is an indexed route capture summarized in TestAccount/MyTower.App/Workshop.md; direct route rechecks on 2026-12-07 returned inaccessible pages or page shells without readable numeric tables.",
+          "The route page publication date and applicable game version are unknown.",
+          "Displayed values may be rounded; the claim preserves MyTower's displayed precision and does not infer hidden precision.",
+          "Per-level prices are source-visible table values; no universal cost formula, discount formula, or missing level is inferred.",
+          "Page-state remaining balances and player-specific progress are excluded from universal GKB claims.",
+          "All statements remain EXTERNAL-UNVERIFIED pending independent version-matched in-game confirmation."
+        ],
+        "classification": "OBJECTIVE"
+      }
+    }
+  }
+}
