@@ -11328,8 +11328,77 @@
         "authorizedBy": "Repository owner via explicit integration instruction",
         "authorizedAt": "2026-12-08"
       }
+    },
+    {
+      "domainNumber": 9,
+      "domainId": "modules",
+      "key": "d09-towerstats-unique-catalog-2026-12-08",
+      "records": [
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "Towerstats — The Tower Modules: Substats, Assist & Uniques",
+              "sourceReference": "https://towerstats.org/guide/modules/",
+              "sourceVersion": "Updated November 19, 2026",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "evidence": "The page overview states 'Unique effects 27' and breaks this down as 7 Cannon, 7 Armor, 7 Generator, and 6 Core. Its 'Browse all 29 Modules' list names the module pages and does not include Tactical Barrage. Page updated November 19, 2026; retrieved December 8, 2026.",
+              "limitations": [
+                "Towerstats is a community-maintained source, not developer-official.",
+                "The page update date is not a verified game release/build identifier.",
+                "This claim preserves the count and browse-list coverage reported by this page only; it does not establish the complete in-game unique-module count.",
+                "The omission of Tactical Barrage from this page's list does not establish that the module is unavailable or absent from the game.",
+                "The pinned SDK 0.14.1 templates and canonical compact catalog each contain 28 unique module templates including Tactical Barrage; preserve this as a separate source position and do not select a winner."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "NEW_CANDIDATE — preserve Towerstats' own unique-effect count and module browse-list coverage as a distinct source assertion. Do not infer game absence from the omission of Tactical Barrage.",
+            "canonical": {
+              "claimId": "CLM-D09-TOWERSTATS-UNIQUE-CATALOG-COVERAGE-001",
+              "domain": "modules",
+              "subject": "module.uniqueEffect.catalogCoverage.towerstats-2026-11-19",
+              "claim": "Towerstats' module overview reports 27 unique effects: 7 Cannon, 7 Armor, 7 Generator, and 6 Core. Its Browse all 29 Modules list names 27 unique module pages and does not list Tactical Barrage.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "The page overview states 'Unique effects 27' and breaks this down as 7 Cannon, 7 Armor, 7 Generator, and 6 Core. Its 'Browse all 29 Modules' list names the module pages and does not include Tactical Barrage. Page updated November 19, 2026; retrieved December 8, 2026.",
+              "relatedClaims": [
+                "CLM-D09-MYTOWER-MODULE-TACTICAL-BARRAGE-HELP-001"
+              ],
+              "relationships": [],
+              "limitations": [
+                "Towerstats is a community-maintained source, not developer-official.",
+                "The page update date is not a verified game release/build identifier.",
+                "This claim preserves the count and browse-list coverage reported by this page only; it does not establish the complete in-game unique-module count.",
+                "The omission of Tactical Barrage from this page's list does not establish that the module is unavailable or absent from the game.",
+                "The pinned SDK 0.14.1 templates and canonical compact catalog each contain 28 unique module templates including Tactical Barrage; preserve this as a separate source position and do not select a winner."
+              ]
+            }
+          }
+        }
+      ],
+      "publishAuthorization": {
+        "format": "SAMANTHA_GKB_EXPLICIT_PUBLISH_AUTHORIZATION",
+        "formatVersion": 1,
+        "repository": "gamesloricca-afk/SamanthaTheTower",
+        "branch": "GKB",
+        "batchKey": "d09-towerstats-unique-catalog-2026-12-08",
+        "claimCount": 1,
+        "claimIds": [
+          "CLM-D09-TOWERSTATS-UNIQUE-CATALOG-COVERAGE-001"
+        ],
+        "authorizedBy": "Repository owner via explicit integration instruction",
+        "authorizedAt": "2026-12-08"
+      }
     }
   ],
   "authorizationRevision": 26,
-  "activePublishBatchKey": null
+  "activePublishBatchKey": "d09-towerstats-unique-catalog-2026-12-08"
 }
