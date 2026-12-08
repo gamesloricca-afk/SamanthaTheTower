@@ -531,5 +531,5 @@ A regression covers 180,000 ms → 180 seconds, ordinary 3,600-second values, Ti
 
 - SJI current HEAD: `c17187c7b42dc58b8b2a4ff4653cfac1cdb6a621`.
 - SJI CI: **13/13 PASS**, run `48129323010`.
-- SDE integration workflow rerun against the newest SJI branch is being re-executed; its result must be checked before declaring cross-branch regression current.
+- SDE cross-branch workflow rerun: **59/59 PASS**, run `48124427955`, attempt 2. Job log confirms it checked out exact SJI HEAD `c17187c7b42dc58b8b2a4ff4653cfac1cdb6a621` and passed the cross-branch SJI → SDE regression.
 - This remains synthetic adapter validation. No official player export was supplied.
