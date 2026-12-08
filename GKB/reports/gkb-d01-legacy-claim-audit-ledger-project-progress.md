@@ -2,7 +2,7 @@
 
 - Work ID: GKB-D01-LEGACY-CLAIM-AUDIT-LEDGER-001
 - As of: 2026-12-09
-- Overall status: STRUCTURAL AND PROVENANCE REVIEW COMPLETE; SEMANTIC/OWNER FOLLOW-UP OPEN
+- Overall status: COMPLETED WITH OPEN OWNER DISPOSITIONS; SEMANTIC REVIEW CLOSED
 
 | Workstream | Status |
 |---|---|
@@ -164,3 +164,18 @@ Completed the remaining 382 manual semantic reviews (claims 0101–0484, excludi
 Four claims (0367–0370) match current table values but remain structurally incomplete because their canonical records lack sourceRecord envelopes. CSV semantic pending is now zero. Updated CSV counts: 976 SOURCE_TEXT_MATCHED_CURRENT_RETRIEVAL; 4 SOURCE_DRIFT_REQUIRES_OWNER_REVIEW; 0 PENDING_MANUAL. All 2,340 verification statuses remain EXTERNAL-UNVERIFIED. Seven canonical JSON spot-check files (0101, 0216, 0367–0370, 0484) were re-fetched; blob SHAs matched the ledger.
 
 Remaining Owner issues: 4 source drift claims (0062, 0914, 0915, 0216); source-scope claims 0026/0061; duplicate-owner claims 0230/0231; claim 0970 version-scope uncertainty; and missing sourceRecord envelopes 0367–0370.
+
+
+## 2026-12-09 — Owner dispositions and source correction closeout
+
+Owner decisions applied:
+- Coin Bonus claims 0062, 0914, and 0915 corrected from the stale level-200 / 3x snapshot to the current Tower Hub level-300 / 4x description. Rechecked against the current Currency, Utility Enhancements, and Coins Per Kill Bonus pages.
+- Claim 0216 corrected from 25 Gems to Cells Card for Tier 4, Wave 40 Standard. Current Tower Hub Milestones table and Tech Tree Games v29 patch notes support the new Cells card at this unlock.
+- Claims 0230 and 0231 retained as separate canonical records for the Tier 5, Wave 60 Flame Bot Cooldown Lab unlock. Claim 0230 has exactly one Tower Hub source; claim 0231 has exactly one Fandom source. No merge or deletion.
+- Claim 0970's v26.0 profile guild-display detail is supported by separate Tower Hub and Fandom references and has been revalidated.
+- Claims 0026 and 0061 remain distinct because their cited pages enumerate different Coins-source scopes.
+- Claims 0367–0370 were left unchanged: their provenance arrays exist, but sourceRecord envelopes are absent. No source-record data was fabricated.
+- Cash Bonus cap source discrepancy remains a separate owner disposition: current Tower Hub sources report 600 / 7x, while older secondary community references report 400 / 5x. No canonical Cash Bonus claim was rewritten as part of this Coin Bonus correction.
+- No claim was promoted to VERIFIED. All 2,340 canonical verification statuses remain EXTERNAL-UNVERIFIED; Project Owner has determined that no independent game-truth verifier is available and that this is not a closure prerequisite.
+
+**Audit disposition: COMPLETED WITH OPEN OWNER DISPOSITIONS.** Remaining open items are limited to the source-scope qualification for 0026/0061, missing sourceRecord envelopes for 0367–0370, and the Cash Bonus 400/5x versus 600/7x source-attribution discrepancy. Manual semantic review remains closed (zero pending). No branch or folder was created; only existing GKB claim and report files were changed.
