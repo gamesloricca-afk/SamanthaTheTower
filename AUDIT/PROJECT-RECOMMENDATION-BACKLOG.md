@@ -968,5 +968,5 @@ The follow-up source trace in `TestAccount/SJI-staging/SJI-STATIC-FIELD-CATALOG-
 | Item | Owner | Status | Closure condition |
 |---|---|---|---|
 | Match pinned TowerSDK BattleHistory duration reader | SJI | IMPLEMENTED / 13-TEST PASS | Validate against authorized official export |
-| Re-run SJI → SDE module integration on latest SJI HEAD | SDE | PENDING | Completed CI run, inspect test count and trace |
+| Re-run SJI → SDE module integration on latest SJI HEAD | SDE | SYNTHETIC MODULE PASS | Run `48124427955`, attempt 2; 59/59; job log verifies exact SJI HEAD checkout |
 | Full account decision acceptance | AUDIT | OPEN | Real export, verified reservation, version-eligible costs and survival evidence |
