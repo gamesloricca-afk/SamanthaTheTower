@@ -569,3 +569,10 @@ TowerSDK source confirms it reads the serialized BattleHistory live list but doe
 - SJI HEAD 320675bd8e167c38f10211a5ebaf5013e7cb7146: run 48134058668, **14/14 PASS**.
 - SDE HEAD 819ae48c55554b23c907ba6f7fd0fb28bb244f39: rerun 48133792482, **62/62 PASS**. Job log confirms it checked out exact SJI HEAD 320675bd8e167c38f10211a5ebaf5013e7cb7146.
 - Where BattleHistory dates are absent, the CPH result is explicitly marked ordering-unverified; the recommendation remains a provisional hypothesis rather than a false claim of exact recency.
+
+
+### 18.3 Objective-driven Lab detection and current SDE head
+
+SDE now detects a Lab-purchase decision from the request objective and evaluates the priced Coin alternatives supplied for that Lab decision, even when the individual Lab name does not contain the word “Lab”. Explicit Lab category/domain/label metadata is also accepted. SDE CI run 48134713574 passed **62/62** on HEAD cd954587cef9f20461df8aa7d09ddb27b64aa4f3; its job log confirms checkout of SJI HEAD 320675bd8e167c38f10211a5ebaf5013e7cb7146.
+
+Important integration boundary: SDE consumes GKB-sourced cost records included in the decision request; this change does not make the standalone SDE process fetch the GKB branch itself. Samantha's upstream request-construction/runtime bridge must still read the current applicable Lab records from GKB and pass them through. That live bridge remains an acceptance item.
