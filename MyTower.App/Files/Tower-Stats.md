@@ -291,3 +291,15 @@ The Paths use two summary numbers for survival. Which one limits you decides whi
 - Ranking pages: the [EHP paths](https://mytower.app/paths/resource/lab/ehp) and the [eRec paths](https://mytower.app/paths/resource/lab/erec) in Resource Paths, each for labs, stones, coins, medals or keys.
 
 > To test a survival change for real, make a scratch build with it and run the [Simulator](https://mytower.app/tools/simulator) with **Compare** on. [How to test an upgrade](https://mytower.app/help/test-an-upgrade.md) walks through it, and [Overcharge Survival](https://mytower.app/tools/overcharge-survival) and [Enemy Attack Speed](https://mytower.app/tools/enemy-attack-speed) help read the enemy side.
+
+## Enemy interaction cross-reference — Tower mechanics
+
+Use this section when answering how the Tower's direct attack and control mechanics interact with a particular enemy. The complete per-enemy status matrix and Ultimate-condition exceptions are maintained in [Enemies and Mechanics](./Enemies-Mechanics.md#tower); this section is an index, not a replacement for that matrix.
+
+**Mechanics indexed here:** Tower shots; Knockback; Rend Armor; Thorns; Shockwave push; Land Mines.
+
+**Enemy lookup terms:** Basic, Fast, Tank, Ranged, Protector, Boss, Vampire, Ray, Scatter, Scatter Child, Saboteur, Commander, Overcharge.
+
+**Important interpretation:** a mechanic marked affected may still have reduced or conditional effectiveness. In particular, enemy mass, Boss immunity to push effects, Protector damage reduction, and enemy Ultimate Battle Conditions can change the practical result. Check the exact enemy entry and its Ultimate subsection before concluding that an effect works at full strength.
+
+**Canonical interaction source:** [Enemies-Mechanics.md](./Enemies-Mechanics.md). The status symbols are ✓ affected, ◐ partly affected, ✕ not affected; • is a retained source-matrix detail marker, not a status.
