@@ -23,6 +23,7 @@
 - Completed current-source text comparison for claims 0681–0730 (50 records): Daily Missions, Tiers, Gameplay, and Guilds.
 - Completed current-source text comparison for claims 0731–0800 (70 records): Dissonance, Events, Guilds, and Tournaments.
 - Completed current-source text comparison for claims 0801–0860 (60 records): Dissonance exceptions/Echo/formula tables and Event Shop/relic/bot rules.
+- Completed current-source text comparison for claims 0861–0920 (60 records): Event, Gems, Cash, Coins, and Power Stones; 0914–0915 flagged for Coin Bonus cap drift.
 - Rebuilt the CSV ledger with one populated row per canonical claim, including SHA-1 Git blob identifiers and exact paths.
 - Recalculated 1,040 formula-derived enhancement multipliers; all matched the stated formula.
 - Cross-checked 10 Tower Hub Coin Bonus cost rows for levels 1–10.
@@ -47,8 +48,8 @@
 ## Open follow-up
 
 - 384 Milestones claims remain in the snapshot-revalidation queue; claims 0047–0050, 0076–0090, and 0485–0500 were revalidated against the current page (last verified 2026-11-19).
-- 522 claims remain in manual semantic review.
-- Claim 0062 has a source-drift exception: old evidence states Coin Bonus level 200 / 3x; current Currency page states level 300 / 4x. Owner disposition is required.
+- 464 claims remain in manual semantic review.
+- Claims 0062, 0914, and 0915 have Coin Bonus cap source-drift exceptions: old claims state level 200 / 3x; current Currency page states level 300 / 4x. Owner disposition is required.
 - Owner disposition is required for exact duplicate candidate IDs 0230/0231.
 - Owner disposition is required for same-subject, different-source-scope IDs 0026/0061.
 - Four records (0367–0370) lack a `sourceRecord` review envelope.
