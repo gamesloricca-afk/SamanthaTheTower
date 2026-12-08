@@ -952,3 +952,6 @@ No live account JSON was used or committed. No main/TestAccount implementation c
 - 2026-12-09 — SJI added up-to-ten-newest-eligible-run arithmetic-mean CPH for Lab purchase guidance and exposes it as coins_per_hour_10_run; CI run 48132082594 **14/14 PASS**.
 - 2026-12-09 — SDE added labPurchaseAssessment: compare registered GKB Lab Coin costs with SJI ten-run CPH; at ≥10× suggest another priced Lab or defer if none exists. Added result-schema support and tests. Registered unverified GKB costs remain usable as provisional hypotheses without changing their source status.
 - This Lab heuristic intentionally does not depend on ReservedCoins, wallet balance, or economic payback. It does not block unrelated analysis when CPH/cost is unavailable.
+
+
+- Final validation for ten-run Lab purchase guidance: SJI run 48132082594 **14/14 PASS** on 5a7e4323ad72b9824a5c505ec5a42cd71e346e7a; SDE run 48133243973 **62/62 PASS** on c5f8686c05602ab1df5dfd20847b4fc8085cef0a. Cross-branch test covers SJI ten-run CPH handoff and alternative Lab suggestion; unverified GKB cost remains provisional and does not prove wallet affordability.
