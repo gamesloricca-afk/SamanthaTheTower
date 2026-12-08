@@ -114,3 +114,12 @@
 - Matched Tier 21 Elite Cell average / Cells-Kill enhancement statements, Coin Bonus levels 1–10, and enemy base Cash values through wave 40.
 - Updated semantic dispositions for claims 0981–1000; see current ledger for the exact remaining pending count.
 - No canonical claim JSON was edited or promoted.
+
+
+## 2026-12-09 — Source review block 1001–1100
+
+- Compared 100 Coin Bonus enhancement multiplier claims with the current Tower Hub Coins Per Kill Bonus page.
+- Rechecked levels 11–110; all 100 values match the x1 unlock plus 0.01x-per-level rule. Claims 1041–1100 specifically cover levels 51–110.
+- Recorded source freshness accurately: Tower Hub page says last verified 2026-11-01; current retrieval date is 2026-12-09.
+- Confirmed the existing CSV dispositions for claims 1041–1100 were already FORMULA_RECALC_VERIFIED and the endpoint canonical blob SHA values match. CSV rows and canonical claim JSON were left unchanged.
+- No claim was promoted; all remain EXTERNAL-UNVERIFIED. Manual semantic-review pending count remains 382.
