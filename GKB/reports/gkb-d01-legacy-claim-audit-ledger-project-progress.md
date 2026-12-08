@@ -2,16 +2,39 @@
 
 - Work ID: GKB-D01-LEGACY-CLAIM-AUDIT-LEDGER-001
 - As of: 2026-12-09
-- Status: IN PROGRESS
+- Overall status: STRUCTURAL AND PROVENANCE REVIEW COMPLETE; SEMANTIC/OWNER FOLLOW-UP OPEN
 
 | Workstream | Status |
 |---|---|
-| Inventory of all 2,340 IDs | COMPLETE |
-| Structural review IDs 0001–0012 | COMPLETE |
-| Structural review IDs 0013–2340 | PENDING |
-| Evidence/source-context review | PENDING |
-| Source/game-version review | PENDING |
-| Semantic review | PENDING |
-| Duplicate owner disposition | PENDING |
+| Inventory and canonical ID reconciliation (2,340) | COMPLETE |
+| JSON parse and schema inspection (2,340) | COMPLETE |
+| Provenance-field presence inspection (2,340) | COMPLETE |
+| Source-reference inventory (20 unique URLs) | COMPLETE |
+| SDK README source-text checks (2) | COMPLETE |
+| Gameplay source-text checks (10) | COMPLETE |
+| Tower Hub Coin Bonus level 1–10 cost transcription (10) | COMPLETE |
+| Formula-derived enhancement multiplier recalculation (1,040) | COMPLETE |
+| SDK Coin Bonus costs and cumulative totals, levels 11–300 (290) | COMPLETE |
+| Manual semantic review | OPEN — 984 pending |
+| Milestones evidence snapshot revalidation | OPEN — 419 flagged |
+| Exact duplicate owner disposition (0230/0231) | OPEN |
+| Same-subject source-scope disposition (0026/0061) | OPEN |
+| Missing sourceRecord envelope follow-up (0367–0370) | OPEN — 4 records |
+| Fandom secondary corroboration revalidation | OPEN — 10 references |
+| Claim 0046 scope completeness review | OPEN |
 
-First-batch flags (12 claims): missing source name 0; missing source reference 0; missing evidence 0; missing sourceVersion 12; missing publicationDate 12; missing retrievedAt 0; missing game version 12.
+## Population reconciliation
+
+The archive contained 2,362 valid JSON files. The 2,340 canonical `GKB-GAME-FUNDAMENTALS` IDs were all present exactly once. The remaining 22 files use separate `CLM-D01-GF` and `CLM-D01-SDK-GF` namespaces and are not canonical D01 duplicates.
+
+## Metadata gaps
+
+Source name, source reference, evidence, and retrieval date are populated for all canonical claims. Missing-field counts: sourceVersion 2,057; publicationDate 2,060; applicableGameVersion 2,090. Four records lack a `sourceRecord` object. All 2,340 canonical verification statuses remain `EXTERNAL-UNVERIFIED`.
+
+## Snapshot freshness
+
+Of 426 claims citing the Milestones page, 419 evidence notes use the older 2026-07-29 page verification date; the current page reports 2026-11-19. This is a revalidation flag, not an automatic invalidation.
+
+## Preservation
+
+No canonical claim JSON was edited, merged, deleted, or promoted. No new branch or folder was created. Only existing files under `GKB/reports/` were updated.
