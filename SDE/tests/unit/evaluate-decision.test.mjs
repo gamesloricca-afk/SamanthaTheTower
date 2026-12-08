@@ -1,8 +1,14 @@
 import test from "node:test";
+import { pathToFileURL } from "node:url";
 import assert from "node:assert/strict";
 import fs from "node:fs";
 import { evaluateDecision, checkFeasibility } from "../../src/index.mjs";
 const fixture = JSON.parse(fs.readFileSync(new URL("../fixtures/third-uw-request.json", import.meta.url), "utf8"));
+
+const sjiAdapterUrl = process.env.SJI_ADAPTER_MODULE ? pathToFileURL(process.env.SJI_ADAPTER_MODULE) : null;
+const sjiEvidenceModule = sjiAdapterUrl ? await import(sjiAdapterUrl.href) : null;
+const sjiFarmingModule = sjiAdapterUrl ? await import(new URL("./farming-economy.mjs",sjiAdapterUrl).href) : null;
+
 fixture.schemaVersion = "3.0.0";
 fixture.accountContext.facts[0].provenance = { ref: "fixture:SJI:account", owner: "SJI", status: "verified" };
 
@@ -240,4 +246,78 @@ test("CF Lab cost with EXTERNAL-UNVERIFIED GKB provenance is rejected, not treat
   assert.equal(result.status,"invalid_input");
   assert.equal(result.recommendation,null);
   assert.ok(result.errors.some(x=>x.includes("ineligible source status")));
+});
+
+(sjiEvidenceModule && sjiFarmingModule ? test : test.skip)("cross-branch SJI → SDE synthetic CF trace preserves uncertainty and abstains", () => {
+  const rawExport = {
+    versionNumber:39,
+    coins:900000000,
+    battleHistory:{_size:4,_items:[
+      {tier:10,isTournament:false,coinsEarnedThisRound:1000,realTimeThisRound:3600},
+      {tier:10,isTournament:false,coinsEarned:3000,realTime:7200},
+      {tier:11,isTournament:true,coinsEarnedThisRound:9000,realTimeThisRound:3600},
+      {tier:10,isTournament:false,coinsEarnedThisRound:90,realTimeThisRound:180000},
+      {tier:99,isTournament:false,coinsEarnedThisRound:999999,realTimeThisRound:3600}
+    ]}
+  };
+  const adapted = sjiEvidenceModule.adaptTheTowerSdkOfficialExport(rawExport,{
+    snapshotRef:"SJI:cross-branch-cf-fixture",
+    observedAt:"2026-12-09T00:00:00Z"
+  });
+  const economy = sjiFarmingModule.calculateFarmingEconomy(adapted.history,{
+    evidenceSources:adapted.evidenceSources
+  });
+  const accountContext = sjiEvidenceModule.buildDecisionAccountContext(adapted,economy);
+  assert.equal(accountContext.status,"partial");
+  assert.equal(accountContext.facts.find(x=>x.field==="coins").value,900000000);
+  assert.equal(accountContext.facts.find(x=>x.field==="reservedCoins").state,"missing");
+  assert.equal(accountContext.facts.find(x=>x.field==="coins_per_hour").value,1500);
+
+  const criteria = ["account_fit","objective_fit","existing_synergy","resource_cost","opportunity_cost","immediate_value","long_term_value","reliability","flexibility"]
+    .map(criterionId=>({criterionId,assessment:"unknown"}));
+  const accountEvidenceRef = adapted.accountEvidenceRef;
+  const request = structuredClone(fixture);
+  request.schemaVersion = "3.0.0";
+  request.requestId = "cross-branch-cf-synthetic-trace";
+  request.contextStatus = "partial";
+  request.accountContext = accountContext;
+  request.constraints = [{
+    id:"coin_affordability",
+    description:"A coin purchase requires eligible GKB cost and independently observed spendable balance",
+    hard:true
+  }];
+  request.alternatives = [
+    ["CF-DURATION","Chrono Field Duration"],
+    ["CF-RANGE","Chrono Field Range"],
+    ["CF-DR","Chrono Field Damage Reduction"],
+    ["SAVE","Save / Defer"]
+  ].map(([id,label])=>({
+    id,label,
+    constraintChecks:[{
+      constraintId:"coin_affordability",
+      status:id==="SAVE"?"pass":"unknown",
+      evidenceRef:id==="SAVE"?accountEvidenceRef:null,
+      note:id==="SAVE"?"No immediate coin expenditure":"GKB cost evidence remains unverified"
+    }],
+    criteria:structuredClone(criteria),
+    costs:[],
+    benefits:[{metric:"survival_effect",state:"unknown"},{metric:"coins_per_hour",state:"unknown"}],
+    risks:[]
+  }));
+  request.evidence = {
+    status:"supported",
+    confidence:"Moderate",
+    sources:[
+      ...accountContext.evidenceSources,
+      {ref:"GKB:CLM-D08-SDK-LAB-chrono_field_duration",owner:"GKB",status:"unverified"},
+      {ref:"GKB:CLM-D08-SDK-LAB-chrono_field_range",owner:"GKB",status:"unverified"},
+      {ref:"GKB:CLM-D08-SDK-LAB-chrono_field_damage_reduction",owner:"GKB",status:"unverified"}
+    ]
+  };
+  const result = evaluateDecision(request);
+  assert.equal(result.status,"abstained");
+  assert.equal(result.recommendation,null);
+  assert.deepEqual(result.alternatives.map(x=>x.id),["CF-DURATION","CF-RANGE","CF-DR","SAVE"]);
+  assert.deepEqual(result.alternatives.slice(0,3).map(x=>x.feasibility.status),["indeterminate","indeterminate","indeterminate"]);
+  assert.equal(result.alternatives[3].feasibility.status,"feasible");
 });
