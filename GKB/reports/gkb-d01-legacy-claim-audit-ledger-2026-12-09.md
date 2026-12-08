@@ -73,6 +73,7 @@ Missing `sourceVersion`, `publicationDate`, and `applicableGameVersion` are dist
 | Milestones totals/reward patterns and Copper tournament rewards, claims 0485–0520 | 36 | All 36 claim texts match current source tables and descriptions; 16 Milestones records revalidated against the current page |
 | Silver, Gold, Platinum, Champion, and Legend tournament reward claims 0521–0620 | 100 | All 100 values match the current Tower Hub tournament reward tables |
 | Legend tournament remainder and Daily Missions rewards, claims 0621–0680 | 60 | All 60 claim texts match current Legend rewards and Daily Missions tables |
+| Daily Missions, Tiers, Gameplay, and Guilds claims 0681–0730 | 50 | All 50 claim texts match current source pages; Tier 16–21 statement retained as a narrower subset of the current Tier 16–24 range |
 | Coin Bonus table costs, levels 1–10 (1291–1300) | 10 | Values and cumulative totals match the cited Tower Hub table |
 | Formula-derived enhancement multipliers | 1,040 | All recalculated values match the stated 1.00x base plus 0.01x per level |
 | SDK Coin Bonus costs, levels 11–300 (2051–2340) | 290 | Every per-level cost and cumulative sum matches the pinned SDK data file |
@@ -126,6 +127,12 @@ Sixty claims were checked against current source tables. Claims 0621–0630 matc
 
 Sources: Tournaments https://www.tower-hub.com/wiki/system/tournaments (last verified 2026-11-01; Legend table lines 160–174); Daily Missions https://www.tower-hub.com/wiki/system/daily-missions (last verified 2026-11-01; per-mission rows lines 28–44 and weekly reward rows lines 45–57).
 
+### 4.6 Current-source review — claims 0681–0730
+
+Fifty claims were checked against current Tower Hub source pages. Claims 0681–0685 match the Daily Missions per-mission table for Tiers 8–10. Claims 0686–0695 match the page's refresh schedule, mission counts, eight-open-mission cap, 3-Gem payout, weekly thresholds/reset, and account-progression scaling description. Claims 0696–0700 match the current Tiers page for the 24-tier count, standard Wave 100 unlock rule, and fixed Battle Conditions from Tier 14; claim 0698 is supported for its stated Tier 16–21 subset, while the current page covers Tier 16–24. Claims 0701–0715 match the Gameplay page's wave/round definitions, stage sequence, timings, UI, and currency display. Claims 0716–0730 match the Guilds page's unlock, capacity, creation cost/options, join rules, season duration, token conversion, Guardian access, weekly contribution source, and tier-scaled coin reward description.
+
+Sources: Daily Missions https://www.tower-hub.com/wiki/system/daily-missions (last verified 2026-11-01; lines 28–69); Tiers https://www.tower-hub.com/wiki/system/tiers (last verified 2026-11-19; lines 10–28); Gameplay https://www.tower-hub.com/wiki/system/gameplay (last verified 2026-07-29; lines 22–52); Guilds https://www.tower-hub.com/wiki/system/guilds (last verified 2026-07-29; lines 9–42).
+
 ## 5. Source drift and record-level exceptions
 
 ### 5.1 Milestones snapshot freshness
@@ -169,7 +176,7 @@ All 2,340 canonical records have now received structural and provenance-field in
 
 | Follow-up | Count |
 |---|---:|
-| Manual semantic review still pending | 702 |
+| Manual semantic review still pending | 652 |
 | Milestones source-snapshot revalidation required | 384 |
 | Missing `sourceRecord` envelope | 4 |
 | Current-source drift owner review (claim 0062) | 1 |
