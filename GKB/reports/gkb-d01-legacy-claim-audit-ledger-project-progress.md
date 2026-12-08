@@ -12,16 +12,21 @@
 | Source-reference inventory (20 unique URLs) | COMPLETE |
 | SDK README source-text checks (2) | COMPLETE |
 | Gameplay source-text checks (10) | COMPLETE |
+| Gameplay / Game Speed / Tiers / Milestones source-text checks (0013–0052; 40) | COMPLETE WITH SCOPE QUALIFICATIONS |
 | Tower Hub Coin Bonus level 1–10 cost transcription (10) | COMPLETE |
 | Formula-derived enhancement multiplier recalculation (1,040) | COMPLETE |
 | SDK Coin Bonus costs and cumulative totals, levels 11–300 (290) | COMPLETE |
-| Manual semantic review | OPEN — 984 pending |
-| Milestones evidence snapshot revalidation | OPEN — 419 flagged |
+| Manual semantic review | OPEN — 945 pending; 40 additional claims source-text checked |
+| Milestones evidence snapshot revalidation | OPEN — 415 flagged; claims 0047–0050 revalidated |
 | Exact duplicate owner disposition (0230/0231) | OPEN |
 | Same-subject source-scope disposition (0026/0061) | OPEN |
 | Missing sourceRecord envelope follow-up (0367–0370) | OPEN — 4 records |
 | Fandom secondary corroboration revalidation | OPEN — 10 references |
 | Claim 0046 scope completeness review | OPEN |
+
+## Latest review block — 0013–0052
+
+Forty claims were checked against the current Tower Hub Gameplay, Game Speed, Tiers, and Milestones pages. Claim 0026 remains subject to the 0026/0061 source-scope review despite matching its Gameplay citation. Claim 0046 is supported only for the stated Tier 16–21 subset; the current page covers Tier 16–24. Claims 0047–0050 have been revalidated against the current Milestones page. All remain externally unverified as game truth.
 
 ## Population reconciliation
 
