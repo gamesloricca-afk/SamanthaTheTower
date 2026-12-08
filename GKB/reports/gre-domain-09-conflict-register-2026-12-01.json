@@ -68,7 +68,8 @@
         "CLM-D09-SDK-250",
         "CLM-D09-SDK-251",
         "CLM-D09-SDK-252",
-        "CLM-D09-SDK-253"
+        "CLM-D09-SDK-253",
+        "CLM-D09-TOWERLOOP-MERGE-001"
       ],
       "stagedClaim": null,
       "subject": "SDK module merge recipes versus community-guide merge cost table",
@@ -80,15 +81,21 @@
         {
           "source": "MODULE_MERGE_COST_PER_COMMUNITY_GUIDE in the same pinned SDK source",
           "detail": "Six community-guide progression rows, preserved verbatim as duplicates and rares."
+        },
+        {
+          "claimId": "CLM-D09-TOWERLOOP-MERGE-001",
+          "source": "TowerLoop — The Tower Modules: Every Unique Effect and Substat; retrieved 2026-12-03",
+          "detail": "For a naturally Epic unique module, TowerLoop's Legendary+ -> Mythic row requires one additional Legendary+ module of the same type. This supports the SDK code/reference-model position for the disputed step."
         }
       ],
       "evidence": [
         "The pinned code model contains nine merge recipes. In particular, Legendary -> Legendary+ uses one Epic+ same-template fodder; the following Legendary+ -> Mythic step uses one Legendary+ same-type fodder with uniqueOnly=true.",
         "The community-guide table separately records six rows: Epic -> Legendary (2 duplicates, 0 rares); Legendary -> Legendary+ (2 duplicates, 36 rares); Legendary+ -> Mythic (4 duplicates, 36 rares); Mythic -> Mythic+ (4 duplicates, 108 rares); Mythic+ -> Ancestral (4 duplicates, 180 rares); Ancestral final step (8 duplicates, 180 rares).",
         "The SDK source comments that the Legendary -> Legendary+ row agrees, but the Legendary+ -> Mythic row does not reconcile: the code model wants one Legendary+ module, described by its helper as eight drawn epics, while the guide records four duplicates plus 36 rares.",
-        "The source explicitly says not to reconcile by adjusting either side; it calls for a third source. The wiki's Merging Modules section confirms the three rarity ceilings but does not provide total costs."
+        "The source explicitly says not to reconcile by adjusting either side; it calls for a third source. The wiki's Merging Modules section confirms the three rarity ceilings but does not provide total costs.",
+        "TowerLoop's merge table independently states that a naturally Epic unique module upgrades from Legendary+ to Mythic using one additional Legendary+ same-type module. Canonical source claim: CLM-D09-TOWERLOOP-MERGE-001; source URL: https://tower-loop.com/the-tower/modules/; retrieved 2026-12-03."
       ],
-      "resolution": "OPEN — canonical conflict claim CLM-D09-GRE-010 now links the 17 source-scoped SDK code-model claims and records the six community-guide rows. Both positions remain preserved; no source winner or live-game behavior is selected.",
+      "resolution": "OPEN — preserve three source positions: (1) SDK code model uses one Legendary+ same-type fodder for Legendary+ -> Mythic; (2) the separate SDK community-guide table records four duplicates plus 36 rares for that step; (3) TowerLoop independently reports one additional Legendary+ same-type module, supporting the code-model position for this step. TowerLoop does not provide a complete cost schedule sufficient to reconcile all six community-guide rows with all nine code-model recipes. No source winner or live-game behavior is selected.",
       "canonicalConflictRegister": true,
       "claimLevelConflictMetadata": true,
       "canonicalCodeModelClaims": [
