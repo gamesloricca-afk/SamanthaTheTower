@@ -13910,8 +13910,342 @@
           }
         }
       ]
+    },
+    {
+      "domainNumber": 13,
+      "domainId": "perks",
+      "key": "d13-mytower-perks-help-followup-2026-12-08",
+      "publishAuthorization": {
+        "format": "SAMANTHA_GKB_EXPLICIT_PUBLISH_AUTHORIZATION",
+        "formatVersion": 1,
+        "repository": "gamesloricca-afk/SamanthaTheTower",
+        "branch": "GKB",
+        "baseCommit": "8ac87a27410181ff1747ae283bb07f50c5d9e451",
+        "batchKey": "d13-mytower-perks-help-followup-2026-12-08",
+        "claimCount": 6,
+        "claimIds": [
+          "CLM-D13-MYTOWER-RANDOM-UW-SEED-DEPENDENCE-001",
+          "CLM-D13-MYTOWER-RANDOM-UW-GRANTED-STATE-001",
+          "CLM-D13-MYTOWER-PERK-AVAILABILITY-GATES-001",
+          "CLM-D13-MYTOWER-FIRST-PERK-CHOICE-SKIP-CONDITIONS-001",
+          "CLM-D13-MYTOWER-INTRO-SPRINT-WAVES-REQUIRED-001",
+          "CLM-D13-MYTOWER-GAME-SPEED-IMMEDIATE-APPLICATION-001"
+        ],
+        "authorizationNote": "One-time owner-authorized follow-up publication of six additional reviewed MyTower.app Help Perks source claims. All remain COMMUNITY / EXTERNAL-UNVERIFIED. These supplement the first 17-record MyTower batch and preserve SDK comparisons without changing their verification status."
+      },
+      "records": [
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "MyTower.app Help — Perks",
+              "sourceReference": "https://mytower.app/help/perks",
+              "sourceVersion": "MyTower.App TestAccount snapshot at commit 45c4992d5e696796e239b744304cb8472d8afba2; file blob 57bf1c2b7861efbb618a41a9a9b81625f58c4a1f; page publication date and game version not stated.",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "evidence": "MyTower Help, Unlock Random Ultimate Weapon: the draw depends on the run seed, tier and number of picks made; passing and taking it later can give a different weapon.",
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official; this claim records its page statement, not independently verified game behavior.",
+                "The page publication date and applicable game version are not stated in the inspected snapshot.",
+                "The source snapshot is MyTower.App/Files/Perks.md on TestAccount; later page revisions are not inferred.",
+                "The page does not provide the seed algorithm or a reproducible seed-to-weapon fixture."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "NEW_CANDIDATE — adds the source's seed/tier/pick-count dependence beyond the existing SDK statement that a random unowned weapon is selected.",
+            "canonical": {
+              "claimId": "CLM-D13-MYTOWER-RANDOM-UW-SEED-DEPENDENCE-001",
+              "domain": "perks",
+              "subject": "perk.randomUltimateWeapon.seedDependentSelection (MyTower Help source report)",
+              "claim": "The MyTower.app Perks Help page reports that the random Ultimate Weapon perk's weapon selection depends on the run seed, tier, and number of picks already made; passing on it and taking it at a later pick can therefore produce a different weapon.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower Help, Unlock Random Ultimate Weapon: the draw depends on the run seed, tier and number of picks made; passing and taking it later can give a different weapon.",
+              "relatedClaims": [
+                "CLM-D13-SDK-NOTE-008",
+                "CLM-D13-SDK-NOTE-011"
+              ],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official; this claim records its page statement, not independently verified game behavior.",
+                "The page publication date and applicable game version are not stated in the inspected snapshot.",
+                "The source snapshot is MyTower.App/Files/Perks.md on TestAccount; later page revisions are not inferred.",
+                "The page does not provide the seed algorithm or a reproducible seed-to-weapon fixture."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "MyTower.app Help — Perks",
+              "sourceReference": "https://mytower.app/help/perks",
+              "sourceVersion": "MyTower.App TestAccount snapshot at commit 45c4992d5e696796e239b744304cb8472d8afba2; file blob 57bf1c2b7861efbb618a41a9a9b81625f58c4a1f; page publication date and game version not stated.",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "evidence": "MyTower Help, Unlock Random Ultimate Weapon: the weapon comes with a small fixed set of upgrade levels; The Dome comes at 40% Block; its Ultimate Weapon+ stays locked. The page separately says the granted weapon gets no labs and module effects apply.",
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official; this claim records its page statement, not independently verified game behavior.",
+                "The page publication date and applicable game version are not stated in the inspected snapshot.",
+                "The source snapshot is MyTower.App/Files/Perks.md on TestAccount; later page revisions are not inferred.",
+                "The page does not enumerate all fixed upgrade levels for each weapon.",
+                "The Dome starting value may be version-sensitive; no applicable game version is stated."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "NEW_CANDIDATE — preserves the source's fixed-grant state and UWs+ lock; existing SDK notes separately record no labs and module-substat application.",
+            "canonical": {
+              "claimId": "CLM-D13-MYTOWER-RANDOM-UW-GRANTED-STATE-001",
+              "domain": "perks",
+              "subject": "perk.randomUltimateWeapon.grantedUpgradeState (MyTower Help source report)",
+              "claim": "The MyTower.app Perks Help page reports that a weapon granted by the random Ultimate Weapon perk receives a small fixed set of upgrade levels; The Dome is described as starting at 40% Block, and the granted weapon's Ultimate Weapon+ remains locked.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower Help, Unlock Random Ultimate Weapon: the weapon comes with a small fixed set of upgrade levels; The Dome comes at 40% Block; its Ultimate Weapon+ stays locked. The page separately says the granted weapon gets no labs and module effects apply.",
+              "relatedClaims": [
+                "CLM-D13-SDK-NOTE-008",
+                "CLM-D13-SDK-NOTE-009",
+                "CLM-D13-SDK-NOTE-010",
+                "CLM-D13-SDK-CAT-051",
+                "CLM-D13-SDK-CAT-052",
+                "CLM-D13-SDK-CAT-053",
+                "CLM-D13-SDK-CAT-054",
+                "CLM-D13-SDK-CAT-055",
+                "CLM-D13-SDK-CAT-056",
+                "CLM-D13-SDK-CAT-057",
+                "CLM-D13-SDK-CAT-058",
+                "CLM-D13-SDK-CAT-059"
+              ],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official; this claim records its page statement, not independently verified game behavior.",
+                "The page publication date and applicable game version are not stated in the inspected snapshot.",
+                "The source snapshot is MyTower.App/Files/Perks.md on TestAccount; later page revisions are not inferred.",
+                "The page does not enumerate all fixed upgrade levels for each weapon.",
+                "The Dome starting value may be version-sensitive; no applicable game version is stated."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "MyTower.app Help — Perks",
+              "sourceReference": "https://mytower.app/help/perks",
+              "sourceVersion": "MyTower.App TestAccount snapshot at commit 45c4992d5e696796e239b744304cb8472d8afba2; file blob 57bf1c2b7861efbb618a41a9a9b81625f58c4a1f; page publication date and game version not stated.",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "evidence": "MyTower Help, Offers: UW perks require the affected weapon to be owned, including when switched off; random UW is excluded once all ten are owned; Bounce Shot and Land Mine Damage require their Workshop upgrades to be unlocked.",
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official; this claim records its page statement, not independently verified game behavior.",
+                "The page publication date and applicable game version are not stated in the inspected snapshot.",
+                "The source snapshot is MyTower.App/Files/Perks.md on TestAccount; later page revisions are not inferred.",
+                "The ten-UW count is also preserved as a separate open source conflict with the pinned SDK's nine-entry catalog."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "NEW_CANDIDATE — adds the owned-but-disabled distinction and Land Mine Damage Workshop gate to existing SDK UW availability notes.",
+            "canonical": {
+              "claimId": "CLM-D13-MYTOWER-PERK-AVAILABILITY-GATES-001",
+              "domain": "perks",
+              "subject": "perk.availability.weaponAndWorkshopGates (MyTower Help source report)",
+              "claim": "The MyTower.app Perks Help page reports that an Ultimate Weapon perk is offerable only when its weapon is owned; a weapon that is owned but switched off for the run still counts as owned. The random Ultimate Weapon perk is offered only while at least one of the ten Ultimate Weapons is unowned. Bounce Shot and Land Mine Damage perks also require their corresponding Workshop upgrades to be unlocked.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower Help, Offers: UW perks require the affected weapon to be owned, including when switched off; random UW is excluded once all ten are owned; Bounce Shot and Land Mine Damage require their Workshop upgrades to be unlocked.",
+              "relatedClaims": [
+                "CLM-D13-SDK-NOTE-005",
+                "CLM-D13-SDK-NOTE-006",
+                "CLM-D13-SDK-NOTE-011",
+                "CLM-D13-SDK-CAT-011",
+                "CLM-D13-SDK-CAT-008",
+                "CLM-D13-MYTOWER-UW-PERK-COUNT-001"
+              ],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official; this claim records its page statement, not independently verified game behavior.",
+                "The page publication date and applicable game version are not stated in the inspected snapshot.",
+                "The source snapshot is MyTower.App/Files/Perks.md on TestAccount; later page revisions are not inferred.",
+                "The ten-UW count is also preserved as a separate open source conflict with the pinned SDK's nine-entry catalog."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "MyTower.app Help — Perks",
+              "sourceReference": "https://mytower.app/help/perks",
+              "sourceVersion": "MyTower.App TestAccount snapshot at commit 45c4992d5e696796e239b744304cb8472d8afba2; file blob 57bf1c2b7861efbb618a41a9a9b81625f58c4a1f; page publication date and game version not stated.",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "evidence": "MyTower Help, First Perk Choice: a slot is skipped for Unlock Random Ultimate Weapon when all ten weapons are owned, or for Defense Percent when total Defense Percent is 98% or more.",
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official; this claim records its page statement, not independently verified game behavior.",
+                "The page publication date and applicable game version are not stated in the inspected snapshot.",
+                "The source snapshot is MyTower.App/Files/Perks.md on TestAccount; later page revisions are not inferred.",
+                "The page does not provide a version-matched runtime trace of these slot-skipping cases."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "NEW_CANDIDATE — adds the remaining First Perk Choice skip conditions not included in the first MyTower batch.",
+            "canonical": {
+              "claimId": "CLM-D13-MYTOWER-FIRST-PERK-CHOICE-SKIP-CONDITIONS-001",
+              "domain": "perks",
+              "subject": "perk.firstPerkChoice.skipConditions (MyTower Help source report)",
+              "claim": "The MyTower.app Perks Help page reports that a First Perk Choice slot is skipped when the selected perk is Unlock Random Ultimate Weapon and all ten Ultimate Weapons are already owned, or when the selected perk is Defense Percent and total Defense Percent is already at least 98%. In either case the first option is drawn normally instead.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower Help, First Perk Choice: a slot is skipped for Unlock Random Ultimate Weapon when all ten weapons are owned, or for Defense Percent when total Defense Percent is 98% or more.",
+              "relatedClaims": [
+                "CLM-D13-MYTOWER-BANS-FIRST-CHOICE-INTERACTION-001",
+                "CLM-D13-MYTOWER-DEFENSE-PERCENT-OFFER-CAP-001",
+                "CLM-D13-SDK-CAT-045",
+                "CLM-D13-SDK-CAT-047"
+              ],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official; this claim records its page statement, not independently verified game behavior.",
+                "The page publication date and applicable game version are not stated in the inspected snapshot.",
+                "The source snapshot is MyTower.App/Files/Perks.md on TestAccount; later page revisions are not inferred.",
+                "The page does not provide a version-matched runtime trace of these slot-skipping cases."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "MyTower.app Help — Perks",
+              "sourceReference": "https://mytower.app/help/perks",
+              "sourceVersion": "MyTower.App TestAccount snapshot at commit 45c4992d5e696796e239b744304cb8472d8afba2; file blob 57bf1c2b7861efbb618a41a9a9b81625f58c4a1f; page publication date and game version not stated.",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "evidence": "MyTower Help, Pick schedule: during Intro Sprint, Waves Required helps only when it moves a pick to an earlier multiple-of-10 landing; about every 4–12 levels and 10 for the first pick.",
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official; this claim records its page statement, not independently verified game behavior.",
+                "The page publication date and applicable game version are not stated in the inspected snapshot.",
+                "The source snapshot is MyTower.App/Files/Perks.md on TestAccount; later page revisions are not inferred.",
+                "The approximate 4–12-level range is a page statement, not a measured distribution."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "NEW_CANDIDATE — source-specific interaction between Waves Required and Intro Sprint landing intervals.",
+            "canonical": {
+              "claimId": "CLM-D13-MYTOWER-INTRO-SPRINT-WAVES-REQUIRED-001",
+              "domain": "perks",
+              "subject": "perk.waveRequirement.introSprintLabInteraction (MyTower Help source report)",
+              "claim": "The MyTower.app Perks Help page reports that during Intro Sprint a Waves Required lab level only helps a perk pick when it moves the due pick across a multiple-of-10 landing; the page estimates this occurs about every 4 to 12 levels, and every 10 levels for the first pick.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower Help, Pick schedule: during Intro Sprint, Waves Required helps only when it moves a pick to an earlier multiple-of-10 landing; about every 4–12 levels and 10 for the first pick.",
+              "relatedClaims": [
+                "CLM-D13-MYTOWER-PICK-WAVE-LANDING-001",
+                "CLM-D13-SDK-WAVE-060",
+                "CLM-D13-SDK-WAVE-061",
+                "CLM-D13-SDK-WAVE-062"
+              ],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official; this claim records its page statement, not independently verified game behavior.",
+                "The page publication date and applicable game version are not stated in the inspected snapshot.",
+                "The source snapshot is MyTower.App/Files/Perks.md on TestAccount; later page revisions are not inferred.",
+                "The approximate 4–12-level range is a page statement, not a measured distribution."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "MyTower.app Help — Perks",
+              "sourceReference": "https://mytower.app/help/perks",
+              "sourceVersion": "MyTower.App TestAccount snapshot at commit 45c4992d5e696796e239b744304cb8472d8afba2; file blob 57bf1c2b7861efbb618a41a9a9b81625f58c4a1f; page publication date and game version not stated.",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "evidence": "MyTower Help, Increase Max Game Speed: taking the perk sets game speed to the new maximum; displayed speeds of 5 or more run at 0.8 of the displayed value, so 6.25 plays at 5x real time.",
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official; this claim records its page statement, not independently verified game behavior.",
+                "The page publication date and applicable game version are not stated in the inspected snapshot.",
+                "The source snapshot is MyTower.App/Files/Perks.md on TestAccount; later page revisions are not inferred.",
+                "The page does not provide a version-matched timing capture or game-speed telemetry."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "NEW_CANDIDATE — adds the immediate speed-setting behavior and displayed-versus-actual speed conversion to the existing SDK cap note.",
+            "canonical": {
+              "claimId": "CLM-D13-MYTOWER-GAME-SPEED-IMMEDIATE-APPLICATION-001",
+              "domain": "perks",
+              "subject": "perk.increaseMaxGameSpeed.immediateApplication (MyTower Help source report)",
+              "claim": "The MyTower.app Perks Help page reports that taking Increase Max Game Speed immediately sets game speed to the new maximum, regardless of the speed previously selected. It also states that at a displayed speed of 5 or higher the game runs at 0.8 of the displayed value, so a displayed 6.25 runs at five times real time.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "MyTower Help, Increase Max Game Speed: taking the perk sets game speed to the new maximum; displayed speeds of 5 or more run at 0.8 of the displayed value, so 6.25 plays at 5x real time.",
+              "relatedClaims": [
+                "CLM-D13-SDK-NOTE-004",
+                "CLM-D13-SDK-CAT-015",
+                "CLM-D13-SDK-CAT-037"
+              ],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official; this claim records its page statement, not independently verified game behavior.",
+                "The page publication date and applicable game version are not stated in the inspected snapshot.",
+                "The source snapshot is MyTower.App/Files/Perks.md on TestAccount; later page revisions are not inferred.",
+                "The page does not provide a version-matched timing capture or game-speed telemetry."
+              ]
+            }
+          }
+        }
+      ]
     }
   ],
   "authorizationRevision": 32,
-  "activePublishBatchKey": "d13-mytower-perks-help-2026-12-08"
+  "activePublishBatchKey": "d13-mytower-perks-help-followup-2026-12-08"
 }
