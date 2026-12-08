@@ -58,6 +58,7 @@ export function validateRequest(request){
    for(const [j,b] of (Array.isArray(a?.benefits)?a.benefits:[]).entries()){
     const required=b?.state==="known";
     if(required||b?.provenance?.ref)validateReference(evidenceIndex,b?.provenance?.ref,`${base}/benefits/${j}/provenance/ref`,errors,{required,requireEligible:required,provenance:b?.provenance});
+    if(b?.baselineProvenance?.ref)validateReference(evidenceIndex,b.baselineProvenance.ref,`${base}/benefits/${j}/baselineProvenance/ref`,errors,{required:true,requireEligible:true,allowedOwners:["SJI"],provenance:b.baselineProvenance});
    }
    for(const [j,r] of (Array.isArray(a?.risks)?a.risks:[]).entries()){
     const required=DECISION_RISK_SEVERITIES.has(r?.severity);
