@@ -1333,3 +1333,13 @@ No player data or runtime change. Samantha remains NOT OPERATIONAL.
 - **Remaining Owner dispositions:** scope qualification for 0026/0061; whether to leave missing sourceRecord envelopes 0367–0370 as-is; and separate Cash Bonus source attribution. These do not block closure of this audit task.
 
 **Boundary:** This closes GKB-D01 only. It does not mean the Samantha project is operational or that other branch workstreams are complete. Existing AUDIT records continue to show end-to-end acceptance and Samantha operational readiness as OPEN / NOT OPERATIONAL.
+
+
+### Latest run-order and integration verification
+
+| Workstream | Status | Evidence | Remaining |
+|---|---|---|---|
+| SJI ten-run CPH | IMPLEMENTED / 14-TEST PASS | Run 48134058668; actual battleDate sorting, fallback explicitly marked unverified | Authorized live export with real BattleHistory dates |
+| SDE Lab price/CPH guidance | IMPLEMENTED / 62-TEST PASS | Rerun 48133792482; exact SJI HEAD 320675bd8e167c38f10211a5ebaf5013e7cb7146 checked out | Runtime/UI integration |
+| SJI → SDE handoff | SYNTHETIC CROSS-BRANCH PASS | SDE test consumes ten-run CPH and ordering quality | Real account acceptance |
+| Samantha operational readiness | NOT OPERATIONAL | No live end-to-end trace | Full upload-to-recommendation acceptance |
