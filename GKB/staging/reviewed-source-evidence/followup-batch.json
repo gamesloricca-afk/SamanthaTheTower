@@ -11675,8 +11675,133 @@
         "authorizedBy": "Repository owner via explicit integration instruction",
         "authorizedAt": "2026-12-08"
       }
+    },
+    {
+      "domainNumber": 9,
+      "domainId": "modules",
+      "key": "d09-towerhub-module-merge-semantics-2026-12-08",
+      "records": [
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "Tower Hub",
+              "sourceReference": "https://www.tower-hub.com/wiki/module/modules",
+              "sourceVersion": "Page last verified 2026-10-28 (search-indexed page result)",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "evidence": "Tower Hub's Modules page describes the merge limits by starting rarity: Common cannot merge, Rare can reach Legendary+, Epic can reach Ancestral 5-star, and stars apply only to Ancestral.",
+              "limitations": [
+                "Tower Hub is an unofficial community/fan project and is not affiliated with or endorsed by TechTree Games.",
+                "The retrieved search-indexed page text reports last verified 2026-10-28; this is a source-page verification date, not a game-version identifier.",
+                "This claim preserves Tower Hub's source statement and does not independently verify current live-game behavior.",
+                "The page gives rarity ceilings, not the full cumulative duplicates-plus-rares cost schedule disputed in CNF-D09-MODULE-MERGE-MODEL."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "NEW_CANDIDATE — preserve Tower Hub's source-specific merge model statement independently. It adds rarity-ceiling and UI-material semantics but does not resolve the SDK community-guide cumulative-cost conflict or prove live-game behavior.",
+            "canonical": {
+              "claimId": "CLM-D09-TOWERHUB-MODULE-MERGE-RARITY-CEILINGS-001",
+              "domain": "modules",
+              "subject": "module.merge.rarityCeilings.towerhub-2026-10-28",
+              "claim": "Tower Hub reports that Common modules cannot be merged; Rare modules can be merged up to Legendary+; Epic modules can be merged up to Ancestral with five stars; and only Ancestral modules use stars.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "Tower Hub's Modules page describes the merge limits by starting rarity: Common cannot merge, Rare can reach Legendary+, Epic can reach Ancestral 5-star, and stars apply only to Ancestral.",
+              "relatedClaims": [
+                "CLM-D09-SDK-239",
+                "CLM-D09-SDK-240",
+                "CLM-D09-SDK-241",
+                "CLM-D09-SDK-242",
+                "CLM-D09-SDK-243",
+                "CLM-D09-MYTOWER-MODULE-RARITY-SEQUENCE-GLOSSARY-001"
+              ],
+              "relationships": [],
+              "limitations": [
+                "Tower Hub is an unofficial community/fan project and is not affiliated with or endorsed by TechTree Games.",
+                "The retrieved search-indexed page text reports last verified 2026-10-28; this is a source-page verification date, not a game-version identifier.",
+                "This claim preserves Tower Hub's source statement and does not independently verify current live-game behavior.",
+                "The page gives rarity ceilings, not the full cumulative duplicates-plus-rares cost schedule disputed in CNF-D09-MODULE-MERGE-MODEL."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "Tower Hub",
+              "sourceReference": "https://www.tower-hub.com/wiki/module/modules",
+              "sourceVersion": "Page last verified 2026-10-28 (search-indexed page result)",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "evidence": "Tower Hub's Modules page explains the merge equation layout and distinguishes same-name module icons from wildcard/orb icons that accept any suitable module of the same type and displayed rarity.",
+              "limitations": [
+                "Tower Hub is an unofficial community/fan project and is not affiliated with or endorsed by TechTree Games.",
+                "The retrieved search-indexed page text reports last verified 2026-10-28; this is a source-page verification date, not a game-version identifier.",
+                "This claim preserves Tower Hub's source statement and does not independently verify current live-game behavior.",
+                "The page describes the UI icon semantics but does not include the complete cumulative material-count schedule; it does not resolve CNF-D09-MODULE-MERGE-MODEL."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "NEW_CANDIDATE — preserve Tower Hub's source-specific merge model statement independently. It adds rarity-ceiling and UI-material semantics but does not resolve the SDK community-guide cumulative-cost conflict or prove live-game behavior.",
+            "canonical": {
+              "claimId": "CLM-D09-TOWERHUB-MODULE-MERGE-MATERIAL-ICONS-001",
+              "domain": "modules",
+              "subject": "module.merge.materialIconSemantics.towerhub-2026-10-28",
+              "claim": "Tower Hub describes the module merge display as placing the primary module on the left; each item after the plus sign is a material cost. A module icon denotes a same-name module at the displayed rarity, while a wildcard/orb icon denotes any module of the same type at that rarity.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "EXTERNAL-UNVERIFIED",
+              "applicableGameVersion": null,
+              "evidence": "Tower Hub's Modules page explains the merge equation layout and distinguishes same-name module icons from wildcard/orb icons that accept any suitable module of the same type and displayed rarity.",
+              "relatedClaims": [
+                "CLM-D09-SDK-237",
+                "CLM-D09-SDK-244",
+                "CLM-D09-SDK-250",
+                "CLM-D09-SDK-251",
+                "CLM-D09-GRE-010",
+                "CLM-D09-TOWERLOOP-MERGE-001"
+              ],
+              "relationships": [],
+              "limitations": [
+                "Tower Hub is an unofficial community/fan project and is not affiliated with or endorsed by TechTree Games.",
+                "The retrieved search-indexed page text reports last verified 2026-10-28; this is a source-page verification date, not a game-version identifier.",
+                "This claim preserves Tower Hub's source statement and does not independently verify current live-game behavior.",
+                "The page describes the UI icon semantics but does not include the complete cumulative material-count schedule; it does not resolve CNF-D09-MODULE-MERGE-MODEL."
+              ]
+            }
+          }
+        }
+      ],
+      "publishAuthorization": {
+        "format": "SAMANTHA_GKB_EXPLICIT_PUBLISH_AUTHORIZATION",
+        "formatVersion": 1,
+        "repository": "gamesloricca-afk/SamanthaTheTower",
+        "branch": "GKB",
+        "batchKey": "d09-towerhub-module-merge-semantics-2026-12-08",
+        "claimCount": 2,
+        "claimIds": [
+          "CLM-D09-TOWERHUB-MODULE-MERGE-RARITY-CEILINGS-001",
+          "CLM-D09-TOWERHUB-MODULE-MERGE-MATERIAL-ICONS-001"
+        ],
+        "authorizedBy": "Repository owner via explicit integration instruction",
+        "authorizedAt": "2026-12-08"
+      }
     }
   ],
-  "authorizationRevision": 27,
-  "activePublishBatchKey": null
+  "authorizationRevision": 28,
+  "activePublishBatchKey": "d09-towerhub-module-merge-semantics-2026-12-08"
 }
