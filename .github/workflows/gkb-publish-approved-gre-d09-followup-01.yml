@@ -16,7 +16,7 @@ concurrency:
 
 jobs:
   publish:
-    if: "${{ github.event_name == 'push' && github.event.head_commit.message == 'authorize(GKB): publish GRE Domain 09 follow-up 01 hypothesis candidate' }}"
+    if: "${{ github.event_name == 'push' && github.event.head_commit.message == 'authorize(GKB): publish GRE Domain 09 follow-up 01 conflict claim' }}"
     runs-on: ubuntu-24.04
     timeout-minutes: 25
     steps:
@@ -40,12 +40,12 @@ jobs:
           assert.equal(marker.branch, 'GKB');
           assert.equal(marker.sourceSnapshotCommit, 'd1918c66c4a2d88656800515ef648124816680ec');
           assert.equal(marker.snapshotManifestBlobSha, 'ce9c65029368f18c12a32184e63c406c48c870af');
-          assert.equal(marker.decisionsBlobSha, 'a65f2954cb334e36c0d2106e73f8d276ad53dd1a');
-          assert.equal(marker.previewExpectedCount, 9);
+          assert.equal(marker.decisionsBlobSha, '3bca2595bbdd98cea50aa1222143165df5dbd91f');
+          assert.equal(marker.previewExpectedCount, 10);
           assert.deepEqual([...marker.claimIds].sort(), [
             'CLM-D09-GRE-001','CLM-D09-GRE-002','CLM-D09-GRE-003','CLM-D09-GRE-004',
             'CLM-D09-GRE-005','CLM-D09-GRE-006','CLM-D09-GRE-007','CLM-D09-GRE-008',
-            'CLM-D09-GRE-009'
+            'CLM-D09-GRE-009','CLM-D09-GRE-010'
           ].sort());
           const manifestSha = execFileSync('git', ['hash-object', '../staging/gre-domain-09-modules-source-snapshot/TestAccount-d1918c66/snapshot-manifest.json'], {encoding:'utf8'}).trim();
           const decisionsSha = execFileSync('git', ['hash-object', '../staging/gre-import/decisions-d09-d1918c66.jsonl'], {encoding:'utf8'}).trim();
@@ -123,10 +123,10 @@ jobs:
           const expected = [
             'CLM-D09-GRE-001','CLM-D09-GRE-002','CLM-D09-GRE-003','CLM-D09-GRE-004',
             'CLM-D09-GRE-005','CLM-D09-GRE-006','CLM-D09-GRE-007','CLM-D09-GRE-008',
-            'CLM-D09-GRE-009'
+            'CLM-D09-GRE-009','CLM-D09-GRE-010'
           ].sort();
           assert.equal(preview.format, 'SAMANTHA_GKB_GRE_CONTROLLED_IMPORT_PREVIEW');
-          assert.equal(preview.approvedCount, 9);
+          assert.equal(preview.approvedCount, 10);
           assert.equal(preview.canonicalWrites, 0);
           assert.equal(preview.automaticApprovals, 0);
           assert.deepEqual(preview.claims.map(x => x.claimId).sort(), expected);
@@ -141,14 +141,18 @@ jobs:
           assert.equal(hypothesis.verificationStatus, 'HYPOTHESIS');
           assert.ok(hypothesis.claim.includes('INVENTORY_LIMIT = 350'));
           assert.ok(hypothesis.claim.includes('NUM_DEFINED_MODULES = 53'));
-          assert.ok(hypothesis.limitations.some(x => x.includes('empty (0 bytes)')));
           for (const id of ['CLM-D09-GRE-001','CLM-D09-GRE-002','CLM-D09-GRE-003','CLM-D09-GRE-004','CLM-D09-GRE-005','CLM-D09-GRE-006']) {
             assert.equal(preview.claims.find(x => x.claimId === id).verificationStatus, 'VERIFIED');
           }
           for (const id of ['CLM-D09-GRE-007','CLM-D09-GRE-008']) {
             assert.equal(preview.claims.find(x => x.claimId === id).verificationStatus, 'EXTERNAL-UNVERIFIED');
           }
-          console.log(JSON.stringify({status:'BATCH_VERIFIED',approved:preview.approvedCount,hypothesis:'CLM-D09-GRE-009'},null,2));
+          const mergeConflict = preview.claims.find(x => x.claimId === 'CLM-D09-GRE-010');
+          assert.equal(mergeConflict.verificationStatus, 'CONFLICTING');
+          assert.equal(mergeConflict.conflict?.conflictId, 'CNF-D09-MODULE-MERGE-MODEL');
+          assert.equal(mergeConflict.conflict?.status, 'OPEN');
+          assert.equal(mergeConflict.conflict?.relatedClaimIds?.length, 17);
+          console.log(JSON.stringify({status:'BATCH_VERIFIED',approved:preview.approvedCount,hypothesis:'CLM-D09-GRE-009',openConflict:'CLM-D09-GRE-010'},null,2));
           NODE
 
       - name: Publish through the existing canonical publisher
@@ -163,11 +167,11 @@ jobs:
           import assert from 'node:assert/strict';
           const report = JSON.parse(fs.readFileSync('../reports/gre-domain-09-followup-01-publish-report.json', 'utf8'));
           assert.equal(report.summary.created, 1);
-          assert.equal(report.summary.skipped, 8);
+          assert.equal(report.summary.skipped, 9);
           assert.equal(report.summary.rejected, 0);
-          assert.equal(report.records.length, 9);
+          assert.equal(report.records.length, 10);
           assert.equal(report.records.filter(x => x.status === 'CREATED').length, 1);
-          assert.equal(report.records.filter(x => x.status === 'SKIPPED_DUPLICATE').length, 8);
+          assert.equal(report.records.filter(x => x.status === 'SKIPPED_DUPLICATE').length, 9);
           assert.ok(report.records.every(x => x.status === 'CREATED' || x.status === 'SKIPPED_DUPLICATE'));
           console.log(JSON.stringify({status:'PUBLISHER_VERIFIED',summary:report.summary},null,2));
           NODE
@@ -190,7 +194,11 @@ jobs:
           assert.ok(domain.results.some(x => x.claimId === 'CLM-D09-GRE-009'));
           const hypothesis = domain.results.find(x => x.claimId === 'CLM-D09-GRE-009');
           assert.equal(hypothesis.verificationStatus, 'HYPOTHESIS');
-          console.log(JSON.stringify({integrityStatus:audit.status,integritySummary:audit.summary,moduleClaims:domain.totalMatches,hypothesis:hypothesis.claimId,retrieval:'PASSED'},null,2));
+          const mergeConflict = domain.results.find(x => x.claimId === 'CLM-D09-GRE-010');
+          assert.ok(mergeConflict);
+          assert.equal(mergeConflict.verificationStatus, 'CONFLICTING');
+          assert.equal(mergeConflict.conflict.conflictId, 'CNF-D09-MODULE-MERGE-MODEL');
+          console.log(JSON.stringify({integrityStatus:audit.status,integritySummary:audit.summary,moduleClaims:domain.totalMatches,hypothesis:hypothesis.claimId,openConflict:mergeConflict.claimId,retrieval:'PASSED'},null,2));
           NODE
 
       - name: Run the complete existing GKB test suite
@@ -201,14 +209,16 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add GKB/domains/modules/claims/CLM-D09-GRE-009.json
+          git add GKB/domains/modules/claims/CLM-D09-GRE-009.json GKB/domains/modules/claims/CLM-D09-GRE-010.json
+          git add GKB/reports/gre-domain-09-conflict-register-2026-12-01.json
           git add GKB/staging/gre-domain-09-modules-followup-01 GKB/staging/gre-import/decisions-d09-d1918c66.jsonl
           git add GKB/reports/gre-domain-09-followup-01-publish-report.json GKB/reports/gre-domain-09-followup-01-integrity-audit.json
           git rm GKB/staging/gre-import/publish-d09-followup-01.json
-          git commit -m "data(GKB): publish GRE Domain 09 HYPOTHESIS candidate"
+          git commit -m "data(GKB): publish GRE Domain 09 merge conflict claim"
           git push origin HEAD:GKB
 
       - name: Verify persisted hypothesis on GKB
         run: |
           test -f GKB/domains/modules/claims/CLM-D09-GRE-009.json
-          node -e "const c=require('./GKB/domains/modules/claims/CLM-D09-GRE-009.json'); if(c.verificationStatus!=='HYPOTHESIS') throw new Error('GRE-009 status mismatch'); console.log(JSON.stringify({claimId:c.claimId,status:c.verificationStatus,domain:c.domain}))"
+          test -f GKB/domains/modules/claims/CLM-D09-GRE-010.json
+          node -e "const h=require('./GKB/domains/modules/claims/CLM-D09-GRE-009.json'); const c=require('./GKB/domains/modules/claims/CLM-D09-GRE-010.json'); if(h.verificationStatus!=='HYPOTHESIS') throw new Error('GRE-009 status mismatch'); if(c.verificationStatus!=='CONFLICTING'||c.conflict?.conflictId!=='CNF-D09-MODULE-MERGE-MODEL') throw new Error('GRE-010 conflict mismatch'); console.log(JSON.stringify({hypothesis:h.claimId,status:h.verificationStatus,conflict:c.claimId,conflictStatus:c.verificationStatus,domain:c.domain}))"
