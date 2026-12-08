@@ -110,3 +110,71 @@ test("unknown benefit remains uncalculated without invented provenance", () => {
   const result = evaluateDecision(request);
   assert.equal(result.costBenefit[0].incremental.status,"not_calculated");
 });
+
+
+test("direct coin affordability is recalculated from balance minus reservations", () => {
+  const sources = [
+    {ref:"fixture:SJI:coins",owner:"SJI",status:"verified"},
+    {ref:"fixture:SJI:reserved",owner:"SJI",status:"verified"},
+    {ref:"fixture:GKB:upgrade-cost",owner:"GKB",status:"verified"}
+  ];
+  const accountContext = {facts:[
+    {field:"coins",state:"known",value:100,unit:"Coins",provenance:{ref:"fixture:SJI:coins"}},
+    {field:"reservedCoins",state:"known",value:25,unit:"Coins",provenance:{ref:"fixture:SJI:reserved"}}
+  ]};
+  const alternative = {
+    constraintChecks:[{constraintId:"coins_affordable",status:"pass",evidenceRef:"fixture:SJI:coins"}],
+    costs:[{resource:"Coins",amount:80,unit:"Coins",costType:"direct",provenance:{ref:"fixture:GKB:upgrade-cost"}}]
+  };
+  const result = checkFeasibility(alternative,[{id:"coins_affordable",hard:true}],sources,accountContext);
+  assert.equal(result.status,"infeasible");
+  const affordability = result.checks.find(x=>x.constraintId==="__affordability__:coins");
+  assert.equal(affordability.status,"fail");
+  assert.equal(affordability.spendableCoins,75);
+  assert.equal(affordability.upgradeCost,80);
+});
+
+test("coin affordability is indeterminate when reservations are not observed", () => {
+  const sources = [
+    {ref:"fixture:SJI:coins",owner:"SJI",status:"verified"},
+    {ref:"fixture:GKB:upgrade-cost",owner:"GKB",status:"verified"}
+  ];
+  const result = checkFeasibility(
+    {costs:[{resource:"Coins",amount:80,unit:"Coins",costType:"direct",provenance:{ref:"fixture:GKB:upgrade-cost"}}]},
+    [],sources,
+    {facts:[{field:"coins",state:"known",value:100,unit:"Coins",provenance:{ref:"fixture:SJI:coins"}}]}
+  );
+  assert.equal(result.status,"indeterminate");
+  assert.equal(result.checks.find(x=>x.constraintId==="__affordability__:coins").note,"account_fact_missing");
+});
+
+test("opportunity costs are not treated as spendable coin expenditure", () => {
+  const result = checkFeasibility(
+    {costs:[{resource:"Lab slot",amount:12,unit:"hours",costType:"opportunity",provenance:{ref:"fixture:GKB:lab-slot"}}]},
+    [],[{ref:"fixture:GKB:lab-slot",owner:"GKB",status:"verified"}],{facts:[]}
+  );
+  assert.equal(result.status,"feasible");
+  assert.equal(result.checks.some(x=>x.constraintId==="__affordability__:coins"),false);
+});
+
+test("farm-time equivalent is not mislabeled as incremental economic payback", () => {
+  const request = structuredClone(fixture);
+  request.alternatives[0].costs = [
+    {resource:"Coins",amount:200,unit:"M",costType:"direct",provenance:{ref:"fixture:GKB:cost"}}
+  ];
+  request.alternatives[0].benefits = [{
+    metric:"coins_per_hour",state:"known",baseline:100,expected:150,unit:"M/hour",
+    formula:"matched_farming_runs_expected_minus_baseline",
+    provenance:{ref:"fixture:GKB:cph"}
+  }];
+  request.evidence.sources.push(
+    {ref:"fixture:GKB:cost",owner:"GKB",status:"verified"},
+    {ref:"fixture:GKB:cph",owner:"GKB",status:"supported"}
+  );
+  const result = evaluateDecision(request);
+  const recovery = result.alternatives[0].economicRecovery;
+  assert.equal(recovery.farmTimeEquivalent.status,"calculated");
+  assert.equal(recovery.farmTimeEquivalent.hours,2);
+  assert.equal(recovery.economicPayback.status,"calculated");
+  assert.equal(recovery.economicPayback.hours,4);
+});
