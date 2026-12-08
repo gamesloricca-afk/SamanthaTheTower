@@ -2,26 +2,57 @@
   "claimId": "GKB-GAME-FUNDAMENTALS-0914",
   "domain": "game-fundamentals",
   "subject": "currency.coins.enhancement-level-cap",
-  "claim": "The cited Currency page lists the Coin Bonus enhancement cap as level 200.",
+  "claim": "The current Tower Hub Currency page lists the Coin Bonus enhancement cap as level 300.",
   "classification": "OBJECTIVE",
   "verificationStatus": "EXTERNAL-UNVERIFIED",
   "applicableGameVersion": null,
-  "lastReviewedAt": "2026-11-30",
+  "lastReviewedAt": "2026-12-09",
   "provenance": [
     {
       "sourceType": "COMMUNITY",
-      "sourceName": "Tower Hub",
+      "sourceName": "Tower Hub — Currency",
       "sourceId": "tower-hub",
       "sourceReference": "https://www.tower-hub.com/wiki/currency/currency",
       "sourceVersion": null,
       "sdkPackage": null,
       "sdkVersion": null,
       "publicationDate": null,
-      "retrievedAt": "2026-11-30",
-      "evidence": "Overview — Coins, Power Stones, and Medals sections. Page last verified 2026-07-29.",
+      "retrievedAt": "2026-12-09",
+      "evidence": "Current Coins overview states 50B Utility spend unlock, x1 unlock increment, +0.01x per level, maximum level 300 / 4x.",
       "limitations": [
-        "Unofficial community source.",
-        "Applicable game version not specified by the page.",
+        "Tower Hub is a community source; applicable game release version is not specified.",
+        "No independent in-game verification performed."
+      ]
+    },
+    {
+      "sourceType": "COMMUNITY",
+      "sourceName": "Tower Hub — Utility Enhancements",
+      "sourceId": "tower-hub",
+      "sourceReference": "https://www.tower-hub.com/wiki/workshop/workshop-enhancement-utility",
+      "sourceVersion": null,
+      "sdkPackage": null,
+      "sdkVersion": null,
+      "publicationDate": null,
+      "retrievedAt": "2026-12-09",
+      "evidence": "Current Utility Enhancements section independently states Coin Bonus caps at level 300 / 4x.",
+      "limitations": [
+        "Tower Hub is a community source; applicable game release version is not specified.",
+        "No independent in-game verification performed."
+      ]
+    },
+    {
+      "sourceType": "COMMUNITY",
+      "sourceName": "Tower Hub — Coins Per Kill Bonus",
+      "sourceId": "tower-hub",
+      "sourceReference": "https://www.tower-hub.com/wiki/workshop/coins-per-kill-bonus",
+      "sourceVersion": null,
+      "sdkPackage": null,
+      "sdkVersion": null,
+      "publicationDate": null,
+      "retrievedAt": "2026-12-09",
+      "evidence": "Current Coins Per Kill Bonus page independently states 50B Utility spend unlock, x1 unlock, +0.01x per level, maximum level 300 / 4x.",
+      "limitations": [
+        "Tower Hub is a community source; applicable game release version is not specified.",
         "No independent in-game verification performed."
       ]
     }
@@ -29,13 +60,14 @@
   "relatedClaims": [],
   "relationships": [],
   "limitations": [
-    "Retain EXTERNAL-UNVERIFIED until independently verified."
+    "The current cited Tower Hub sources agree on level 300 / 4x.",
+    "This record is an externally sourced claim. GKB does not have an independent game-truth verifier; retain EXTERNAL-UNVERIFIED."
   ],
   "sourceRecord": {
     "intake": "MANUAL_SOURCE_REVIEW",
-    "reviewedAt": "2026-11-30",
-    "reviewDecision": "ACCEPT_AS_EXTERNAL_UNVERIFIED",
+    "reviewedAt": "2026-12-09",
+    "reviewDecision": "REVALIDATED_CURRENT_SOURCE_TEXT",
     "reviewer": "Samantha GKB",
-    "note": "Atomic source-attributed statement; no verification promotion."
+    "note": "Updated from stale 2026-07-29 snapshot to current Tower Hub level-300 / 4x statements, cross-checked across three Tower Hub pages. Verification remains EXTERNAL-UNVERIFIED."
   }
 }
