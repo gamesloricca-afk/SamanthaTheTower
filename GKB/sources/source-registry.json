@@ -1,6 +1,6 @@
 {
   "registryVersion": "1.0.0",
-  "recordedAt": "2026-12-07",
+  "recordedAt": "2026-12-09",
   "sources": [
     {
       "sourceId": "game-vault-wiki",
@@ -198,6 +198,32 @@
       "notes": [
         "Community-maintained reference; preserve statements as source-specific reports unless independently verified.",
         "No official affiliation is inferred."
+      ]
+    },
+    {
+      "sourceId": "tower-idle-toolkit",
+      "sourceName": "Tower Idle Toolkit",
+      "sourceType": "OTHER",
+      "publisher": null,
+      "platform": "GitHub repository / npm package",
+      "canonicalReference": "https://github.com/tower-idle-toolkit/tower-idle-toolkit",
+      "aliases": [
+        "tower-idle-toolkit",
+        "tower-idle-toolkit@0.21.21-1"
+      ],
+      "identityBasis": "Repository identity is declared in the package manifest and README; package author is skye. The pinned TheTowerSDK 0.14.1 NOTICE independently identifies this project as an upstream source for specified derived mechanics and formatting code.",
+      "license": "ISC (package manifest declaration; SDK NOTICE reproduces ISC terms for toolkit-derived code; does not establish licensing of third-party game data)",
+      "attribution": "Attribute the toolkit to author skye; preserve the exact repository commit and package version. When describing TheTowerSDK-derived code, retain the NOTICE mapping to the originating toolkit files.",
+      "notes": [
+        "Supplementary code-provenance source only; not a fifth primary integration input and not an official developer source.",
+        "Inspected snapshot: branch develop, commit fc58d3e493487d7396f199577d2a942bc9c5fd6a, committed 2023-11-17; package version 0.21.21-1.",
+        "README describes a collection of constants and utility functions for The Tower; package versioning follows game versioning with an additional iteration digit.",
+        "TheTowerSDK NOTICE maps statFormula.ts to wave-base empirical scaling and regression-profile mechanics, damageFormula.ts to mechanics/damage.ts, plusFormulas.ts to mechanics/bonuses.ts, and formatTime.ts to formatting/duration.ts.",
+        "The package manifest declares ISC and the SDK NOTICE reproduces ISC terms. The repository snapshot has no separate LICENSE file.",
+        "Do not infer that the toolkit authored all data in TheTowerSDK. The same SDK NOTICE separately attributes Effective Paths spreadsheet data and Orphis extraction work.",
+        "No independent live-game validation was established. Code declarations, constants, tables, and formulas are supporting software evidence, not proof of current in-game behavior.",
+        "The package test script is a placeholder that exits with 'no test specified'; no upstream test-suite pass is claimed.",
+        "No toolkit claim has been imported or linked to this source identity yet; source registry membership does not verify claims or rank sources."
       ]
     }
   ],
