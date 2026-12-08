@@ -1512,3 +1512,18 @@ Synthetic case registry structural checks remain 6/6 PASS. Full ten-section asse
 - AUDIT: this checkpoint and related existing records updated; no new file.
 
 **Next checkpoint gate:** exact raw BattleHistory/save mapping and full synthetic CF account request assembly, followed by one end-to-end trace. Do not change the operational status until that acceptance passes.
+
+
+## Checkpoint — 2026-12-09 — TowerSDK adapter / CF abstention regression
+
+Checkpoint status: SJI/SDE SYNTHETIC PASS; SOP GATES DOCUMENTED; CF ECONOMIC DECISION BLOCKED SAFELY; LIVE END-TO-END OPEN.
+
+- SJI head d3bda3a576e8bb6e2c461bbc0efee88b1d1e2478; CI 10/10 PASS, run 48121195919.
+- SDE head 22fbd2388177747366f9ccddb6cf29fd1076c78e; CI 58/58 PASS, run 48121286774.
+- SJI adapter is pinned to TowerSDK 0.14.1 commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; only parsed official-export roots are accepted.
+- GKB CF claims remain EXTERNAL-UNVERIFIED; no eligible upgrade-cost values are available to SDE.
+- SDE regression abstains rather than inventing affordability or survival benefits. Reserved coin balance remains unavailable from the pinned SDK player-data field catalog.
+- SOP v1.8 records the stop conditions. REL remains a partial logical capability.
+- No new files/branches and no main/TestAccount changes.
+
+Next gate: authorized official-export sample + explicit reservation evidence + version-resolved CF costs + evidence-backed survival effects, then a single integrated trace. Do not change NOT OPERATIONAL until that gate passes.
