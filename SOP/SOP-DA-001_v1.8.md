@@ -1511,3 +1511,19 @@ When evaluating CF Duration, CF Range, DR, or saving/defer:
 No recommendation may be issued when a material input needed for feasibility or the claimed benefit is missing, stale, conflicting, unsupported, or unit-incompatible. Present the comparison, state what is unknown, request only the missing evidence that can change the decision, and abstain from a winner.
 
 A complete decision trace must identify the account facts, GKB claims, formulas, cost records, exclusions, derived values, constraint results, alternative comparisons, uncertainty, and the reason for recommending or abstaining.
+
+
+## G. TowerSDK BattleHistory and source-eligibility implementation gate — 2026-12-09
+
+The SJI official-export adapter is pinned to TheTowerSDK 0.14.1 commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`. It consumes the parsed root of the official External Tools JSON export; it is not a private-save decoder.
+
+1. Read only live BattleHistory entries. For serialized list objects, require a valid `_size` and ignore backing-array capacity beyond it. Missing or invalid `_size` is INDETERMINATE.
+2. Use the SDK field aliases exactly: `coinsEarned` / `coinsEarnedThisRound`; `realTime` / `realTimeThisRound` / `gameplayTimeThisRound`.
+3. Classify a run as Tournament only when `isTournament === true`, Farming only when `isTournament === false`; otherwise UNKNOWN and exclude it from farming CPH.
+4. Do not assume `reservedCoins = 0`. The pinned SDK player-data catalog exposes `coins` but no `reservedCoins`; obtain a separate verified reservation observation or keep affordability INDETERMINATE.
+5. Preserve `versionNumber` as the save's internal version field. Do not treat it as a semantic game-version string without a version crosswalk.
+6. The SDK's built-in CPH (mean of three best runs) is a peak comparator only. Sustained farming baseline must be reconstructed from eligible classified runs and report median, mean, dispersion, sample count, exclusions, and tier.
+7. The CF Lab costs/time currently recorded from TheTowerSDK and Tower Hub remain source-divergent and/or externally unverified. They must not be promoted to eligible SDE cost evidence until GKB resolves the applicable source/game version or independently validates the values.
+8. If candidate cost evidence is ineligible, do not estimate affordability from the displayed value. Return invalid/indeterminate and preserve Save/Defer as an alternative. If survival effect or dependency evidence is missing, keep that benefit UNKNOWN.
+
+The adapter regression passing does not mean a live account was parsed. The complete SJI → GKB/REL → SDE → SOP trace remains an acceptance requirement.
