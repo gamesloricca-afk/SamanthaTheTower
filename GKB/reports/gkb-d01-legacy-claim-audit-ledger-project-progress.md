@@ -108,3 +108,8 @@ Sixty Coin Bonus enhancement multiplier claims for levels 111–170 were recalcu
 ## Latest review block — 1161–1220
 
 Sixty Coin Bonus enhancement multiplier claims for levels 171–230 were recalculated against Tower Hub's x1 unlock plus 0.01x-per-level rule. All 60 values match. The page self-reports last verification on 2026-11-01 and was retrieved on 2026-12-09. CSV dispositions were already FORMULA_RECALC_VERIFIED / STRUCTURAL_REVIEWED, and canonical endpoint blob hashes match; no CSV or claim JSON edit was needed. All remain EXTERNAL-UNVERIFIED as game truth. Manual semantic-review pending remains 382.
+
+
+## Latest review block — 1221–1280
+
+Sixty Coin Bonus enhancement multiplier claims for levels 231–290 were recalculated against Tower Hub's x1 unlock plus 0.01x-per-level rule. All 60 values match. The page self-reports last verification on 2026-11-01 and was retrieved on 2026-12-09. CSV dispositions were already FORMULA_RECALC_VERIFIED / STRUCTURAL_REVIEWED, and canonical endpoint blob hashes match; no CSV or claim JSON edit was needed. All remain EXTERNAL-UNVERIFIED as game truth. Manual semantic-review pending remains 382.
