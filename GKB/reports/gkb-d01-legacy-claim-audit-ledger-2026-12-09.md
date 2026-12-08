@@ -75,6 +75,7 @@ Missing `sourceVersion`, `publicationDate`, and `applicableGameVersion` are dist
 | Legend tournament remainder and Daily Missions rewards, claims 0621–0680 | 60 | All 60 claim texts match current Legend rewards and Daily Missions tables |
 | Daily Missions, Tiers, Gameplay, and Guilds claims 0681–0730 | 50 | All 50 claim texts match current source pages; Tier 16–21 statement retained as a narrower subset of the current Tier 16–24 range |
 | Dissonance, Events, Guilds, and Tournaments claims 0731–0800 | 70 | All 70 claim texts match current source pages and tables |
+| Dissonance and Events detail claims 0801–0860 | 60 | All 60 claim texts match current Dissonance and Events pages, including exceptions, formulas, tables, shop, and relic rules |
 | Coin Bonus table costs, levels 1–10 (1291–1300) | 10 | Values and cumulative totals match the cited Tower Hub table |
 | Formula-derived enhancement multipliers | 1,040 | All recalculated values match the stated 1.00x base plus 0.01x per level |
 | SDK Coin Bonus costs, levels 11–300 (2051–2340) | 290 | Every per-level cost and cumulative sum matches the pinned SDK data file |
@@ -140,6 +141,12 @@ Seventy claims were compared individually with current Tower Hub source text. Cl
 
 Sources: Dissonance https://www.tower-hub.com/wiki/system/dissonance (last verified 2026-11-01; lines 9–49 and 56–61); Events https://www.tower-hub.com/wiki/system/events (last verified 2026-11-01; lines 11–47 and 71–74); Guilds https://www.tower-hub.com/wiki/system/guilds (last verified 2026-07-29; lines 38–53); Tournaments https://www.tower-hub.com/wiki/system/tournaments (last verified 2026-11-01; lines 38–60).
 
+### 4.8 Current-source review — claims 0801–0860
+
+Sixty claims were compared individually with current Tower Hub source text. Claims 0801–0835 match the Dissonance page's Recovery Package and Utility exceptions, Ultimate Weapon lockout exceptions, Echo parameters/formulas, and the 3x/5x boost milestone table. Claims 0836–0860 match the Events page's Event Shop availability and stock, currency exchanges and pricing resets, shard-type/cost behavior, theme rotation and prices, song prices/coin bonus, relic unlock thresholds and limited shop examples, permanent bot ownership, and between-round bot toggling.
+
+Sources: Dissonance https://www.tower-hub.com/wiki/system/dissonance (last verified 2026-11-01; lines 40–70); Events https://www.tower-hub.com/wiki/system/events (last verified 2026-11-01; lines 81–108).
+
 ## 5. Source drift and record-level exceptions
 
 ### 5.1 Milestones snapshot freshness
@@ -183,7 +190,7 @@ All 2,340 canonical records have now received structural and provenance-field in
 
 | Follow-up | Count |
 |---|---:|
-| Manual semantic review still pending | 582 |
+| Manual semantic review still pending | 522 |
 | Milestones source-snapshot revalidation required | 384 |
 | Missing `sourceRecord` envelope | 4 |
 | Current-source drift owner review (claim 0062) | 1 |
