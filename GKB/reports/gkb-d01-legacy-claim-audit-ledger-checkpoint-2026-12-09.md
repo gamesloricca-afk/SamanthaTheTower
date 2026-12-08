@@ -19,6 +19,7 @@
 - Completed current-source text comparison for claims 0053–0100 (48 records): Game Speed, Currency, Shards, Cash, Milestones, and Tournaments.
 - Completed current-source text comparison for claims 0485–0520 (36 records): Milestones totals/reward patterns and Copper tournament reward table.
 - Completed current-source text comparison for claims 0521–0620 (100 records): Silver, Gold, Platinum, Champion, and Legend tournament reward tables.
+- Completed current-source text comparison for claims 0621–0680 (60 records): remaining Legend rewards, weekly Daily Missions rewards, and per-mission rewards for Tiers 1–8.
 - Rebuilt the CSV ledger with one populated row per canonical claim, including SHA-1 Git blob identifiers and exact paths.
 - Recalculated 1,040 formula-derived enhancement multipliers; all matched the stated formula.
 - Cross-checked 10 Tower Hub Coin Bonus cost rows for levels 1–10.
@@ -43,7 +44,7 @@
 ## Open follow-up
 
 - 384 Milestones claims remain in the snapshot-revalidation queue; claims 0047–0050, 0076–0090, and 0485–0500 were revalidated against the current page (last verified 2026-11-19).
-- 762 claims remain in manual semantic review.
+- 702 claims remain in manual semantic review.
 - Claim 0062 has a source-drift exception: old evidence states Coin Bonus level 200 / 3x; current Currency page states level 300 / 4x. Owner disposition is required.
 - Owner disposition is required for exact duplicate candidate IDs 0230/0231.
 - Owner disposition is required for same-subject, different-source-scope IDs 0026/0061.
