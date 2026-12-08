@@ -402,6 +402,10 @@
                 },
                 "provenance": {
                   "$ref": "#/$defs/provenanceRef"
+                },
+                "baselineProvenance": {
+                  "$ref": "#/$defs/provenanceRef",
+                  "description": "For account-specific coins_per_hour baselines, reference the SJI measured farming-history evidence separately from the GKB/source evidence supporting the expected effect."
                 }
               },
               "allOf": [
