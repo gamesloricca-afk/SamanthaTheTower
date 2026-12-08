@@ -80,3 +80,11 @@
 - Matched Dissonance unlock/boost/lockout/exception rules, Events cycle and booster rules, Guild weekly chest rows, and Tournament entry/difficulty rules.
 - Reduced manual semantic review pending from 652 to 582.
 - No canonical claim JSON was edited or promoted.
+
+
+## 2026-12-09 — Source review block 0801–0860
+
+- Compared 60 claims against current Tower Hub Dissonance and Events pages.
+- Matched Recovery Package / Utility / Ultimate Weapon lockout exceptions, Echo formulas and boost milestones, and Event Shop currencies, themes, songs, relics and bot rules.
+- Reduced manual semantic review pending from 582 to 522.
+- No canonical claim JSON was edited or promoted.
