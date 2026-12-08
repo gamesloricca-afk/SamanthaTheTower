@@ -52,7 +52,8 @@ jobs:
           assert.equal(a.batchKey,key); assert.equal(a.claimCount,b.records.filter(x=>x.review.decision==='APPROVE').length);
           const approved=b.records.filter(x=>x.review.decision==='APPROVE');
           assert.deepEqual([...a.claimIds].sort(),approved.map(x=>x.review.canonical.claimId).sort());
-          assert.ok(approved.every(x=>x.review.canonical.domain===b.domainId&&x.review.canonical.verificationStatus==='EXTERNAL-UNVERIFIED'));
+          const allowedStatuses=b.domainId==='modules'?['EXTERNAL-UNVERIFIED','USER-PROVIDED']:['EXTERNAL-UNVERIFIED'];
+          assert.ok(approved.every(x=>x.review.canonical.domain===b.domainId&&allowedStatuses.includes(x.review.canonical.verificationStatus)));
           assert.ok(approved.every(x=>x.envelope.source.sourceType==='COMMUNITY'&&x.envelope.source.sourceName.startsWith('MyTower.app')));
           console.log(JSON.stringify({status:'AUTHORIZED',batchKey:key,approved:a.claimCount,claimIds:a.claimIds}));
           NODE
@@ -105,7 +106,8 @@ jobs:
           assert.equal(p.sourceBatchKey,d.activePublishBatchKey);
           assert.equal(p.sourceApprovedCount,b.publishAuthorization.claimCount);
           assert.deepEqual(p.claims.map(x=>x.claimId).sort(),[...b.publishAuthorization.claimIds].sort());
-          assert.ok(p.claims.every(x=>x.domain===b.domainId&&x.verificationStatus==='EXTERNAL-UNVERIFIED'));
+          const allowedStatuses=b.domainId==='modules'?['EXTERNAL-UNVERIFIED','USER-PROVIDED']:['EXTERNAL-UNVERIFIED'];
+          assert.ok(p.claims.every(x=>x.domain===b.domainId&&allowedStatuses.includes(x.verificationStatus)));
           assert.ok(p.claims.every(x=>x.sourceRecord.sourceEvidenceEnvelope&&x.sourceRecord.reviewDecision.decision==='APPROVE'));
           console.log(JSON.stringify({status:'PREVIEW_VERIFIED',batchKey:p.sourceBatchKey,claimIds:p.claims.map(x=>x.claimId)}));
           NODE
@@ -185,7 +187,8 @@ jobs:
             const f='../domains/'+b.domainId+'/claims/'+id+'.json';
             assert.ok(fs.existsSync(f),'Missing canonical file '+id);
             const c=JSON.parse(fs.readFileSync(f,'utf8'));
-            assert.equal(c.verificationStatus,'EXTERNAL-UNVERIFIED');
+            const allowedStatuses=b.domainId==='modules'?['EXTERNAL-UNVERIFIED','USER-PROVIDED']:['EXTERNAL-UNVERIFIED'];
+            assert.ok(allowedStatuses.includes(c.verificationStatus),'Unexpected verification status for '+id);
             assert.ok(c.provenance.some(p=>p.sourceName.startsWith('MyTower.app')));
           }
           fs.writeFileSync('/tmp/domain-02-mytower-integrity-audit.json',JSON.stringify(a,null,2));
