@@ -649,3 +649,19 @@
 - **Canonical counts:** overall `5444`; Modules `328`; net new persisted claims in this batch: +1. Publisher commit: `a12e18b4ffeaac636940b8cf149db9983a7082dc`. No writes to `main`.
 - **Preflight:** GKB HEAD before cleanup: `b082e96d4c1c44f66d1ec1716dae568677addae7`.
 - **Domain status:** Domain 09 remains IN PROGRESS — NOT CLOSED. Outstanding gaps remain: substat numeric/availability/unit differences; Tower Hub 33 unexposed substat rows; SDK 241/242 slot-8 disagreement; merge-cost schedule discrepancy; unique-effect coverage gap; Orbital Augment and Galaxy Compressor source differences; original unique-catalog retrieval commit/date gap. Do not advance to Domain 10.
+
+
+## Domain 09 closure refresh — 2026-12-08
+
+<badge color="success">CLOSED WITH DOCUMENTED GAPS</badge>
+
+Domain 09 — Modules has now been re-reviewed, populated where evidence permits, validated, and its remaining gaps documented. This closure supersedes earlier continuation entries that kept Domain 09 IN PROGRESS; those entries remain as historical checkpoints.
+
+- **Canonical count:** Modules 328 claims (264 at the previous closure; +64 net since then). Total GKB claims: 5,444.
+- **Composition:** SDK 253; GRE 10; MyTower 48; Towerstats 10; Tower Hub 4; TowerLoop 1; legacy 2.
+- **Additional persisted claims since the prior closure:** four Towerstats unique-effect claims and four Tower Hub claims, all persisted through the existing publisher on branch GKB. Tower Hub claims remain EXTERNAL-UNVERIFIED.
+- **Validation:** final Tower Hub unmerge publisher run 48099335441 succeeded; it ran npm run validate:gkb, canonical integrity audit PASSED_WITH_WARNINGS (0 errors, 7,661 warnings), and 49 tests passed / 0 failed. All four December publisher batches succeeded (4, 1, 2, and 1 claims created respectively). GKB PR Regression and Origin/SDK Compatibility passed on the preceding review head.
+- **Open conflicts preserved:** slot-8 241/242; nine-row versus six-row merge-cost schedule; Towerstats unique-effect coverage 27/28; Orbital Augment damage basis; Galaxy Compressor Poison Swamp exclusion; Cannon, Armor, and Core substat cross-source differences. No winning source was selected.
+- **Other gaps:** Tower Hub's 33 unexposed substat rows; Spotlight Quantity enum-only without a value definition; unique-catalog historical retrieval commit/date not proven; Tower Hub Sub-Module Effects page verification-date variance; and the Research Domain 08 backfill candidate for the Unmerge Module lab unlock.
+- **Closure report:** `GKB/reports/domain-09-modules-closure-2026-12-01.json` and its Markdown companion refreshed; conflict register remains in `GKB/reports/gre-domain-09-conflict-register-2026-12-01.json`.
+- **Next active domain:** **Domain 10 — Cards and Masteries.** All further work remains on `GKB`; `main` was not modified.
