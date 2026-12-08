@@ -1048,3 +1048,30 @@ The PR Regression and canonical integrity results validate the 5,522-claim GKB i
 - Remaining gaps: the live MyTower pages were not independently retrievable; the source/game version and publication date are unknown; original interactive tooltip text for dot markers was not supplied; every imported profile remains EXTERNAL-UNVERIFIED pending independent, version-matched evidence or controlled testing. The Fleet Thorns and Protector Thorns conflicts remain unresolved.
 - Domain 02 is closed for this specific MyTower source revalidation pass. Domain 06 Workshop is also closed for available source coverage: its full 28-claim inventory (5 GRE, 7 SDK, 16 MyTower) and batch history were reconciled in the Domain 06 section above. All 20 domains have been processed and closed for the inspected snapshots; no active domain remains. Reopen the relevant domain when new evidence arrives.
 - Operational-plan correction: the earlier Plan statement describing the existing reviewed-source preview adapter as Fleet-only was stale after the owner-approved generalization already recorded in prior Progress. The 2026-12-09 batch used the existing follow-up envelope with its explicit batch key; no adapter, workflow, schema, folder, or report infrastructure was added. `DataIntegration-Plan.md` was corrected to distinguish the fixed Fleet example from the existing generalized follow-up path.
+
+
+## Additional evidence intake — uploaded artifacts and supplementary toolkit — 2026-12-09
+
+**Disposition: reviewed; no universal claims staged or published.** The current canonical inventory remains 5,535 claim files and all 20 domains remain closed for the previously inspected source snapshots.
+
+### User-provided account export — `loricca.json`
+
+- Inspected the uploaded JSON directly. Export metadata: `ExportVersion: 1`, `ExportedAt: 2026-11-15T15:58:34.115Z`, `VersionNumber: 1262`, `DataVersion: 32`; 437 top-level fields.
+- The payload contains player-save state: currencies, progression/unlocks, workshop and enhancement levels, cards/masteries, research, modules, presets, battle history, and cumulative/player-specific statistics.
+- This is account-specific evidence, not a universal mechanics source. Consistent with the GKB Integration Contracts §5, the raw export and its balances/progression/profile values remain outside canonical GKB. It may be used by a future SJI/PAI workflow to interpret this account, but it does not establish general game rules or formulas.
+- No claims were extracted, staged, reviewed for canonical publication, or published from this export. No account values were copied into universal claims.
+
+### Supplementary repository link — Tower Idle Toolkit
+
+- The uploaded `github links.txt` includes `https://github.com/tower-idle-toolkit/tower-idle-toolkit`, in addition to the Samantha repository and TheTowerSDK NOTICE link.
+- Inspected repository `tower-idle-toolkit/tower-idle-toolkit`, branch `develop`, HEAD `fc58d3e493487d7396f199577d2a942bc9c5fd6a` (2023-11-17; merge of release/0.21.21-1). Its `package.json` declares package version `0.21.21-1`, author `skye`, and license `ISC`. README says package versioning follows game versioning with an additional iteration digit. No repository-root `LICENSE` or `LICENSE.md` was present at the inspected branch; the ISC value is therefore recorded as package metadata, not as independently inspected license text.
+- Inspected `src/constants/workshop.ts`, `src/constants/perks.ts`, `src/constants/labs.ts`, `src/utils/spawnFormula.ts`, `src/utils/damageFormula.ts`, and generated documentation for functions/constants. These contain software-model constants, tables, and formulas. The package's test script is explicitly a placeholder that exits with “no test specified”; no passing project test suite was established.
+- Source-governance check: `tower-idle-toolkit` is not currently in `GKB/sources/source-registry.json` (10 registered source identities). It is outside the four primary integration inputs listed in the mission. The repository is a useful historical/supporting reference, and TheTowerSDK's integration contract already records toolkit-derived attribution, but this review did not establish a current game-version mapping or independent runtime validation for its declarations.
+- Reconciliation outcome: no individual toolkit assertions were staged, so no claim-level duplicate/conflict classification or canonical publisher run is claimed. No source-registry change was made. Retain this repository as an unregistered supplementary-source candidate pending a separately scoped source-governance decision and any historical-version use case; do not treat its 2023 package snapshot as current game truth.
+
+### Branch and canonical verification for this intake
+
+- Rechecked immediately before this progress update: `GKB` HEAD `7ad0fe21cb0155b80ee7ca39e93e1ff59392b4c5`; `TestAccount` HEAD `45c4992d5e696796e239b744304cb8472d8afba2`; `main` HEAD `eecda8f5d782496286fc04be671e586ca962ff0f` (not modified).
+- Recounted claim JSON files on branch `GKB`: **5,535**. No canonical claim file, registry, schema, adapter, or workflow was changed in this intake.
+- Phase accounting for this intake: account-export review 1; supplementary-repository inspection 1; claims extracted for canonical ingestion 0; staged 0; reviewed for publication 0; validated 0; published 0; persisted 0.
+- Next action: continue from the completed 20-domain baseline when a new in-scope MyTower.App, GRE, or pinned TheTowerSDK@0.14.1 snapshot is available. Treat Tower Idle Toolkit as a separate source-governance candidate rather than silently expanding the four-source integration scope.
