@@ -2,18 +2,18 @@
 
 ## Current state
 
-- Status: **IN PROGRESS — Domains 01–13 completed for their inspected source snapshots with documented evidence gaps; Domain 14 Relics is now active.**
-- Last checked: 2026-12-08
+- Status: **IN PROGRESS — Domains 01–14 completed for their inspected source snapshots with documented evidence gaps; Domain 15 Vault is now active.**
+- Last checked: 2026-12-09
 - Canonical target: GKB branch only
-- Completed domains: **13/20**
-- Current domain: **Relics (Domain 14)**
+- Completed domains: **14/20**
+- Current domain: **Vault (Domain 15)**
 - Current publishing batch: none active.
-- Current canonical inventory: **5,489 claim files**. Domain 11 Bots: **46**; Domain 12 Guardians: **61**; Domain 13 Perks: **157** (19 GRE, 112 SDK, 2 existing GKB-PERKS conflicts, 1 USER-PROVIDED, 23 MyTower); Domain 14 Relics: **36**; Domain 15 Vault: **40**. Domain 13 added 23 persisted source claims; no existing claim file was overwritten or deleted.
+- Current canonical inventory: **5,498 claim files**. Domain 11 Bots: **46**; Domain 12 Guardians: **61**; Domain 13 Perks: **157**; Domain 14 Relics: **45**; Domain 15 Vault: **40**. Domain 14 added 9 persisted source claims; no existing claim file was overwritten or deleted.
 
 
 ## Current repository and source heads
 - Repository: `gamesloricca-afk/SamanthaTheTower`
-- Current pre-progress-update heads: GKB 22d34d3e15880373cdaf32e61ce3ee03ab16af0d; TestAccount 45c4992d5e696796e239b744304cb8472d8afba2; main eecda8f5d782496286fc04be671e586ca962ff0f (not modified). SDK remains pinned to thetowersdk@0.14.1, commit 9a95672578fa064d71ddd54fad2ce5027a310b3a.
+- Current pre-progress-update heads: GKB 68030028d99751c0d68e8974410493e2b0d66b5a; TestAccount 45c4992d5e696796e239b744304cb8472d8afba2; main eecda8f5d782496286fc04be671e586ca962ff0f (not modified). SDK remains pinned to thetowersdk@0.14.1, commit 9a95672578fa064d71ddd54fad2ce5027a310b3a.
 - `GKB` HEAD at the start of the targeted Perks maintenance: `9b6edda7d30a69e34808bfa0550bad98ecd5bd9b`. Workflow extension commit: `e239ef75a75f920b5e3679e80d738596f861a48b`; reviewed-source preview commit: `9a43a0953af3514590c6a2857ab12317aeded1b2`; publication-authorization commit: `15f2f25f9729b03701d6363780b9921c9e242719`; canonical claim publication commit: `881f7a573a5e3389b246a2370d0cdb97cb2389f9`. Active batch selection was then cleared; `GKB` HEAD immediately before this progress update: `93b7a1abb94de9bad451000b85f07425bbd1dc79`.
 - `TestAccount` HEAD: `ff783d9bdddfc98c0760ad68c7951e8fe75e9a7c`
 - `TestAccount` advanced from `ec648d4ebbb9f24de01d656df867b4360f0736ff` during this review; the intervening commit changed only `SJI-staging/UO-11-UAP-GOLDEN-OUTPUT-001/`. No GRE, MyTower.App, or SDK snapshot paths in scope changed.
@@ -818,4 +818,21 @@ Domain 09 — Modules has now been re-reviewed, populated where evidence permits
 - **Canonical inventory:** 5,466 → 5,489 total; Domain 13 134 → 157 (+23). Domain 13 composition: 19 GRE, 112 SDK, 2 existing GKB-PERKS conflict claims, 1 USER-PROVIDED, 23 MyTower. No existing claim ID/file overwritten.
 - **Conflicts:** PWR application classification, pool draw sequence, UW perk count (10 MyTower vs 9 SDK), and First Perk Choice lab levels (3 MyTower vs 1 SDK) remain OPEN. The existing user-provided PWR observation remains USER-PROVIDED. No source winner selected.
 - **Next action:** begin Domain 14 Relics from the current source heads; inspect all 36 existing canonical claims and recheck GRE, MyTower, and pinned SDK coverage before staging.
+
+
+
+## Domain 14 — Relics — final Tower Hub and MyTower revalidation closure — 2026-12-09
+
+- **Disposition:** CLOSED for the inspected MyTower, GRE, pinned SDK, and Tower Hub source snapshots, with count, coverage, and Lab Speed discrepancies documented. The historical closure report GKB/reports/domain-14-relics-closure-2026-12-02.md now includes the final revalidation addendum.
+- **Heads:** GKB before this progress update 68030028d99751c0d68e8974410493e2b0d66b5a; TestAccount 45c4992d5e696796e239b744304cb8472d8afba2; main eecda8f5d782496286fc04be671e586ca962ff0f (not modified); SDK thetowersdk@0.14.1 commit 9a95672578fa064d71ddd54fad2ce5027a310b3a.
+- **Sources:** MyTower Relics.md blob df70d0745def7f7718f107ca6f3a06f846636119; MyTower UltimateWeapons.md blob 4fca4f3b984f66cebfffa52785c7def58da0b8bc; SDK relic data blob b46215386d390ef7b5268e7c97d9e782d0b272b0 and test blob 15dd1b48dd272cdffc5d213788c7d02cc465addd; Tower Hub Relics page v29.2.1 and Event page v29.1.2.
+- **MyTower scope:** Lab Damage seven relic input groups and Lab EHP two groups are documented app coverage, not captured game values. No complete MyTower relic table or individual relic values were present. The MyTower audit's 305 SDK-template count differs from the pinned SDK data/test count of 321; preserved as a source-audit discrepancy, not adopted as current SDK count.
+- **Tower Hub source claims:** seven claims published: total 332 relics, 50 events/262 event relics, current Lab Speed 79%, stacking rule, six broad acquisition channels, event medal thresholds 350/700 and 550/1,100, and passive activation.
+- **MyTower source claims:** two claims published for the Ultimate Damage relic affected-UW scope and damage-stat application order.
+- **Batches:** Tower Hub 7/7 NEW_CANDIDATE, exact duplicates 0, created 7, skipped 0, rejected 0; run 48124929449 SUCCESS; commit c363aba76b87573d86d8f2fa6216712b8299a4a6. MyTower 2/2 NEW_CANDIDATE, exact duplicates 0, created 2, skipped 0, rejected 0; run 48125268049 SUCCESS; commit 3eb61729b835b7efea7912ebcdd132ab87c3479c.
+- **Phase counts:** EXTRACTED=9, STAGED=9, REVIEWED=9, VALIDATED=9, PUBLISHED=9, PERSISTED=9. All 9 claim files were fetched from GKB; active batch selection cleared.
+- **Validation:** both publisher runs passed 49/49 GKB tests, 0 failed. Second run repository integrity audit PASSED_WITH_WARNINGS at sourceCount 5,498, errors 0, warnings 7,761.
+- **Canonical inventory:** 5,489 → 5,498 total; Domain 14 36 → 45 (+9). Domain 14 composition: 3 GRE, 32 SDK, 1 prior Tower Hub, 7 new Tower Hub, 2 new MyTower. New statuses: 8 EXTERNAL-UNVERIFIED, 1 CONFLICTING. No existing claim ID/file overwritten.
+- **Open issue:** Lab Speed total conflict remains OPEN: Tower Hub 75% (2026-07-29) versus 79% (2026-11-27), SDK community-published 79% versus SDK template sum 92%. The Tower Hub 332 count and SDK 321 count are not assumed to be a complete row-level join; MyTower reports 11 Tower Hub-only rows but does not enumerate them.
+- **Next action:** begin Domain 15 Vault. Reconcile the existing 40 claims against current GRE, MyTower, and pinned SDK sources before staging.
 
