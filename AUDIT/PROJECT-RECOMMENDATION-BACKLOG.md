@@ -931,3 +931,18 @@ The follow-up source trace in `TestAccount/SJI-staging/SJI-STATIC-FIELD-CATALOG-
 | SOP decision gates | SOP | DOCUMENTED | Verify consistent enforcement through the full workflow |
 | CF end-to-end regression | AUDIT / SJI / GKB / SDE / SOP | OPEN | Synthetic same-snapshot Duration/Range/DR/Save request passes the complete trace |
 | Samantha operational readiness | AUDIT | NOT OPERATIONAL | Full end-to-end acceptance and proof within ChatGPT + GitHub boundary |
+
+
+## 2026-12-09 — CF pipeline acceptance blockers
+
+| Item | Owner | Status | Closure condition |
+|---|---|---|---|
+| Official TowerSDK export BattleHistory adapter | SJI | IMPLEMENTED / 10-TEST PASS | Execute with authorized/minimized official export |
+| SJI-to-SDE account context projection | SJI | IMPLEMENTED / SYNTHETIC PASS | Supply separately verified reserved coin amount |
+| CPH sustained baseline | SJI | IMPLEMENTED / SYNTHETIC PASS | Validate against representative real farming history |
+| CF Duration/Range/DR cost provenance | GKB | BLOCKED — EXTERNAL-UNVERIFIED | Resolve applicable game version or independent verification |
+| CF survival effects and dependencies | GKB/REL | OPEN | Evidence-backed account/threat/BC-specific marginal effects |
+| SDE same-snapshot CF comparison | SDE | IMPLEMENTED / 58-TEST PASS | Re-run with eligible costs and verified reservation |
+| SOP stop conditions | SOP | DOCUMENTED | Verify runtime enforcement |
+| Integrated SJI → GKB/REL → SDE → SOP | AUDIT | OPEN | One full trace with live/minimized input and source citations |
+| Samantha operational readiness | AUDIT | NOT OPERATIONAL | Full end-to-end acceptance; no inference from module tests |
