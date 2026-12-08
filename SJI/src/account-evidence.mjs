@@ -10,7 +10,7 @@ function getPath(source, path) {
   return { present: true, value };
 }
 
-export function extractMappedFacts(rawAccount, fieldMappings, { saveVersion = rawAccount?.saveVersion ?? null } = {}) {
+export function extractMappedFacts(rawAccount, fieldMappings, { saveVersion = rawAccount?.saveVersion ?? null, evidenceSources = [] } = {}) {
   if (!rawAccount || typeof rawAccount !== "object" || Array.isArray(rawAccount)) {
     return { raw: rawAccount ?? null, facts: [], errors: ["account_snapshot_must_be_an_object"] };
   }
@@ -32,9 +32,13 @@ export function extractMappedFacts(rawAccount, fieldMappings, { saveVersion = ra
 
     const observed = getPath(rawAccount, mapping.path);
     const mappingStatus = mapping.provenance?.status;
-    const mappingEligible = typeof mapping.provenance?.ref === "string" &&
-      mapping.provenance.ref.trim().length > 0 &&
-      ["verified", "supported"].includes(mappingStatus);
+    const registeredMappingSource = evidenceSources.find(source => source?.ref === mapping.provenance?.ref);
+    const mappingEligible = Boolean(
+      registeredMappingSource &&
+      ["GKB", "external"].includes(registeredMappingSource.owner) &&
+      ["verified", "supported"].includes(registeredMappingSource.status) &&
+      registeredMappingSource.status === mappingStatus
+    );
     const versionMatches = typeof saveVersion === "string" && saveVersion.length > 0 &&
       mapping.saveVersion === saveVersion;
     if (!mappingEligible || !versionMatches) {
@@ -101,6 +105,7 @@ export function reconcileCfDuration({
   labContributionSeconds = null,
   labContributionMapping = null,
   saveVersion = null,
+  evidenceSources = [],
   toleranceSeconds = 0.001
 }) {
   const validBase = Number.isFinite(baseSeconds) && baseSeconds >= 0;
@@ -124,11 +129,15 @@ export function reconcileCfDuration({
 
   let mappedContribution = null;
   let mappingAvailable = false;
-  const mappingEligible = typeof labContributionMapping?.provenance?.ref === "string" &&
-    labContributionMapping.provenance.ref.trim().length > 0 &&
-    ["verified", "supported"].includes(labContributionMapping.provenance.status) &&
+  const registeredMappingSource = evidenceSources.find(source => source?.ref === labContributionMapping?.provenance?.ref);
+  const mappingEligible = Boolean(
+    registeredMappingSource &&
+    ["GKB", "external"].includes(registeredMappingSource.owner) &&
+    ["verified", "supported"].includes(registeredMappingSource.status) &&
+    registeredMappingSource.status === labContributionMapping?.provenance?.status &&
     typeof saveVersion === "string" && saveVersion.length > 0 &&
-    labContributionMapping.applicableGameVersion === saveVersion;
+    labContributionMapping?.applicableGameVersion === saveVersion
+  );
   const levelMap = labContributionMapping?.byLevel;
   if (mappingEligible && declaredLabLevel !== null && levelMap &&
       Object.hasOwn(levelMap, String(declaredLabLevel))) {
