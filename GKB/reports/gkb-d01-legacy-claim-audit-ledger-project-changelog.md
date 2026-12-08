@@ -123,3 +123,11 @@
 - Recorded source freshness accurately: Tower Hub page says last verified 2026-11-01; current retrieval date is 2026-12-09.
 - Confirmed the existing CSV dispositions for claims 1041–1100 were already FORMULA_RECALC_VERIFIED and the endpoint canonical blob SHA values match. CSV rows and canonical claim JSON were left unchanged.
 - No claim was promoted; all remain EXTERNAL-UNVERIFIED. Manual semantic-review pending count remains 382.
+
+
+## 2026-12-09 — Source review block 1101–1160
+
+- Recalculated 60 Coin Bonus enhancement multiplier claims (levels 111–170) against the current Tower Hub x1 unlock plus 0.01x-per-level rule; all matched.
+- Recorded source freshness: page last verified 2026-11-01; retrieved 2026-12-09.
+- Confirmed all 60 existing CSV rows were already FORMULA_RECALC_VERIFIED / STRUCTURAL_REVIEWED; canonical endpoint blob SHA values for claims 1101 and 1160 match.
+- No CSV or canonical claim JSON changes were required. No claim was promoted; all remain EXTERNAL-UNVERIFIED. Manual semantic-review pending remains 382.
