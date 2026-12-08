@@ -100,26 +100,27 @@ test("official TowerSDK export adapter maps exact BattleHistory fields and exclu
     versionNumber:39,
     coins:900,
     battleHistory:{
-      _size:3,
+      _size:4,
       _items:[
         {tier:10,isTournament:false,coinsEarnedThisRound:1000,realTimeThisRound:3600,battleDate:"2026-12-01T00:00:00Z"},
         {tier:10,isTournament:false,coinsEarned:3000,realTime:7200,battleDate:"2026-12-02T00:00:00Z"},
         {tier:11,isTournament:true,coinsEarnedThisRound:9000,realTimeThisRound:3600},
+        {tier:10,isTournament:false,coinsEarnedThisRound:90,realTimeThisRound:180000},
         {tier:99,isTournament:false,coinsEarnedThisRound:999999,realTimeThisRound:3600}
       ]
     }
   },{snapshotRef:"SJI:fixture:official-export"});
   assert.equal(adapted.status,"adapted");
   assert.equal(adapted.saveFormatVersion,"39");
-  assert.equal(adapted.battleRunCount,3);
-  assert.deepEqual(adapted.history.map(x=>x.runType),["FARMING","FARMING","TOURNAMENT"]);
+  assert.equal(adapted.battleRunCount,4);
+  assert.deepEqual(adapted.history.map(x=>x.runType),["FARMING","FARMING","TOURNAMENT","FARMING"]);
   assert.equal(adapted.history[0].coinsEarned,1000);
   assert.equal(adapted.history[0].realTimeSeconds,3600);
   assert.equal(adapted.history[1].coinsEarned,3000);
-  assert.equal(adapted.history[1].realTimeSeconds,7200);
+  assert.equal(adapted.history[1].realTimeSeconds,7200);\n  assert.equal(adapted.history[3].realTimeSeconds,180);\n  assert.equal(adapted.history[3].sourceFields.realTime,"realTimeThisRound");
   assert.equal(adapted.accountFacts[0].value,900);
   assert.equal(adapted.accountFacts[1].state,"missing");
-  assert.equal(adapted.rawPreserved,true);
+  assert.equal(adapted.rawPreserved,true);\n  assert.equal(adapted.raw.battleHistory._items.length,5);
   const economy = calculateFarmingEconomy(adapted.history,{evidenceSources:adapted.evidenceSources});
   assert.equal(economy.historical.sampleCount,2);
   assert.equal(economy.historical.median,1250);
