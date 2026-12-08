@@ -1498,3 +1498,17 @@ Synthetic case registry structural checks remain 6/6 PASS. Full ten-section asse
 - Scanned controlling UAP documents; no active UAP rule permitting section omission remains. Ten-section SJI Player Report v1.1.0 remains a distinct unresolved reconciliation item.
 - No CI/runtime/SDK/parser/player-data/UAP generation/end-to-end tests were run. Documentation verification does not prove implementation conformance.
 - **Status:** AUDIT documentation write and post-write content/scope verification complete; implementation and end-to-end acceptance not verified.
+
+
+## Checkpoint — 2026-12-09 — CF/CPH implementation pass
+
+**Checkpoint status:** OWNER-BRANCH MODULE FIXES APPLIED; SYNTHETIC CI PASS FOR SJI/SDE; GKB VALIDATION PASS; END-TO-END OPEN.
+
+- SJI: current HEAD `8b69271d218878b97260b34112bc8931d3525ffa`; 7/7 synthetic tests pass on implementation commit `0013a0b3ec7e1429529ad423c9ad9b5a7fe34fca`.
+- SDE: HEAD `6820fcc594a6277cc23a5eadf615f0843ee99317`; 56/56 tests pass.
+- GKB: HEAD `99df354be90ead49801720d9e22983255cb6ca59`; three current validation workflows report SUCCESS.
+- SOP: HEAD `2c793b68cf2b148a7d2ef29af7bcf5208f8b9cbb`; operational addendum appended to existing v1.8 document.
+- REL: logical capability only; no branch created. A source-attributed CF Damage Reduction → CF Reduction % prerequisite edge is recorded in GKB.
+- AUDIT: this checkpoint and related existing records updated; no new file.
+
+**Next checkpoint gate:** exact raw BattleHistory/save mapping and full synthetic CF account request assembly, followed by one end-to-end trace. Do not change the operational status until that acceptance passes.
