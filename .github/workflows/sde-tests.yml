@@ -24,11 +24,19 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+      - name: Checkout SJI owner branch for cross-branch regression
+        uses: actions/checkout@v4
+        with:
+          repository: gamesloricca-afk/SamanthaTheTower
+          ref: SJI
+          path: SJI-source
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
           node-version: 20
       - name: Install pinned dependencies
         run: npm install --no-audit --no-fund
-      - name: Run standalone SDE tests
+      - name: Run standalone and cross-branch SDE tests
+        env:
+          SJI_ADAPTER_MODULE: ${{ github.workspace }}/SJI-source/SJI/src/account-evidence.mjs
         run: npm test
