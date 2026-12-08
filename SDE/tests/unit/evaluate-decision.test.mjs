@@ -278,8 +278,9 @@ test("CF Lab cost with EXTERNAL-UNVERIFIED GKB provenance is rejected, not treat
   // to the TowerSDK save schema, which has no reservedCoins field.
   const accountEvidenceRef = adapted.accountEvidenceRef;
   const reservationRef = "SJI:synthetic:reserved-coins";
-  accountContext.facts.push({
-    field:"reservedCoins",state:"known",value:100000000,unit:"Coins",
+  const reservedFact = accountContext.facts.find(fact=>fact.field==="reservedCoins");
+  Object.assign(reservedFact,{
+    state:"known",value:100000000,unit:"Coins",
     provenance:{ref:reservationRef,owner:"SJI",status:"verified"}
   });
   accountContext.evidenceSources.push({
