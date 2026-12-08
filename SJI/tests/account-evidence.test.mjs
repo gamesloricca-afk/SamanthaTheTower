@@ -35,14 +35,15 @@ test("CF base 5 and total 18 derives 13 seconds without misreading Lab level 14"
 });
 
 test("CF Lab level mapping can reconcile or expose a real mismatch", () => {
-  const good = reconcileCfDuration({
-    baseSeconds:5,totalSeconds:18,declaredLabLevel:14,labContributionByLevel:{"14":13}
+  const consistent = reconcileCfDuration({
+    baseSeconds:5,totalSeconds:18,declaredLabLevel:13,labContributionByLevel:{"13":13}
   });
-  const bad = reconcileCfDuration({
-    baseSeconds:5,totalSeconds:18,declaredLabLevel:14,labContributionByLevel:{"14":12}
+  const mismatch = reconcileCfDuration({
+    baseSeconds:5,totalSeconds:18,declaredLabLevel:14,labContributionByLevel:{"14":14}
   });
-  assert.equal(good.status,"consistent");
-  assert.equal(bad.status,"conflicting");
+  assert.equal(consistent.status,"consistent");
+  assert.equal(mismatch.status,"conflicting");
+  assert.equal(mismatch.derivedLabContributionSeconds,13);
 });
 
 test("farming CPH excludes tournament and invalid runs and reports median, mean, dispersion", () => {
