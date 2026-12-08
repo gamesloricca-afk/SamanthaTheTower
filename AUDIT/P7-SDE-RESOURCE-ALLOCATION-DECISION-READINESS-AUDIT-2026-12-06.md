@@ -479,7 +479,7 @@ The SDE regression now compares CF Duration, CF Range, CF Damage Reduction, and 
 ### Validation
 
 - SJI: 10/10 PASS, run 48122102048, commit 242cc71a2cbd29259de6cb1ca1168d71389264b8.
-- SDE: 58/58 PASS, run 48121508172, commit 53c5fce933a27ca10573be7f0f03a3c3c8fa74c3.
+- SDE: 59/59 PASS, run 48122943681, commit 3405201c69ebb4e5cd480cab6d889dce8907cde3.
 - SOP v1.8: appended the TowerSDK BattleHistory and CF source-eligibility gates.
 - GKB: the four CF Lab claims remain EXTERNAL-UNVERIFIED, applicableGameVersion=null, and source-divergent. This is a deliberate block on economic claims, not a missing bypass.
 
