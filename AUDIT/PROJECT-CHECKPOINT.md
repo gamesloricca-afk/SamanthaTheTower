@@ -1555,3 +1555,13 @@ GKB advanced after code validation from `57a701bf033b2415392667cbcad79c7e48f5ffd
 - Adapter duration reader now follows pinned TowerSDK 0.14.1 duration normalization for raw seconds, milliseconds, TimeSpan ticks and BigInt ticks; source URL is retained.
 - SDE cross-branch rerun: **59/59 PASS**, run `48124427955`, attempt 2; job log confirms exact SJI HEAD `c17187c7b42dc58b8b2a4ff4653cfac1cdb6a621` was checked out.
 - No live account export was used. Samantha remains NOT OPERATIONAL.
+
+
+## Checkpoint — 2026-12-09 — Ten-run Lab purchase decision
+
+- SJI now provides coins_per_hour_10_run, mean CPH over up to ten newest eligible farming runs; CI run 48132082594 passed **14/14**.
+- SDE adds labPurchaseAssessment, ratio = GKB Lab Coin cost / SJI ten-run CPH. At ratio ≥10, suggest another priced Lab; if none is available, suggest deferral.
+- SDE permits registered GKB costs marked unverified for provisional hypothesis comparisons; status is retained. Result schema extended in existing contract.
+- This heuristic is independent of wallet balance/reservations and is not investment payback. Missing data makes only this assessment unavailable, not the entire decision.
+- SDE latest run head 70f1cbeb098ca773d7e08bca295442f7e9c73e99 pending final CI confirmation at checkpoint writing.
+- No main/TestAccount writes and no new files/branches. Live account acceptance remains open; Samantha remains NOT OPERATIONAL.
