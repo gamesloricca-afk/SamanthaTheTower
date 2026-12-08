@@ -68,6 +68,7 @@ Missing `sourceVersion`, `publicationDate`, and `applicableGameVersion` are dist
 |---|---:|---|
 | SDK README claims 0001–0002 | 2 | Claim text checked against the pinned SDK README |
 | Gameplay claims 0003–0012 | 10 | Claim text checked against the cited Gameplay page |
+| Gameplay, Game Speed, Tiers, and Milestones claims 0013–0052 | 40 | All 40 claim texts checked against current retrieved source text; qualifications retained for 0026 and 0046; Milestones snapshot revalidated for 0047–0050 |
 | Coin Bonus table costs, levels 1–10 (1291–1300) | 10 | Values and cumulative totals match the cited Tower Hub table |
 | Formula-derived enhancement multipliers | 1,040 | All recalculated values match the stated 1.00x base plus 0.01x per level |
 | SDK Coin Bonus costs, levels 11–300 (2051–2340) | 290 | Every per-level cost and cumulative sum matches the pinned SDK data file |
@@ -75,6 +76,18 @@ Missing `sourceVersion`, `publicationDate`, and `applicableGameVersion` are dist
 The 1,040 formula-derived records comprise Coin Bonus levels 11–300 (290), Cash Bonus levels 1–400 (400), Free Upgrades levels 1–100 (100), Cash Bonus levels 401–600 (200), and Free Upgrades levels 101–150 (50).
 
 The 290 SDK cost records were compared against `TheTowerSDK` file `src/data/workshop/enhancement-costs.json` at commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`. The per-level values and cumulative sums match for all 290 levels. Ten of these records also cite a Fandom page as secondary corroboration; that secondary page could not be independently re-opened during this audit. The primary pinned SDK data was accessible and matched.
+
+### 4.1 Current-source semantic review — claims 0013–0052
+
+Forty claims were compared individually with the current retrieved Tower Hub pages. Gameplay claims 0013–0034 match the current Gameplay text (page last verified 2026-07-29, sections Tower, Enemies, and Currencies). Game Speed claims 0035–0042 match the current Game Speed page (last verified 2026-11-01). Tier claims 0043–0046 and 0051 match the current Tiers page (last verified 2026-11-19). Milestones claims 0047–0050 match the current Milestones page (last verified 2026-11-19).
+
+Disposition details:
+- 38 claims are recorded as `SOURCE_TEXT_MATCHED_CURRENT_RETRIEVAL`.
+- Claim 0026 is source-text matched, but its subject remains under source-scope review against claim 0061; matching text does not settle the different page scopes.
+- Claim 0046 is source-text matched for its stated Tier 16–21 subset. The current Tiers page describes the broader Tier 16–24 range, so 0046 remains explicitly scope-limited rather than being treated as a complete current range.
+- Claims 0047–0050 were revalidated against the current Milestones page and removed from the stale-snapshot queue.
+
+Source retrieval details: Gameplay https://www.tower-hub.com/wiki/system/gameplay (lines 22–52; page last verified 2026-07-29); Game Speed https://www.tower-hub.com/wiki/workshop/game-speed (lines 10–29; page last verified 2026-11-01); Tiers https://www.tower-hub.com/wiki/system/tiers (lines 10–24; page last verified 2026-11-19); Milestones https://www.tower-hub.com/wiki/guide/milestones (lines 9–13; page last verified 2026-11-19).
 
 ## 5. Source drift and record-level exceptions
 
@@ -115,8 +128,8 @@ All 2,340 canonical records have now received structural and provenance-field in
 
 | Follow-up | Count |
 |---|---:|
-| Manual semantic review still pending | 984 |
-| Milestones source-snapshot revalidation required | 419 |
+| Manual semantic review still pending | 945 |
+| Milestones source-snapshot revalidation required | 415 |
 | Missing `sourceRecord` envelope | 4 |
 | Exact duplicate owner disposition | 2 |
 | Same-subject source-scope disposition | 2 |
