@@ -166,3 +166,14 @@ The canonical compact catalog has no separate `baseEffect` property; the compari
    - Preserve the scope difference; no winner or live-game behavior is selected.
 
 No canonical catalog value, claim, or source metadata was overwritten. The unique-catalog provenance gap and the separate Towerstats 27-versus-28 coverage conflict remain OPEN.
+
+
+## Canonical catalog source-history reconciliation — 2026-12-08
+
+Git history for `GKB/domains/modules-unique.json` was inspected rather than assuming the original source commit.
+
+- Initial catalog-add commit: `ed3399b4f6e4308362bf5fb43fe167e088c272ce` (2026-11-27 03:31:25Z). Its source metadata recorded `targetVersion: 0.14.1`, `sourceRef: .../blob/main/src/data/modules/templates.ts`, and `retrievedRef: main`, but no exact commit SHA or retrieval timestamp.
+- Provenance refactor: `9ec5900fa7e8b07206624a369cf74422620a363e` (2026-11-27 03:47:47Z). It explicitly retained `sourceRevision: main` while setting `sourceVersion` and `retrievedAt` to null.
+- Current TheTowerSDK `main` HEAD is `9a95672578fa064d71ddd54fad2ce5027a310b3a`, the `thetowersdk@0.14.1` release commit (2026-11-06 02:51:09Z). The `src/data/modules/templates.ts` blob at `main` and at the pinned commit is identical: `b1e351e0b4ec826a678ddea5c6475d76213ce322`.
+
+**Disposition:** present-day `main` is confirmed identical to the pinned 0.14.1 source. This narrows the original provenance gap, but does not retroactively prove which commit `main` referenced at the exact 2026-11-27 retrieval moment or establish the missing retrieval timestamp. The canonical catalog's original source metadata and values remain unchanged.
