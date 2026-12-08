@@ -947,3 +947,8 @@ No live account JSON was used or committed. No main/TestAccount implementation c
 - SJI commit `22270191c10c27935b14fe89aa40a88beeabc74e`: align BattleHistory duration conversion with pinned TowerSDK 0.14.1 `src/save/battle/duration.ts`; add upstream source URL to provenance.
 - SJI commit `c17187c7b42dc58b8b2a4ff4653cfac1cdb6a621`: add regression coverage for millisecond values, normal seconds, TimeSpan ticks, BigInt ticks and totalSeconds. SJI CI **13/13 PASS**, run `48129323010`.
 - SDE workflow run `48124427955` attempt 2 passed **59/59** after checking out exact SJI HEAD `c17187c7b42dc58b8b2a4ff4653cfac1cdb6a621`; cross-branch SJI → SDE regression passed.
+
+
+- 2026-12-09 — SJI added up-to-ten-newest-eligible-run arithmetic-mean CPH for Lab purchase guidance and exposes it as coins_per_hour_10_run; CI run 48132082594 **14/14 PASS**.
+- 2026-12-09 — SDE added labPurchaseAssessment: compare registered GKB Lab Coin costs with SJI ten-run CPH; at ≥10× suggest another priced Lab or defer if none exists. Added result-schema support and tests. Registered unverified GKB costs remain usable as provisional hypotheses without changing their source status.
+- This Lab heuristic intentionally does not depend on ReservedCoins, wallet balance, or economic payback. It does not block unrelated analysis when CPH/cost is unavailable.
