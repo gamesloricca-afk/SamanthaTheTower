@@ -993,3 +993,13 @@ The follow-up source trace in `TestAccount/SJI-staging/SJI-STATIC-FIELD-CATALOG-
 | Provisional unverified GKB costs | SDE | 62/62 PASS; hypothesis accepted without affordability promotion | Visible provisional label in user-facing result |
 | Full account decision acceptance | AUDIT | OPEN | Actual player export and complete operational trace |
 | Samantha operational readiness | AUDIT | NOT OPERATIONAL | End-to-end acceptance |
+
+
+### Latest ten-run CPH recency validation
+
+| Item | Owner | Status | Closure condition |
+|---|---|---|---|
+| Use actual battleDate for latest-run ordering | SJI | 14/14 PASS, run 48134058668 | Verify on authorized player export |
+| Preserve uncertainty when BattleHistory order is unknown | SJI/SDE | IMPLEMENTED / SDE 62/62 PASS | User-facing output must expose source_order_unverified |
+| Ten-run CPH → GKB Lab price ratio → alternative suggestion | SDE | 62/62 PASS, rerun 48133792482 | Wire into live Samantha UI/runtime |
+| Full account decision acceptance | AUDIT | OPEN | Actual export and end-to-end operational trace |
