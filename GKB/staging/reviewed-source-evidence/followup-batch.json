@@ -1132,7 +1132,7 @@
           "CLM-D04-MYTOWER-RECOVERY-PACKAGE-MECHANICS-001",
           "CLM-D04-MYTOWER-EHP-EREC-DEFINITIONS-001"
         ],
-        "authorizationNote": "One-time owner-directed Domain 04 reviewed-source publication gate. All records are explicitly reviewed APPROVE and remain USER-PROVIDED or CONFLICTING; publication is conditional on the read-only duplicate guard, canonical publisher, integrity audit, and full GKB validator. The two conflict claims extend existing OPEN conflict groups and do not select a winner. Workflow authorization gate was corrected to permit explicitly reviewed CONFLICTING source claims; no claim content or conflict disposition was changed. Review-only workflow run 47951142057 completed successfully: normalizer preview verified, runtime tests passed, duplicate guard passed with 27 incoming, 0 exact duplicates, 0 invalid/unsupported; manual reconciliation preserved three source disagreements and two existing OPEN conflict groups. Proceed with canonical publisher and full validation."
+        "authorizationNote": "One-time owner-directed Domain 04 reviewed-source publication gate. All records are explicitly reviewed APPROVE and remain USER-PROVIDED or CONFLICTING; publication is conditional on the read-only duplicate guard, canonical publisher, integrity audit, and full GKB validator. The two conflict claims extend existing OPEN conflict groups and do not select a winner. Workflow authorization gate was corrected to permit explicitly reviewed CONFLICTING source claims; no claim content or conflict disposition was changed. Review-only workflow run 47951142057 completed successfully: normalizer preview verified, runtime tests passed, duplicate guard passed with 27 incoming, 0 exact duplicates, 0 invalid/unsupported; manual reconciliation preserved three source disagreements and two existing OPEN conflict groups. Proceed with canonical publisher and full validation. First publish attempt run 47951367981: publisher reported 27 created, 0 skipped, 0 rejected in the ephemeral workflow workspace, but persistence verification stopped before commit because one remaining Domain 03 hard-coded domain assertion expected battle-conditions. Re-fetched GKB confirmed no claim file persisted. The existing workflow's persistence assertion is now domain-aware in commit 84fc0b020d67f55ae8d60e6d19747aa14e14762c; retry the same canonical publisher and full validation."
       },
       "records": [
         {
@@ -2548,6 +2548,6 @@
       ]
     }
   ],
-  "authorizationRevision": 16,
+  "authorizationRevision": 17,
   "activePublishBatchKey": "d04-mytower-tower-stats"
 }
