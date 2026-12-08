@@ -214,3 +214,14 @@
 - Clarified Cash Bonus source drift: current Tower Hub Cash, Utility, and v29.0.5 overview pages state 600 / 7x; Fandom and TowerStats retain 400 / 5x. Some canonical limitation text's attribution of 400 / 5x to an older Tower Hub Utility page is stale and remains for Owner review.
 - Final CSV count remains 2,340 claims, IDs 0001–2340. Manual semantic-review queue remains 382 PENDING_MANUAL; existing source-drift, source-scope, snapshot, duplicate-owner, and missing-sourceRecord items remain open.
 - No canonical claim was promoted or modified. No new branch, folder, or report file was created; only the four existing GKB report documents were updated.
+
+## 2026-12-09 — Final Milestones manual review, claims 0101–0484
+
+- Revalidated all 382 previously PENDING_MANUAL Milestones claims against the complete current Tower Hub full-text source, including reward tables for Tiers 1–24 and the Milestones description.
+- 381 claims match current source text. Claim 0216 is a source-drift exception: canonical claim says Tier 4 Wave 40 Standard = 25 Gems; current English Tower Hub table says Card: Cells. Current Elite Cells page independently confirms Cells card unlock at Tier 4 Wave 40. The older Japanese translation retains the 2026-07-29 snapshot and the 25 Gems value. Flagged for Owner review; no canonical claim changed.
+- Verified description/category claims 0317–0330 against current source text.
+- Reclassified 377 rows as STRUCTURAL_AND_SOURCE_REVALIDATED, four as SOURCE_RECORD_MISSING (0367–0370), and claim 0216 as SOURCE_DRIFT_REVALIDATION_REQUIRED.
+- Semantic queue closed: 381 SOURCE_TEXT_MATCHED_CURRENT_RETRIEVAL, one new SOURCE_DRIFT_REQUIRES_OWNER_REVIEW, zero PENDING_MANUAL.
+- Re-fetched canonical JSON spot checks 0101, 0216, 0367–0370, and 0484; blob SHAs match ledger. Did not re-fetch every one of the 382 JSON files.
+- All canonical claim verification statuses remain EXTERNAL-UNVERIFIED. No canonical claim JSON changed or promoted.
+- Updated only existing GKB report/ledger files; no new branch or folder created.
