@@ -924,7 +924,7 @@ No live account JSON was used or committed. No main/TestAccount implementation c
 
 - SJI added adaptTheTowerSdkOfficialExport, pinned to TheTowerSDK 0.14.1 / 9a95672578fa064d71ddd54fad2ce5027a310b3a. It maps official-export BattleHistory aliases, enforces live _size, excludes unclassified runs, preserves raw root, and projects SDE v3 account context. SJI CI: 10/10 PASS (run 48122102048).
 - SJI explicitly leaves reservedCoins missing; the SDK field catalog exposes coins but not a reserved balance field. Save versionNumber is retained as an internal version, not inferred to be a semantic game version.
-- SDE added a same-snapshot CF Duration/Range/DR/Save regression. Ineligible CF cost provenance is rejected and unresolved alternatives do not receive a winner. SDE CI: 58/58 PASS (run 48121508172).
+- SDE added a same-snapshot CF Duration/Range/DR/Save regression. Ineligible CF cost provenance is rejected and unresolved alternatives do not receive a winner. SDE CI: 59/59 PASS (run 48122943681).
 - SOP v1.8 received BattleHistory and CF source-eligibility gates.
 - All four GKB CF Lab claims remain EXTERNAL-UNVERIFIED with no applicable game version; no costs were promoted to SDE-eligible evidence.
 - No live player export, raw private save, or account identifier was used. No new files or branches were created. Full runtime integration remains OPEN.
