@@ -1265,3 +1265,19 @@ No player data or runtime change. Samantha remains NOT OPERATIONAL.
 | REL | PARTIAL | Logical capability and one attributed prerequisite relation | Broader dependency and survival-effect graph |
 | Live end-to-end | OPEN | No live export/runtime execution | Full account trace |
 | Samantha status | NOT OPERATIONAL | Operational boundary not demonstrated | End-to-end acceptance |
+
+
+## 2026-12-09 — Numeric CF affordability integration progress
+
+| Workstream | Status | Verified evidence | Open limitation |
+|---|---|---|---|
+| SJI TowerSDK adapter | IMPLEMENTED / 12-TEST PASS | Explicit snapshot identity, wrapper coercion, Tournament flag normalization, raw alias attribution | Only parsed official-export root; no live account input |
+| SJI CPH | IMPLEMENTED / SYNTHETIC PASS | Median 1,500 Coins/hour from three eligible runs; Tournament excluded | Representative player history and sample-quality acceptance |
+| SJI → SDE account context | MODULE HANDOFF PASS | SDE CI checks out SJI branch and imports actual modules | Real reservedCoins fact unavailable from pinned SDK catalog |
+| SDE affordability | IMPLEMENTED / 59-TEST PASS | 800M synthetic spendable; independent Duration/Range/DR affordability outcomes | Actual balance/reservation and eligible costs |
+| SDE CF comparison | COMPARATIVE-ONLY PASS | Four alternatives same snapshot; no unsupported recommendation | Survival effect and opportunity cost evidence |
+| GKB | VALIDATION PASS | Three current workflows SUCCESS | CF claim source/version conflicts unresolved |
+| SOP | DOCUMENTED | Existing v1.8 stop conditions | Runtime enforcement not demonstrated |
+| REL | PARTIAL | Typed relation capability | Full CF dependency and account survival graph |
+| End-to-end runtime | OPEN | Module integration CI only | Live Samantha runtime and actual player data |
+| Samantha status | NOT OPERATIONAL | No production runtime proof | Full account acceptance and operational boundary test |
