@@ -1,0 +1,186 @@
+{
+  "claimId": "CLM-D11-SDK-038",
+  "domain": "bots",
+  "subject": "bot.BotBot.baseStatCatalog.sdk-0.14.1",
+  "claim": "The pinned TheTowerSDK 0.14.1 BOT_UPGRADES_DATA catalog lists Bot Bot base stats as Duration 20 s +0.5 s/level (max level 30, 35 s); Cooldown 120 s −3 s/level (max 15, 75 s); Bonus 1.05× +0.05×/level (max 19, 2.00×); and Range 20 m +2 m/level (max 20, 60 m). The catalog comments identify this Bonus as amplification of other Bots' base effects; Bot Bot+'s Maximum Power is a separate Bot+ stat. Tower Hub's older dedicated Bot Bot page conflicts on Range base/cap and contains an internally inconsistent Bonus narrative; no source winner is selected.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "CONFLICTING",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-12-08",
+  "provenance": [
+    {
+      "sourceType": "OTHER",
+      "sourceName": "TheTowerSDK 0.14.1 and Tower Hub Bot Bot community source snapshot",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/bots.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/bots/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/facts/v29.0.0/bots.json; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/bots-reference-values.test.ts; https://www.tower-hub.com/wiki/bot/bot-bot; https://www.tower-hub.com/wiki/bot",
+      "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; BOT_UPGRADES_DATA at the same commit; supporting v29.0.0 reference fixture facts/v29.0.0/bots.json and tests/data/bots-reference-values.test.ts; no applicable game version assigned because graph and fixture version contexts are retained separately. Tower Hub Bot Bot detail page snapshot recorded 2026-12-05, footer last verified 2026-07-29; Tower Hub overview snapshot recorded 2026-12-05.",
+      "sdkPackage": "thetowersdk",
+      "sdkVersion": "0.14.1",
+      "publicationDate": null,
+      "retrievedAt": "2026-12-08",
+      "evidence": "`src/data/bots/data.ts` and `facts/v29.0.0/bots.json` give Bot Bot Duration 20+0.5/max30, Cooldown 120−3/max15, Bonus 1.05+0.05/max19, and Range 20+2/max20. The code comment identifies Bonus as the Bot Bot amplification of other Bots' BASE effects and says Bot Bot+ Maximum Power boosts Bot+ abilities separately. Tower Hub's dedicated Bot Bot page snapshot (footer last verified 2026-07-29) instead states Range 25 m with 18 levels to 61 m and a narrative of 30 Bonus levels at +0.5, while its visible rows progress 1.05, 1.10, 1.15… (+0.05). Tower Hub's overview reports 44,440 medals, which matches the SDK 19-level Bonus and 20-level Range caps, not the dedicated page narrative. Preserve both source positions.",
+      "limitations": [
+        "TheTowerSDK catalog and Tower Hub's older dedicated Bot Bot page conflict; neither source is selected as the winner.",
+        "The SDK Bonus field is the base-effect multiplier; Bot Bot+ Maximum Power is a separate Bot+ effect.",
+        "The Tower Hub page is an unofficial community snapshot with an internally inconsistent Bonus narrative; no independent in-game verification was performed."
+      ],
+      "registryVersion": "1.0.0",
+      "sdkGraphReference": "thetowersdk/knowledge-graph.json",
+      "sdkGraphVersion": 3,
+      "sdkSchemaVersion": 1,
+      "sdkGraphGeneratedFor": "2026-10-15",
+      "sdkSourceReference": "thetowersdk/data BOT_UPGRADES_DATA",
+      "sdkReadAgainstVersion": "v28.3.0",
+      "sdkVerifiedAt": "2026-08-17",
+      "rawOrigin": "code",
+      "rawOrigins": [
+        {
+          "path": "$.origin",
+          "value": "code"
+        }
+      ],
+      "originMappingStatus": "UNMAPPED_REQUIRES_REVIEW"
+    }
+  ],
+  "relatedClaims": [
+    "CLM-D11-SDK-022",
+    "CLM-D11-SDK-026"
+  ],
+  "relationships": [],
+  "limitations": [
+    "Created only after explicit Samantha review approval.",
+    "SDK verification labels remain in sourceRecord and are not automatically mapped.",
+    "Game version and source version are only populated from explicit review input.",
+    "TheTowerSDK catalog and Tower Hub's older dedicated Bot Bot page conflict; neither source is selected as the winner.",
+    "The SDK Bonus field is the base-effect multiplier; Bot Bot+ Maximum Power is a separate Bot+ effect.",
+    "The Tower Hub page is an unofficial community snapshot with an internally inconsistent Bonus narrative; no independent in-game verification was performed."
+  ],
+  "sourceRecord": {
+    "sourceAssertion": {
+      "subject": "bot.BotBot",
+      "predicate": "statOrder",
+      "value": "Duration, Cooldown, Bonus, Range",
+      "provenance": {
+        "origin": "code",
+        "ref": "thetowersdk/data BOT_UPGRADES_DATA",
+        "verifiedAt": "2026-08-17",
+        "readAgainstVersion": "v28.3.0"
+      }
+    },
+    "sourceNode": null,
+    "stagingEnvelope": {
+      "stagingVersion": "1.0.0",
+      "stagingId": "sdk-graph-node-000207-assertion-001",
+      "recordKind": "SDK_GRAPH_ASSERTION_ENVELOPE",
+      "sourceNodeStagingId": "sdk-graph-node-000207",
+      "sourceNodeId": "bot.BotBot",
+      "sourceAssertionIndex": 0,
+      "subject": "bot.BotBot",
+      "predicate": "statOrder",
+      "value": "Duration, Cooldown, Bonus, Range",
+      "claimPreview": "statOrder = \"Duration, Cooldown, Bonus, Range\"",
+      "classificationCandidate": "OBJECTIVE",
+      "sourceNodeClaimType": "objective",
+      "sourceVerification": null,
+      "sourceVerificationPresent": false,
+      "sourceNodeVerification": "verified_here",
+      "verificationStatus": "EXTERNAL-UNVERIFIED",
+      "reviewStatus": "PENDING_REVIEW",
+      "provenance": {
+        "sourceId": "sdk-knowledge-graph",
+        "sourceName": "TheTowerSDK Knowledge Graph",
+        "sourceReference": "thetowersdk/knowledge-graph.json",
+        "sdkPackage": "thetowersdk",
+        "sdkVersion": "0.14.1",
+        "registryVersion": "1.0.0",
+        "sdkGraphVersion": 3,
+        "sdkSchemaVersion": 1,
+        "sdkGraphGeneratedFor": "2026-10-15",
+        "registryGameVersion": null,
+        "retrievedAt": "2026-12-08",
+        "sdkSourceReference": "thetowersdk/data BOT_UPGRADES_DATA",
+        "sdkReadAgainstVersion": "v28.3.0",
+        "sdkVerifiedAt": "2026-08-17",
+        "rawOrigin": "code",
+        "rawOrigins": [
+          {
+            "path": "$.origin",
+            "value": "code"
+          }
+        ],
+        "originMappingStatus": "UNMAPPED_REQUIRES_REVIEW"
+      },
+      "sourceRecord": {
+        "subject": "bot.BotBot",
+        "predicate": "statOrder",
+        "value": "Duration, Cooldown, Bonus, Range",
+        "provenance": {
+          "origin": "code",
+          "ref": "thetowersdk/data BOT_UPGRADES_DATA",
+          "verifiedAt": "2026-08-17",
+          "readAgainstVersion": "v28.3.0"
+        }
+      },
+      "limitations": [
+        "Assertion staging only; not a canonical GKB claim.",
+        "The complete source assertion is preserved in sourceRecord.",
+        "Parent node context is linked by sourceNodeStagingId; the parent node envelope retains the complete node.",
+        "SDK verification is retained as source metadata and is not mapped to Samantha verificationStatus.",
+        "Missing assertion verification is not inherited from the parent node.",
+        "readAgainstVersion is preserved as an SDK field and is not automatically mapped to applicableGameVersion.",
+        "verifiedAt is not interpreted as publicationDate or Samantha lastReviewedAt.",
+        "Raw source origin is preserved; no source type mapping is performed.",
+        "No mechanics, values, or relationships are independently verified."
+      ]
+    },
+    "reviewDecision": {
+      "decision": "APPROVE",
+      "reviewer": "User-directed review",
+      "reviewNote": "CONFLICTING SOURCE POSITION — publish the pinned SDK catalog values as one source position while preserving Tower Hub's older dedicated-page range and Bonus statements. Do not normalize the Tower Hub page to match the SDK.",
+      "claimId": "CLM-D11-SDK-038",
+      "domain": "bots",
+      "subject": "bot.BotBot.baseStatCatalog.sdk-0.14.1",
+      "claim": "The pinned TheTowerSDK 0.14.1 BOT_UPGRADES_DATA catalog lists Bot Bot base stats as Duration 20 s +0.5 s/level (max level 30, 35 s); Cooldown 120 s −3 s/level (max 15, 75 s); Bonus 1.05× +0.05×/level (max 19, 2.00×); and Range 20 m +2 m/level (max 20, 60 m). The catalog comments identify this Bonus as amplification of other Bots' base effects; Bot Bot+'s Maximum Power is a separate Bot+ stat. Tower Hub's older dedicated Bot Bot page conflicts on Range base/cap and contains an internally inconsistent Bonus narrative; no source winner is selected.",
+      "classification": "OBJECTIVE",
+      "reviewedAt": "2026-12-08",
+      "verificationStatus": "CONFLICTING",
+      "applicableGameVersion": null,
+      "evidence": "`src/data/bots/data.ts` and `facts/v29.0.0/bots.json` give Bot Bot Duration 20+0.5/max30, Cooldown 120−3/max15, Bonus 1.05+0.05/max19, and Range 20+2/max20. The code comment identifies Bonus as the Bot Bot amplification of other Bots' BASE effects and says Bot Bot+ Maximum Power boosts Bot+ abilities separately. Tower Hub's dedicated Bot Bot page snapshot (footer last verified 2026-07-29) instead states Range 25 m with 18 levels to 61 m and a narrative of 30 Bonus levels at +0.5, while its visible rows progress 1.05, 1.10, 1.15… (+0.05). Tower Hub's overview reports 44,440 medals, which matches the SDK 19-level Bonus and 20-level Range caps, not the dedicated page narrative. Preserve both source positions.",
+      "sourceName": "TheTowerSDK 0.14.1 and Tower Hub Bot Bot community source snapshot",
+      "sourceType": "OTHER",
+      "sourceReference": "https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/knowledge/compartments/bots.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/src/data/bots/data.ts; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/facts/v29.0.0/bots.json; https://github.com/TmRxJD/TheTowerSDK/blob/9a95672578fa064d71ddd54fad2ce5027a310b3a/tests/data/bots-reference-values.test.ts; https://www.tower-hub.com/wiki/bot/bot-bot; https://www.tower-hub.com/wiki/bot",
+      "sourceVersion": "thetowersdk@0.14.1; commit 9a95672578fa064d71ddd54fad2ce5027a310b3a; SDK knowledge graph v3 generated 2026-10-15 and readAgainstVersion v28.3.0; BOT_UPGRADES_DATA at the same commit; supporting v29.0.0 reference fixture facts/v29.0.0/bots.json and tests/data/bots-reference-values.test.ts; no applicable game version assigned because graph and fixture version contexts are retained separately. Tower Hub Bot Bot detail page snapshot recorded 2026-12-05, footer last verified 2026-07-29; Tower Hub overview snapshot recorded 2026-12-05.",
+      "publicationDate": null,
+      "provenanceLimitations": [
+        "TheTowerSDK catalog and Tower Hub's older dedicated Bot Bot page conflict; neither source is selected as the winner.",
+        "The SDK Bonus field is the base-effect multiplier; Bot Bot+ Maximum Power is a separate Bot+ effect.",
+        "The Tower Hub page is an unofficial community snapshot with an internally inconsistent Bonus narrative; no independent in-game verification was performed."
+      ],
+      "limitations": [
+        "TheTowerSDK catalog and Tower Hub's older dedicated Bot Bot page conflict; neither source is selected as the winner.",
+        "The SDK Bonus field is the base-effect multiplier; Bot Bot+ Maximum Power is a separate Bot+ effect.",
+        "The Tower Hub page is an unofficial community snapshot with an internally inconsistent Bonus narrative; no independent in-game verification was performed."
+      ],
+      "relatedClaims": [
+        "CLM-D11-SDK-022",
+        "CLM-D11-SDK-026"
+      ],
+      "relationships": [],
+      "conflict": {
+        "conflictId": "CNF-D11-BOTBOT-SDK-TOWERHUB-TRACK-CAPS-001",
+        "relatedClaimIds": [
+          "CLM-D11-SDK-026"
+        ],
+        "status": "OPEN",
+        "note": "Pinned SDK BOT_UPGRADES_DATA gives Bot Bot Bonus maxLevel19 (+0.05 to 2.00x) and Range maxLevel20 (20m to 60m); Tower Hub's older dedicated Bot Bot page describes a 30-level/+0.5 Bonus narrative and Range 25m with 18 levels to 61m. Tower Hub's visible rows and overview medal total align with the SDK caps, but the dedicated-page text remains contradictory and is preserved."
+      }
+    }
+  },
+  "conflict": {
+    "conflictId": "CNF-D11-BOTBOT-SDK-TOWERHUB-TRACK-CAPS-001",
+    "relatedClaimIds": [
+      "CLM-D11-SDK-026"
+    ],
+    "status": "OPEN",
+    "note": "Pinned SDK BOT_UPGRADES_DATA gives Bot Bot Bonus maxLevel19 (+0.05 to 2.00x) and Range maxLevel20 (20m to 60m); Tower Hub's older dedicated Bot Bot page describes a 30-level/+0.5 Bonus narrative and Range 25m with 18 levels to 61m. Tower Hub's visible rows and overview medal total align with the SDK caps, but the dedicated-page text remains contradictory and is preserved."
+  }
+}

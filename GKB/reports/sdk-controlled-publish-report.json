@@ -1,11 +1,11 @@
 {
   "format": "SAMANTHA_GKB_CANONICAL_PUBLISH_REPORT",
   "formatVersion": 1,
-  "publishedAt": "2026-12-08T17:04:06.956Z",
+  "publishedAt": "2026-12-08T17:11:14.463Z",
   "previewFormat": "SAMANTHA_GKB_CONTROLLED_IMPORT_PREVIEW",
   "summary": {
-    "created": 1,
-    "skipped": 3,
+    "created": 3,
+    "skipped": 4,
     "rejected": 0,
     "exactSemanticDuplicatesRejected": 0
   },
@@ -36,25 +36,79 @@
     },
     {
       "index": 3,
-      "status": "CREATED",
+      "status": "SKIPPED_DUPLICATE",
       "claimId": "CLM-D11-SDK-035",
       "domain": "bots",
       "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/bots/claims/CLM-D11-SDK-035.json",
+      "reason": "A canonical record with this claimId already exists; existing file was not overwritten"
+    },
+    {
+      "index": 4,
+      "status": "CREATED",
+      "claimId": "CLM-D11-SDK-036",
+      "domain": "bots",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/bots/claims/CLM-D11-SDK-036.json",
       "preIngestionMatch": {
-        "incomingId": "CLM-D11-SDK-035",
+        "incomingId": "CLM-D11-SDK-036",
         "domainCandidates": [
           "bots"
         ],
-        "subject": "bot.ThunderBot.maximumStatLevel",
-        "claim": "Within the pinned SDK catalog, the highest maxLevel among Thunder Bot's four base stats is 20; this is the maximum of its per-stat ceilings, not a shared cap for every stat.",
+        "subject": "bot.FlameBot.baseStatCatalog.sdk-0.14.1",
+        "claim": "The pinned TheTowerSDK 0.14.1 BOT_UPGRADES_DATA catalog lists Flame Bot base stats as Damage Reduction 20% +3 percentage points/level (max level 25, 95%); Cooldown 75 s −3 s/level (max 15, 30 s); Damage 50× +8×/level (max 30, 290×); and Range 30 m +4 m/level (max 15, 90 m). The SDK code comment cautions that the Damage field relates to Enflamed amplification duration, not ordinary burn DPS.",
         "applicableGameVersion": null,
         "fingerprintByDomain": {
-          "bots": "f2231ed707aa9cb7d327c6f35e809c4a17d5b06eca6e33a77e1b23c1dcfe7aae"
+          "bots": "3bb6d52c6ec55094ba41417c809ef6a818d10c51d63d72c1526c26b500d9053b"
         },
         "classification": "NEW_CANDIDATE",
         "action": "STAGE_AS_NEW",
         "matches": [],
-        "candidateComparisons": 6
+        "candidateComparisons": 13
+      }
+    },
+    {
+      "index": 5,
+      "status": "CREATED",
+      "claimId": "CLM-D11-SDK-037",
+      "domain": "bots",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/bots/claims/CLM-D11-SDK-037.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D11-SDK-037",
+        "domainCandidates": [
+          "bots"
+        ],
+        "subject": "bot.AmplifyBot.baseStatCatalog.sdk-0.14.1",
+        "claim": "The pinned TheTowerSDK 0.14.1 BOT_UPGRADES_DATA catalog lists Amplify Bot base stats as Duration 20 s +0.5 s/level (max level 30, 35 s); Cooldown 120 s −3 s/level (max 15, 75 s); Bonus 3.5× +0.4×/level (max 30, 15.5×); and Range 25 m +2 m/level (max 18, 61 m).",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "bots": "3314f7c4c1424fe9452990f1b1e74530cacbee48da621aa7446d29e88e4eb4ab"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 26
+      }
+    },
+    {
+      "index": 6,
+      "status": "CREATED",
+      "claimId": "CLM-D11-SDK-038",
+      "domain": "bots",
+      "file": "/home/runner/work/SamanthaTheTower/SamanthaTheTower/GKB/domains/bots/claims/CLM-D11-SDK-038.json",
+      "preIngestionMatch": {
+        "incomingId": "CLM-D11-SDK-038",
+        "domainCandidates": [
+          "bots"
+        ],
+        "subject": "bot.BotBot.baseStatCatalog.sdk-0.14.1",
+        "claim": "The pinned TheTowerSDK 0.14.1 BOT_UPGRADES_DATA catalog lists Bot Bot base stats as Duration 20 s +0.5 s/level (max level 30, 35 s); Cooldown 120 s −3 s/level (max 15, 75 s); Bonus 1.05× +0.05×/level (max 19, 2.00×); and Range 20 m +2 m/level (max 20, 60 m). The catalog comments identify this Bonus as amplification of other Bots' base effects; Bot Bot+'s Maximum Power is a separate Bot+ stat. Tower Hub's older dedicated Bot Bot page conflicts on Range base/cap and contains an internally inconsistent Bonus narrative; no source winner is selected.",
+        "applicableGameVersion": null,
+        "fingerprintByDomain": {
+          "bots": "9d412dbe18a1c42e29aa6d0de3aae2dd5ae91b688dcf615c7b91591975fffd2a"
+        },
+        "classification": "NEW_CANDIDATE",
+        "action": "STAGE_AS_NEW",
+        "matches": [],
+        "candidateComparisons": 10
       }
     }
   ]
