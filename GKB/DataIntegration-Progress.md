@@ -665,3 +665,15 @@ Domain 09 — Modules has now been re-reviewed, populated where evidence permits
 - **Other gaps:** Tower Hub's 33 unexposed substat rows; Spotlight Quantity enum-only without a value definition; unique-catalog historical retrieval commit/date not proven; Tower Hub Sub-Module Effects page verification-date variance; and the Research Domain 08 backfill candidate for the Unmerge Module lab unlock.
 - **Closure report:** `GKB/reports/domain-09-modules-closure-2026-12-01.json` and its Markdown companion refreshed; conflict register remains in `GKB/reports/gre-domain-09-conflict-register-2026-12-01.json`.
 - **Next active domain:** **Domain 10 — Cards and Masteries.** All further work remains on `GKB`; `main` was not modified.
+
+
+## Domain 10 re-opened — 2026-12-08
+
+**Active domain: 10 — Cards and Masteries.** The prior 2026-12-02 closure is retained as a historical checkpoint, but the domain is reopened because new MyTower source material was added to TestAccount after that date.
+
+- Existing canonical baseline: 171 D10 claim files (160 SDK, 9 GRE, 2 legacy), unchanged at re-open.
+- New MyTower evidence: six direct card detail samples in `MyTower.App/Cards.md`, plus four card/UW Help interactions in `MyTower.App/Help.md`. Current source commits/blobs are recorded in the D10 reopening addendum.
+- New Tower Hub evidence captured in the same MyTower source note: 32 card mastery-stone costs, nine shared Mastery Lab time/coin costs, Cells card Tier 4 Wave 40 detail, card acquisition/slot economics, and a 31-card HTML versus 32-card indexed source-version boundary.
+- Known source discrepancies: Critical Chance mastery label (MyTower “Super Critical Chance” vs SDK/Tower Hub “Slow Attack”); Intro Sprint and Wave Accelerator copy/gem progression in MyTower differs from the SDK/Tower Hub reference progression. Do not choose a winner.
+- Source registry already contains MyTower.app and Tower Hub. Reuse the existing reviewed-source pipeline and publisher; no new adapter or workflow file.
+- **Next:** complete the D10 source crosswalk, stage source-specific USER-PROVIDED and EXTERNAL-UNVERIFIED claims, preserve conflicts, validate, publish, verify persistence on GKB, then refresh the D10 closure report before advancing to Domain 11.
