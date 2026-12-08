@@ -15,7 +15,8 @@
 - Separated 22 files from the `CLM-D01-GF` and `CLM-D01-SDK-GF` namespaces; they are not canonical D01 duplicates.
 - Completed structural review of all 2,340 canonical records.
 - Completed provenance-field presence review for all 2,340 records.
-- Completed current-source text comparison for claims 0013–0052 (40 records): Gameplay 0013–0034, Game Speed 0035–0042, Tiers 0043–0046 and 0051, Milestones 0047–0050.
+- Completed current-source text comparison for claims 0013–0052 (40 records).
+- Completed current-source text comparison for claims 0053–0100 (48 records): Game Speed, Currency, Shards, Cash, Milestones, and Tournaments.
 - Rebuilt the CSV ledger with one populated row per canonical claim, including SHA-1 Git blob identifiers and exact paths.
 - Recalculated 1,040 formula-derived enhancement multipliers; all matched the stated formula.
 - Cross-checked 10 Tower Hub Coin Bonus cost rows for levels 1–10.
@@ -39,8 +40,9 @@
 
 ## Open follow-up
 
-- 415 Milestones claims remain in the snapshot-revalidation queue; claims 0047–0050 were revalidated against the current page (last verified 2026-11-19).
-- 945 claims remain in manual semantic review.
+- 400 Milestones claims remain in the snapshot-revalidation queue; claims 0047–0050 and 0076–0090 were revalidated against the current page (last verified 2026-11-19).
+- 898 claims remain in manual semantic review.
+- Claim 0062 has a source-drift exception: old evidence states Coin Bonus level 200 / 3x; current Currency page states level 300 / 4x. Owner disposition is required.
 - Owner disposition is required for exact duplicate candidate IDs 0230/0231.
 - Owner disposition is required for same-subject, different-source-scope IDs 0026/0061.
 - Four records (0367–0370) lack a `sourceRecord` review envelope.
@@ -51,6 +53,9 @@
 
 - Claim 0026's text matches the Gameplay source, but its shared subject with 0061 remains a source-scope owner-review item.
 - Claim 0046 is supported for the narrower Tier 16–21 range; current Tiers documentation describes Tier 16–24.
+- Claim 0061 matches the current Currency page but remains in the 0026/0061 source-scope review.
+- Claim 0062 is flagged for source drift and owner review; canonical claim unchanged.
+- Claim 0100's promotion/demotion paraphrase retains a protected-tier wording qualification.
 - All 40 reviewed claims remain `EXTERNAL-UNVERIFIED`; this review establishes source-text correspondence, not official game truth.
 
 ## Safeguards
