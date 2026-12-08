@@ -1090,8 +1090,1464 @@
           }
         }
       ]
+    },
+    {
+      "domainNumber": 4,
+      "domainId": "combat-mechanics",
+      "key": "d04-mytower-tower-stats",
+      "publishAuthorization": {
+        "format": "SAMANTHA_GKB_EXPLICIT_PUBLISH_AUTHORIZATION",
+        "formatVersion": 1,
+        "repository": "gamesloricca-afk/SamanthaTheTower",
+        "branch": "GKB",
+        "baseCommit": "e3782858e3e979eda1efd866b6b03b0ec364f417",
+        "batchKey": "d04-mytower-tower-stats",
+        "claimCount": 27,
+        "claimIds": [
+          "CLM-D04-MYTOWER-DAMAGE-PRODUCT-001",
+          "CLM-D04-MYTOWER-BERSERKER-STACKING-001",
+          "CLM-D04-MYTOWER-ATTACK-SPEED-COMPOSITION-001",
+          "CLM-D04-MYTOWER-FRAME-RATE-DEPENDENCE-001",
+          "CLM-D04-MYTOWER-TARGET-PRIORITY-001",
+          "CLM-D04-MYTOWER-RAPID-FIRE-WINDOW-001",
+          "CLM-D04-MYTOWER-MULTISHOT-SELECTION-001",
+          "CLM-D04-MYTOWER-CRITICAL-AVERAGE-FORMULA-001",
+          "CLM-D04-MYTOWER-RANGE-SOFTENING-001",
+          "CLM-D04-MYTOWER-DAMAGE-METER-FORMULA-001",
+          "CLM-D04-MYTOWER-BOUNCE-SHOT-CHAIN-001",
+          "CLM-D04-MYTOWER-REND-ARMOR-STACKING-001",
+          "CLM-D04-MYTOWER-PROJECTILE-HIT-ORDER-001",
+          "CLM-D04-MYTOWER-ORB-HIT-RULES-001",
+          "CLM-D04-MYTOWER-LAND-MINE-MECHANICS-001",
+          "CLM-D04-MYTOWER-THORNS-TRIGGER-001",
+          "CLM-D04-MYTOWER-THORNS-PROTECTOR-001",
+          "CLM-D04-MYTOWER-KNOCKBACK-DISPLACEMENT-001",
+          "CLM-D04-MYTOWER-SHOCKWAVE-MECHANICS-001",
+          "CLM-D04-MYTOWER-HEALTH-STACKING-001",
+          "CLM-D04-MYTOWER-HEALTH-REGEN-MECHANICS-001",
+          "CLM-D04-MYTOWER-DAMAGE-TAKEN-ORDER-001",
+          "CLM-D04-MYTOWER-DEFENSE-ABSOLUTE-COMPOSITION-001",
+          "CLM-D04-MYTOWER-WALL-MECHANICS-001",
+          "CLM-D04-MYTOWER-LIFESTEAL-APPLICATION-001",
+          "CLM-D04-MYTOWER-RECOVERY-PACKAGE-MECHANICS-001",
+          "CLM-D04-MYTOWER-EHP-EREC-DEFINITIONS-001"
+        ],
+        "authorizationNote": "One-time owner-directed Domain 04 reviewed-source publication gate. All records are explicitly reviewed APPROVE and remain USER-PROVIDED or CONFLICTING; publication is conditional on the read-only duplicate guard, canonical publisher, integrity audit, and full GKB validator. The two conflict claims extend existing OPEN conflict groups and do not select a winner."
+      },
+      "records": [
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "MyTower.app — Tower Stats owner-provided Help transcription",
+              "sourceReference": "https://mytower.app/help/tower-stats",
+              "sourceVersion": "Owner-provided transcription submitted 2026-12-08; page version not stated",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "evidence": "Owner supplied the full Tower Stats article text in this conversation; the corresponding captured transcription is stored in TestAccount/MyTower.App/Help.md (blob c03b6d78cbed98ed3ae32d2251df5f12b333a242, TestAccount HEAD 4f08229deed3882218d1981836c2a77ab1504ab8). This is not an independent retrieval of the live page.",
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official and not independent proof of live-game behavior.",
+                "The article text was supplied by the repository owner; the live page was not independently retrieved in this review.",
+                "The 2026-12-08 date is the owner-submission date, not a page retrieval or publication date.",
+                "The article's applicable game version/build is not stated; do not infer version applicability.",
+                "Preserve each statement as a MyTower source report. SDK implementation/tests and existing source conflicts are kept separate; no live-game winner is selected.",
+                "Credit mytower.app with a visible linkback when its data is used; no blanket reuse license is inferred."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "SAME_SUBJECT_REVIEW — preserve MyTower's source list separately from the SDK Berserker statements; do not merge the two sources or infer live behavior.",
+            "canonical": {
+              "claimId": "CLM-D04-MYTOWER-DAMAGE-PRODUCT-001",
+              "domain": "combat-mechanics",
+              "subject": "tower.damage.multiplierSources.mytower-report-2026-12-08",
+              "claim": "MyTower.app's owner-provided Tower Stats transcription lists the tower Damage product as Workshop Damage, Damage lab/card/mastery, Cannon module, Damage+ enhancement, Damage Vault node, same-stat relic bonuses combined additively into one multiplier, perks, and Attack Dissonance bonus. It separately lists temporary run effects and per-shot Super Tower, Demon Mode and critical multipliers; the article's Berserker placement is preserved in a separate source claim because it differs from the SDK wording.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "USER-PROVIDED",
+              "applicableGameVersion": null,
+              "evidence": "Owner supplied the full Tower Stats article text in this conversation; the corresponding captured transcription is stored in TestAccount/MyTower.App/Help.md (blob c03b6d78cbed98ed3ae32d2251df5f12b333a242, TestAccount HEAD 4f08229deed3882218d1981836c2a77ab1504ab8). This is not an independent retrieval of the live page.",
+              "relatedClaims": [
+                "CLM-D04-DMG-001",
+                "CLM-D04-DMG-002"
+              ],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official and not independent proof of live-game behavior.",
+                "The article text was supplied by the repository owner; the live page was not independently retrieved in this review.",
+                "The 2026-12-08 date is the owner-submission date, not a page retrieval or publication date.",
+                "The article's applicable game version/build is not stated; do not infer version applicability.",
+                "Preserve each statement as a MyTower source report. SDK implementation/tests and existing source conflicts are kept separate; no live-game winner is selected.",
+                "Credit mytower.app with a visible linkback when its data is used; no blanket reuse license is inferred."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "MyTower.app — Tower Stats owner-provided Help transcription",
+              "sourceReference": "https://mytower.app/help/tower-stats",
+              "sourceVersion": "Owner-provided transcription submitted 2026-12-08; page version not stated",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "evidence": "Owner supplied the full Tower Stats article text in this conversation; the corresponding captured transcription is stored in TestAccount/MyTower.App/Help.md (blob c03b6d78cbed98ed3ae32d2251df5f12b333a242, TestAccount HEAD 4f08229deed3882218d1981836c2a77ab1504ab8). This is not an independent retrieval of the live page.",
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official and not independent proof of live-game behavior.",
+                "The article text was supplied by the repository owner; the live page was not independently retrieved in this review.",
+                "The 2026-12-08 date is the owner-submission date, not a page retrieval or publication date.",
+                "The article's applicable game version/build is not stated; do not infer version applicability.",
+                "Preserve each statement as a MyTower source report. SDK implementation/tests and existing source conflicts are kept separate; no live-game winner is selected.",
+                "Credit mytower.app with a visible linkback when its data is used; no blanket reuse license is inferred.",
+                "The corresponding SDK claims are source-scoped to TheTowerSDK 0.14.1; neither statement independently establishes current live-game behavior."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "CONFLICT — distinct MyTower and SDK source statements about Berserker's position in the damage calculation; retain both and select no winner.",
+            "canonical": {
+              "claimId": "CLM-D04-MYTOWER-BERSERKER-STACKING-001",
+              "domain": "combat-mechanics",
+              "subject": "tower.damage.berserker.stackPlacement.mytower-report-2026-12-08",
+              "claim": "MyTower.app's owner-provided Tower Stats transcription places Berserker among temporary multipliers that join the tower damage product, and reports a ×8 cap or temporary ×500 after Death Defy with Viking Funeral. This is a MyTower source report; TheTowerSDK 0.14.1 separately records Berserker as added outside the multiplicative damage product, so the source disagreement remains unresolved.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "USER-PROVIDED",
+              "applicableGameVersion": null,
+              "evidence": "Owner supplied the full Tower Stats article text in this conversation; the corresponding captured transcription is stored in TestAccount/MyTower.App/Help.md (blob c03b6d78cbed98ed3ae32d2251df5f12b333a242, TestAccount HEAD 4f08229deed3882218d1981836c2a77ab1504ab8). This is not an independent retrieval of the live page.",
+              "relatedClaims": [
+                "CLM-D04-DMG-001",
+                "CLM-D04-DMG-002"
+              ],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official and not independent proof of live-game behavior.",
+                "The article text was supplied by the repository owner; the live page was not independently retrieved in this review.",
+                "The 2026-12-08 date is the owner-submission date, not a page retrieval or publication date.",
+                "The article's applicable game version/build is not stated; do not infer version applicability.",
+                "Preserve each statement as a MyTower source report. SDK implementation/tests and existing source conflicts are kept separate; no live-game winner is selected.",
+                "Credit mytower.app with a visible linkback when its data is used; no blanket reuse license is inferred.",
+                "The corresponding SDK claims are source-scoped to TheTowerSDK 0.14.1; neither statement independently establishes current live-game behavior."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "MyTower.app — Tower Stats owner-provided Help transcription",
+              "sourceReference": "https://mytower.app/help/tower-stats",
+              "sourceVersion": "Owner-provided transcription submitted 2026-12-08; page version not stated",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "evidence": "Owner supplied the full Tower Stats article text in this conversation; the corresponding captured transcription is stored in TestAccount/MyTower.App/Help.md (blob c03b6d78cbed98ed3ae32d2251df5f12b333a242, TestAccount HEAD 4f08229deed3882218d1981836c2a77ab1504ab8). This is not an independent retrieval of the live page.",
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official and not independent proof of live-game behavior.",
+                "The article text was supplied by the repository owner; the live page was not independently retrieved in this review.",
+                "The 2026-12-08 date is the owner-submission date, not a page retrieval or publication date.",
+                "The article's applicable game version/build is not stated; do not infer version applicability.",
+                "Preserve each statement as a MyTower source report. SDK implementation/tests and existing source conflicts are kept separate; no live-game winner is selected.",
+                "Credit mytower.app with a visible linkback when its data is used; no blanket reuse license is inferred."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "NEW_CANDIDATE — source-specific formula and operation order not represented by the existing Domain 04 claim set.",
+            "canonical": {
+              "claimId": "CLM-D04-MYTOWER-ATTACK-SPEED-COMPOSITION-001",
+              "domain": "combat-mechanics",
+              "subject": "tower.attackSpeed.composition.mytower-report-2026-12-08",
+              "claim": "MyTower.app's owner-provided Tower Stats transcription gives Attack Speed as (Workshop row × Attack Speed card × lab × mastery + Cannon attack-speed substat) × Attack Speed+ enhancement × Vault × (1 + attack-speed relics); the Cannon substat is added before the final three multipliers.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "USER-PROVIDED",
+              "applicableGameVersion": null,
+              "evidence": "Owner supplied the full Tower Stats article text in this conversation; the corresponding captured transcription is stored in TestAccount/MyTower.App/Help.md (blob c03b6d78cbed98ed3ae32d2251df5f12b333a242, TestAccount HEAD 4f08229deed3882218d1981836c2a77ab1504ab8). This is not an independent retrieval of the live page.",
+              "relatedClaims": [],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official and not independent proof of live-game behavior.",
+                "The article text was supplied by the repository owner; the live page was not independently retrieved in this review.",
+                "The 2026-12-08 date is the owner-submission date, not a page retrieval or publication date.",
+                "The article's applicable game version/build is not stated; do not infer version applicability.",
+                "Preserve each statement as a MyTower source report. SDK implementation/tests and existing source conflicts are kept separate; no live-game winner is selected.",
+                "Credit mytower.app with a visible linkback when its data is used; no blanket reuse license is inferred."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "MyTower.app — Tower Stats owner-provided Help transcription",
+              "sourceReference": "https://mytower.app/help/tower-stats",
+              "sourceVersion": "Owner-provided transcription submitted 2026-12-08; page version not stated",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "evidence": "Owner supplied the full Tower Stats article text in this conversation; the corresponding captured transcription is stored in TestAccount/MyTower.App/Help.md (blob c03b6d78cbed98ed3ae32d2251df5f12b333a242, TestAccount HEAD 4f08229deed3882218d1981836c2a77ab1504ab8). This is not an independent retrieval of the live page.",
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official and not independent proof of live-game behavior.",
+                "The article text was supplied by the repository owner; the live page was not independently retrieved in this review.",
+                "The 2026-12-08 date is the owner-submission date, not a page retrieval or publication date.",
+                "The article's applicable game version/build is not stated; do not infer version applicability.",
+                "Preserve each statement as a MyTower source report. SDK implementation/tests and existing source conflicts are kept separate; no live-game winner is selected.",
+                "Credit mytower.app with a visible linkback when its data is used; no blanket reuse license is inferred."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "SAME_SUBJECT_REVIEW — overlaps the SDK firing-loop reference model's 1,000-shot cap, but MyTower describes additional per-frame game systems; preserve source scope.",
+            "canonical": {
+              "claimId": "CLM-D04-MYTOWER-FRAME-RATE-DEPENDENCE-001",
+              "domain": "combat-mechanics",
+              "subject": "tower.combat.frameRate.perFrameEffects.mytower-report-2026-12-08",
+              "claim": "MyTower.app's owner-provided Tower Stats transcription states that without Light Speed Shots the tower fires at most one shot per rendered frame and due shots between frames are lost; with Light Speed Shots up to 1,000 due shots can fire in one frame, with hits on one enemy in that frame sharing one crit roll. It also reports per-frame limits for spawn rolls, Vampire drain, Orb/Death Ray/Spotlight rotation and enemy movement updates.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "USER-PROVIDED",
+              "applicableGameVersion": null,
+              "evidence": "Owner supplied the full Tower Stats article text in this conversation; the corresponding captured transcription is stored in TestAccount/MyTower.App/Help.md (blob c03b6d78cbed98ed3ae32d2251df5f12b333a242, TestAccount HEAD 4f08229deed3882218d1981836c2a77ab1504ab8). This is not an independent retrieval of the live page.",
+              "relatedClaims": [
+                "CLM-D04-TF-001",
+                "CLM-D04-TF-002",
+                "CLM-D04-TF-003"
+              ],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official and not independent proof of live-game behavior.",
+                "The article text was supplied by the repository owner; the live page was not independently retrieved in this review.",
+                "The 2026-12-08 date is the owner-submission date, not a page retrieval or publication date.",
+                "The article's applicable game version/build is not stated; do not infer version applicability.",
+                "Preserve each statement as a MyTower source report. SDK implementation/tests and existing source conflicts are kept separate; no live-game winner is selected.",
+                "Credit mytower.app with a visible linkback when its data is used; no blanket reuse license is inferred."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "MyTower.app — Tower Stats owner-provided Help transcription",
+              "sourceReference": "https://mytower.app/help/tower-stats",
+              "sourceVersion": "Owner-provided transcription submitted 2026-12-08; page version not stated",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "evidence": "Owner supplied the full Tower Stats article text in this conversation; the corresponding captured transcription is stored in TestAccount/MyTower.App/Help.md (blob c03b6d78cbed98ed3ae32d2251df5f12b333a242, TestAccount HEAD 4f08229deed3882218d1981836c2a77ab1504ab8). This is not an independent retrieval of the live page.",
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official and not independent proof of live-game behavior.",
+                "The article text was supplied by the repository owner; the live page was not independently retrieved in this review.",
+                "The 2026-12-08 date is the owner-submission date, not a page retrieval or publication date.",
+                "The article's applicable game version/build is not stated; do not infer version applicability.",
+                "Preserve each statement as a MyTower source report. SDK implementation/tests and existing source conflicts are kept separate; no live-game winner is selected.",
+                "Credit mytower.app with a visible linkback when its data is used; no blanket reuse license is inferred."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "NEW_CANDIDATE — GRE declares target-priority labels, but the source-specific target-selection behavior is a separate statement.",
+            "canonical": {
+              "claimId": "CLM-D04-MYTOWER-TARGET-PRIORITY-001",
+              "domain": "combat-mechanics",
+              "subject": "tower.attack.targetPriority.selection.mytower-report-2026-12-08",
+              "claim": "MyTower.app's owner-provided Tower Stats transcription states that the default tower target is the closest enemy in range; with Target Priority, the main shot selects the closest enemy of the highest-ranked kind that has a target in range. Only main shots follow priority; Multishot, bounce shots, Chain Lightning, Ultimate Weapons and bots choose targets independently.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "USER-PROVIDED",
+              "applicableGameVersion": null,
+              "evidence": "Owner supplied the full Tower Stats article text in this conversation; the corresponding captured transcription is stored in TestAccount/MyTower.App/Help.md (blob c03b6d78cbed98ed3ae32d2251df5f12b333a242, TestAccount HEAD 4f08229deed3882218d1981836c2a77ab1504ab8). This is not an independent retrieval of the live page.",
+              "relatedClaims": [],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official and not independent proof of live-game behavior.",
+                "The article text was supplied by the repository owner; the live page was not independently retrieved in this review.",
+                "The 2026-12-08 date is the owner-submission date, not a page retrieval or publication date.",
+                "The article's applicable game version/build is not stated; do not infer version applicability.",
+                "Preserve each statement as a MyTower source report. SDK implementation/tests and existing source conflicts are kept separate; no live-game winner is selected.",
+                "Credit mytower.app with a visible linkback when its data is used; no blanket reuse license is inferred."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "MyTower.app — Tower Stats owner-provided Help transcription",
+              "sourceReference": "https://mytower.app/help/tower-stats",
+              "sourceVersion": "Owner-provided transcription submitted 2026-12-08; page version not stated",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "evidence": "Owner supplied the full Tower Stats article text in this conversation; the corresponding captured transcription is stored in TestAccount/MyTower.App/Help.md (blob c03b6d78cbed98ed3ae32d2251df5f12b333a242, TestAccount HEAD 4f08229deed3882218d1981836c2a77ab1504ab8). This is not an independent retrieval of the live page.",
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official and not independent proof of live-game behavior.",
+                "The article text was supplied by the repository owner; the live page was not independently retrieved in this review.",
+                "The 2026-12-08 date is the owner-submission date, not a page retrieval or publication date.",
+                "The article's applicable game version/build is not stated; do not infer version applicability.",
+                "Preserve each statement as a MyTower source report. SDK implementation/tests and existing source conflicts are kept separate; no live-game winner is selected.",
+                "Credit mytower.app with a visible linkback when its data is used; no blanket reuse license is inferred."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "SAME_SUBJECT_REVIEW — existing SDK claims record Rapid Fire workshop maxima; this MyTower report adds activation timing and window behavior.",
+            "canonical": {
+              "claimId": "CLM-D04-MYTOWER-RAPID-FIRE-WINDOW-001",
+              "domain": "combat-mechanics",
+              "subject": "tower.attack.rapidFire.activationWindow.mytower-report-2026-12-08",
+              "claim": "MyTower.app's owner-provided Tower Stats transcription states that each main or Multishot shot rolls Rapid Fire Chance while Rapid Fire is off and at least 0.75 seconds have elapsed since the previous window ended; success opens a window lasting 0.9 × Rapid Fire Duration, with a hidden rate reducer that becomes stronger at higher Attack Speed.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "USER-PROVIDED",
+              "applicableGameVersion": null,
+              "evidence": "Owner supplied the full Tower Stats article text in this conversation; the corresponding captured transcription is stored in TestAccount/MyTower.App/Help.md (blob c03b6d78cbed98ed3ae32d2251df5f12b333a242, TestAccount HEAD 4f08229deed3882218d1981836c2a77ab1504ab8). This is not an independent retrieval of the live page.",
+              "relatedClaims": [
+                "CLM-D04-AT-005",
+                "CLM-D04-AT-006",
+                "CLM-D04-AT-007"
+              ],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official and not independent proof of live-game behavior.",
+                "The article text was supplied by the repository owner; the live page was not independently retrieved in this review.",
+                "The 2026-12-08 date is the owner-submission date, not a page retrieval or publication date.",
+                "The article's applicable game version/build is not stated; do not infer version applicability.",
+                "Preserve each statement as a MyTower source report. SDK implementation/tests and existing source conflicts are kept separate; no live-game winner is selected.",
+                "Credit mytower.app with a visible linkback when its data is used; no blanket reuse license is inferred."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "MyTower.app — Tower Stats owner-provided Help transcription",
+              "sourceReference": "https://mytower.app/help/tower-stats",
+              "sourceVersion": "Owner-provided transcription submitted 2026-12-08; page version not stated",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "evidence": "Owner supplied the full Tower Stats article text in this conversation; the corresponding captured transcription is stored in TestAccount/MyTower.App/Help.md (blob c03b6d78cbed98ed3ae32d2251df5f12b333a242, TestAccount HEAD 4f08229deed3882218d1981836c2a77ab1504ab8). This is not an independent retrieval of the live page.",
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official and not independent proof of live-game behavior.",
+                "The article text was supplied by the repository owner; the live page was not independently retrieved in this review.",
+                "The 2026-12-08 date is the owner-submission date, not a page retrieval or publication date.",
+                "The article's applicable game version/build is not stated; do not infer version applicability.",
+                "Preserve each statement as a MyTower source report. SDK implementation/tests and existing source conflicts are kept separate; no live-game winner is selected.",
+                "Credit mytower.app with a visible linkback when its data is used; no blanket reuse license is inferred."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "SAME_SUBJECT_REVIEW — the canonical SDK claims record Multishot chance/target-count values; this is a separate source report of target selection and shot behavior.",
+            "canonical": {
+              "claimId": "CLM-D04-MYTOWER-MULTISHOT-SELECTION-001",
+              "domain": "combat-mechanics",
+              "subject": "tower.attack.multishot.targetSelection.mytower-report-2026-12-08",
+              "claim": "MyTower.app's owner-provided Tower Stats transcription states that a successful Multishot roll fires up to Multishot Targets minus one additional enemies within range, choosing the first found rather than the nearest, excluding the closest enemy and targets already about to die. Saboteurs are skipped by normal projectiles but can be hit by Light Speed Shots; each extra shot rolls its own crit and Rapid Fire chance.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "USER-PROVIDED",
+              "applicableGameVersion": null,
+              "evidence": "Owner supplied the full Tower Stats article text in this conversation; the corresponding captured transcription is stored in TestAccount/MyTower.App/Help.md (blob c03b6d78cbed98ed3ae32d2251df5f12b333a242, TestAccount HEAD 4f08229deed3882218d1981836c2a77ab1504ab8). This is not an independent retrieval of the live page.",
+              "relatedClaims": [
+                "CLM-D04-AT-014",
+                "CLM-D04-AT-015",
+                "CLM-D04-AT-016"
+              ],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official and not independent proof of live-game behavior.",
+                "The article text was supplied by the repository owner; the live page was not independently retrieved in this review.",
+                "The 2026-12-08 date is the owner-submission date, not a page retrieval or publication date.",
+                "The article's applicable game version/build is not stated; do not infer version applicability.",
+                "Preserve each statement as a MyTower source report. SDK implementation/tests and existing source conflicts are kept separate; no live-game winner is selected.",
+                "Credit mytower.app with a visible linkback when its data is used; no blanket reuse license is inferred."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "MyTower.app — Tower Stats owner-provided Help transcription",
+              "sourceReference": "https://mytower.app/help/tower-stats",
+              "sourceVersion": "Owner-provided transcription submitted 2026-12-08; page version not stated",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "evidence": "Owner supplied the full Tower Stats article text in this conversation; the corresponding captured transcription is stored in TestAccount/MyTower.App/Help.md (blob c03b6d78cbed98ed3ae32d2251df5f12b333a242, TestAccount HEAD 4f08229deed3882218d1981836c2a77ab1504ab8). This is not an independent retrieval of the live page.",
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official and not independent proof of live-game behavior.",
+                "The article text was supplied by the repository owner; the live page was not independently retrieved in this review.",
+                "The 2026-12-08 date is the owner-submission date, not a page retrieval or publication date.",
+                "The article's applicable game version/build is not stated; do not infer version applicability.",
+                "Preserve each statement as a MyTower source report. SDK implementation/tests and existing source conflicts are kept separate; no live-game winner is selected.",
+                "Credit mytower.app with a visible linkback when its data is used; no blanket reuse license is inferred."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "NEW_CANDIDATE — this explicit average-damage expression and conditional super-crit sequence are not represented by the existing Domain 04 canonical claims.",
+            "canonical": {
+              "claimId": "CLM-D04-MYTOWER-CRITICAL-AVERAGE-FORMULA-001",
+              "domain": "combat-mechanics",
+              "subject": "tower.attack.critical.averageDamageFormula.mytower-report-2026-12-08",
+              "claim": "MyTower.app's owner-provided Tower Stats transcription gives the average shot multiplier as 1 + c(F−1) + c·s·F·(M−1), where c is Critical Chance, F is Critical Factor, s is Super Crit Chance and M is Super Crit Mult. A super-crit roll occurs only after a shot crits; the source also distinguishes average multipliers used by listed non-crit sources from the Ultimate Crit card's UW crit roll.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "USER-PROVIDED",
+              "applicableGameVersion": null,
+              "evidence": "Owner supplied the full Tower Stats article text in this conversation; the corresponding captured transcription is stored in TestAccount/MyTower.App/Help.md (blob c03b6d78cbed98ed3ae32d2251df5f12b333a242, TestAccount HEAD 4f08229deed3882218d1981836c2a77ab1504ab8). This is not an independent retrieval of the live page.",
+              "relatedClaims": [],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official and not independent proof of live-game behavior.",
+                "The article text was supplied by the repository owner; the live page was not independently retrieved in this review.",
+                "The 2026-12-08 date is the owner-submission date, not a page retrieval or publication date.",
+                "The article's applicable game version/build is not stated; do not infer version applicability.",
+                "Preserve each statement as a MyTower source report. SDK implementation/tests and existing source conflicts are kept separate; no live-game winner is selected.",
+                "Credit mytower.app with a visible linkback when its data is used; no blanket reuse license is inferred."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "MyTower.app — Tower Stats owner-provided Help transcription",
+              "sourceReference": "https://mytower.app/help/tower-stats",
+              "sourceVersion": "Owner-provided transcription submitted 2026-12-08; page version not stated",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "evidence": "Owner supplied the full Tower Stats article text in this conversation; the corresponding captured transcription is stored in TestAccount/MyTower.App/Help.md (blob c03b6d78cbed98ed3ae32d2251df5f12b333a242, TestAccount HEAD 4f08229deed3882218d1981836c2a77ab1504ab8). This is not an independent retrieval of the live page.",
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official and not independent proof of live-game behavior.",
+                "The article text was supplied by the repository owner; the live page was not independently retrieved in this review.",
+                "The 2026-12-08 date is the owner-submission date, not a page retrieval or publication date.",
+                "The article's applicable game version/build is not stated; do not infer version applicability.",
+                "Preserve each statement as a MyTower source report. SDK implementation/tests and existing source conflicts are kept separate; no live-game winner is selected.",
+                "Credit mytower.app with a visible linkback when its data is used; no blanket reuse license is inferred."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "NEW_CANDIDATE — explicit range formula and softening thresholds are not present in the inspected Domain 04 claim set.",
+            "canonical": {
+              "claimId": "CLM-D04-MYTOWER-RANGE-SOFTENING-001",
+              "domain": "combat-mechanics",
+              "subject": "tower.range.softeningFormula.mytower-report-2026-12-08",
+              "claim": "MyTower.app's owner-provided Tower Stats transcription gives displayed Range as (1 + 0.02 × Range lab level) × Workshop (30 m + 0.5 m per level) × Range card + Cannon range substat, then applies a softening reduction above 80 m that grows linearly to 16% at 220 m and remains 16% beyond; the source's example converts raw 220 m to about 185 m displayed.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "USER-PROVIDED",
+              "applicableGameVersion": null,
+              "evidence": "Owner supplied the full Tower Stats article text in this conversation; the corresponding captured transcription is stored in TestAccount/MyTower.App/Help.md (blob c03b6d78cbed98ed3ae32d2251df5f12b333a242, TestAccount HEAD 4f08229deed3882218d1981836c2a77ab1504ab8). This is not an independent retrieval of the live page.",
+              "relatedClaims": [],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official and not independent proof of live-game behavior.",
+                "The article text was supplied by the repository owner; the live page was not independently retrieved in this review.",
+                "The 2026-12-08 date is the owner-submission date, not a page retrieval or publication date.",
+                "The article's applicable game version/build is not stated; do not infer version applicability.",
+                "Preserve each statement as a MyTower source report. SDK implementation/tests and existing source conflicts are kept separate; no live-game winner is selected.",
+                "Credit mytower.app with a visible linkback when its data is used; no blanket reuse license is inferred."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "MyTower.app — Tower Stats owner-provided Help transcription",
+              "sourceReference": "https://mytower.app/help/tower-stats",
+              "sourceVersion": "Owner-provided transcription submitted 2026-12-08; page version not stated",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "evidence": "Owner supplied the full Tower Stats article text in this conversation; the corresponding captured transcription is stored in TestAccount/MyTower.App/Help.md (blob c03b6d78cbed98ed3ae32d2251df5f12b333a242, TestAccount HEAD 4f08229deed3882218d1981836c2a77ab1504ab8). This is not an independent retrieval of the live page.",
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official and not independent proof of live-game behavior.",
+                "The article text was supplied by the repository owner; the live page was not independently retrieved in this review.",
+                "The 2026-12-08 date is the owner-submission date, not a page retrieval or publication date.",
+                "The article's applicable game version/build is not stated; do not infer version applicability.",
+                "Preserve each statement as a MyTower source report. SDK implementation/tests and existing source conflicts are kept separate; no live-game winner is selected.",
+                "Credit mytower.app with a visible linkback when its data is used; no blanket reuse license is inferred."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "SAME_SUBJECT_REVIEW — expands the existing SDK statement that Damage/Meter scales with distance; preserve the MyTower formula and its field-unit limitation separately.",
+            "canonical": {
+              "claimId": "CLM-D04-MYTOWER-DAMAGE-METER-FORMULA-001",
+              "domain": "combat-mechanics",
+              "subject": "tower.attack.damagePerMeter.distanceFormula.mytower-report-2026-12-08",
+              "claim": "MyTower.app's owner-provided Tower Stats transcription states that tower projectiles are multiplied by 1 + distance² × Damage/Meter stat × Scout guardian bonus, using the enemy's field-unit distance from the tower at hit time rather than displayed metres. The source says this does not apply to Ultimate Weapons, orbs, mines or thorns.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "USER-PROVIDED",
+              "applicableGameVersion": null,
+              "evidence": "Owner supplied the full Tower Stats article text in this conversation; the corresponding captured transcription is stored in TestAccount/MyTower.App/Help.md (blob c03b6d78cbed98ed3ae32d2251df5f12b333a242, TestAccount HEAD 4f08229deed3882218d1981836c2a77ab1504ab8). This is not an independent retrieval of the live page.",
+              "relatedClaims": [
+                "CLM-D04-AT-012"
+              ],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official and not independent proof of live-game behavior.",
+                "The article text was supplied by the repository owner; the live page was not independently retrieved in this review.",
+                "The 2026-12-08 date is the owner-submission date, not a page retrieval or publication date.",
+                "The article's applicable game version/build is not stated; do not infer version applicability.",
+                "Preserve each statement as a MyTower source report. SDK implementation/tests and existing source conflicts are kept separate; no live-game winner is selected.",
+                "Credit mytower.app with a visible linkback when its data is used; no blanket reuse license is inferred."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "MyTower.app — Tower Stats owner-provided Help transcription",
+              "sourceReference": "https://mytower.app/help/tower-stats",
+              "sourceVersion": "Owner-provided transcription submitted 2026-12-08; page version not stated",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "evidence": "Owner supplied the full Tower Stats article text in this conversation; the corresponding captured transcription is stored in TestAccount/MyTower.App/Help.md (blob c03b6d78cbed98ed3ae32d2251df5f12b333a242, TestAccount HEAD 4f08229deed3882218d1981836c2a77ab1504ab8). This is not an independent retrieval of the live page.",
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official and not independent proof of live-game behavior.",
+                "The article text was supplied by the repository owner; the live page was not independently retrieved in this review.",
+                "The 2026-12-08 date is the owner-submission date, not a page retrieval or publication date.",
+                "The article's applicable game version/build is not stated; do not infer version applicability.",
+                "Preserve each statement as a MyTower source report. SDK implementation/tests and existing source conflicts are kept separate; no live-game winner is selected.",
+                "Credit mytower.app with a visible linkback when its data is used; no blanket reuse license is inferred."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "SAME_SUBJECT_REVIEW — existing claims record Bounce Shot maxima/range; this source report captures the chain probability and hop mechanics.",
+            "canonical": {
+              "claimId": "CLM-D04-MYTOWER-BOUNCE-SHOT-CHAIN-001",
+              "domain": "combat-mechanics",
+              "subject": "tower.attack.bounceShot.chainProbability.mytower-report-2026-12-08",
+              "claim": "MyTower.app's owner-provided Tower Stats transcription states that Bounce Shot repeatedly rolls its chance until a roll fails or the target cap is reached; with chance p, at least k hops occur with probability p^k. Each hop targets a different eligible enemy within Bounce Shot Range of the prior target, carries the original shot's damage and crit, and does not bounce again; Astral Deliverance multiplies hop k by (1 + its value)^k.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "USER-PROVIDED",
+              "applicableGameVersion": null,
+              "evidence": "Owner supplied the full Tower Stats article text in this conversation; the corresponding captured transcription is stored in TestAccount/MyTower.App/Help.md (blob c03b6d78cbed98ed3ae32d2251df5f12b333a242, TestAccount HEAD 4f08229deed3882218d1981836c2a77ab1504ab8). This is not an independent retrieval of the live page.",
+              "relatedClaims": [
+                "CLM-D04-AT-008",
+                "CLM-D04-AT-009",
+                "CLM-D04-AT-010",
+                "CLM-D04-AT-011"
+              ],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official and not independent proof of live-game behavior.",
+                "The article text was supplied by the repository owner; the live page was not independently retrieved in this review.",
+                "The 2026-12-08 date is the owner-submission date, not a page retrieval or publication date.",
+                "The article's applicable game version/build is not stated; do not infer version applicability.",
+                "Preserve each statement as a MyTower source report. SDK implementation/tests and existing source conflicts are kept separate; no live-game winner is selected.",
+                "Credit mytower.app with a visible linkback when its data is used; no blanket reuse license is inferred."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "MyTower.app — Tower Stats owner-provided Help transcription",
+              "sourceReference": "https://mytower.app/help/tower-stats",
+              "sourceVersion": "Owner-provided transcription submitted 2026-12-08; page version not stated",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "evidence": "Owner supplied the full Tower Stats article text in this conversation; the corresponding captured transcription is stored in TestAccount/MyTower.App/Help.md (blob c03b6d78cbed98ed3ae32d2251df5f12b333a242, TestAccount HEAD 4f08229deed3882218d1981836c2a77ab1504ab8). This is not an independent retrieval of the live page.",
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official and not independent proof of live-game behavior.",
+                "The article text was supplied by the repository owner; the live page was not independently retrieved in this review.",
+                "The 2026-12-08 date is the owner-submission date, not a page retrieval or publication date.",
+                "The article's applicable game version/build is not stated; do not infer version applicability.",
+                "Preserve each statement as a MyTower source report. SDK implementation/tests and existing source conflicts are kept separate; no live-game winner is selected.",
+                "Credit mytower.app with a visible linkback when its data is used; no blanket reuse license is inferred."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "SAME_SUBJECT_REVIEW — overlaps existing SDK Rend Armor parameter claims but adds a distinct source report of per-hit stacking and cap composition.",
+            "canonical": {
+              "claimId": "CLM-D04-MYTOWER-REND-ARMOR-STACKING-001",
+              "domain": "combat-mechanics",
+              "subject": "tower.attack.rendArmor.stackAndCapFormula.mytower-report-2026-12-08",
+              "claim": "MyTower.app's owner-provided Tower Stats transcription states that each nonlethal projectile hit rolls Rend Armor Chance; a successful proc raises the target's rend multiplier from ×1 by Rend Armor Mult up to (1 + Max Rend Armor Multiplier lab + Cannon substat percentage) × Rend Armor Max enhancement. The hit uses prior rend and rolls its own proc after damage; Havoc Bringer may jump a proc directly to maximum.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "USER-PROVIDED",
+              "applicableGameVersion": null,
+              "evidence": "Owner supplied the full Tower Stats article text in this conversation; the corresponding captured transcription is stored in TestAccount/MyTower.App/Help.md (blob c03b6d78cbed98ed3ae32d2251df5f12b333a242, TestAccount HEAD 4f08229deed3882218d1981836c2a77ab1504ab8). This is not an independent retrieval of the live page.",
+              "relatedClaims": [
+                "CLM-D04-AT-001",
+                "CLM-D04-AT-002",
+                "CLM-D04-AT-003",
+                "CLM-D04-AT-004"
+              ],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official and not independent proof of live-game behavior.",
+                "The article text was supplied by the repository owner; the live page was not independently retrieved in this review.",
+                "The 2026-12-08 date is the owner-submission date, not a page retrieval or publication date.",
+                "The article's applicable game version/build is not stated; do not infer version applicability.",
+                "Preserve each statement as a MyTower source report. SDK implementation/tests and existing source conflicts are kept separate; no live-game winner is selected.",
+                "Credit mytower.app with a visible linkback when its data is used; no blanket reuse license is inferred."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "MyTower.app — Tower Stats owner-provided Help transcription",
+              "sourceReference": "https://mytower.app/help/tower-stats",
+              "sourceVersion": "Owner-provided transcription submitted 2026-12-08; page version not stated",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "evidence": "Owner supplied the full Tower Stats article text in this conversation; the corresponding captured transcription is stored in TestAccount/MyTower.App/Help.md (blob c03b6d78cbed98ed3ae32d2251df5f12b333a242, TestAccount HEAD 4f08229deed3882218d1981836c2a77ab1504ab8). This is not an independent retrieval of the live page.",
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official and not independent proof of live-game behavior.",
+                "The article text was supplied by the repository owner; the live page was not independently retrieved in this review.",
+                "The 2026-12-08 date is the owner-submission date, not a page retrieval or publication date.",
+                "The article's applicable game version/build is not stated; do not infer version applicability.",
+                "Preserve each statement as a MyTower source report. SDK implementation/tests and existing source conflicts are kept separate; no live-game winner is selected.",
+                "Credit mytower.app with a visible linkback when its data is used; no blanket reuse license is inferred."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "NEW_CANDIDATE — hit-resolution order and armor-point behavior are source-specific combat details not represented in the existing canonical claims.",
+            "canonical": {
+              "claimId": "CLM-D04-MYTOWER-PROJECTILE-HIT-ORDER-001",
+              "domain": "combat-mechanics",
+              "subject": "tower.attack.projectile.hitResolution.mytower-report-2026-12-08",
+              "claim": "MyTower.app's owner-provided Tower Stats transcription states that one projectile hit deals shot damage including crit × Damage/Meter × enemy damage-taken multipliers × rend. After damage, it rolls Chain Lightning, then knockback, then Rend Armor if the enemy survives, then Bounce Shot. Armored Enemies consumes one armor point per hit and that hit deals no damage regardless of hit size, subject to the article's listed exceptions.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "USER-PROVIDED",
+              "applicableGameVersion": null,
+              "evidence": "Owner supplied the full Tower Stats article text in this conversation; the corresponding captured transcription is stored in TestAccount/MyTower.App/Help.md (blob c03b6d78cbed98ed3ae32d2251df5f12b333a242, TestAccount HEAD 4f08229deed3882218d1981836c2a77ab1504ab8). This is not an independent retrieval of the live page.",
+              "relatedClaims": [],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official and not independent proof of live-game behavior.",
+                "The article text was supplied by the repository owner; the live page was not independently retrieved in this review.",
+                "The 2026-12-08 date is the owner-submission date, not a page retrieval or publication date.",
+                "The article's applicable game version/build is not stated; do not infer version applicability.",
+                "Preserve each statement as a MyTower source report. SDK implementation/tests and existing source conflicts are kept separate; no live-game winner is selected.",
+                "Credit mytower.app with a visible linkback when its data is used; no blanket reuse license is inferred."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "MyTower.app — Tower Stats owner-provided Help transcription",
+              "sourceReference": "https://mytower.app/help/tower-stats",
+              "sourceVersion": "Owner-provided transcription submitted 2026-12-08; page version not stated",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "evidence": "Owner supplied the full Tower Stats article text in this conversation; the corresponding captured transcription is stored in TestAccount/MyTower.App/Help.md (blob c03b6d78cbed98ed3ae32d2251df5f12b333a242, TestAccount HEAD 4f08229deed3882218d1981836c2a77ab1504ab8). This is not an independent retrieval of the live page.",
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official and not independent proof of live-game behavior.",
+                "The article text was supplied by the repository owner; the live page was not independently retrieved in this review.",
+                "The 2026-12-08 date is the owner-submission date, not a page retrieval or publication date.",
+                "The article's applicable game version/build is not stated; do not infer version applicability.",
+                "Preserve each statement as a MyTower source report. SDK implementation/tests and existing source conflicts are kept separate; no live-game winner is selected.",
+                "Credit mytower.app with a visible linkback when its data is used; no blanket reuse license is inferred."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "SAME_SUBJECT_REVIEW — existing Orb claims record maximum counts; this report preserves separate hit effects and immunity rules.",
+            "canonical": {
+              "claimId": "CLM-D04-MYTOWER-ORB-HIT-RULES-001",
+              "domain": "combat-mechanics",
+              "subject": "tower.attack.orbs.hitEffectsAndImmunities.mytower-report-2026-12-08",
+              "claim": "MyTower.app's owner-provided Tower Stats transcription states that Orb touch kills Basic, Fast, Tank and Ranged enemies; Bosses, Tanks during their Ultimate, and Ultimate Fast/Ranged instead lose a share of max health based on the Orbs Boss Hit lab. Protectors, shielded enemies, elites and fleet leaders are immune, while Orb Resistance changes the touch effect.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "USER-PROVIDED",
+              "applicableGameVersion": null,
+              "evidence": "Owner supplied the full Tower Stats article text in this conversation; the corresponding captured transcription is stored in TestAccount/MyTower.App/Help.md (blob c03b6d78cbed98ed3ae32d2251df5f12b333a242, TestAccount HEAD 4f08229deed3882218d1981836c2a77ab1504ab8). This is not an independent retrieval of the live page.",
+              "relatedClaims": [
+                "CLM-D04-OR-001",
+                "CLM-D04-OR-002",
+                "CLM-D04-OR-003"
+              ],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official and not independent proof of live-game behavior.",
+                "The article text was supplied by the repository owner; the live page was not independently retrieved in this review.",
+                "The 2026-12-08 date is the owner-submission date, not a page retrieval or publication date.",
+                "The article's applicable game version/build is not stated; do not infer version applicability.",
+                "Preserve each statement as a MyTower source report. SDK implementation/tests and existing source conflicts are kept separate; no live-game winner is selected.",
+                "Credit mytower.app with a visible linkback when its data is used; no blanket reuse license is inferred."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "MyTower.app — Tower Stats owner-provided Help transcription",
+              "sourceReference": "https://mytower.app/help/tower-stats",
+              "sourceVersion": "Owner-provided transcription submitted 2026-12-08; page version not stated",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "evidence": "Owner supplied the full Tower Stats article text in this conversation; the corresponding captured transcription is stored in TestAccount/MyTower.App/Help.md (blob c03b6d78cbed98ed3ae32d2251df5f12b333a242, TestAccount HEAD 4f08229deed3882218d1981836c2a77ab1504ab8). This is not an independent retrieval of the live page.",
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official and not independent proof of live-game behavior.",
+                "The article text was supplied by the repository owner; the live page was not independently retrieved in this review.",
+                "The 2026-12-08 date is the owner-submission date, not a page retrieval or publication date.",
+                "The article's applicable game version/build is not stated; do not infer version applicability.",
+                "Preserve each statement as a MyTower source report. SDK implementation/tests and existing source conflicts are kept separate; no live-game winner is selected.",
+                "Credit mytower.app with a visible linkback when its data is used; no blanket reuse license is inferred."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "SAME_SUBJECT_REVIEW — distinct from existing SDK dropped-mine helper and ILM/Space Displacer claims; retain this general Workshop Land Mine report separately.",
+            "canonical": {
+              "claimId": "CLM-D04-MYTOWER-LAND-MINE-MECHANICS-001",
+              "domain": "combat-mechanics",
+              "subject": "tower.attack.landMine.creationAndDamage.mytower-report-2026-12-08",
+              "claim": "MyTower.app's owner-provided Tower Stats transcription states that an enemy death rolls Land Mine Chance (0.6% per Workshop level plus Armor substat) to create a mine, with at most 50 active mines. Untouched mines explode after 25 seconds plus Land Mine Decay lab; blast radius is 0.9 × Land Mine Radius, and damage combines tower damage, Land Mine Damage percentage, average crit, Area of Effect card, target damage-taken multipliers and rend.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "USER-PROVIDED",
+              "applicableGameVersion": null,
+              "evidence": "Owner supplied the full Tower Stats article text in this conversation; the corresponding captured transcription is stored in TestAccount/MyTower.App/Help.md (blob c03b6d78cbed98ed3ae32d2251df5f12b333a242, TestAccount HEAD 4f08229deed3882218d1981836c2a77ab1504ab8). This is not an independent retrieval of the live page.",
+              "relatedClaims": [
+                "CLM-D04-LM-004"
+              ],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official and not independent proof of live-game behavior.",
+                "The article text was supplied by the repository owner; the live page was not independently retrieved in this review.",
+                "The 2026-12-08 date is the owner-submission date, not a page retrieval or publication date.",
+                "The article's applicable game version/build is not stated; do not infer version applicability.",
+                "Preserve each statement as a MyTower source report. SDK implementation/tests and existing source conflicts are kept separate; no live-game winner is selected.",
+                "Credit mytower.app with a visible linkback when its data is used; no blanket reuse license is inferred."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "MyTower.app — Tower Stats owner-provided Help transcription",
+              "sourceReference": "https://mytower.app/help/tower-stats",
+              "sourceVersion": "Owner-provided transcription submitted 2026-12-08; page version not stated",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "evidence": "Owner supplied the full Tower Stats article text in this conversation; the corresponding captured transcription is stored in TestAccount/MyTower.App/Help.md (blob c03b6d78cbed98ed3ae32d2251df5f12b333a242, TestAccount HEAD 4f08229deed3882218d1981836c2a77ab1504ab8). This is not an independent retrieval of the live page.",
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official and not independent proof of live-game behavior.",
+                "The article text was supplied by the repository owner; the live page was not independently retrieved in this review.",
+                "The 2026-12-08 date is the owner-submission date, not a page retrieval or publication date.",
+                "The article's applicable game version/build is not stated; do not infer version applicability.",
+                "Preserve each statement as a MyTower source report. SDK implementation/tests and existing source conflicts are kept separate; no live-game winner is selected.",
+                "Credit mytower.app with a visible linkback when its data is used; no blanket reuse license is inferred."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "SAME_SUBJECT_REVIEW — overlaps existing SDK claims that Thorns scales from enemy maximum health and has a Boss multiplier; this report adds attack-trigger conditions and Vampire drain qualification.",
+            "canonical": {
+              "claimId": "CLM-D04-MYTOWER-THORNS-TRIGGER-001",
+              "domain": "combat-mechanics",
+              "subject": "tower.defense.thorns.attackTriggerAndScaling.mytower-report-2026-12-08",
+              "claim": "MyTower.app's owner-provided Tower Stats transcription states that every enemy attack on the tower—including melee, ranged shots, Ray shots and Overcharge bolts—triggers Thorns against the attacker's maximum health even if the hit was blocked or missed. Vampire drain triggers Thorns only with Garlic Thorns lab, and Thorns ignores other damage multipliers.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "USER-PROVIDED",
+              "applicableGameVersion": null,
+              "evidence": "Owner supplied the full Tower Stats article text in this conversation; the corresponding captured transcription is stored in TestAccount/MyTower.App/Help.md (blob c03b6d78cbed98ed3ae32d2251df5f12b333a242, TestAccount HEAD 4f08229deed3882218d1981836c2a77ab1504ab8). This is not an independent retrieval of the live page.",
+              "relatedClaims": [
+                "CLM-D04-TH-003",
+                "CLM-D04-TH-004"
+              ],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official and not independent proof of live-game behavior.",
+                "The article text was supplied by the repository owner; the live page was not independently retrieved in this review.",
+                "The 2026-12-08 date is the owner-submission date, not a page retrieval or publication date.",
+                "The article's applicable game version/build is not stated; do not infer version applicability.",
+                "Preserve each statement as a MyTower source report. SDK implementation/tests and existing source conflicts are kept separate; no live-game winner is selected.",
+                "Credit mytower.app with a visible linkback when its data is used; no blanket reuse license is inferred."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "MyTower.app — Tower Stats owner-provided Help transcription",
+              "sourceReference": "https://mytower.app/help/tower-stats",
+              "sourceVersion": "Owner-provided transcription submitted 2026-12-08; page version not stated",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "evidence": "Owner supplied the full Tower Stats article text in this conversation; the corresponding captured transcription is stored in TestAccount/MyTower.App/Help.md (blob c03b6d78cbed98ed3ae32d2251df5f12b333a242, TestAccount HEAD 4f08229deed3882218d1981836c2a77ab1504ab8). This is not an independent retrieval of the live page.",
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official and not independent proof of live-game behavior.",
+                "The article text was supplied by the repository owner; the live page was not independently retrieved in this review.",
+                "The 2026-12-08 date is the owner-submission date, not a page retrieval or publication date.",
+                "The article's applicable game version/build is not stated; do not infer version applicability.",
+                "Preserve each statement as a MyTower source report. SDK implementation/tests and existing source conflicts are kept separate; no live-game winner is selected.",
+                "Credit mytower.app with a visible linkback when its data is used; no blanket reuse license is inferred."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "CONFLICT — third source occurrence for CNF-D04-TH-001; preserve the MyTower 70%-retained statement without resolving the SDK implementation/wiki-cited discrepancy.",
+            "canonical": {
+              "claimId": "CLM-D04-MYTOWER-THORNS-PROTECTOR-001",
+              "domain": "combat-mechanics",
+              "subject": "tower.defense.thorns.protectorMultiplier.mytower-report-2026-12-08",
+              "claim": "MyTower.app's owner-provided Tower Stats transcription states that Protectors and enemies inside a Protector shield take 70% of normal Thorns damage, with the retained share increased by the Protector Damage Reduction lab. This is a third source report for the open Protector Thorns disagreement: it aligns with the SDK implementation's 30% penalty / 0.70 multiplier but differs from the SDK knowledge graph's wiki-cited 60% penalty. No live-game winner is selected.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "CONFLICTING",
+              "applicableGameVersion": null,
+              "evidence": "Owner supplied the full Tower Stats article text in this conversation; the corresponding captured transcription is stored in TestAccount/MyTower.App/Help.md (blob c03b6d78cbed98ed3ae32d2251df5f12b333a242, TestAccount HEAD 4f08229deed3882218d1981836c2a77ab1504ab8). This is not an independent retrieval of the live page.",
+              "relatedClaims": [
+                "CLM-D04-TH-007",
+                "CLM-D04-TH-008"
+              ],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official and not independent proof of live-game behavior.",
+                "The article text was supplied by the repository owner; the live page was not independently retrieved in this review.",
+                "The 2026-12-08 date is the owner-submission date, not a page retrieval or publication date.",
+                "The article's applicable game version/build is not stated; do not infer version applicability.",
+                "Preserve each statement as a MyTower source report. SDK implementation/tests and existing source conflicts are kept separate; no live-game winner is selected.",
+                "Credit mytower.app with a visible linkback when its data is used; no blanket reuse license is inferred."
+              ],
+              "conflict": {
+                "conflictId": "CNF-D04-TH-001",
+                "relatedClaimIds": [
+                  "CLM-D04-TH-007",
+                  "CLM-D04-TH-008"
+                ],
+                "status": "OPEN",
+                "note": "OPEN. MyTower's owner-provided transcription reports 70% Thorns damage retained against Protectors/shielded enemies (30% penalty), aligning with the SDK implementation/test model and differing from the wiki-cited 60% penalty. The live-game value remains unresolved."
+              }
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "MyTower.app — Tower Stats owner-provided Help transcription",
+              "sourceReference": "https://mytower.app/help/tower-stats",
+              "sourceVersion": "Owner-provided transcription submitted 2026-12-08; page version not stated",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "evidence": "Owner supplied the full Tower Stats article text in this conversation; the corresponding captured transcription is stored in TestAccount/MyTower.App/Help.md (blob c03b6d78cbed98ed3ae32d2251df5f12b333a242, TestAccount HEAD 4f08229deed3882218d1981836c2a77ab1504ab8). This is not an independent retrieval of the live page.",
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official and not independent proof of live-game behavior.",
+                "The article text was supplied by the repository owner; the live page was not independently retrieved in this review.",
+                "The 2026-12-08 date is the owner-submission date, not a page retrieval or publication date.",
+                "The article's applicable game version/build is not stated; do not infer version applicability.",
+                "Preserve each statement as a MyTower source report. SDK implementation/tests and existing source conflicts are kept separate; no live-game winner is selected.",
+                "Credit mytower.app with a visible linkback when its data is used; no blanket reuse license is inferred."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "SAME_SUBJECT_REVIEW — expands existing SDK source statements that knockback weakens with enemy mass and is not damage.",
+            "canonical": {
+              "claimId": "CLM-D04-MYTOWER-KNOCKBACK-DISPLACEMENT-001",
+              "domain": "combat-mechanics",
+              "subject": "tower.attack.knockback.forceMassAndLockout.mytower-report-2026-12-08",
+              "claim": "MyTower.app's owner-provided Tower Stats transcription states that a successful projectile Knockback roll pushes an enemy by Knockback Force divided by its mass, and that an enemy cannot be knocked back again for 0.13 seconds of game time. The article lists target immunities and says Knockback Resistance weakens the push rather than pulling the enemy.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "USER-PROVIDED",
+              "applicableGameVersion": null,
+              "evidence": "Owner supplied the full Tower Stats article text in this conversation; the corresponding captured transcription is stored in TestAccount/MyTower.App/Help.md (blob c03b6d78cbed98ed3ae32d2251df5f12b333a242, TestAccount HEAD 4f08229deed3882218d1981836c2a77ab1504ab8). This is not an independent retrieval of the live page.",
+              "relatedClaims": [
+                "CLM-D04-SV-008",
+                "CLM-D04-SV-009"
+              ],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official and not independent proof of live-game behavior.",
+                "The article text was supplied by the repository owner; the live page was not independently retrieved in this review.",
+                "The 2026-12-08 date is the owner-submission date, not a page retrieval or publication date.",
+                "The article's applicable game version/build is not stated; do not infer version applicability.",
+                "Preserve each statement as a MyTower source report. SDK implementation/tests and existing source conflicts are kept separate; no live-game winner is selected.",
+                "Credit mytower.app with a visible linkback when its data is used; no blanket reuse license is inferred."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "MyTower.app — Tower Stats owner-provided Help transcription",
+              "sourceReference": "https://mytower.app/help/tower-stats",
+              "sourceVersion": "Owner-provided transcription submitted 2026-12-08; page version not stated",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "evidence": "Owner supplied the full Tower Stats article text in this conversation; the corresponding captured transcription is stored in TestAccount/MyTower.App/Help.md (blob c03b6d78cbed98ed3ae32d2251df5f12b333a242, TestAccount HEAD 4f08229deed3882218d1981836c2a77ab1504ab8). This is not an independent retrieval of the live page.",
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official and not independent proof of live-game behavior.",
+                "The article text was supplied by the repository owner; the live page was not independently retrieved in this review.",
+                "The 2026-12-08 date is the owner-submission date, not a page retrieval or publication date.",
+                "The article's applicable game version/build is not stated; do not infer version applicability.",
+                "Preserve each statement as a MyTower source report. SDK implementation/tests and existing source conflicts are kept separate; no live-game winner is selected.",
+                "Credit mytower.app with a visible linkback when its data is used; no blanket reuse license is inferred."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "SAME_SUBJECT_REVIEW — adds frequency values and the Anti-Cube Portal interaction to the existing Shockwave optimization-direction claim.",
+            "canonical": {
+              "claimId": "CLM-D04-MYTOWER-SHOCKWAVE-MECHANICS-001",
+              "domain": "combat-mechanics",
+              "subject": "tower.attack.shockwave.frequencyAndPortalEffect.mytower-report-2026-12-08",
+              "claim": "MyTower.app's owner-provided Tower Stats transcription states that Shockwave frequency starts at 20 seconds, falls by 0.15 seconds per Workshop level with Armor substat and Vault reductions, and has a 7-second floor. The ring pushes enemies but deals no damage itself; Anti-Cube Portal makes touched enemies take a rarity-scaled ×10/15/20/25 damage multiplier for 7 seconds.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "USER-PROVIDED",
+              "applicableGameVersion": null,
+              "evidence": "Owner supplied the full Tower Stats article text in this conversation; the corresponding captured transcription is stored in TestAccount/MyTower.App/Help.md (blob c03b6d78cbed98ed3ae32d2251df5f12b333a242, TestAccount HEAD 4f08229deed3882218d1981836c2a77ab1504ab8). This is not an independent retrieval of the live page.",
+              "relatedClaims": [
+                "CLM-D04-SW-001"
+              ],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official and not independent proof of live-game behavior.",
+                "The article text was supplied by the repository owner; the live page was not independently retrieved in this review.",
+                "The 2026-12-08 date is the owner-submission date, not a page retrieval or publication date.",
+                "The article's applicable game version/build is not stated; do not infer version applicability.",
+                "Preserve each statement as a MyTower source report. SDK implementation/tests and existing source conflicts are kept separate; no live-game winner is selected.",
+                "Credit mytower.app with a visible linkback when its data is used; no blanket reuse license is inferred."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "MyTower.app — Tower Stats owner-provided Help transcription",
+              "sourceReference": "https://mytower.app/help/tower-stats",
+              "sourceVersion": "Owner-provided transcription submitted 2026-12-08; page version not stated",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "evidence": "Owner supplied the full Tower Stats article text in this conversation; the corresponding captured transcription is stored in TestAccount/MyTower.App/Help.md (blob c03b6d78cbed98ed3ae32d2251df5f12b333a242, TestAccount HEAD 4f08229deed3882218d1981836c2a77ab1504ab8). This is not an independent retrieval of the live page.",
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official and not independent proof of live-game behavior.",
+                "The article text was supplied by the repository owner; the live page was not independently retrieved in this review.",
+                "The 2026-12-08 date is the owner-submission date, not a page retrieval or publication date.",
+                "The article's applicable game version/build is not stated; do not infer version applicability.",
+                "Preserve each statement as a MyTower source report. SDK implementation/tests and existing source conflicts are kept separate; no live-game winner is selected.",
+                "Credit mytower.app with a visible linkback when its data is used; no blanket reuse license is inferred."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "NEW_CANDIDATE — source-specific max-health composition and Death Wave stack increment are not present in the existing Domain 04 canonical claims; the UW cross-domain detail is retained with its source context.",
+            "canonical": {
+              "claimId": "CLM-D04-MYTOWER-HEALTH-STACKING-001",
+              "domain": "combat-mechanics",
+              "subject": "tower.defense.maxHealthProductAndDeathWaveStack.mytower-report-2026-12-08",
+              "claim": "MyTower.app's owner-provided Tower Stats transcription lists max Health as a product of Workshop, card, lab, mastery, relics, Armor module, enhancement, Vault, Defense Dissonance bonus, Death Wave multiplier and perks. It reports that each eligible Death Wave kill adds 0.0005 to a per-run health multiplier starting at ×1, up to the Death Wave Health lab cap; when max health changes, current health retains the same fraction.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "USER-PROVIDED",
+              "applicableGameVersion": null,
+              "evidence": "Owner supplied the full Tower Stats article text in this conversation; the corresponding captured transcription is stored in TestAccount/MyTower.App/Help.md (blob c03b6d78cbed98ed3ae32d2251df5f12b333a242, TestAccount HEAD 4f08229deed3882218d1981836c2a77ab1504ab8). This is not an independent retrieval of the live page.",
+              "relatedClaims": [],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official and not independent proof of live-game behavior.",
+                "The article text was supplied by the repository owner; the live page was not independently retrieved in this review.",
+                "The 2026-12-08 date is the owner-submission date, not a page retrieval or publication date.",
+                "The article's applicable game version/build is not stated; do not infer version applicability.",
+                "Preserve each statement as a MyTower source report. SDK implementation/tests and existing source conflicts are kept separate; no live-game winner is selected.",
+                "Credit mytower.app with a visible linkback when its data is used; no blanket reuse license is inferred."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "MyTower.app — Tower Stats owner-provided Help transcription",
+              "sourceReference": "https://mytower.app/help/tower-stats",
+              "sourceVersion": "Owner-provided transcription submitted 2026-12-08; page version not stated",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "evidence": "Owner supplied the full Tower Stats article text in this conversation; the corresponding captured transcription is stored in TestAccount/MyTower.App/Help.md (blob c03b6d78cbed98ed3ae32d2251df5f12b333a242, TestAccount HEAD 4f08229deed3882218d1981836c2a77ab1504ab8). This is not an independent retrieval of the live page.",
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official and not independent proof of live-game behavior.",
+                "The article text was supplied by the repository owner; the live page was not independently retrieved in this review.",
+                "The 2026-12-08 date is the owner-submission date, not a page retrieval or publication date.",
+                "The article's applicable game version/build is not stated; do not infer version applicability.",
+                "Preserve each statement as a MyTower source report. SDK implementation/tests and existing source conflicts are kept separate; no live-game winner is selected.",
+                "Credit mytower.app with a visible linkback when its data is used; no blanket reuse license is inferred."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "SAME_SUBJECT_REVIEW — expands existing SDK source claims that Health Regen applies per second and does not exceed max health with additional source-specific composition and exceptions.",
+            "canonical": {
+              "claimId": "CLM-D04-MYTOWER-HEALTH-REGEN-MECHANICS-001",
+              "domain": "combat-mechanics",
+              "subject": "tower.defense.healthRegen.compositionAndSuppression.mytower-report-2026-12-08",
+              "claim": "MyTower.app's owner-provided Tower Stats transcription lists Health Regen as a product of Workshop, card, lab, mastery, Armor substat, enhancement, Vault, relics and perks. It reports continuous healing each second of game time, stopping while a Vampire drains the tower; Wormhole Redirector can heal part of the recovery-package band and Angel Wings temporarily raises tower and wall regen after Second Wind.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "USER-PROVIDED",
+              "applicableGameVersion": null,
+              "evidence": "Owner supplied the full Tower Stats article text in this conversation; the corresponding captured transcription is stored in TestAccount/MyTower.App/Help.md (blob c03b6d78cbed98ed3ae32d2251df5f12b333a242, TestAccount HEAD 4f08229deed3882218d1981836c2a77ab1504ab8). This is not an independent retrieval of the live page.",
+              "relatedClaims": [
+                "CLM-D04-SV-010",
+                "CLM-D04-SV-011"
+              ],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official and not independent proof of live-game behavior.",
+                "The article text was supplied by the repository owner; the live page was not independently retrieved in this review.",
+                "The 2026-12-08 date is the owner-submission date, not a page retrieval or publication date.",
+                "The article's applicable game version/build is not stated; do not infer version applicability.",
+                "Preserve each statement as a MyTower source report. SDK implementation/tests and existing source conflicts are kept separate; no live-game winner is selected.",
+                "Credit mytower.app with a visible linkback when its data is used; no blanket reuse license is inferred."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "MyTower.app — Tower Stats owner-provided Help transcription",
+              "sourceReference": "https://mytower.app/help/tower-stats",
+              "sourceVersion": "Owner-provided transcription submitted 2026-12-08; page version not stated",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "evidence": "Owner supplied the full Tower Stats article text in this conversation; the corresponding captured transcription is stored in TestAccount/MyTower.App/Help.md (blob c03b6d78cbed98ed3ae32d2251df5f12b333a242, TestAccount HEAD 4f08229deed3882218d1981836c2a77ab1504ab8). This is not an independent retrieval of the live page.",
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official and not independent proof of live-game behavior.",
+                "The article text was supplied by the repository owner; the live page was not independently retrieved in this review.",
+                "The 2026-12-08 date is the owner-submission date, not a page retrieval or publication date.",
+                "The article's applicable game version/build is not stated; do not infer version applicability.",
+                "Preserve each statement as a MyTower source report. SDK implementation/tests and existing source conflicts are kept separate; no live-game winner is selected.",
+                "Credit mytower.app with a visible linkback when its data is used; no blanket reuse license is inferred."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "CONFLICT — additional MyTower source position for CNF-D04-DR-001; preserve the full source-specific sequence without selecting a universal order.",
+            "canonical": {
+              "claimId": "CLM-D04-MYTOWER-DAMAGE-TAKEN-ORDER-001",
+              "domain": "combat-mechanics",
+              "subject": "tower.defense.damageTaken.order.mytower-report-2026-12-08",
+              "claim": "MyTower.app's owner-provided Tower Stats transcription gives a ten-step damage-taken sequence: enemy damage and melee ramp; per-enemy Negative Mass Projector and Chain Thunder cuts; The Dome block; Second Wind/Demon Mode prevention; Defense % and attacker-state reductions; Defense Absolute subtraction; dodge/miss rolls; Energy Shield; wall or tower/life-saving resolution; then Thorns. This is a MyTower source report and is an additional position in open CNF-D04-DR-001; its placement of percentage reductions before Defense Absolute aligns with some existing sources and differs from others. No winner is selected.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "CONFLICTING",
+              "applicableGameVersion": null,
+              "evidence": "Owner supplied the full Tower Stats article text in this conversation; the corresponding captured transcription is stored in TestAccount/MyTower.App/Help.md (blob c03b6d78cbed98ed3ae32d2251df5f12b333a242, TestAccount HEAD 4f08229deed3882218d1981836c2a77ab1504ab8). This is not an independent retrieval of the live page.",
+              "relatedClaims": [
+                "CLM-D04-DR-001",
+                "CLM-D04-DR-003",
+                "CLM-D04-DR-004",
+                "CLM-D04-DR-005"
+              ],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official and not independent proof of live-game behavior.",
+                "The article text was supplied by the repository owner; the live page was not independently retrieved in this review.",
+                "The 2026-12-08 date is the owner-submission date, not a page retrieval or publication date.",
+                "The article's applicable game version/build is not stated; do not infer version applicability.",
+                "Preserve each statement as a MyTower source report. SDK implementation/tests and existing source conflicts are kept separate; no live-game winner is selected.",
+                "Credit mytower.app with a visible linkback when its data is used; no blanket reuse license is inferred."
+              ],
+              "conflict": {
+                "conflictId": "CNF-D04-DR-001",
+                "relatedClaimIds": [
+                  "CLM-D04-DR-001",
+                  "CLM-D04-DR-003",
+                  "CLM-D04-DR-004",
+                  "CLM-D04-DR-005"
+                ],
+                "status": "OPEN",
+                "note": "OPEN. MyTower's ten-step damage-taken sequence places Defense % and attacker-state reductions before Defense Absolute. This adds a source report to the existing SDK/Fandom/Reddit disagreement; no live-game winner is selected."
+              }
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "MyTower.app — Tower Stats owner-provided Help transcription",
+              "sourceReference": "https://mytower.app/help/tower-stats",
+              "sourceVersion": "Owner-provided transcription submitted 2026-12-08; page version not stated",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "evidence": "Owner supplied the full Tower Stats article text in this conversation; the corresponding captured transcription is stored in TestAccount/MyTower.App/Help.md (blob c03b6d78cbed98ed3ae32d2251df5f12b333a242, TestAccount HEAD 4f08229deed3882218d1981836c2a77ab1504ab8). This is not an independent retrieval of the live page.",
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official and not independent proof of live-game behavior.",
+                "The article text was supplied by the repository owner; the live page was not independently retrieved in this review.",
+                "The 2026-12-08 date is the owner-submission date, not a page retrieval or publication date.",
+                "The article's applicable game version/build is not stated; do not infer version applicability.",
+                "Preserve each statement as a MyTower source report. SDK implementation/tests and existing source conflicts are kept separate; no live-game winner is selected.",
+                "Credit mytower.app with a visible linkback when its data is used; no blanket reuse license is inferred."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "SAME_SUBJECT_REVIEW — expands the existing SDK claim that Defense Absolute applies per hit; the source's placement in the overall mitigation order remains part of CNF-D04-DR-001 and is not resolved here.",
+            "canonical": {
+              "claimId": "CLM-D04-MYTOWER-DEFENSE-ABSOLUTE-COMPOSITION-001",
+              "domain": "combat-mechanics",
+              "subject": "tower.defense.defenseAbsolute.productComposition.mytower-report-2026-12-08",
+              "claim": "MyTower.app's owner-provided Tower Stats transcription gives Defense Absolute as a product of the Workshop row, Defense Absolute lab, Defense Absolute+ enhancement, Fortress card, (1 + Armor substat percentage), Vault, relics and the Defense Absolute perk. It describes the result as a flat amount subtracted from each hit and notes that percentage reductions increase the effective raw-damage value of the flat subtraction.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "USER-PROVIDED",
+              "applicableGameVersion": null,
+              "evidence": "Owner supplied the full Tower Stats article text in this conversation; the corresponding captured transcription is stored in TestAccount/MyTower.App/Help.md (blob c03b6d78cbed98ed3ae32d2251df5f12b333a242, TestAccount HEAD 4f08229deed3882218d1981836c2a77ab1504ab8). This is not an independent retrieval of the live page.",
+              "relatedClaims": [
+                "CLM-D04-DR-010"
+              ],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official and not independent proof of live-game behavior.",
+                "The article text was supplied by the repository owner; the live page was not independently retrieved in this review.",
+                "The 2026-12-08 date is the owner-submission date, not a page retrieval or publication date.",
+                "The article's applicable game version/build is not stated; do not infer version applicability.",
+                "Preserve each statement as a MyTower source report. SDK implementation/tests and existing source conflicts are kept separate; no live-game winner is selected.",
+                "Credit mytower.app with a visible linkback when its data is used; no blanket reuse license is inferred."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "MyTower.app — Tower Stats owner-provided Help transcription",
+              "sourceReference": "https://mytower.app/help/tower-stats",
+              "sourceVersion": "Owner-provided transcription submitted 2026-12-08; page version not stated",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "evidence": "Owner supplied the full Tower Stats article text in this conversation; the corresponding captured transcription is stored in TestAccount/MyTower.App/Help.md (blob c03b6d78cbed98ed3ae32d2251df5f12b333a242, TestAccount HEAD 4f08229deed3882218d1981836c2a77ab1504ab8). This is not an independent retrieval of the live page.",
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official and not independent proof of live-game behavior.",
+                "The article text was supplied by the repository owner; the live page was not independently retrieved in this review.",
+                "The 2026-12-08 date is the owner-submission date, not a page retrieval or publication date.",
+                "The article's applicable game version/build is not stated; do not infer version applicability.",
+                "Preserve each statement as a MyTower source report. SDK implementation/tests and existing source conflicts are kept separate; no live-game winner is selected.",
+                "Credit mytower.app with a visible linkback when its data is used; no blanket reuse license is inferred."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "SAME_SUBJECT_REVIEW — expands the existing SDK statement that Wall rebuild improves downward with source-specific health, regen and timing details.",
+            "canonical": {
+              "claimId": "CLM-D04-MYTOWER-WALL-MECHANICS-001",
+              "domain": "combat-mechanics",
+              "subject": "tower.defense.wall.healthRegenAndRebuild.mytower-report-2026-12-08",
+              "claim": "MyTower.app's owner-provided Tower Stats transcription states that Wall maximum health is a percentage of tower max health derived from the Wall Health row, lab and Armor substat, then modified by enhancement, Vault and Sharp Fortitude. Wall regen uses tower Health Regen × Wall Regen lab percentage × Sharp Fortitude. Rebuild time starts at 1,200 seconds minus 2 seconds per Wall Rebuild level, is modified by listed lab/substat/relic/Vault/mastery sources, and has a 150-second floor; regrowth takes 1.25 seconds.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "USER-PROVIDED",
+              "applicableGameVersion": null,
+              "evidence": "Owner supplied the full Tower Stats article text in this conversation; the corresponding captured transcription is stored in TestAccount/MyTower.App/Help.md (blob c03b6d78cbed98ed3ae32d2251df5f12b333a242, TestAccount HEAD 4f08229deed3882218d1981836c2a77ab1504ab8). This is not an independent retrieval of the live page.",
+              "relatedClaims": [
+                "CLM-D04-WL-001"
+              ],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official and not independent proof of live-game behavior.",
+                "The article text was supplied by the repository owner; the live page was not independently retrieved in this review.",
+                "The 2026-12-08 date is the owner-submission date, not a page retrieval or publication date.",
+                "The article's applicable game version/build is not stated; do not infer version applicability.",
+                "Preserve each statement as a MyTower source report. SDK implementation/tests and existing source conflicts are kept separate; no live-game winner is selected.",
+                "Credit mytower.app with a visible linkback when its data is used; no blanket reuse license is inferred."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "MyTower.app — Tower Stats owner-provided Help transcription",
+              "sourceReference": "https://mytower.app/help/tower-stats",
+              "sourceVersion": "Owner-provided transcription submitted 2026-12-08; page version not stated",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "evidence": "Owner supplied the full Tower Stats article text in this conversation; the corresponding captured transcription is stored in TestAccount/MyTower.App/Help.md (blob c03b6d78cbed98ed3ae32d2251df5f12b333a242, TestAccount HEAD 4f08229deed3882218d1981836c2a77ab1504ab8). This is not an independent retrieval of the live page.",
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official and not independent proof of live-game behavior.",
+                "The article text was supplied by the repository owner; the live page was not independently retrieved in this review.",
+                "The 2026-12-08 date is the owner-submission date, not a page retrieval or publication date.",
+                "The article's applicable game version/build is not stated; do not infer version applicability.",
+                "Preserve each statement as a MyTower source report. SDK implementation/tests and existing source conflicts are kept separate; no live-game winner is selected.",
+                "Credit mytower.app with a visible linkback when its data is used; no blanket reuse license is inferred."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "SAME_SUBJECT_REVIEW — expands existing SDK source claims that Lifesteal scales with damage dealt and is independent of maximum health.",
+            "canonical": {
+              "claimId": "CLM-D04-MYTOWER-LIFESTEAL-APPLICATION-001",
+              "domain": "combat-mechanics",
+              "subject": "tower.defense.lifesteal.actualDamageAndFrameApplication.mytower-report-2026-12-08",
+              "claim": "MyTower.app's owner-provided Tower Stats transcription states that Lifesteal heals a share of actual damage dealt by bullets, bounces and Light Speed shots, including crits, excluding overkill. Healing is added once per frame, cannot exceed max health and does not occur while a Vampire drains the tower; the article also gives a source-specific formula involving Workshop, the Lifesteal/Knockback Force perk, a trade-off perk multiplier and Armor substat.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "USER-PROVIDED",
+              "applicableGameVersion": null,
+              "evidence": "Owner supplied the full Tower Stats article text in this conversation; the corresponding captured transcription is stored in TestAccount/MyTower.App/Help.md (blob c03b6d78cbed98ed3ae32d2251df5f12b333a242, TestAccount HEAD 4f08229deed3882218d1981836c2a77ab1504ab8). This is not an independent retrieval of the live page.",
+              "relatedClaims": [
+                "CLM-D04-SV-012",
+                "CLM-D04-SV-013"
+              ],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official and not independent proof of live-game behavior.",
+                "The article text was supplied by the repository owner; the live page was not independently retrieved in this review.",
+                "The 2026-12-08 date is the owner-submission date, not a page retrieval or publication date.",
+                "The article's applicable game version/build is not stated; do not infer version applicability.",
+                "Preserve each statement as a MyTower source report. SDK implementation/tests and existing source conflicts are kept separate; no live-game winner is selected.",
+                "Credit mytower.app with a visible linkback when its data is used; no blanket reuse license is inferred."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "MyTower.app — Tower Stats owner-provided Help transcription",
+              "sourceReference": "https://mytower.app/help/tower-stats",
+              "sourceVersion": "Owner-provided transcription submitted 2026-12-08; page version not stated",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "evidence": "Owner supplied the full Tower Stats article text in this conversation; the corresponding captured transcription is stored in TestAccount/MyTower.App/Help.md (blob c03b6d78cbed98ed3ae32d2251df5f12b333a242, TestAccount HEAD 4f08229deed3882218d1981836c2a77ab1504ab8). This is not an independent retrieval of the live page.",
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official and not independent proof of live-game behavior.",
+                "The article text was supplied by the repository owner; the live page was not independently retrieved in this review.",
+                "The 2026-12-08 date is the owner-submission date, not a page retrieval or publication date.",
+                "The article's applicable game version/build is not stated; do not infer version applicability.",
+                "Preserve each statement as a MyTower source report. SDK implementation/tests and existing source conflicts are kept separate; no live-game winner is selected.",
+                "Credit mytower.app with a visible linkback when its data is used; no blanket reuse license is inferred."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "SAME_SUBJECT_REVIEW — expands existing SDK recovery-package claims about a maximum-health multiple and the ability to exceed max health; MyTower's formulas remain source-scoped.",
+            "canonical": {
+              "claimId": "CLM-D04-MYTOWER-RECOVERY-PACKAGE-MECHANICS-001",
+              "domain": "combat-mechanics",
+              "subject": "tower.defense.recoveryPackage.chanceAmountAndCap.mytower-report-2026-12-08",
+              "claim": "MyTower.app's owner-provided Tower Stats transcription states that Recovery Package chance combines Workshop, card, lab and Generator substat, capped at 100%; Package After Boss can grant a package after a failed roll following a Boss wave. Recovery Amount and Max Recovery use separate Workshop/lab/substat and enhancement/Vault/relic formulas; Max Recovery starts at ×1.5 and creates a health band above normal max health.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "USER-PROVIDED",
+              "applicableGameVersion": null,
+              "evidence": "Owner supplied the full Tower Stats article text in this conversation; the corresponding captured transcription is stored in TestAccount/MyTower.App/Help.md (blob c03b6d78cbed98ed3ae32d2251df5f12b333a242, TestAccount HEAD 4f08229deed3882218d1981836c2a77ab1504ab8). This is not an independent retrieval of the live page.",
+              "relatedClaims": [
+                "CLM-D04-SV-006",
+                "CLM-D04-SV-007"
+              ],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official and not independent proof of live-game behavior.",
+                "The article text was supplied by the repository owner; the live page was not independently retrieved in this review.",
+                "The 2026-12-08 date is the owner-submission date, not a page retrieval or publication date.",
+                "The article's applicable game version/build is not stated; do not infer version applicability.",
+                "Preserve each statement as a MyTower source report. SDK implementation/tests and existing source conflicts are kept separate; no live-game winner is selected.",
+                "Credit mytower.app with a visible linkback when its data is used; no blanket reuse license is inferred."
+              ]
+            }
+          }
+        },
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "COMMUNITY",
+              "sourceName": "MyTower.app — Tower Stats owner-provided Help transcription",
+              "sourceReference": "https://mytower.app/help/tower-stats",
+              "sourceVersion": "Owner-provided transcription submitted 2026-12-08; page version not stated",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-08",
+              "evidence": "Owner supplied the full Tower Stats article text in this conversation; the corresponding captured transcription is stored in TestAccount/MyTower.App/Help.md (blob c03b6d78cbed98ed3ae32d2251df5f12b333a242, TestAccount HEAD 4f08229deed3882218d1981836c2a77ab1504ab8). This is not an independent retrieval of the live page.",
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official and not independent proof of live-game behavior.",
+                "The article text was supplied by the repository owner; the live page was not independently retrieved in this review.",
+                "The 2026-12-08 date is the owner-submission date, not a page retrieval or publication date.",
+                "The article's applicable game version/build is not stated; do not infer version applicability.",
+                "Preserve each statement as a MyTower source report. SDK implementation/tests and existing source conflicts are kept separate; no live-game winner is selected.",
+                "Credit mytower.app with a visible linkback when its data is used; no blanket reuse license is inferred."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-08",
+            "note": "NEW_CANDIDATE — these two survival summary metrics and their source-described path interpretations are not represented by the current Domain 04 canonical claims.",
+            "canonical": {
+              "claimId": "CLM-D04-MYTOWER-EHP-EREC-DEFINITIONS-001",
+              "domain": "combat-mechanics",
+              "subject": "tower.defense.ehpAndErec.pathMetrics.mytower-report-2026-12-08",
+              "claim": "MyTower.app's owner-provided Tower Stats transcription distinguishes eHP (effective health), a health/package/wall pool adjusted by applicable damage reductions, from eRec (effective recovery), the healing rate supplied by packages, tower regen or wall regen. The article describes path calculations that can use enemy stats to find the one-hit survival or recovery break point and includes The Dome/Galaxy Compressor timing effects in its model.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "USER-PROVIDED",
+              "applicableGameVersion": null,
+              "evidence": "Owner supplied the full Tower Stats article text in this conversation; the corresponding captured transcription is stored in TestAccount/MyTower.App/Help.md (blob c03b6d78cbed98ed3ae32d2251df5f12b333a242, TestAccount HEAD 4f08229deed3882218d1981836c2a77ab1504ab8). This is not an independent retrieval of the live page.",
+              "relatedClaims": [],
+              "relationships": [],
+              "limitations": [
+                "MyTower.app is an independent fan-made reference, not developer-official and not independent proof of live-game behavior.",
+                "The article text was supplied by the repository owner; the live page was not independently retrieved in this review.",
+                "The 2026-12-08 date is the owner-submission date, not a page retrieval or publication date.",
+                "The article's applicable game version/build is not stated; do not infer version applicability.",
+                "Preserve each statement as a MyTower source report. SDK implementation/tests and existing source conflicts are kept separate; no live-game winner is selected.",
+                "Credit mytower.app with a visible linkback when its data is used; no blanket reuse license is inferred."
+              ]
+            }
+          }
+        }
+      ]
     }
   ],
-  "authorizationRevision": 13,
-  "activePublishBatchKey": "d03-official-and-mytower-condition-interactions"
+  "authorizationRevision": 14,
+  "activePublishBatchKey": "d04-mytower-tower-stats"
 }
