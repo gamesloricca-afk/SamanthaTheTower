@@ -85,3 +85,42 @@ The repository-level GKB Origin and GRE Structural Inventory workflows were also
 | New persisted claims in this batch | 0 | 3 |
 
 **D11 ingestion pass is closed.** Next roadmap domain: D12 — Guardians.
+
+
+## Reopening and final completion addendum — 2026-12-08
+
+The 2026-12-02 closure above is retained as a historical checkpoint. Domain 11 was reopened after later TestAccount MyTower captures were added; this addendum records the completed re-review and current canonical state.
+
+### Source snapshots rechecked
+
+- Canonical repository: `gamesloricca-afk/SamanthaTheTower`, branch `GKB`, pre-documentation HEAD `07503a537a5232dbf658f2c90a20cd70f764fef9`.
+- Source repository: same repository, branch `TestAccount`, HEAD `45c4992d5e696796e239b744304cb8472d8afba2`.
+- `main` HEAD `eecda8f5d782496286fc04be671e586ca962ff0f`; not modified.
+- TheTowerSDK: `thetowersdk@0.14.1`, pinned commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`.
+- MyTower `MyTower.App/Bots.md`: blob `2b78f3cedb18283c89d6e89d6798d4524a393c69`; `MyTower.App/Help.md`: blob `89e951460ffbaa628633924de0a33d5799bb735d`.
+- GRE `GRE/2/11_bots.json`: blob `f6b8107c565bc05a883a99649713929cc6b07a1e`.
+- SDK `src/data/bots/data.ts`: blob `e7942dd2d98ad18820330caef8f8dff36742422e`; `facts/v29.0.0/bots.json`: blob `81b1449e6204cc85f2c87ae129a36f62ae03568a`; `facts/v29.0.0/bot-formulas.json`: blob `cfa9a48c2fbf8cd9ba4812c8005ce748b3cec5e3`.
+
+### Final SDK catalog batch
+
+- Reviewed batch: the seven explicit decisions in `GKB/staging/sdk-review-batches/current/decisions.json`, domain `bots`, reviewed 2026-12-08. Source assertion IDs: `sdk-graph-node-000199-assertion-002`, `000200-002`, `000201-001`, `000204-002`, `000203-001`, `000206-001`, and `000207-001`.
+- Workflow run `48115107957`: SUCCESS. Pinned SDK version check, assertion staging, reviewed-claim normalizer, controlled preview, canonical publisher, complete GKB validation, commit, and persisted-ID verification all succeeded.
+- Publisher report `GKB/reports/sdk-controlled-publish-report.json`, blob `7b0f78f3daf5d434c88f8f8b4102aeadddeb8954`: `created=3`, `skipped=4`, `rejected=0`, `exactSemanticDuplicatesRejected=0`. The four existing IDs 032–035 were skipped without overwrite. New persisted IDs: `CLM-D11-SDK-036`, `CLM-D11-SDK-037`, and `CLM-D11-SDK-038`.
+- All seven approved IDs 032–038 were verified as present on GKB. Publication commit: `29f4c279435972e166d7a1c2e11802d266e38038`.
+- `npm run validate:gkb`: **49 passed, 0 failed**. Its canonical integrity audit self-test passed; repository audit status was `PASSED_WITH_WARNINGS`, sourceCount 5,466, 12,896 findings (0 errors, 7,689 warnings, 5,207 info). Warnings are retained, not treated as resolved.
+- Post-publication GKB PR Regression run `48115500085`: SUCCESS; Origin and SDK Compatibility run `48115499490`: SUCCESS; GRE Structural Metadata Inventory run `48115500098`: SUCCESS.
+
+### Reconciliation and canonical result
+
+- The SDK catalog batch added three source-scoped claims. Counts immediately before/after this batch: 5,463 → **5,466** total canonical claims; 43 → **46** Bots claims. No existing claim ID or file was overwritten.
+- Current Bots composition: 4 GRE metadata claims, 38 SDK claims, 3 MyTower claims, and 1 Tower Hub claim. The three MyTower records are the Golden Bot Standard table, Thunder Bot Standard table, and Echoing Shot interactions in the Help article. The Tower Hub Thunder Bot table remains a separate source claim.
+- `CLM-D11-SDK-035` remains `CONFLICTING` under `CNF-D11-THUNDER-MAX-LEVEL-SDK-INTERNAL-001`: SDK graph aggregate maxUpgradeLevel=30 versus pinned catalog/fixture highest per-stat cap=20. The conflict references were corrected to exclude self-references.
+- `CLM-D11-SDK-038` remains `CONFLICTING` under `CNF-D11-BOTBOT-SDK-TOWERHUB-TRACK-CAPS-001`: pinned SDK stat rows versus the older dedicated Tower Hub Bot Bot page's contradictory narrative. The conflict references were corrected to exclude self-references.
+- MyTower numeric capture remains Standard tables 2/5 (Golden and Thunder) and Plus tables 0/5. Flame, Amplify and Bot Bot MyTower detail tables were not captured; direct page-reader access errors do not prove route absence. MyTower's Estimated coverage formula remains undisclosed and is not equated with the SDK spatial model.
+- GRE metadata v39 remains evidence of declaration structure only, not runtime Bot behavior or a game release. SDK graph readAgainstVersion v28.3.0 and fixtures v29.0.0 remain separate provenance contexts. No live-game verification was inferred.
+
+### Closure
+
+**Domain 11 — Bots: CLOSED for the inspected source snapshots, with documented open conflicts and source-coverage gaps.** All eligible claims from the inspected MyTower, GRE, Tower Hub, and pinned SDK sources have been reconciled; the three eligible SDK catalog claims were published and persisted; validators passed with the warnings stated above. No claim is promoted to `VERIFIED` solely from SDK or community documentation.
+
+Next roadmap domain: **Domain 12 — Guardians**.
