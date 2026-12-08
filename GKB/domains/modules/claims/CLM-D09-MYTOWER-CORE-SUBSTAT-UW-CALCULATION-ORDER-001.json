@@ -1,0 +1,112 @@
+{
+  "claimId": "CLM-D09-MYTOWER-CORE-SUBSTAT-UW-CALCULATION-ORDER-001",
+  "domain": "modules",
+  "subject": "module.substats.core.ultimateWeaponCalculationOrder",
+  "claim": "MyTower Help places Core module substats after the relevant lab and selected early multipliers in its Ultimate Weapon stat calculation order. For Golden Tower Bonus, the Core additive substat is applied before the Golden Tower Bonus Vault multiplier; for Ultimate Weapon damage stats, a Core factor participates in the damage formula.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-12-08",
+  "provenance": [
+    {
+      "sourceType": "COMMUNITY",
+      "sourceName": "MyTower.app Modules, Tools, and Paths documentation",
+      "sourceReference": "https://mytower.app/help/ultimate-weapons",
+      "sourceVersion": "MyTower Help — Ultimate Weapons indexed page inspected 2026-12-05; game version unknown",
+      "sdkPackage": null,
+      "sdkVersion": null,
+      "publicationDate": null,
+      "retrievedAt": "2026-12-08",
+      "evidence": "MyTower.App/Modules.md lines 34–42 and MyTower.App/UltimateWeapons.md stat-assembly section. The source describes Core substats as additive inputs and gives Golden Tower Bonus and Death Wave Cooldown examples.",
+      "limitations": [
+        "MyTower.app is an independent community reference, not developer-official and not independent proof of live-game behavior.",
+        "The source is an indexed Help transcription recorded in MyTower.App/Modules.md after inspection on 2026-12-05; applicable game release version is not stated.",
+        "No standalone module item-detail page or complete module catalogue was recovered in this inspection.",
+        "The claim preserves only the behavior and limits explicitly stated by MyTower Help; missing probability, rarity scaling, timing, caps, or trigger details are not inferred.",
+        "The pinned SDK is supporting software evidence only; differing source descriptions remain separate and unresolved.",
+        "The claim remains EXTERNAL-UNVERIFIED pending version-matched in-game evidence.",
+        "The source does not establish all Core substat names, caps, efficiencies, or rarity scaling."
+      ]
+    }
+  ],
+  "relatedClaims": [
+    "CLM-D09-SDK-169",
+    "CLM-D09-SDK-170",
+    "CLM-D09-SDK-083",
+    "CLM-D09-SDK-087"
+  ],
+  "relationships": [],
+  "limitations": [
+    "Created from an explicitly reviewed external source evidence envelope.",
+    "Verification is scoped to the source and applicable version recorded here; later versions are not inferred.",
+    "MyTower.app is an independent community reference, not developer-official and not independent proof of live-game behavior.",
+    "The source is an indexed Help transcription recorded in MyTower.App/Modules.md after inspection on 2026-12-05; applicable game release version is not stated.",
+    "No standalone module item-detail page or complete module catalogue was recovered in this inspection.",
+    "The claim preserves only the behavior and limits explicitly stated by MyTower Help; missing probability, rarity scaling, timing, caps, or trigger details are not inferred.",
+    "The pinned SDK is supporting software evidence only; differing source descriptions remain separate and unresolved.",
+    "The claim remains EXTERNAL-UNVERIFIED pending version-matched in-game evidence.",
+    "The source does not establish all Core substat names, caps, efficiencies, or rarity scaling."
+  ],
+  "sourceRecord": {
+    "sourceEvidenceEnvelope": {
+      "formatVersion": 1,
+      "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+      "source": {
+        "sourceType": "COMMUNITY",
+        "sourceId": "mytower-app",
+        "sourceName": "MyTower.app Modules, Tools, and Paths documentation",
+        "sourceReference": "https://mytower.app/help/ultimate-weapons",
+        "sourceVersion": "MyTower Help — Ultimate Weapons indexed page inspected 2026-12-05; game version unknown",
+        "publicationDate": null,
+        "retrievedAt": "2026-12-08",
+        "evidence": "MyTower.App/Modules.md lines 34–42 and MyTower.App/UltimateWeapons.md stat-assembly section. The source describes Core substats as additive inputs and gives Golden Tower Bonus and Death Wave Cooldown examples.",
+        "limitations": [
+          "MyTower.app is an independent community reference, not developer-official and not independent proof of live-game behavior.",
+          "The source is an indexed Help transcription recorded in MyTower.App/Modules.md after inspection on 2026-12-05; applicable game release version is not stated.",
+          "No standalone module item-detail page or complete module catalogue was recovered in this inspection.",
+          "The claim preserves only the behavior and limits explicitly stated by MyTower Help; missing probability, rarity scaling, timing, caps, or trigger details are not inferred.",
+          "The pinned SDK is supporting software evidence only; differing source descriptions remain separate and unresolved.",
+          "The claim remains EXTERNAL-UNVERIFIED pending version-matched in-game evidence.",
+          "The source does not establish all Core substat names, caps, efficiencies, or rarity scaling."
+        ],
+        "repository": "gamesloricca-afk/SamanthaTheTower",
+        "branch": "TestAccount",
+        "commit": "ff783d9bdddfc98c0760ad68c7951e8fe75e9a7c",
+        "sourceFile": "MyTower.App/Modules.md",
+        "sourceBlobSha": "360ff12906ee6606b04ff718165e67a6cf03f27c"
+      }
+    },
+    "reviewDecision": {
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-08",
+      "note": "SAME_SUBJECT_REVIEW — preserve this MyTower order-of-operations statement as a third-party Help model; it is not a complete Core substat catalogue or independent game-code proof.",
+      "canonical": {
+        "claimId": "CLM-D09-MYTOWER-CORE-SUBSTAT-UW-CALCULATION-ORDER-001",
+        "domain": "modules",
+        "subject": "module.substats.core.ultimateWeaponCalculationOrder",
+        "claim": "MyTower Help places Core module substats after the relevant lab and selected early multipliers in its Ultimate Weapon stat calculation order. For Golden Tower Bonus, the Core additive substat is applied before the Golden Tower Bonus Vault multiplier; for Ultimate Weapon damage stats, a Core factor participates in the damage formula.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "MyTower.App/Modules.md lines 34–42 and MyTower.App/UltimateWeapons.md stat-assembly section. The source describes Core substats as additive inputs and gives Golden Tower Bonus and Death Wave Cooldown examples.",
+        "relatedClaims": [
+          "CLM-D09-SDK-169",
+          "CLM-D09-SDK-170",
+          "CLM-D09-SDK-083",
+          "CLM-D09-SDK-087"
+        ],
+        "relationships": [],
+        "limitations": [
+          "MyTower.app is an independent community reference, not developer-official and not independent proof of live-game behavior.",
+          "The source is an indexed Help transcription recorded in MyTower.App/Modules.md after inspection on 2026-12-05; applicable game release version is not stated.",
+          "No standalone module item-detail page or complete module catalogue was recovered in this inspection.",
+          "The claim preserves only the behavior and limits explicitly stated by MyTower Help; missing probability, rarity scaling, timing, caps, or trigger details are not inferred.",
+          "The pinned SDK is supporting software evidence only; differing source descriptions remain separate and unresolved.",
+          "The claim remains EXTERNAL-UNVERIFIED pending version-matched in-game evidence.",
+          "The source does not establish all Core substat names, caps, efficiencies, or rarity scaling."
+        ]
+      }
+    }
+  }
+}

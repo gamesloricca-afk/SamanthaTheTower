@@ -1,0 +1,108 @@
+{
+  "claimId": "CLM-D09-MYTOWER-PULSAR-HARVESTER-LAB-EHP-LEVELDOWNS-001",
+  "domain": "modules",
+  "subject": "module.interaction.pulsarHarvester.labDamagePath",
+  "claim": "MyTower's Lab Damage Path applies configured Pulsar Harvester level-downs to every enemy in the selected scenario when Use enemy stats is enabled. When Use enemy stats is disabled, those level-downs do not affect damage evaluation because the comparison is not evaluated against enemy health.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "applicableGameVersion": null,
+  "lastReviewedAt": "2026-12-08",
+  "provenance": [
+    {
+      "sourceType": "COMMUNITY",
+      "sourceName": "MyTower.app Modules, Tools, and Paths documentation",
+      "sourceReference": "https://mytower.app/",
+      "sourceVersion": "MyTower Lab Damage Path indexed documentation rechecked 2026-12-07; exact route not established; game version unknown",
+      "sdkPackage": null,
+      "sdkVersion": null,
+      "publicationDate": null,
+      "retrievedAt": "2026-12-08",
+      "evidence": "MyTower.App/Paths.md lines 54 and 274–280. The source distinguishes Use enemy stats enabled/disabled and explicitly describes Pulsar Harvester level-down application.",
+      "limitations": [
+        "MyTower.app is an independent community reference, not developer-official and not independent proof of live-game behavior.",
+        "The source is an indexed Help transcription recorded in MyTower.App/Modules.md after inspection on 2026-12-05; applicable game release version is not stated.",
+        "No standalone module item-detail page or complete module catalogue was recovered in this inspection.",
+        "The claim preserves only the behavior and limits explicitly stated by MyTower Help; missing probability, rarity scaling, timing, caps, or trigger details are not inferred.",
+        "The pinned SDK is supporting software evidence only; differing source descriptions remain separate and unresolved.",
+        "The claim remains EXTERNAL-UNVERIFIED pending version-matched in-game evidence."
+      ]
+    }
+  ],
+  "relatedClaims": [
+    "CLM-D09-SDK-059",
+    "CLM-D09-SDK-060",
+    "CLM-D09-SDK-061",
+    "CLM-D09-SDK-062"
+  ],
+  "relationships": [],
+  "limitations": [
+    "Created from an explicitly reviewed external source evidence envelope.",
+    "Verification is scoped to the source and applicable version recorded here; later versions are not inferred.",
+    "MyTower.app is an independent community reference, not developer-official and not independent proof of live-game behavior.",
+    "The source is an indexed Help transcription recorded in MyTower.App/Modules.md after inspection on 2026-12-05; applicable game release version is not stated.",
+    "No standalone module item-detail page or complete module catalogue was recovered in this inspection.",
+    "The claim preserves only the behavior and limits explicitly stated by MyTower Help; missing probability, rarity scaling, timing, caps, or trigger details are not inferred.",
+    "The pinned SDK is supporting software evidence only; differing source descriptions remain separate and unresolved.",
+    "The claim remains EXTERNAL-UNVERIFIED pending version-matched in-game evidence."
+  ],
+  "sourceRecord": {
+    "sourceEvidenceEnvelope": {
+      "formatVersion": 1,
+      "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+      "source": {
+        "sourceType": "COMMUNITY",
+        "sourceId": "mytower-app",
+        "sourceName": "MyTower.app Modules, Tools, and Paths documentation",
+        "sourceReference": "https://mytower.app/",
+        "sourceVersion": "MyTower Lab Damage Path indexed documentation rechecked 2026-12-07; exact route not established; game version unknown",
+        "publicationDate": null,
+        "retrievedAt": "2026-12-08",
+        "evidence": "MyTower.App/Paths.md lines 54 and 274–280. The source distinguishes Use enemy stats enabled/disabled and explicitly describes Pulsar Harvester level-down application.",
+        "limitations": [
+          "MyTower.app is an independent community reference, not developer-official and not independent proof of live-game behavior.",
+          "The source is an indexed Help transcription recorded in MyTower.App/Modules.md after inspection on 2026-12-05; applicable game release version is not stated.",
+          "No standalone module item-detail page or complete module catalogue was recovered in this inspection.",
+          "The claim preserves only the behavior and limits explicitly stated by MyTower Help; missing probability, rarity scaling, timing, caps, or trigger details are not inferred.",
+          "The pinned SDK is supporting software evidence only; differing source descriptions remain separate and unresolved.",
+          "The claim remains EXTERNAL-UNVERIFIED pending version-matched in-game evidence."
+        ],
+        "repository": "gamesloricca-afk/SamanthaTheTower",
+        "branch": "TestAccount",
+        "commit": "ff783d9bdddfc98c0760ad68c7951e8fe75e9a7c",
+        "sourceFile": "MyTower.App/Paths.md",
+        "sourceBlobSha": "8199ef87817f6cce1b04895b2b74c17775fad21d"
+      }
+    },
+    "reviewDecision": {
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-08",
+      "note": "SAME_SUBJECT_REVIEW — this is a selected-scenario planner behavior, not a universal proc rate or a general enemy-level rule.",
+      "canonical": {
+        "claimId": "CLM-D09-MYTOWER-PULSAR-HARVESTER-LAB-EHP-LEVELDOWNS-001",
+        "domain": "modules",
+        "subject": "module.interaction.pulsarHarvester.labDamagePath",
+        "claim": "MyTower's Lab Damage Path applies configured Pulsar Harvester level-downs to every enemy in the selected scenario when Use enemy stats is enabled. When Use enemy stats is disabled, those level-downs do not affect damage evaluation because the comparison is not evaluated against enemy health.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "EXTERNAL-UNVERIFIED",
+        "applicableGameVersion": null,
+        "evidence": "MyTower.App/Paths.md lines 54 and 274–280. The source distinguishes Use enemy stats enabled/disabled and explicitly describes Pulsar Harvester level-down application.",
+        "relatedClaims": [
+          "CLM-D09-SDK-059",
+          "CLM-D09-SDK-060",
+          "CLM-D09-SDK-061",
+          "CLM-D09-SDK-062"
+        ],
+        "relationships": [],
+        "limitations": [
+          "MyTower.app is an independent community reference, not developer-official and not independent proof of live-game behavior.",
+          "The source is an indexed Help transcription recorded in MyTower.App/Modules.md after inspection on 2026-12-05; applicable game release version is not stated.",
+          "No standalone module item-detail page or complete module catalogue was recovered in this inspection.",
+          "The claim preserves only the behavior and limits explicitly stated by MyTower Help; missing probability, rarity scaling, timing, caps, or trigger details are not inferred.",
+          "The pinned SDK is supporting software evidence only; differing source descriptions remain separate and unresolved.",
+          "The claim remains EXTERNAL-UNVERIFIED pending version-matched in-game evidence."
+        ]
+      }
+    }
+  }
+}
