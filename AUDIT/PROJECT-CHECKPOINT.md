@@ -1573,3 +1573,19 @@ GKB advanced after code validation from `57a701bf033b2415392667cbcad79c7e48f5ffd
 - SDE c5f8686c05602ab1df5dfd20847b4fc8085cef0a: **62/62 PASS**, run 48133243973.
 - SDE cross-branch test verifies ten-run SJI CPH → GKB Lab price ratio → alternative suggestion. Unverified GKB costs remain hypotheses and are not treated as verified/affordable.
 - This closes module-level CI for the simplified Lab heuristic only. Live export, production integration, and Samantha operational acceptance remain OPEN; status remains NOT OPERATIONAL.
+
+
+## Checkpoint — 2026-12-09 — GKB-D01 Legacy Claim Audit Ledger
+
+**Checkpoint status:** COMPLETED WITH OPEN OWNER DISPOSITIONS.
+
+- GKB branch HEAD: `49a46eaef3c927fd2b8c6d2a266de1c75bb7a71b`.
+- Population: 2,340 canonical claims, IDs 0001–2340.
+- Manual Milestones semantic review: 382 reviewed; 0 pending.
+- Final ledger classifications: 1,915 STRUCTURAL_REVIEWED; 419 STRUCTURAL_AND_SOURCE_REVALIDATED; 2 SOURCE_SCOPE_REVIEW_REQUIRED; 4 SOURCE_RECORD_MISSING.
+- Verification status: all 2,340 remain EXTERNAL-UNVERIFIED. No game-truth verification is claimed or required for this task's closure.
+- Owner-directed corrections: 0062/0914/0915 Coin Bonus; 0216 Cells Card; 0230 Tower Hub source and 0231 Fandom source retained separately for Flame Bot Cooldown Lab at T5 W60; 0970 v26.0 profile guild detail.
+- Remaining non-blocking Owner dispositions: 0026/0061 scope distinction; 0367–0370 absent sourceRecord envelopes; Cash Bonus source discrepancy (Tower Hub 600/7x vs secondary 400/5x).
+- Existing GKB claim/report artifacts were updated; no new branch/folder was created.
+
+**Project boundary remains unchanged:** GKB-D01 is closed, while the wider Samantha end-to-end acceptance remains OPEN and Samantha remains NOT OPERATIONAL.
