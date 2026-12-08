@@ -134,3 +134,97 @@ No canonical GKB claims or source artifacts have been changed.
 ## 10. Change log
 
 - 2026-12-08 — Initial progress register created in the existing `GKB/reports/` directory after explicit owner authorization. No other repository paths changed.
+
+
+## 11. Interim cross-source findings — 2026-12-08
+
+This section records findings from the first semantic pass. It is not the final discrepancy register.
+
+### 11.1 Current claim-source composition
+
+A filename-prefix inventory of the current canonical tree gives the following useful source-group signals:
+
+| Domain | Current claim files | Explicit MyTower-prefixed claim files | Other notable groups |
+|---|---:|---:|---|
+| D01 | 2,362 | 0 | 2 GRE, 20 SDK, 2,340 legacy `GKB-GAME-FUNDAMENTALS` |
+| D02 | 1,408 | 1 | 101 SDK, 7 Fleet, 6 GRE Enemy, 1 official, 1 Tower Hub, 2 Tower Hub Escort, 1 Reddit, 1 Fandom, 1 MyTower Elite, 1 other legacy Fleet |
+| D03 | 43 | 5 | 31 SDK, 3 general D03, 4 official-source claims |
+| D04 | 99 | 27 | 10 SDK-CM, 10 Damage Reduction, 16 Attack, 13 Survival, 9 Thorns, plus other mechanics groups |
+| D05 | 148 | 23 | 121 UW/SDK claims and 4 GRE claims |
+| D06 | 28 | 16 | 7 SDK and 5 GRE claims |
+
+The MyTower-prefix counts are filename-group counts only. They do not include every claim that may cite MyTower as a secondary/corroborating source, and they do not measure evidentiary strength.
+
+### 11.2 D01 — Game Fundamentals
+
+- GRE's 53 records are a mixed structural view: `StatType`, `ActiveStatsTracker`, `FTUEManager`, `GameClock`, `GameInitializer`, `GameplayUI`, and a large shared `Main` type, plus generated helpers.
+- The current canonical D01 inventory still contains 2,340 legacy `GKB-GAME-FUNDAMENTALS` files. The existing D01 checkpoint explicitly says those 2,340 records were counted, not individually reopened in that checkpoint.
+- The currently visible GRE and SDK additions (2 GRE + 20 SDK) therefore do not, by themselves, establish that the large legacy population has been semantically deduplicated or fully re-provenanced.
+- MyTower's current Source Notes include Data, Help, Profile, and general references, but the reviewed folder does not expose a single dedicated D01 fundamentals catalogue. This is a source coverage/organization gap, not proof that all D01 subjects are absent from MyTower.
+
+**Interim disposition:** D01's ingestion pass is documented as closed with evidence gaps; a complete semantic/provenance audit of the 2,340 legacy records remains unproven by the reviewed checkpoint.
+
+### 11.3 D02 — Enemies
+
+- GRE's 31 type records include `Enemy` (215 fields, 117 methods, 16 properties), `EnemyType`, `FleetType`, `DamageSource`, `EnemyProjectile`, and MiniBoss-related declarations.
+- MyTower has comparatively direct gameplay explanations across `Enemies.md`, `Enemies and Waves.md`, and `Enemies-Mechanics.md`: per-enemy effects, Ultimate-condition exceptions, stats/multipliers, waves, spawn rules, and mechanics interactions.
+- The current D02 claim population is 1,408, while the 2026-12-02 final closure report records 1,401 at its inspected snapshot. The additional seven-file delta is consistent with the later Fleet group visible in the current tree; this requires matching each new claim to its publication report/commit before calling the delta fully reconciled.
+- Existing D02 reports preserve Fleet spawn-cap and Thorns-related disagreements. The official v28.3 Fleet Thorns patch-note context is not automatically a direct resistance percentage and must not be converted into one without an explicit supported formula.
+
+**Interim disposition:** strong cross-source topical coverage; Fleet population and Thorns interpretations remain conflict-sensitive. GRE declarations are not behavioral proof.
+
+### 11.4 D03 — Battle Conditions
+
+- GRE's 48 records span condition/Heat/Overheat structures, Dissonance, battle history, tournament lifecycle/data, and UI. The GRE domain is broader than a simple condition catalogue.
+- MyTower provides explanatory condition mechanics in `Files/Battle-Conditions.md` and selected numeric/indexed references in `Data.md`; the captured Tournament Heat claim itself records internal inconsistencies (14-row summary versus 17-row expanded list; Enemy Speed Heat 1,000 values L95/190% versus L99/198%).
+- Five MyTower-prefixed D03 claims are present. Their status remains source-scoped; the recorded internal disagreements must remain explicit.
+- The current 43-file count exceeds the 34-file count in the 2026-12-01 final closure report. The current tree shows additional official and MyTower source groups. Their publication and review lineage needs confirmation against the corresponding reports and claim envelopes.
+
+**Interim disposition:** gameplay explanation is useful, but the complete numeric condition matrix is not captured. Official release-note claims, SDK statements, and MyTower indexed values need distinct version/scope treatment.
+
+### 11.5 D04 — Combat Mechanics
+
+- GRE's 79 records include overlapping shared types such as `Enemy`, `Main`, `UpgradeType`, `DamageReductionResult`, `LandMine`, `Projectile`, and `Shockwave`. GRE D04 overlaps structurally with D01, D02, D05, and D06; domain assignment must follow the claim predicate rather than the class name alone.
+- MyTower's `Tower-Stats.md`, `Cards.md`, `Bots.md`, and `Enemies-Mechanics.md` provide broader player-facing explanations. The Enemies mechanics document contains 30 interactions across Tower, Cards, UW, Bots, and Guardian, with Guardian explicitly treated as a separate interaction group.
+- Twenty-seven MyTower-prefixed D04 claim files are present. At least one current claim (`CLM-D04-MYTOWER-DAMAGE-PRODUCT-001`) is explicitly `USER-PROVIDED`, based on text supplied by the repository owner and not an independent live-page retrieval. It must not be described as independently retrieved MyTower evidence.
+- Existing D04 closure material retains Damage Reduction and Protector Thorns conflicts. MyTower material can add a source position but does not resolve those conflicts by itself.
+
+**Interim disposition:** rich cross-category coverage; formula/order claims need exact predicate, unit, and source-boundary checks. Separate owner-provided transcription from independently indexed captures.
+
+### 11.6 D05 — Ultimate Weapons
+
+- GRE's 70 records cover UW identities/controllers/effects, stat getters, selection/UI structures, and generic/shared types. It does not by itself establish all weapon behavior.
+- MyTower's `UltimateWeapons.md` currently documents the positional nine-UW unlock cost table and selected Chrono Field and Poison Swamp upgrade examples. Its own coverage note says it is not a complete nine-UW and UW+ table extraction.
+- `Help.md` includes a deeper indexed explanation of UW calculation order, switching, perks, and mechanics. The source remains an independent fan-made reference with unknown page publication/game version unless explicitly scoped.
+- Twenty-three MyTower-prefixed D05 claims are present, including behavior topics such as Chain Lightning targeting, Black Hole capture, Death Wave overlap, Golden Combo eligibility, cooldown timer, and UW stat assembly.
+- Current canonical count is 148 versus 125 in the 2026-11-30 completion report. The 23-file delta corresponds exactly to the 23 MyTower-prefixed D05 claim files in the current tree; the individual source/review lineage still needs to be checked against publisher reports and claim envelopes.
+- Prior D05 report retains UW+ maximum-tier/row-count and Golden Combo table/helper conflicts.
+
+**Interim disposition:** broad behavior coverage but incomplete numeric upgrade-table coverage. Do not label UW numeric tables complete from the current MyTower snapshot.
+
+### 11.7 D06 — Workshop
+
+- GRE's 35 records include `UpgradeType`, `UpgradeMultiplier`, `Main`, `PlayerData`, and `WorkshopPanelTabs`; there is no dedicated named `Workshop` class in the inspected inventory. Workshop declarations sit mainly in shared types.
+- MyTower `Workshop.md` cross-references all 48 base Workshop upgrades and 18 Enhancements against SDK and Tower Hub references. Its 2026-12-07 direct-route audit records 62 inaccessible routes, four shell-only pages, and zero readable numeric tables; historical indexed captures remain partial.
+- Sixteen MyTower-prefixed D06 claims are present. Example `CLM-D06-MYTOWER-ATTACK-SPEED-OPENING-001` deliberately preserves only an indexed early-row capture, not a complete current level-by-level table. The claim is `EXTERNAL-UNVERIFIED`.
+- Current canonical count is 28 versus 12 in the 2026-11-30 Domain 06 report. The 16-file delta matches the current MyTower-prefixed D06 file group; publication lineage still needs matching to the exact reviewed envelopes/reports.
+- The existing D06 report correctly distinguishes base Workshop from Workshop Enhancements (Domain 07) and does not claim runtime verification.
+
+**Interim disposition:** catalog crosswalk is broad, but direct MyTower numeric extraction is materially incomplete. Preserve indexed captures as partial source evidence; do not infer missing levels, costs, or formulas.
+
+### 11.8 Cross-domain observations
+
+1. GRE domain files are not disjoint partitions of code. Shared `Main`, `Enemy`, `DamageReductionResult`, and data/helper types appear across domain exports. A class-level count cannot be used as a count of unique game systems.
+2. MyTower coverage is asymmetric: strong explanatory references for Enemies and Combat Mechanics; useful but incomplete Battle Conditions and UW tables; Workshop route inventory with no readable current numeric tables in the latest direct pass; no dedicated D01 fundamentals reference document found in the inspected folder.
+3. The current six-domain claim counts have moved since their older closure reports. The delta must be reconciled to claim provenance and publisher reports, not treated as proof of a new semantic audit.
+4. All static GRE metadata claims must retain metadata-only scope. SDK claims remain source-scoped. MyTower claims remain independent fan-made source statements unless another evidence source independently corroborates them.
+5. A successful structural integrity audit is not a semantic agreement audit and does not prove current live-game correctness.
+
+## 12. Updated progress log
+
+| Date | Status | Update |
+|---|---|---|
+| 2026-12-08 | STARTED | Owner authorization received; branch snapshots and current claim counts captured. |
+| 2026-12-08 | BASELINE COMPLETE | Six GRE exports/inventories and prior GKB domain reports located. |
+| 2026-12-08 | FIRST CROSS-SOURCE PASS | Current source-group composition and initial D01–D06 mapping recorded; stale report-count deltas and key evidence boundaries identified. |
+| 2026-12-08 | IN PROGRESS | Claim-level provenance and publisher-lineage checks, conflict register review, and final per-domain dispositions remain underway. |
