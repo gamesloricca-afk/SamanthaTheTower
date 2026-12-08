@@ -254,3 +254,64 @@ The comparison also confirms that the six-domain claim directories were append-o
 - The sampled MyTower claim `CLM-D06-MYTOWER-ATTACK-SPEED-OPENING-001` is `EXTERNAL-UNVERIFIED`; it records only an indexed early-row capture and explicitly excludes inference of missing levels/costs.
 - The sampled D04 claim `CLM-D04-MYTOWER-DAMAGE-PRODUCT-001` is `USER-PROVIDED`, because the corresponding Tower Stats text was supplied by the repository owner. Its claim must not be represented as independently retrieved MyTower content.
 - The current MyTower Workshop report states that the 48/48 base Workshop and 18/18 Enhancement routes have a reference-side catalogue crosswalk, but the latest direct 66-route retrieval produced 62 inaccessible results, four shell-only pages, and zero readable numeric tables. This is a catalogue crosswalk, not a complete numeric-table extraction.
+
+
+## 15. Prior integrity-report review
+
+The existing `gre-domain-01` through `gre-domain-06` integrity report files were re-opened. They must not be treated as six directly comparable domain-level verdicts without confirming their input scopes:
+
+| Report | Recorded sourceCount | Parser result | Recorded status / summary |
+|---|---:|---|---|
+| D01 | 3,724 | Valid JSON | PASSED_WITH_WARNINGS; 9,269 findings, 0 errors |
+| D02 | 26 | Valid JSON | PASSED_WITH_WARNINGS; 62 findings, 0 errors |
+| D03 | 3,843 | Valid JSON | PASSED_WITH_WARNINGS; 9,528 findings, 0 errors |
+| D04 | 23 | Valid JSON | PASSED_WITH_WARNINGS; 53 findings, 0 errors |
+| D05 | 4,059 | Invalid as stored | PASSED_WITH_WARNINGS when trailing literal `\\n` is removed; 10,014 findings, 0 errors |
+| D06 | 4,064 | Invalid as stored | PASSED_WITH_WARNINGS when trailing literal `\\n` is removed; 10,029 findings, 0 errors |
+
+### Integrity-report observations
+
+1. The `sourceCount` values are inconsistent in scale: D01/D03/D05/D06 look like historical repository-wide claim snapshots, while D02/D04 show much smaller counts. The filenames alone do not establish that every report audits only its named domain. Their scope metadata/input manifests must be checked before comparing totals.
+2. The D05 and D06 files end with the literal two-character sequence `\\n` after the closing JSON object. Standard JSON parsing fails on the committed files as stored. Removing that trailing sequence in memory allows parsing, but no repair was made.
+3. The D05 and D06 parsed summaries both show zero reported errors but substantial warnings: D05 has 6,213 warnings and D06 has 6,223 warnings. The reports list provenance, version-context, duplicate-subject, reference-resolution, and conflict-group findings. Zero errors in the report's own checks does not erase these warnings.
+4. D05/D06 both carry 22 conflict-group consistency warnings in the global snapshot, including the known Golden Combo conflict linkage. These require review against the actual canonical claims/conflict registry, not a blanket dismissal as harmless.
+5. The D04 integrity report is a small-scope audit with 23 sources and 53 findings; it is not evidence that all 99 current D04 canonical claims were freshly audited by that report.
+6. No integrity report was regenerated in this work item. Existing files are treated as historical evidence artifacts only.
+
+**Action boundary:** malformed integrity reports, warning cleanup, and audit regeneration are recorded as follow-up recommendations. They are not repaired by this reconciliation because the current authorization is to add/update this report, not to alter prior report artifacts or validation outputs.
+
+## 16. Reconciliation assessment at this checkpoint
+
+| Domain | Coverage assessment | Main remaining reconciliation risk |
+|---|---|---|
+| D01 | Partial cross-source coverage | 2,340 legacy records were not individually reopened in the reviewed checkpoint; MyTower has no dedicated D01 catalogue in the inspected source-notes folder |
+| D02 | Strong topical coverage | Need preserve source distinctions around Fleet cap/Thorns and verify claim-to-source lineage; GRE is metadata-only |
+| D03 | Partial-to-strong explanatory coverage | MyTower indexed table has internal discrepancies and incomplete numeric cells; GRE also includes tournament/history structures outside condition mechanics |
+| D04 | Strong explanatory coverage | 27 MyTower source claims add substantial coverage, but source provenance differs (indexed capture vs owner-provided transcription); formulas/order and Thorns/DR conflicts remain |
+| D05 | Strong behavior coverage, incomplete numeric coverage | MyTower upgrade table extraction is incomplete; UW+ tier/row-count and Golden Combo disagreements remain |
+| D06 | Broad catalogue crosswalk, weak direct numeric capture | 48 base + 18 Enhancement routes cross-referenced, but latest direct retrieval yielded no readable numeric tables; do not infer missing values |
+
+This is an evidence-coverage assessment, not a declaration that the domains are fully verified or that their existing closure states should be revoked.
+
+## 17. Remaining work before final closure
+
+- [ ] Verify each current D02–D06 newly added claim's `sourceRecord.reviewDecision`, source evidence envelope, and related conflict links against the exact publication report. The commit comparison proves the file delta, not the semantic quality of every new claim.
+- [ ] Review the D01 legacy population strategy: determine whether a representative sample or full individual provenance pass is required; do not label 2,340 records individually audited without evidence.
+- [ ] Check all D02 conflict references and the official Fleet source context without converting the official remaining-health statement into an unsupported resistance percentage.
+- [ ] Review D03's four new official claims and five MyTower claims for game-version scope and consistency with the earlier closure.
+- [ ] Inspect D04's 27 MyTower claims for exact source class (indexed capture, owner-provided text, or other) and verify no source-origin/status promotion occurred.
+- [ ] Review all 23 D05 MyTower claims against the actual MyTower Help/Data snapshots and preserve incomplete numeric-table scope.
+- [ ] Review all 16 D06 MyTower claims against the 2026-12-07 direct-route audit; separate historical indexed data from inaccessible/current routes.
+- [ ] Confirm whether D05/D06 integrity JSON trailing characters and conflict-link warnings have already been addressed by a later report; otherwise submit a separate written repair request.
+- [ ] Finish a final claim-level discrepancy register with explicit disposition: MATCHED, PARTIAL, SOURCE-CONFLICT, SCOPE-MISMATCH, STALE-SNAPSHOT, or NOT-ESTABLISHED.
+
+## 18. Updated progress log
+
+| Date | Status | Update |
+|---|---|---|
+| 2026-12-08 | STARTED | Owner authorization received; branch snapshots and current claim counts captured. |
+| 2026-12-08 | BASELINE COMPLETE | Six GRE exports/inventories and prior GKB domain reports located. |
+| 2026-12-08 | FIRST CROSS-SOURCE PASS | Source-group composition and initial D01–D06 mapping recorded. |
+| 2026-12-08 | DELTA VERIFIED | Commit comparison confirms all D02–D06 post-closure claim additions; no claim files in D01–D06 were modified/removed in the compared interval. |
+| 2026-12-08 | INTEGRITY ARTIFACT REVIEW | Existing integrity reports inspected; D05/D06 contain trailing literal `\\n` and fail strict JSON parsing as stored. |
+| 2026-12-08 | IN PROGRESS | Claim-level lineage, conflict links, and final discrepancy dispositions remain open. |
