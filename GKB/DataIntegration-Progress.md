@@ -1093,3 +1093,31 @@ These workflows validate the documentation/intake commit and current pipeline ch
 - Fetched `TheTowerSDK/NOTICE` at the mandated SDK commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`; blob SHA `bbf3f72a96f98f37b586bae96a51b806d372beb0`.
 - The NOTICE names Tower Idle Toolkit, author `skye`, and ISC terms; it reproduces the ISC license text and maps specific toolkit source files to derived SDK mechanics/formatting files. This confirms code provenance and the stated code license for the derivative attribution.
 - This does not change the source-scope decision: Tower Idle Toolkit remains a supplementary, unregistered source candidate rather than a fifth primary integration input. No toolkit claims or account-export values were imported.
+
+
+## Supplementary source governance — Tower Idle Toolkit — 2026-12-09
+
+**Decision: register as a supplementary provenance source, not as a fifth primary integration input.** This is a source-identity/governance record only. It does not authorize an adapter, import, new claim batch, source ranking, or automatic verification.
+
+### Evidence and scope
+- Inspected Tower Idle Toolkit repository `tower-idle-toolkit/tower-idle-toolkit` at branch `develop`, exact commit `fc58d3e493487d7396f199577d2a942bc9c5fd6a` (committed 2023-11-17). Package manifest: `tower-idle-toolkit@0.21.21-1`, author `skye`, declared license `ISC`; README describes constants and utility functions and says package versioning tracks game version plus an iteration digit.
+- Inspected the pinned TheTowerSDK NOTICE at SDK `0.14.1`, commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`, blob `bbf3f72a96f98f37b586bae96a51b806d372beb0`. It explicitly attributes selected derived SDK code to toolkit files: `statFormula.ts` → wave-base empirical scaling/regression-profile mechanics; `damageFormula.ts` → mechanics/damage.ts; `plusFormulas.ts` → mechanics/bonuses.ts; `formatTime.ts` → formatting/duration.ts. The NOTICE reproduces ISC terms.
+- The SDK NOTICE separately attributes portions of SDK data tables to the Effective Paths community spreadsheet and lab extraction work to Orphis. Therefore, toolkit is not asserted to be the origin of all SDK data or game data.
+- No separate LICENSE file was present in the inspected toolkit repository snapshot. The ISC declaration and reproduced terms support attribution/licensing of toolkit-derived code only; they do not establish licensing rights for third-party game data.
+- The package's `test` script is a placeholder that exits with “no test specified”. No upstream test-suite success or independent live-game validation is claimed.
+- Decision rationale: the upstream relationship is explicit in the pinned SDK NOTICE, and the repository/package identity and code license are independently visible. Registry inclusion is appropriate to preserve attribution/provenance while keeping its evidentiary role narrow.
+
+### Canonical source-registry change
+- Added source identity `tower-idle-toolkit` to the existing `GKB/sources/source-registry.json`; no schema, adapter, workflow, folder, or new file was created.
+- Record classification: `OTHER`; platform GitHub repository / npm package; canonical reference points to the upstream repository; aliases include the package name and pinned package version.
+- License note is scoped to toolkit code; attribution names author `skye` and requires exact repository commit/package version and SDK NOTICE mappings to be retained.
+- Explicit record limitations: supplementary code-provenance source only; not official, not a fifth primary input, no current live-game validation, no inference of ownership over third-party game data, and no claims imported or linked yet.
+- Registry before/after: 10 → 11 source identities. Existing aliases were checked; no cross-source alias collision found. Registry schema shape and required fields were checked against `GKB/schema/source-registry.schema.json`; CI validation remains pending at the time of this note.
+- Registry update commit: `2cf0d59aa66ca3b6274bd68452d11d5d5c26ae2a`; registry blob: `a44b5dbf8237b56010f6a2facdb18e6adbbcef22`.
+
+### Claims and pipeline accounting
+- Canonical claim inventory remains **5,535**; no domain claim files were created, modified, or deleted.
+- EXTRACTED for source identity: 1 repository identity / 1 pinned SDK NOTICE attribution set. STAGED claims: 0. REVIEWED claims: 0. VALIDATED claims: 0. PUBLISHED claims: 0. PERSISTED claims: 0.
+- No claim-level reconciliation classifications are asserted because no atomic toolkit claims were submitted to the existing duplicate guard or review pipeline.
+- Branches rechecked before this progress update: GKB `2cf0d59aa66ca3b6274bd68452d11d5d5c26ae2a`; TestAccount `45c4992d5e696796e239b744304cb8472d8afba2`; main `eecda8f5d782496286fc04be671e586ca962ff0f` (not modified).
+- Next step: wait for the source-registry CI and source-provenance audit outcome. If they pass, a later separately reviewed historical formula batch may be evaluated against Domain 17 and existing canonical claims; do not infer current-game validity from the 2023 toolkit snapshot.
