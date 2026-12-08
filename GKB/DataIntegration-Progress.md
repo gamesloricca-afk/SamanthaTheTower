@@ -1,17 +1,17 @@
 # Data Integration Progress
 
 ## Current state
-- Status: **IN PROGRESS — Domains 01–05 revalidated and closed for their inspected snapshots with documented evidence gaps; Domain 06 is next.**
+- Status: **IN PROGRESS — Domains 01–05 revalidated and closed for their inspected snapshots with documented evidence gaps; Domain 06 Workshop remains the first incomplete domain. A targeted Domain 13 Perks evidence-maintenance batch was published without closing Domain 13 or changing the domain sequence.**
 - Last checked: 2026-12-08
 - Canonical target: `GKB` branch only
 - Completed domains: **5/20**
 - Current domain: **Workshop (Domain 06)**
-- Current publishing batch: none active; last completed batch `d05-mytower-ultimate-weapons-help` (23/100 claims)
-- Twenty-three new Domain 05 canonical claims were published and re-fetched from `GKB`; no existing canonical claim file was overwritten or deleted.
+- Current publishing batch: none active; most recent targeted maintenance batch `d13-player-observation-pwr-stacking-2026-12-08` (1/100 claim; out-of-order maintenance only, not a Domain 13 closure).
+- Twenty-three new Domain 05 canonical claims remain persisted. The targeted Perks update below added one separate USER-PROVIDED claim; no existing canonical claim file was overwritten or deleted.
 
 ## Current repository and source heads
 - Repository: `gamesloricca-afk/SamanthaTheTower`
-- `GKB` HEAD immediately before this progress update: `c3e8d751dae69d8b7e5334cf912d7d6174d5a7d9` (includes all 23 persisted Domain 05 MyTower Help claims).
+- `GKB` HEAD at the start of the targeted Perks maintenance: `9b6edda7d30a69e34808bfa0550bad98ecd5bd9b`. Workflow extension commit: `e239ef75a75f920b5e3679e80d738596f861a48b`; reviewed-source preview commit: `9a43a0953af3514590c6a2857ab12317aeded1b2`; publication-authorization commit: `15f2f25f9729b03701d6363780b9921c9e242719`; canonical claim publication commit: `881f7a573a5e3389b246a2370d0cdb97cb2389f9`. Active batch selection was then cleared; `GKB` HEAD immediately before this progress update: `93b7a1abb94de9bad451000b85f07425bbd1dc79`.
 - `TestAccount` HEAD: `ff783d9bdddfc98c0760ad68c7951e8fe75e9a7c`
 - `TestAccount` advanced from `ec648d4ebbb9f24de01d656df867b4360f0736ff` during this review; the intervening commit changed only `SJI-staging/UO-11-UAP-GOLDEN-OUTPUT-001/`. No GRE, MyTower.App, or SDK snapshot paths in scope changed.
 - TestAccount advanced again from `b80c577620d9ebb587811cecc3c30ec7154a7a20` to `320e79b93b95f12c7891fcbfcb4df678be9aaaeb` during final verification; that commit adds only `SJI-staging/SJI-STATIC-FIELD-CATALOG-FORMULA-001/project-progress.md`. Re-fetched MyTower `Data.md` and `Help.md` at the new head; their blobs remain `9186170e45336f8e9b521aa9f5d7b4f664efbf70` and `59291fd58fd61f66d235c2bc1827f30b200075bf` respectively.
@@ -25,7 +25,9 @@
 ## Canonical baseline and structure
 - Canonical domain registry: 20 domains; unchanged.
 - Current canonical source registry: 10 source identities. Added `mytower-app` (fan-made/community; visible linkback requested; license unassessed), `techtreegames-official` (official developer), and `towerstats` (community). Registry blob `bd0713ecb4e8e6bf16e55479ae6e544aae690685`; latest source-governance commit `89f16f792054761bc5442e638169b3dbec359eba`. Manual checks against `source-registry.schema.json` required fields, enums, IDs, aliases, and policy: PASS. GKB PR Regression `47743420419` SUCCESS; GKB Origin and SDK Compatibility `47743420451` SUCCESS.
-- Canonical claim files at current GKB baseline: **5,341** across all domains.
+- Canonical claim files at the pre-publication baseline for the targeted Perks batch: **5,355**; after persistence: **5,356**.
+- Current Domain 13 Perks claim files: **134** (133 before the targeted batch).
+- Current Domain 06 Workshop claim files: **26**. Fourteen Domain 06 MyTower claim files were already present at starting GKB HEAD `9b6edda7...` but were not yet reflected in this progress tracker; Domain 06 remains open pending reconciliation of that state and its batch history.
 - Game Fundamentals claim files: **2,362**.
 - Enemies claim files: **1,408**.
 - Battle Conditions claim files: **43**.
@@ -268,3 +270,23 @@
 | Domain | Extracted / reviewed scope | Staged | Reviewed | Validated | Published | Persisted | Status / gaps |
 |---|---|---:|---:|---:|---:|---:|---|
 | 05 Ultimate Weapons | MyTower Help indexed article and dedicated UW unlock/table summary; GRE 70-type structural snapshot and audits; SDK 0.14.1 catalog, data helpers, and Golden Combo reference formula; 125 existing canonical claims | 23 | 23 APPROVE | Preview + duplicate guard; full GKB validator 49/49; integrity 0 errors / 7,503 warnings | 23 created; 0 skipped/rejected | Domain 05 125 → 148; total 5,318 → 5,341 | CLOSED FOR THIS REVALIDATION PASS; UW+ tier, Golden Combo, MyTower unlock-row, and runtime/version gaps remain |
+
+## Targeted Domain 13 — Perk Wave Requirement stacking evidence maintenance — 2026-12-08 — PUBLISHED; CONFLICT OPEN
+
+- **Scope and domain-order handling:** This was a narrow maintenance update prompted by a new owner-reported runtime observation. It does not constitute a full Domain 13 revalidation or closure. The integration sequence remains at Domain 06 — Workshop, the first incomplete domain.
+- **Branch/source preflight:** Repository `gamesloricca-afk/SamanthaTheTower`. GKB started at `9b6edda7d30a69e34808bfa0550bad98ecd5bd9b`; TestAccount HEAD was `ff783d9bdddfc98c0760ad68c7951e8fe75e9a7c`; main HEAD was `eecda8f5d782496286fc04be671e586ca962ff0f` and was not modified. TheTowerSDK was pinned to `thetowersdk@0.14.1`, commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`.
+- **Relevant source rechecks:** GRE Perks JSON `GRE/2/13_perks.json` blob `0dfbc592dec429c7ef46371d9c9a5e451a4fe5bc`; GRE structural audit `GRE/AUDIT/30_domain_13_perks_complete_structural_audit.md` blob `4d21176b864f4c448c77d3de2fdfbf0ef6302b69`; MyTower Help summary `MyTower.App/Help.md` blob `89e951460ffbaa628633924de0a33d5799bb735d`; SDK Perks compartment `src/knowledge/compartments/perks.ts` blob `04e66b9f47426ffd17a36bde19827a08f28e9d58`; SDK perk benefit implementation `src/mechanics/perks/benefit.ts` blob `2e1dd8e926199bbdb05eceee731dbdb4e897a6d5`. GRE metadata remains declaration evidence only; SDK code and knowledge graph remain supporting reference-model evidence, not automatic proof of live-game behavior.
+- **Existing canonical records preserved:** Re-fetched `GKB-PERKS-0001` blob `0ce35cccbebc51fa185e26661ce9c05e4439fa27` and `GKB-PERKS-0002` blob `d6c9f1ce9fcf3f55987657e11dd5c1af62e77010`. Both remain `CONFLICTING`; neither file was modified. `GKB-CONFLICT-PERKS-WAVE-REQUIREMENT-001` remains `OPEN`.
+- **New observation:** The owner confirms one gameplay run with Standard Perks Bonus at MAX and three Perk Wave Requirement copies in that same run; all perks were collected by approximately wave 3,500. The review context compares this with an Additive estimate of approximately 3,500 waves and a Multiplicative estimate of approximately 6,000 waves. The latter is a model comparison estimate, not a second observed run. Exact wave, game version, per-pick schedule, and raw screenshot/video/log were not supplied.
+- **Reconciliation decision:** Additive is the preferred working model for strategy calculations because it better matches this observation. Multiplicative remains a competing model. Both comparison formulas are retained as assumptions only: Additive `W(n) = W0 × (1 − 0.25n)`; Multiplicative `W(n) = W0 × 0.75^n`. Exact rounding and schedule-recalculation order remain unknown. The observation does not verify the live-game formula and does not close the conflict.
+- **Claim created:** `CLM-D13-PLAYERTEST-PWR-STACKING-001`, domain `perks`, classification `OBJECTIVE`, verification status `USER-PROVIDED`, applicable game version `null`. Provenance source type `PLAYER_TESTING`, source name `Owner-reported gameplay observation`. Related claims: `GKB-PERKS-0001` and `GKB-PERKS-0002`; conflict metadata references `GKB-CONFLICT-PERKS-WAVE-REQUIREMENT-001` with status `OPEN`. The claim states Additive is preferred for working calculations only, not verified fact.
+- **Reconciliation counts:** 1 incoming; duplicate guard against 5,355 existing canonical claims classified 1 `NEW_CANDIDATE`, 0 `EXACT_DUPLICATE`, 0 `VERSION_VARIANT`, 0 `SAME_SUBJECT_REVIEW`, 0 `POTENTIAL_TEXT_MATCH`, 0 invalid/unsupported; 19 indexed candidate comparisons.
+- **Pipeline counts:** EXTRACTED 1; STAGED 1; REVIEWED 1 APPROVE; VALIDATED preview 1, schema/provenance/duplicate checks passed; PUBLISHED 1 created, 0 skipped, 0 rejected; PERSISTED 1.
+- **Pipeline/workflow:** Existing reviewed-source preview and canonical publisher workflow reused. A narrow guard extension in `.github/workflows/gkb-publish-domain03-official-evidence.yml` admits only `PLAYER_TESTING` source records named `Owner-reported gameplay observation` with a `CLM-D13-PLAYERTEST-` ID and `USER-PROVIDED` status; the prior MyTower/official source gates remain intact. Preview run `48009590455` SUCCESS; publication run `48009701657` SUCCESS; GKB PR Regression `48009701733` SUCCESS; GKB Origin and SDK Compatibility `48009701691` SUCCESS; GRE Structural Metadata Inventory `48009701639` SUCCESS.
+- **Actual validation:** Existing canonical publisher, reviewed-source normalizer, duplicate guard, provenance amendment safeguards, and workflow checks PASSED. Canonical publisher report: 1 created, 0 skipped, 0 rejected, 0 exact semantic duplicates rejected. Persistence and provenance re-fetch PASSED. Canonical integrity audit: 12,616 findings, 0 errors, 7,519 warnings, 5,097 informational. Full GKB validator: **49 passed, 0 failed**. The integrity audit remains PASSED_WITH_WARNINGS, not warning-free.
+- **Canonical counts:** total claims 5,355 → **5,356** (+1 net persisted); Domain 13 Perks 133 → **134**. Re-fetched tree at publication commit `881f7a573a5e3389b246a2370d0cdb97cb2389f9` confirmed the new claim file. Both original source claim blobs remain unchanged.
+- **Staging cleanup:** The new D13 batch remains archived in the existing `GKB/staging/reviewed-source-evidence/followup-batch.json`; all 17 batch entries were retained. `activePublishBatchKey` was cleared to `null` so the already-published batch cannot be accidentally reprocessed.
+- **Files changed:** existing reviewed-source workflow gate; existing reviewed-source follow-up batch; new canonical Perks claim `CLM-D13-PLAYERTEST-PWR-STACKING-001.json`; this progress tracker. No schema, new adapter, new directory, or new report file was created. No change to main.
+- **Remaining gaps:** The observation is USER-PROVIDED, approximate, not independently reproduced, and lacks exact wave logs/game-version context. Do not mark either original claim VERIFIED; do not close the conflict. Downstream calculations may use Additive only when labeled `CALCULATED — ADDITIVE ASSUMPTION`; retain Multiplicative sensitivity where material.
+- **Next action:** Resume Domain 06 — Workshop. Reconcile the 14 Domain 06 MyTower claim files already present at the starting GKB HEAD against the current progress record and existing D06 review/publish artifacts before declaring any D06 batch complete.
+
