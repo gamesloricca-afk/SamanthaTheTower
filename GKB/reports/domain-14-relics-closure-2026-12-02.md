@@ -105,3 +105,58 @@ At the inspected GKB HEAD:
 No schema change was made. Branch `main` was not modified.
 
 **D14 ingestion pass is closed with its two deferred source assertions and two conflict groups preserved.** Next roadmap domain: D15 — Vault.
+
+
+## Reopening and Tower Hub / MyTower source revalidation addendum — 2026-12-09
+
+The historical 2026-12-02 closure remains intact. Domain 14 was reopened to reconcile the later MyTower Relics audit, the pinned SDK catalog/test, and the current Tower Hub relic and event pages. No unenumerated relic rows were inferred.
+
+### Source snapshots
+
+- GKB pre-documentation HEAD: c5d56fd3e60204d3aa2c3572fefde89acc66ae1b; canonical target remains GKB only.
+- TestAccount HEAD: 45c4992d5e696796e239b744304cb8472d8afba2; main HEAD: eecda8f5d782496286fc04be671e586ca962ff0f (not modified).
+- TheTowerSDK remains pinned to thetowersdk@0.14.1, commit 9a95672578fa064d71ddd54fad2ce5027a310b3a.
+- MyTower.App/Relics.md blob: df70d0745def7f7718f107ca6f3a06f846636119; MyTower.App/UltimateWeapons.md blob: 4fca4f3b984f66cebfffa52785c7def58da0b8bc.
+- Pinned SDK src/data/relics/data.ts blob: b46215386d390ef7b5268e7c97d9e782d0b272b0; tests/knowledge/relic-game-truth.test.ts blob: 15dd1b48dd272cdffc5d213788c7d02cc465addd. The pinned test explicitly asserts RELIC_TEMPLATES length 321.
+- Tower Hub Relics system page: https://www.tower-hub.com/wiki/system/relics, page version v29.2.1, last verified 2026-11-27. Event page: https://www.tower-hub.com/relics/events, page state v29.1.2.
+
+### MyTower coverage and reconciliation
+
+- MyTower.App/Relics.md is a source audit/coverage note, not a standalone full relic catalogue. It documents seven relic input groups on the Lab Damage path and two on the Lab EHP path, plus Advanced Enemy Stats import coverage. These are app input/route coverage, not captured in-game relic values, so no universal game claims were created from them.
+- The MyTower audit note reports 305 SDK relic templates. This does not match the direct pinned SDK 0.14.1 RELIC_TEMPLATES array and test, which assert 321. The 305 figure is retained as a source-audit discrepancy/historical count, not adopted as the current pinned SDK catalog count.
+- The MyTower audit reports Tower Hub v29.2.1 has 332 total relics and notes 16 order rows name-matched to SDK plus 11 Tower Hub-only rows. It explicitly says a complete 305:332 row-level join was not performed. No names, values, rarities, or unlock methods were inferred for the 11 unenumerated rows.
+- MyTower Relics/UW documentation reports Ultimate Damage relics affect damage stats for Chain Lightning, Smart Missiles, Death Wave, Inner Land Mines, Poison Swamp, and Spotlight Bonus. Its Ultimate Weapons help page places Ultimate Damage relics before Ultimate Damage Vault, the weapon-specific damage Vault node, UW Dissonance, and the applicable weapon damage perk. Both are now preserved as source-scoped MyTower claims.
+
+### Tower Hub source claims published
+
+Seven Tower Hub claims were added through the existing reviewed-source normalizer and publisher:
+
+- Relics system page aggregate count: 332 total relics, v29.2.1.
+- Event page aggregate: 50 events and 262 event relics, v29.1.2.
+- Current Lab Speed total: 79%, page last verified 2026-11-27.
+- Similar relic bonuses add together; relic bonuses multiply against other bonus types.
+- Six broad acquisition channels as listed by Tower Hub.
+- Event relic medal thresholds: 350/700 standard track and 550/1,100 premium track.
+- Relics are described as permanent passive buffs, applied automatically without equipping or activating.
+
+The newer Tower Hub Lab Speed value of 79% remains in the existing open conflict group GKB-CONFLICT-D14-RELIC-LABSPEED-TOTAL-001. It aligns with the SDK's community-published 79% total but not the SDK's 92% template sum; the older Tower Hub 2026-07-29 claim recorded 75%. No source winner is selected.
+
+### Publication and validation
+
+- The existing .github/workflows/gkb-publish-domain02-fleet-sources.yml was extended for Domain 14 and the Tower Hub source prefix; no new adapter, schema, or staging file was created. Workflow extension commit: ef97ebd90ba005668b19f4e572eb792ebd2f0cf3.
+- Tower Hub batch d14-towerhub-relics-2026-12-09: 7 incoming; duplicate guard 7 NEW_CANDIDATE, 0 EXACT_DUPLICATE; publisher created 7, skipped 0, rejected 0. Run 48124929449 SUCCESS; publication commit c363aba76b87573d86d8f2fa6216712b8299a4a6.
+- MyTower batch d14-mytower-uw-relic-interaction-2026-12-09: 2 incoming; duplicate guard 2 NEW_CANDIDATE, 0 EXACT_DUPLICATE; publisher created 2, skipped 0, rejected 0. Run 48125268049 SUCCESS; publication commit 3eb61729b835b7efea7912ebcdd132ab87c3479c.
+- All 9 exact claim files were fetched from GKB after publication. The active reviewed-source batch selection was cleared.
+- Phase counts: EXTRACTED=9, STAGED=9, REVIEWED=9, VALIDATED=9, PUBLISHED=9, PERSISTED=9.
+- Both publisher runs passed the complete GKB validator: 49 passed, 0 failed. The second run's repository integrity audit was PASSED_WITH_WARNINGS at sourceCount 5,498, errors 0, warnings 7,761.
+
+### Canonical inventory and closure
+
+- Domain 14 Relics: 36 → 45 claims (+9 net new persisted). Current composition: 3 GRE, 32 SDK, 1 prior Tower Hub claim, 7 new Tower Hub claims, and 2 new MyTower claims.
+- Total canonical inventory: 5,489 → 5,498 claim files.
+- New claims: 8 EXTERNAL-UNVERIFIED and 1 CONFLICTING (the newer Tower Hub Lab Speed assertion). No existing claim ID/file was overwritten.
+- Remaining gaps: no full Tower Hub 332-to-SDK 321 row join; the 11 Tower Hub-only rows are not enumerated in the MyTower audit; MyTower's 305 SDK count conflicts with the pinned SDK's 321; no live-game validation of Tower Hub/MyTower claims; and the Lab Speed total conflict remains open.
+
+**Domain 14 — Relics: CLOSED for the inspected MyTower, GRE, pinned SDK, and Tower Hub source snapshots, with the count, coverage, and Lab Speed discrepancies documented.** All eligible source assertions available in the inspected files/pages were reconciled and published where claim-level evidence existed; unenumerated relic rows were not invented.
+
+Next roadmap domain: **Domain 15 — Vault**.
