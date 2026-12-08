@@ -2,9 +2,9 @@
   "claimId": "CLM-D11-SDK-035",
   "domain": "bots",
   "subject": "bot.ThunderBot.maximumStatLevel",
-  "claim": "Within the pinned SDK catalog, the highest maxLevel among Thunder Bot's four base stats is 20; this is the maximum of its per-stat ceilings, not a shared cap for every stat.",
+  "claim": "The pinned TheTowerSDK 0.14.1 sources conflict on Thunder Bot's maximum base-stat level: knowledge-graph assertion `sdk-graph-node-000204-assertion-002` says `maxUpgradeLevel=30`, while `BOT_UPGRADES_DATA` and the v29.0.0 fixture list Duration and Linger at 20 and Cooldown and Range at 15 (highest per-stat ceiling 20). No winning source is selected.",
   "classification": "OBJECTIVE",
-  "verificationStatus": "EXTERNAL-UNVERIFIED",
+  "verificationStatus": "CONFLICTING",
   "applicableGameVersion": null,
   "lastReviewedAt": "2026-12-08",
   "provenance": [
@@ -17,11 +17,11 @@
       "sdkVersion": "0.14.1",
       "publicationDate": null,
       "retrievedAt": "2026-12-08",
-      "evidence": "SDK assertion sdk-graph-node-000204-assertion-002 records Thunder Bot maxUpgradeLevel 20. `src/data/bots/data.ts` and `facts/v29.0.0/bots.json` show Thunder Bot's Duration and Linger stat ceilings at 20, and Cooldown and Range at 15; `tests/data/bots-reference-values.test.ts` compares the per-stat caps against the v29.0.0 fixture.",
+      "evidence": "The SDK knowledge graph assertion `sdk-graph-node-000204-assertion-002` records `bot.ThunderBot.maxUpgradeLevel = 30` (graph v3, readAgainstVersion v28.3.0). In contrast, `src/data/bots/data.ts` and `facts/v29.0.0/bots.json` list Thunder Bot Duration maxLevel 20, Cooldown 15, Linger 20, and Range 15; `tests/data/bots-reference-values.test.ts` documents that the fixture pins the per-stat values and tests catalog/fixture consistency. The highest per-stat ceiling in the data catalog/fixture is therefore 20. This is an unresolved internal SDK source conflict, not a selected game cap.",
       "limitations": [
-        "TheTowerSDK is a third-party reference implementation, not an official game source; this claim describes the pinned SDK model, not independently verified live-game behavior.",
-        "The SDK knowledge graph records readAgainstVersion v28.3.0, while the supporting regression fixture is explicitly v29.0.0; both contexts are preserved and no game version is assigned to the canonical claim.",
-        "Source code and package tests verify consistency within the SDK repository, not independent in-game behavior."
+        "TheTowerSDK is a third-party reference implementation, not an official game source; this claim records an internal source conflict, not independently verified live-game behavior.",
+        "The SDK knowledge graph v3 records readAgainstVersion v28.3.0 and asserts maxUpgradeLevel 30, while the SDK data catalog and v29.0.0 fixture show a highest per-stat cap of 20; both source contexts are preserved.",
+        "The SDK reference-values test checks internal consistency between BOT_UPGRADES_DATA and the v29.0.0 fixture; it does not independently validate live-game behavior."
       ],
       "registryVersion": "1.0.0",
       "sdkGraphReference": "thetowersdk/knowledge-graph.json",
@@ -49,10 +49,8 @@
   ],
   "relationships": [],
   "limitations": [
-    "Created only after explicit Samantha review approval.",
-    "SDK verification labels remain in sourceRecord and are not automatically mapped.",
-    "Game version and source version are only populated from explicit review input.",
-    "This claim is the maximum of Thunder Bot's four per-stat ceilings, not a shared cap for every stat.",
+    "The knowledge graph assertion and the data catalog/fixture disagree; neither is selected as the winning source.",
+    "The value 20 is the maximum of the four per-stat ceilings in BOT_UPGRADES_DATA and the v29.0.0 fixture, not the knowledge-graph maxUpgradeLevel assertion.",
     "No independent version-matched in-game measurement was performed."
   ],
   "sourceRecord": {
@@ -167,6 +165,38 @@
         "CLM-D11-MYTOWER-THUNDER-STANDARD-001"
       ],
       "relationships": []
-    }
+    },
+    "canonicalCorrections": [
+      {
+        "correctionId": "COR-D11-SDK-035-2026-12-08-01",
+        "correctedAt": "2026-12-08",
+        "reviewer": "Samantha GKB ingestion assistant",
+        "reason": "Post-publication source inspection found that the exact staged knowledge-graph assertion is value 30, not 20. The pinned BOT_UPGRADES_DATA and v29.0.0 fixture show per-stat ceilings 20/15/20/15. The original review conflated the graph assertion with the maximum of the data catalog's per-stat ceilings.",
+        "previousCanonicalState": {
+          "claim": "Within the pinned SDK catalog, the highest maxLevel among Thunder Bot's four base stats is 20; this is the maximum of its per-stat ceilings, not a shared cap for every stat.",
+          "verificationStatus": "EXTERNAL-UNVERIFIED",
+          "evidence": "SDK assertion sdk-graph-node-000204-assertion-002 records Thunder Bot maxUpgradeLevel 20. `src/data/bots/data.ts` and `facts/v29.0.0/bots.json` show Thunder Bot's Duration and Linger stat ceilings at 20, and Cooldown and Range at 15; `tests/data/bots-reference-values.test.ts` compares the per-stat caps against the v29.0.0 fixture.",
+          "provenanceLimitations": [
+            "TheTowerSDK is a third-party reference implementation, not an official game source; this claim describes the pinned SDK model, not independently verified live-game behavior.",
+            "The SDK knowledge graph records readAgainstVersion v28.3.0, while the supporting regression fixture is explicitly v29.0.0; both contexts are preserved and no game version is assigned to the canonical claim.",
+            "Source code and package tests verify consistency within the SDK repository, not independent in-game behavior."
+          ],
+          "limitations": [
+            "Created only after explicit Samantha review approval.",
+            "SDK verification labels remain in sourceRecord and are not automatically mapped.",
+            "Game version and source version are only populated from explicit review input.",
+            "This claim is the maximum of Thunder Bot's four per-stat ceilings, not a shared cap for every stat.",
+            "No independent version-matched in-game measurement was performed."
+          ]
+        },
+        "correctedCanonicalState": {
+          "claim": "The pinned TheTowerSDK 0.14.1 sources conflict on Thunder Bot's maximum base-stat level: knowledge-graph assertion `sdk-graph-node-000204-assertion-002` says `maxUpgradeLevel=30`, while `BOT_UPGRADES_DATA` and the v29.0.0 fixture list Duration and Linger at 20 and Cooldown and Range at 15 (highest per-stat ceiling 20). No winning source is selected.",
+          "verificationStatus": "CONFLICTING",
+          "evidence": "The SDK knowledge graph assertion `sdk-graph-node-000204-assertion-002` records `bot.ThunderBot.maxUpgradeLevel = 30` (graph v3, readAgainstVersion v28.3.0). In contrast, `src/data/bots/data.ts` and `facts/v29.0.0/bots.json` list Thunder Bot Duration maxLevel 20, Cooldown 15, Linger 20, and Range 15; `tests/data/bots-reference-values.test.ts` documents that the fixture pins the per-stat values and tests catalog/fixture consistency. The highest per-stat ceiling in the data catalog/fixture is therefore 20. This is an unresolved internal SDK source conflict, not a selected game cap."
+        },
+        "originalReviewDecisionPreserved": true,
+        "publisherConstraint": "The canonical publisher is create-only and refuses to overwrite existing claim IDs; this correction amends the existing claim with an audit trail rather than attempting a destructive republish."
+      }
+    ]
   }
 }
