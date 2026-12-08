@@ -136,6 +136,34 @@ test("official TowerSDK export adapter maps exact BattleHistory fields and exclu
   assert.ok(accountContext.evidenceSources.some(x=>x.ref===adapted.accountEvidenceRef&&x.owner==="SJI"));
 });
 
+
+test("official export adapter coerces SDK numeric wrappers and retains the snapshot reference", () => {
+  const adapted = adaptTheTowerSdkOfficialExport({
+    versionNumber:{value__:"39"},
+    coins:{__value:"123456"},
+    battleHistory:[
+      {tier:{value__:"10"},isTournament:{value__:0},coinsEarnedThisRound:{__value:"7200"},realTimeThisRound:{value__:"3600"},battleDate:"2026-12-08T00:00:00Z"},
+      {tier:10,isTournament:{value__:1},coinsEarnedThisRound:9000,realTimeThisRound:3600}
+    ]
+  },{snapshotRef:"SJI:fixture:wrapped-export",observedAt:"2026-12-09T00:00:00Z"});
+  assert.equal(adapted.status,"adapted");
+  assert.equal(adapted.snapshotRef,"SJI:fixture:wrapped-export");
+  assert.equal(adapted.saveFormatVersion,"39");
+  assert.equal(adapted.accountFacts[0].value,123456);
+  assert.equal(adapted.history[0].runType,"FARMING");
+  assert.equal(adapted.history[0].tier,10);
+  assert.equal(adapted.history[0].coinsEarned,7200);
+  assert.equal(adapted.history[0].realTimeSeconds,3600);
+  assert.equal(adapted.history[0].sourceFields.coinsEarned,"coinsEarnedThisRound");
+  assert.equal(adapted.history[0].sourceFields.realTime,"realTimeThisRound");
+  assert.equal(adapted.history[1].runType,"TOURNAMENT");
+  const economy = calculateFarmingEconomy(adapted.history,{evidenceSources:adapted.evidenceSources});
+  assert.equal(economy.historical.sampleCount,1);
+  assert.equal(economy.historical.median,7200);
+  const accountContext = buildDecisionAccountContext(adapted,economy);
+  assert.equal(accountContext.accountRef,"SJI:fixture:wrapped-export");
+});
+
 test("official export adapter fails closed when serialized BattleHistory size is absent", () => {
   const adapted = adaptTheTowerSdkOfficialExport({
     versionNumber:39,
