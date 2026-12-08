@@ -35,3 +35,15 @@ test("cost entries require an explicit cost type and provenance slot", () => {
   bad.alternatives[0].costs = [{resource:"Stones",amount:10,unit:"Stones",costType:"direct"}];
   assert.ok(validateRequest(bad).some(x => x.includes("provenance")));
 });
+
+
+test("provisional GKB Lab costs remain usable for hypothesis evaluation", () => {
+  const request = structuredClone(fixture);
+  request.alternatives[0].label = "Chrono Field Duration Lab";
+  request.alternatives[0].costs = [{
+    resource:"Coins",amount:1000000000,unit:"Coins",costType:"direct",
+    provenance:{ref:"fixture:GKB:lab-cost",owner:"GKB",status:"unverified"}
+  }];
+  request.evidence.sources.push({ref:"fixture:GKB:lab-cost",owner:"GKB",status:"unverified"});
+  assert.deepEqual(validateRequest(request),[]);
+});
