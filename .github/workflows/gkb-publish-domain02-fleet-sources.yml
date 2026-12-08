@@ -12,7 +12,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   publish:
-    if: "${{ startsWith(github.event.head_commit.message, 'authorize(GKB): publish reviewed Domain 02 ') }}"
+    if: "${{ github.event.head_commit.message == 'authorize(GKB): publish reviewed Domain 02 Fleet sources' || (github.event.head_commit.message == 'authorize(GKB): publish reviewed Domain 02 MyTower batch' || github.event.head_commit.message == 'authorize(GKB): publish reviewed Domain 06 MyTower batch') || github.event.head_commit.message == 'authorize(GKB): publish reviewed Domain 06 MyTower batch' }}"
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     steps:
@@ -35,7 +35,7 @@ jobs:
           console.log('Pinned seven-record Fleet batch and explicit authorization verified.');
           NODE
       - name: Verify selected reviewed-source follow-up batch authorization
-        if: "${{ github.event.head_commit.message == 'authorize(GKB): publish reviewed Domain 02 MyTower batch' }}"
+        if: "${{ (github.event.head_commit.message == 'authorize(GKB): publish reviewed Domain 02 MyTower batch' || github.event.head_commit.message == 'authorize(GKB): publish reviewed Domain 06 MyTower batch') }}"
         working-directory: GKB/runtime
         run: |
           node --input-type=module <<'NODE'
@@ -45,7 +45,8 @@ jobs:
           assert.equal(typeof key,'string'); assert.ok(key.length>0);
           const matches=d.batches.filter(x=>x.key===key); assert.equal(matches.length,1);
           const b=matches[0],a=b.publishAuthorization;
-          assert.equal(b.domainNumber,2); assert.equal(b.domainId,'enemies');
+          const expected=b.key.startsWith('d06-')?{domainNumber:6,domainId:'workshop'}:{domainNumber:2,domainId:'enemies'};
+          assert.equal(b.domainNumber,expected.domainNumber); assert.equal(b.domainId,expected.domainId);
           assert.equal(a.format,'SAMANTHA_GKB_EXPLICIT_PUBLISH_AUTHORIZATION'); assert.equal(a.formatVersion,1);
           assert.equal(a.repository,'gamesloricca-afk/SamanthaTheTower'); assert.equal(a.branch,'GKB');
           assert.equal(a.batchKey,key); assert.equal(a.claimCount,b.records.filter(x=>x.review.decision==='APPROVE').length);
@@ -74,7 +75,7 @@ jobs:
         working-directory: GKB/runtime
         run: node ../adapter/reviewed-external-source-batch-preview.mjs ../staging/domain-02-fleet/source-batch.json ../staging/domain-02-fleet/preview.json
       - name: Build selected MyTower preview through the generalized existing adapter
-        if: "${{ github.event.head_commit.message == 'authorize(GKB): publish reviewed Domain 02 MyTower batch' }}"
+        if: "${{ (github.event.head_commit.message == 'authorize(GKB): publish reviewed Domain 02 MyTower batch' || github.event.head_commit.message == 'authorize(GKB): publish reviewed Domain 06 MyTower batch') }}"
         working-directory: GKB/runtime
         run: |
           BATCH_KEY=$(node --input-type=module -e "import fs from 'node:fs'; const d=JSON.parse(fs.readFileSync('../staging/reviewed-source-evidence/followup-batch.json','utf8')); process.stdout.write(d.activePublishBatchKey)")
@@ -92,7 +93,7 @@ jobs:
           assert.ok(p.claims.every(x=>x.provenance.length===1&&x.provenance[0].sourceReference));
           NODE
       - name: Verify MyTower preview identity and provenance
-        if: "${{ github.event.head_commit.message == 'authorize(GKB): publish reviewed Domain 02 MyTower batch' }}"
+        if: "${{ (github.event.head_commit.message == 'authorize(GKB): publish reviewed Domain 02 MyTower batch' || github.event.head_commit.message == 'authorize(GKB): publish reviewed Domain 06 MyTower batch') }}"
         working-directory: GKB/runtime
         run: |
           node --input-type=module <<'NODE'
@@ -109,7 +110,7 @@ jobs:
           console.log(JSON.stringify({status:'PREVIEW_VERIFIED',batchKey:p.sourceBatchKey,claimIds:p.claims.map(x=>x.claimId)}));
           NODE
       - name: Run explicit pre-ingestion duplicate guard for MyTower
-        if: "${{ github.event.head_commit.message == 'authorize(GKB): publish reviewed Domain 02 MyTower batch' }}"
+        if: "${{ (github.event.head_commit.message == 'authorize(GKB): publish reviewed Domain 02 MyTower batch' || github.event.head_commit.message == 'authorize(GKB): publish reviewed Domain 06 MyTower batch') }}"
         working-directory: GKB/runtime
         run: |
           node --input-type=module <<'NODE'
@@ -131,7 +132,7 @@ jobs:
         working-directory: GKB/runtime
         run: npm run publish:canonical -- --publish ../staging/domain-02-fleet/preview.json --report ../reports/domain-02-fleet-publish-report-2026-12-02.json
       - name: Publish MyTower through canonical publisher
-        if: "${{ github.event.head_commit.message == 'authorize(GKB): publish reviewed Domain 02 MyTower batch' }}"
+        if: "${{ (github.event.head_commit.message == 'authorize(GKB): publish reviewed Domain 02 MyTower batch' || github.event.head_commit.message == 'authorize(GKB): publish reviewed Domain 06 MyTower batch') }}"
         working-directory: GKB/runtime
         run: npm run publish:canonical -- --publish /tmp/domain-02-mytower-preview.json --report /tmp/domain-02-mytower-publish-report.json
       - name: Verify Fleet publisher report
@@ -144,7 +145,7 @@ jobs:
           assert.deepEqual(r.summary,{created:7,skipped:0,rejected:0,exactSemanticDuplicatesRejected:0});
           NODE
       - name: Verify MyTower publisher report
-        if: "${{ github.event.head_commit.message == 'authorize(GKB): publish reviewed Domain 02 MyTower batch' }}"
+        if: "${{ (github.event.head_commit.message == 'authorize(GKB): publish reviewed Domain 02 MyTower batch' || github.event.head_commit.message == 'authorize(GKB): publish reviewed Domain 06 MyTower batch') }}"
         working-directory: GKB/runtime
         run: |
           node --input-type=module <<'NODE'
@@ -170,7 +171,7 @@ jobs:
           console.log(JSON.stringify({status:'VALIDATED',created:r.summary.created,enemiesClaims:s.totalMatches,integrity:a.summary}));
           NODE
       - name: Validate MyTower persisted canonical claims
-        if: "${{ github.event.head_commit.message == 'authorize(GKB): publish reviewed Domain 02 MyTower batch' }}"
+        if: "${{ (github.event.head_commit.message == 'authorize(GKB): publish reviewed Domain 02 MyTower batch' || github.event.head_commit.message == 'authorize(GKB): publish reviewed Domain 06 MyTower batch') }}"
         working-directory: GKB/runtime
         run: |
           node --input-type=module <<'NODE'
@@ -198,15 +199,16 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add GKB/domains/enemies/claims GKB/reports/domain-02-fleet-publish-report-2026-12-02.json GKB/reports/domain-02-fleet-integrity-audit-2026-12-02.json
+          DOMAIN_ID=$(node --input-type=module -e "import fs from 'node:fs'; const d=JSON.parse(fs.readFileSync('GKB/staging/reviewed-source-evidence/followup-batch.json','utf8')); const b=d.batches.find(x=>x.key===d.activePublishBatchKey); process.stdout.write(b.domainId)")
+          git add "GKB/domains/$DOMAIN_ID/claims" GKB/reports/domain-02-fleet-publish-report-2026-12-02.json GKB/reports/domain-02-fleet-integrity-audit-2026-12-02.json
           git rm GKB/staging/domain-02-fleet/authorize.json
           git commit -m "data(GKB): publish reviewed Domain 02 Fleet sources"
           git push origin HEAD:GKB
       - name: Commit and push MyTower canonical claims
-        if: "${{ github.event.head_commit.message == 'authorize(GKB): publish reviewed Domain 02 MyTower batch' }}"
+        if: "${{ (github.event.head_commit.message == 'authorize(GKB): publish reviewed Domain 02 MyTower batch' || github.event.head_commit.message == 'authorize(GKB): publish reviewed Domain 06 MyTower batch') }}"
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add GKB/domains/enemies/claims
-          git commit -m "data(GKB): publish reviewed MyTower Domain 02 source claims"
+          git commit -m "data(GKB): publish reviewed MyTower source batch"
           git push origin HEAD:GKB
