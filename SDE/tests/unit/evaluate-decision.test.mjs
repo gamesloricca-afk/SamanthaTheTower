@@ -269,55 +269,84 @@ test("CF Lab cost with EXTERNAL-UNVERIFIED GKB provenance is rejected, not treat
   });
   const accountContext = sjiEvidenceModule.buildDecisionAccountContext(adapted,economy);
   assert.equal(accountContext.status,"partial");
+  assert.equal(accountContext.accountRef,"SJI:cross-branch-cf-fixture");
   assert.equal(accountContext.facts.find(x=>x.field==="coins").value,900000000);
   assert.equal(accountContext.facts.find(x=>x.field==="reservedCoins").state,"missing");
   assert.equal(accountContext.facts.find(x=>x.field==="coins_per_hour").value,1500);
 
+  // Synthetic-only reservation observation: this is deliberately not attributed
+  // to the TowerSDK save schema, which has no reservedCoins field.
+  const accountEvidenceRef = adapted.accountEvidenceRef;
+  const reservationRef = "SJI:synthetic:reserved-coins";
+  accountContext.facts.push({
+    field:"reservedCoins",state:"known",value:100000000,unit:"Coins",
+    provenance:{ref:reservationRef,owner:"SJI",status:"verified"}
+  });
+  accountContext.evidenceSources.push({
+    ref:reservationRef,owner:"SJI",status:"verified",
+    description:"SYNTHETIC TEST OBSERVATION ONLY; not a TowerSDK save field"
+  });
+  accountContext.status = "validated";
+
   const criteria = ["account_fit","objective_fit","existing_synergy","resource_cost","opportunity_cost","immediate_value","long_term_value","reliability","flexibility"]
     .map(criterionId=>({criterionId,assessment:"unknown"}));
-  const accountEvidenceRef = adapted.accountEvidenceRef;
+  const costFixtureRef = "GKB:synthetic:cf-costs";
   const request = structuredClone(fixture);
   request.schemaVersion = "3.0.0";
   request.requestId = "cross-branch-cf-synthetic-trace";
-  request.contextStatus = "partial";
+  request.contextStatus = "complete";
   request.accountContext = accountContext;
   request.constraints = [{
     id:"coin_affordability",
-    description:"A coin purchase requires eligible GKB cost and independently observed spendable balance",
+    description:"A coin purchase requires eligible GKB cost evidence and independently calculated spendable balance",
     hard:true
   }];
-  request.alternatives = [
-    ["CF-DURATION","Chrono Field Duration"],
-    ["CF-RANGE","Chrono Field Range"],
-    ["CF-DR","Chrono Field Damage Reduction"],
-    ["SAVE","Save / Defer"]
-  ].map(([id,label])=>({
+  const alternatives = [
+    ["CF-DURATION","Chrono Field Duration",850000000],
+    ["CF-RANGE","Chrono Field Range",750000000],
+    ["CF-DR","Chrono Field Damage Reduction",1200000000],
+    ["SAVE","Save / Defer",null]
+  ];
+  request.alternatives = alternatives.map(([id,label,amount])=>({
     id,label,
     constraintChecks:[{
-      constraintId:"coin_affordability",
-      status:id==="SAVE"?"pass":"unknown",
-      evidenceRef:id==="SAVE"?accountEvidenceRef:null,
-      note:id==="SAVE"?"No immediate coin expenditure":"GKB cost evidence remains unverified"
+      constraintId:"coin_affordability",status:"pass",evidenceRef:accountEvidenceRef,
+      note:"Caller PASS is deliberately not treated as proof of coin affordability"
     }],
     criteria:structuredClone(criteria),
-    costs:[],
+    costs:amount===null?[]:[{
+      resource:"Coins",amount,unit:"Coins",costType:"direct",
+      provenance:{ref:costFixtureRef,owner:"GKB",status:"supported"}
+    }],
     benefits:[{metric:"survival_effect",state:"unknown"},{metric:"coins_per_hour",state:"unknown"}],
-    risks:[]
+    risks:[{description:"Survival effect is not evidenced by this fixture",severity:"unknown",likelihood:"unknown"}]
   }));
   request.evidence = {
     status:"supported",
     confidence:"Moderate",
     sources:[
       ...accountContext.evidenceSources,
+      {ref:costFixtureRef,owner:"GKB",status:"supported",description:"SYNTHETIC TEST COSTS ONLY; not a canonical CF cost claim"},
       {ref:"GKB:CLM-D08-SDK-LAB-chrono_field_duration",owner:"GKB",status:"unverified"},
       {ref:"GKB:CLM-D08-SDK-LAB-chrono_field_range",owner:"GKB",status:"unverified"},
-      {ref:"GKB:CLM-D08-SDK-LAB-chrono_field_damage_reduction",owner:"GKB",status:"unverified"}
+      {ref:"GKB:CLM-D08-SDK-LAB-chrono_field_damage_reduction",owner:"GKB",status:"unverified"},
+      {ref:"REL:CF-survival-effect",owner:"REL",status:"unsupported"}
     ]
   };
   const result = evaluateDecision(request);
-  assert.equal(result.status,"abstained");
+  assert.equal(result.status,"comparative_only");
   assert.equal(result.recommendation,null);
   assert.deepEqual(result.alternatives.map(x=>x.id),["CF-DURATION","CF-RANGE","CF-DR","SAVE"]);
-  assert.deepEqual(result.alternatives.slice(0,3).map(x=>x.feasibility.status),["indeterminate","indeterminate","indeterminate"]);
+  assert.deepEqual(result.alternatives.map(x=>x.feasibility.status),["infeasible","feasible","infeasible","feasible"]);
+  const durationAffordability=result.alternatives[0].feasibility.checks.find(x=>x.constraintId==="__affordability__:coins");
+  const rangeAffordability=result.alternatives[1].feasibility.checks.find(x=>x.constraintId==="__affordability__:coins");
+  assert.equal(durationAffordability.spendableCoins,800000000);
+  assert.equal(durationAffordability.upgradeCost,850000000);
+  assert.equal(durationAffordability.status,"fail");
+  assert.equal(rangeAffordability.spendableCoins,800000000);
+  assert.equal(rangeAffordability.upgradeCost,750000000);
+  assert.equal(rangeAffordability.status,"pass");
+  assert.ok(result.alternatives.slice(0,3).every(x=>x.benefits.find(b=>b.metric==="survival_effect").state==="unknown"));
+  assert.ok(result.alternatives.slice(0,3).every(x=>x.economicRecovery.economicPayback.status==="not_calculated"));
   assert.equal(result.alternatives[3].feasibility.status,"feasible");
 });
