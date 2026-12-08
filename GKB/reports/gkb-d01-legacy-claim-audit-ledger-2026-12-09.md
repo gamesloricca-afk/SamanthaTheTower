@@ -270,3 +270,21 @@ Claims 1221–1280 cover Coin Bonus enhancement levels 231–290. All 60 values 
 All 60 CSV rows were already marked FORMULA_RECALC_VERIFIED and STRUCTURAL_REVIEWED. Canonical blob SHAs for claims 1221 and 1280 were re-fetched and match the ledger. No CSV or canonical claim JSON change was required. No applicable game version is recorded; all claims remain EXTERNAL-UNVERIFIED.
 
 Current source: https://www.tower-hub.com/wiki/workshop/coins-per-kill-bonus
+
+
+### 5.11 Coin Bonus cap, cost rows, and Cash Bonus multipliers — 1281–1340
+
+Claims 1281–1290 cover Coin Bonus levels 291–300; all ten values match the current x1 unlock plus 0.01x-per-level rule, ending at 4.00x. Claims 1291–1300 transcribe Coin Bonus cost-table levels 1–10; all ten per-level costs and cumulative totals match the current Tower Hub table. Claims 1301–1340 cover Cash Bonus levels 1–40; all 40 values match the current x1 unlock plus 0.01x-per-level rule.
+
+The relevant Tower Hub pages report last verification on 2026-11-01 and were retrieved on 2026-12-09. CSV dispositions were already recorded as 50 FORMULA_RECALC_VERIFIED and 10 TOWER_HUB_COST_TABLE_TRANSCRIPTION_VERIFIED; all 60 are STRUCTURAL_REVIEWED. Canonical blob SHAs for boundary records 1281, 1290, 1291, 1300, 1301, and 1340 were re-fetched and match the CSV.
+
+**Open source-scope qualification — Cash Bonus cap:** The current Tower Hub Cash and Utility Enhancements pages both state a level-600 / 7x cap. Secondary community references (Fandom and TowerStats) still show level 400 / 5x. The limitations on claims 1301–1340 describe 400 / 5x as coming from an older Utility Enhancements page, but the currently retrieved Tower Hub Utility Enhancements page now also says 600 / 7x. The claim texts in this batch assert only per-level values (levels 1–40), not the cap; those values remain supported by the cited current page. Treat the stale limitation wording and cross-source cap divergence as an owner-review item. No cap winner is selected and no canonical JSON is changed.
+
+All claims remain EXTERNAL-UNVERIFIED as game truth; no applicable game version is inferred.
+
+Current sources:
+- https://www.tower-hub.com/wiki/workshop/coins-per-kill-bonus
+- https://www.tower-hub.com/wiki/currency/currency-cash
+- https://www.tower-hub.com/wiki/workshop/workshop-enhancement-utility
+- https://the-tower-idle-tower-defense.fandom.com/wiki/Workshop_Enhancement/Utility
+- https://towerstats.org/workshop-enhancement/
