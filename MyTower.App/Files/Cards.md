@@ -591,3 +591,15 @@ Also called: Blast Zone
 - Mastery: +2.5 % at level 0 to +25 % at level 9.
 - Unlocks for 1,000 stones; the **Area of Effect Mastery** lab raises its level. It works only while **Area of Effect** is equipped.
 - Values per level: [Area of Effect](https://mytower.app/cards/area-of-effect) (the **Mastery** table).
+
+## Enemy interaction cross-reference — Cards
+
+This section indexes the card mechanics whose effects are evaluated against enemy types. For the exact ✓ / ◐ / ✕ status of every enemy, including Ultimate-condition exceptions, use [Enemies and Mechanics](./Enemies-Mechanics.md#cards).
+
+**Mechanics indexed here:** Orbs; Death Ray; Nuke; Plasma Cannon; Energy Net; Land Mine Stun; Slow Aura.
+
+**Enemy lookup terms:** Basic, Fast, Tank, Ranged, Protector, Boss, Vampire, Ray, Scatter, Scatter Child, Saboteur, Commander, Overcharge.
+
+**Important interpretation:** do not treat a card's general description as proof that it affects every enemy. Orb and Death Ray behavior can differ under resistance conditions, Protector shielding, and enemy Ultimate conditions. Boss interactions also differ from ordinary enemies; consult the relevant per-enemy entry rather than extrapolating from a card's normal target behavior.
+
+**Canonical interaction source:** [Enemies-Mechanics.md](./Enemies-Mechanics.md#cards). The matrix's • markers are detail markers, not effectiveness ratings.
