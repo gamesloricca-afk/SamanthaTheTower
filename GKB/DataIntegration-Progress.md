@@ -10,7 +10,7 @@
 - Current publishing batch: **none active**; all three Mythic Tournament follow-up batches are retained in history and the active selector is cleared.
 - Current canonical inventory: **5,538 claim files**. Domain counts: Game Fundamentals 2,362; Enemies 1,422; Battle Conditions 43; Combat Mechanics 100; Ultimate Weapons 148; Workshop 28; Workshop Enhancements 35; Research 315; Modules 328; Cards and Masteries 186; Bots 46; Guardians 61; Perks 157; Relics 45; Vault 47; Economy and Progression 80; Formulas and Calculations 83; Strategies and Build Interactions 13; Game Version History 12; Experimental and Community Knowledge 27. The Mythic Tournament intake added three persisted claims (+1 each to Enemies, Combat Mechanics, and Game Version History); no existing claim file was overwritten or deleted.
 
-## Latest verified repository snapshot — 2026-12-09
+## Repository snapshot preceding tracker reconciliation — 2026-12-09
 
 - Repository: `gamesloricca-afk/SamanthaTheTower`.
 - Branch heads: GKB `0d315322e6a4330cce26855145ad6ff65b3f70ef`; TestAccount `45c4992d5e696796e239b744304cb8472d8afba2`; main `eecda8f5d782496286fc04be671e586ca962ff0f`. Only GKB was modified; TestAccount and main remain untouched.
@@ -1342,4 +1342,4 @@ Cross-checks from the exact source tables:
 - Documentation-only update published to branch `GKB`; no claim inventory change.
 - Pre-update GKB HEAD: `0d315322e6a4330cce26855145ad6ff65b3f70ef`.
 - Progress tracker pre-update blob: `16be957eff0310a22d9ee0779c109ad20b145d10`.
-- This section records the repository comparison and count reconciliation; the resulting commit SHA and new blob SHA are recorded after the update is fetched back from GitHub.
+- Tracker reconciliation publication commit: `ee6259cb1edf02fe12721c4719919107a0f75311`; fetched-back progress blob SHA: `e2770a1a5657d84569b2d19dea5012dffc28bdc2`. The commit was verified to modify only `GKB/DataIntegration-Progress.md`.
