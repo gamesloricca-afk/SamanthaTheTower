@@ -2,14 +2,23 @@
 
 ## Current state
 
-- Status: **COMPLETE FOR THE CURRENTLY INSPECTED SOURCE SNAPSHOTS — all 20 domains have been processed in the required order, reconciled, validated, and their remaining evidence gaps documented. Domain 02 was reopened and reclosed for the 2026-12-09 MyTower Enemies and Mechanics source. No domain or publishing batch is currently active; new evidence may reopen the relevant domain.**
+- Status: **COMPLETE FOR THE CURRENTLY INSPECTED SOURCE SNAPSHOTS — all 20 domains have been processed in the required order, reconciled, validated, and their remaining evidence gaps documented. The 2026-12-09 Mythic Tournament Fleet / Death Penalty report has been persisted as separate claims in Domains 02, 04, and 19. No domain or publishing batch is currently active; new evidence may reopen the relevant domain.**
 - Last checked: 2026-12-09
 - Canonical target: GKB branch only
 - Completed domains: **20/20**
 - Current domain: **None — all domains closed for inspected source coverage**
-- Current publishing batch: none active; `d02-mytower-enemy-interaction-profiles-2026-12-09` is persisted and its selector has been cleared.
-- Current canonical inventory: **5,535 claim files**. Domain counts: Game Fundamentals 2,362; Enemies 1,421; Battle Conditions 43; Combat Mechanics 99; Ultimate Weapons 148; Workshop 28; Workshop Enhancements 35; Research 315; Modules 328; Cards and Masteries 186; Bots 46; Guardians 61; Perks 157; Relics 45; Vault 47; Economy and Progression 80; Formulas and Calculations 83; Strategies and Build Interactions 13; Game Version History 11; Experimental and Community Knowledge 27. The Domain 02 batch added 13 persisted MyTower profile claims; no existing claim file was overwritten or deleted.
+- Current publishing batch: **none active**; all three Mythic Tournament follow-up batches are retained in history and the active selector is cleared.
+- Current canonical inventory: **5,538 claim files**. Domain counts: Game Fundamentals 2,362; Enemies 1,422; Battle Conditions 43; Combat Mechanics 100; Ultimate Weapons 148; Workshop 28; Workshop Enhancements 35; Research 315; Modules 328; Cards and Masteries 186; Bots 46; Guardians 61; Perks 157; Relics 45; Vault 47; Economy and Progression 80; Formulas and Calculations 83; Strategies and Build Interactions 13; Game Version History 12; Experimental and Community Knowledge 27. The Mythic Tournament intake added three persisted claims (+1 each to Enemies, Combat Mechanics, and Game Version History); no existing claim file was overwritten or deleted.
 
+## Latest verified repository snapshot — 2026-12-09
+
+- Repository: `gamesloricca-afk/SamanthaTheTower`.
+- Branch heads: GKB `6753f48a213bea034caa1658b2749ba0b07e0483`; TestAccount `45c4992d5e696796e239b744304cb8472d8afba2`; main `eecda8f5d782496286fc04be671e586ca962ff0f`. Only GKB was modified; TestAccount and main remain untouched.
+- Canonical source registry: 12 identities, including `player-testing-report`; registry blob `eca14f1975ae93f88ca60ccccbc7946d22b2a3f2`.
+- Recursive GKB tree verification: 5,538 canonical claim JSON files across the 20 registered domains. All three report-specific claim files were fetched from GKB and their IDs, domains, content, verification statuses, and source provenance were checked.
+- SDK pin remains `thetowersdk@0.14.1`, release commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`. The player-testing report itself supplies no SDK evidence and no SDK version is attributed to its observations.
+- Workflow verification: the player-testing publication authorization commits `3adc403653f409d0feea08f377ae290a19729f00` and `ac9e0724d486688545e9b4867c3468e7fe340f12` each have successful reviewed-source publication, GKB PR Regression, GKB Origin/SDK Compatibility, and GRE Structural Metadata Inventory runs; the official v30 publication authorization `ef0e8ecd2884afabc7e8017e6aa08e8d7f9e03d2` has successful official/reviewed-source publication, PR Regression, Origin/SDK Compatibility, and GRE Structural Metadata Inventory runs. Unrelated domain workflows were skipped as expected.
+- Current canonical counts: Enemies 1,422; Combat Mechanics 100; Game Version History 12. The complete GKB validator result recorded for each publication batch is 49 passed, 0 failed. Canonical integrity audits were `PASSED_WITH_WARNINGS`, with 0 errors; warning totals are documented in the domain-specific sections below and are not represented as warning-free.
 
 ## Current repository and source heads
 - Repository: `gamesloricca-afk/SamanthaTheTower`
