@@ -13,7 +13,7 @@
 ## Latest verified repository snapshot — 2026-12-09
 
 - Repository: `gamesloricca-afk/SamanthaTheTower`.
-- Branch heads: GKB `6753f48a213bea034caa1658b2749ba0b07e0483`; TestAccount `45c4992d5e696796e239b744304cb8472d8afba2`; main `eecda8f5d782496286fc04be671e586ca962ff0f`. Only GKB was modified; TestAccount and main remain untouched.
+- Branch heads: GKB `0d315322e6a4330cce26855145ad6ff65b3f70ef`; TestAccount `45c4992d5e696796e239b744304cb8472d8afba2`; main `eecda8f5d782496286fc04be671e586ca962ff0f`. Only GKB was modified; TestAccount and main remain untouched.
 - Canonical source registry: 12 identities, including `player-testing-report`; registry blob `eca14f1975ae93f88ca60ccccbc7946d22b2a3f2`.
 - Recursive GKB tree verification: 5,538 canonical claim JSON files across the 20 registered domains. All three report-specific claim files were fetched from GKB and their IDs, domains, content, verification statuses, and source provenance were checked.
 - SDK pin remains `thetowersdk@0.14.1`, release commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`. The player-testing report itself supplies no SDK evidence and no SDK version is attributed to its observations.
@@ -1300,3 +1300,46 @@ Cross-checks from the exact source tables:
 - This report's affected-domain intake is now persisted across D02, D04, and D19. The canonical knowledge records retain three distinct scopes: player-reported Fleet schedule; player-reported DP trigger repeatability; official v30 restart-fix note. No shared RNG implementation claim was created.
 - Remaining evidence gaps for any future upgrade: exact game builds, full tower/module configurations, restart conditions, raw run-by-run logs for all 18/8/13 samples, and independent replications under multiple configurations. Until then, D02 and D04 remain USER-PROVIDED; only the official patch-note text in D19 is VERIFIED.
 - Branch boundary: all changes were made on GKB. TestAccount and main were not modified.
+
+
+## Progress tracker reconciliation — 2026-12-09
+
+**Outcome: RECONCILED AGAINST THE CURRENT GITHUB BRANCH STATE. No canonical claim files were changed in this reconciliation.**
+
+### Source-of-truth documents and branch heads
+
+- Re-read the complete `GKB/DataIntegration-Plan.md` from branch `GKB`; blob SHA `7e441ac1376204bd58116396027af82ca9abe72c`.
+- Re-read the complete `GKB/DataIntegration-Progress.md` from branch `GKB`; pre-reconciliation blob SHA `16be957eff0310a22d9ee0779c109ad20b145d10` (1,303 lines).
+- Current repository branch heads were checked against GitHub:
+  - `GKB`: `0d315322e6a4330cce26855145ad6ff65b3f70ef`.
+  - `TestAccount`: `45c4992d5e696796e239b744304cb8472d8afba2`.
+  - `main`: `eecda8f5d782496286fc04be671e586ca962ff0f`.
+- Comparing recorded GKB snapshot `6753f48a213bea034caa1658b2749ba0b07e0483` to current branch `GKB` returns ahead=1, behind=0. The only changed path is `GKB/DataIntegration-Progress.md` (12 additions, 3 deletions). The intervening commit is `0d315322e6a4330cce26855145ad6ff65b3f70ef`, titled `docs(GKB): refresh current integration status after Mythic DP intake`; its diff changes only the progress tracker.
+- Comparing recorded `TestAccount` SHA `45c4992d5e696796e239b744304cb8472d8afba2` to branch `TestAccount` returns identical, with zero changed files. Comparing recorded `main` SHA `eecda8f5d782496286fc04be671e586ca962ff0f` to branch `main` also returns identical, with zero changed files.
+- The earlier GKB SHA `8b24151187b8a104bd5a62adfb21e8fcee3bbb78` and older checkpoint SHAs in this document are retained as historical records, not current branch heads. The latest snapshot above supersedes their former “current” wording.
+- The pinned SDK target was checked directly: `thetowersdk@0.14.1` resolves to commit `9a95672578fa064d71ddd54fad2ce5027a310b3a` (“Release thetowersdk 0.14.1”).
+
+### Canonical inventory reconciliation
+
+- The latest recursively verified canonical inventory recorded at GKB commit `6753f48a213bea034caa1658b2749ba0b07e0483` is 5,538 claim JSON files across the 20 registered domains.
+- The only commit after that inventory snapshot changes the progress document and does not change any canonical claim path. Therefore the 5,538-file inventory remains consistent with the current GKB tree by Git comparison; this reconciliation does not represent a new recursive enumeration of all claim files.
+- The 20 domain counts in the current-state summary sum to 5,538: Game Fundamentals 2,362; Enemies 1,422; Battle Conditions 43; Combat Mechanics 100; Ultimate Weapons 148; Workshop 28; Workshop Enhancements 35; Research 315; Modules 328; Cards and Masteries 186; Bots 46; Guardians 61; Perks 157; Relics 45; Vault 47; Economy and Progression 80; Formulas and Calculations 83; Strategies and Build Interactions 13; Game Version History 12; Experimental and Community Knowledge 27.
+- Current tracker state is 20/20 domains complete for the inspected source snapshots, with no active publishing batch. The three Mythic Tournament batches remain recorded as persisted: Domain 02 Fleet schedule, Domain 04 Death Penalty trigger repeatability, and Domain 19 official v30 restart-fix statement.
+
+### Reconciliation accounting and boundaries
+
+- Progress-tracker / repository reconciliation: completed.
+- New claim candidates extracted for this task: 0.
+- Claim-level duplicate/conflict classifications run for this task: 0 (not applicable; no incoming claim batch).
+- Claims staged / reviewed / validated / published / persisted by this task: 0 / 0 / 0 / 0 / 0.
+- Canonical claim files created / modified / deleted by this task: 0 / 0 / 0.
+- No claim-level validator was rerun because this task changed only progress documentation; previously recorded publication validator and workflow outcomes remain attached to their respective batches.
+- `TestAccount` and `main` were not modified. No canonical schema, source registry, adapter, publisher, validator, or workflow was changed.
+- The next priority after this tracker reconciliation is the separately requested provenance and conflict audit. That audit must preserve the existing 7,816-warning / 0-error integrity-audit result as historical context and must not silently convert warnings into failures or resolve conflicts without evidence.
+
+### Tracker reconciliation persistence
+
+- Documentation-only update published to branch `GKB`; no claim inventory change.
+- Pre-update GKB HEAD: `0d315322e6a4330cce26855145ad6ff65b3f70ef`.
+- Progress tracker pre-update blob: `16be957eff0310a22d9ee0779c109ad20b145d10`.
+- This section records the repository comparison and count reconciliation; the resulting commit SHA and new blob SHA are recorded after the update is fetched back from GitHub.
