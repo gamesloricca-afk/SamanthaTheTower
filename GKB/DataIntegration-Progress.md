@@ -1230,3 +1230,23 @@ Cross-checks from the exact source tables:
 - After Domain 02 is closed with its remaining gaps documented, reopen Domain 04 for the separate pre-/post-v30 Death Penalty observations. Then process the official v30 restart-fix statement in Domain 19 if it remains a distinct new candidate after duplicate reconciliation.
 - Keep Death Defy and Wave Skip RNG behavior UNKNOWN; do not create shared-RNG relationships without independent evidence.
 - All writes remain restricted to branch `GKB`; `main` and `TestAccount` remain untouched.
+
+
+
+## Domain 02 — Mythic Tournament Fleet spawn schedule — player-testing batch persisted — 2026-12-09
+
+**Disposition: CLOSED FOR THIS NEW PLAYER-TESTING CLAIM; broader Domain 02 snapshot remains subject to reopening when further evidence arrives.**
+
+- Rechecked branch state before publication: GKB authorization commit `3adc403653f409d0feea08f377ae290a19729f00`; TestAccount `45c4992d5e696796e239b744304cb8472d8afba2`; main `eecda8f5d782496286fc04be671e586ca962ff0f` (untouched).
+- Batch key: `d02-player-testing-fleet-spawn-2026-12-09`; one claim, `CLM-D02-PLAYER-TESTING-MYTHIC-FLEET-SPAWN-SCHEDULE-001`.
+- Reconciliation / duplicate guard: incoming=1; existing=5,535; `NEW_CANDIDATE`=1; `EXACT_DUPLICATE`=0; `VERSION_VARIANT`=0; `SAME_SUBJECT_REVIEW`=0; `POTENTIAL_TEXT_MATCH`=0; invalid/unsupported=0. The new schedule is distinct from the seven existing Fleet cap/escort claims.
+- Phase accounting: EXTRACTED=1, STAGED=1, REVIEWED=1, VALIDATED=1, PUBLISHED=1, PERSISTED=1.
+- Canonical claim classification/status: OBJECTIVE / USER-PROVIDED; provenance PLAYER_TESTING / sourceId `player-testing-report`; applicable game version null. The full W5 + 10n schedule, Fleet types, spawned-versus-surviving distinction, sample/configuration gaps, and missing raw logs are retained.
+- Publisher: reviewed-source preview verified; duplicate guard PASSED; canonical publisher created 1, skipped 0, rejected 0, exact semantic duplicates rejected 0. Canonical publication commit: `410ac6adfc9075991f971376cc4abac6efccd2cd`. The new claim file was fetched back from branch GKB and its sourceId/status/content were verified.
+- Validation: complete GKB validator **49 passed, 0 failed**. Canonical integrity audit: `PASSED_WITH_WARNINGS`, 0 errors, 7,815 warnings, 5,277 informational findings. This is not a warning-free audit. Reviewed-source, duplicate-guard, publisher, schema, and source-ID propagation tests passed.
+- Workflow results for authorization commit `3adc403653f409d0feea08f377ae290a19729f00`: reviewed-source publication run `48242322883` SUCCESS; GKB PR Regression `48242322774` SUCCESS; GKB Origin and SDK Compatibility `48242322809` SUCCESS; GRE Structural Metadata Inventory `48242322934` SUCCESS. The Domain 03 publish workflow run `48242322912` was SKIPPED as expected.
+- Counts: total canonical claims **5,535 → 5,536** (+1); Domain 02 Enemies **1,421 → 1,422** (+1). No existing claim was overwritten or deleted.
+- The completed batch remains in `GKB/staging/reviewed-source-evidence/followup-batch.json` as history. Active batch selector cleared in commit `10d942e53b34e0881e56c18d956d69936951ebf5`.
+- Remaining gaps: exact Fleet test build/version, complete tower/module/tournament setup, raw run-by-run wave logs, and independent replication remain unavailable. The claim must not be generalized beyond the reported Mythic Tournament conditions. No claim is made about DP, Death Defy, or Wave Skip RNG in this Domain 02 record.
+- Domain 02 is closed for this specific Fleet schedule evidence. Next in affected-domain order: Domain 04 — Combat Mechanics, to reconcile the separate pre-/post-v30 Death Penalty observations. Domain 19 official patch-note history follows Domain 04; do not process it ahead of Domain 04.
+- Branch boundary: all changes were made on GKB. TestAccount and main were not modified.
