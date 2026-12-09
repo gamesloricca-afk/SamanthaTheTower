@@ -1270,3 +1270,24 @@ Cross-checks from the exact source tables:
 - The completed batch remains in `GKB/staging/reviewed-source-evidence/followup-batch.json` as history. Active batch selector cleared in commit `1246dd687a6c2ef7d27512a81043450d91bff7c0`.
 - Domain 04 is closed for this specific player-testing report. Next affected domain in order: Domain 19 — Game Version History, to add the separately verified official v30 patch-note statement about the Death Penalty restart fix if duplicate reconciliation confirms it is new. Do not treat that official fix as proof of deterministic RNG.
 - Branch boundary: all changes were made on GKB. TestAccount and main were not modified.
+
+
+
+## Domain 19 — Official v30 Death Penalty restart-fix note — source claim persisted — 2026-12-09
+
+**Disposition: CLOSED FOR THIS OFFICIAL PATCH-NOTE STATEMENT.** The official note is recorded separately from the player's observed pre-/post-patch trigger behavior.
+
+- Reconciled all 11 existing Domain 19 claims (four GRE metadata claims and seven SDK patch-note archive/parser claims). None records the specific official v30 Death Penalty restart-fix statement.
+- Official source: Tech Tree Games, “v30 Patch Notes - 2026-12-07”, retrieved 2026-12-09. Exact source URL: `https://techtreegames.zendesk.com/hc/en-us/articles/59768853610395-v30-Patch-Notes-2026-12-07`. The Gameplay bugfix list states: “The Death Penalty module now works correctly when restarting a battle.” The source is registered as `techtreegames-official`; no new source identity was needed.
+- Batch key: `d19-official-v30-dp-restart-fix-2026-12-09`; one claim, `CLM-D19-OFFICIAL-V30-DEATH-PENALTY-RESTART-FIX-001`.
+- Reconciliation / duplicate guard: incoming=1; existing=5,537; `NEW_CANDIDATE`=1; `EXACT_DUPLICATE`=0; `VERSION_VARIANT`=0; `SAME_SUBJECT_REVIEW`=0; `POTENTIAL_TEXT_MATCH`=0; invalid/unsupported=0.
+- Phase accounting: EXTRACTED=1, STAGED=1, REVIEWED=1, VALIDATED=1, PUBLISHED=1, PERSISTED=1.
+- Canonical status: OBJECTIVE / VERIFIED, applicable game version `v30`, sourceType OFFICIAL, sourceId `techtreegames-official`, publication date 2026-12-07. VERIFIED is scoped to the accuracy of the official patch-note statement and its v30 version label.
+- Explicit limitation: the note confirms a Death Penalty battle-restart fix only. It does not state that DP was intentionally made deterministic, that its RNG algorithm/seed changed, or that DP shares an RNG sequence with Fleet Spawn, Death Defy, or Wave Skip. The official patch-note claim is linked to the player-testing D04 claim as context, not as proof of the player's reported trigger outcomes.
+- Publisher: existing generic reviewed-source workflow and normalizer reused; preview verified; duplicate guard PASSED; canonical publisher created 1, skipped 0, rejected 0, exact semantic duplicates rejected 0. Persistence fetched and verified from GKB. Complete GKB validator **49 passed, 0 failed**. Canonical integrity audit: `PASSED_WITH_WARNINGS`, 0 errors, 7,816 warnings, 5,278 informational findings.
+- Workflow results for authorization commit `ef0e8ecd2884afabc7e8017e6aa08e8d7f9e03d2`: reviewed-source publication run `48242884374` SUCCESS; GKB PR Regression `48242884429` SUCCESS; GKB Origin and SDK Compatibility `48242884356` SUCCESS; GRE Structural Metadata Inventory `48242884348` SUCCESS. Domain 02 publication workflow `48242884367` SKIPPED as expected.
+- Canonical publication commit: `3d94fdd71a9f04545696c7878ef8b30fd0d2851a`. Counts: total canonical claims **5,537 → 5,538** (+1); Domain 19 Game Version History **11 → 12** (+1). No existing claim was overwritten or deleted.
+- Completed batch retained in `GKB/staging/reviewed-source-evidence/followup-batch.json` as history. Active selector cleared in commit `934f08d7f176a476415f06ddd490300ef3274461`.
+- This report's affected-domain intake is now persisted across D02, D04, and D19. The canonical knowledge records retain three distinct scopes: player-reported Fleet schedule; player-reported DP trigger repeatability; official v30 restart-fix note. No shared RNG implementation claim was created.
+- Remaining evidence gaps for any future upgrade: exact game builds, full tower/module configurations, restart conditions, raw run-by-run logs for all 18/8/13 samples, and independent replications under multiple configurations. Until then, D02 and D04 remain USER-PROVIDED; only the official patch-note text in D19 is VERIFIED.
+- Branch boundary: all changes were made on GKB. TestAccount and main were not modified.
