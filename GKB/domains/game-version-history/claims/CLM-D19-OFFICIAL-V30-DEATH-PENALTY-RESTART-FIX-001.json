@@ -1,0 +1,90 @@
+{
+  "claimId": "CLM-D19-OFFICIAL-V30-DEATH-PENALTY-RESTART-FIX-001",
+  "domain": "game-version-history",
+  "subject": "patchNotes.v30.deathPenaltyRestartFix.official-2026-12-07",
+  "claim": "Tech Tree Games' official v30 patch notes dated 2026-12-07 state that the Death Penalty module now works correctly when restarting a battle.",
+  "classification": "OBJECTIVE",
+  "verificationStatus": "VERIFIED",
+  "applicableGameVersion": "v30",
+  "lastReviewedAt": "2026-12-09",
+  "provenance": [
+    {
+      "sourceType": "OFFICIAL",
+      "sourceId": "techtreegames-official",
+      "sourceName": "Tech Tree Games — v30 Patch Notes",
+      "sourceReference": "https://techtreegames.zendesk.com/hc/en-us/articles/59768853610395-v30-Patch-Notes-2026-12-07",
+      "sourceVersion": "v30; official patch notes dated 2026-12-07",
+      "sdkPackage": null,
+      "sdkVersion": null,
+      "publicationDate": "2026-12-07",
+      "retrievedAt": "2026-12-09",
+      "evidence": "The official Tech Tree Games v30 Patch Notes page, dated 2026-12-07, lists under Bugfixes → Gameplay: “The Death Penalty module now works correctly when restarting a battle.”",
+      "limitations": [
+        "VERIFIED applies to the content of the official v30 patch notes and their stated v30 scope.",
+        "The note establishes a Death Penalty battle-restart fix only; it does not state that Death Penalty was intentionally changed to deterministic behavior.",
+        "The note does not identify an RNG algorithm, seed, sequence, or relationship with Fleet Spawn, Death Defy, or Wave Skip.",
+        "No universal player outcome or exact internal implementation detail is inferred beyond the published wording."
+      ]
+    }
+  ],
+  "relatedClaims": [
+    "CLM-D04-PLAYER-TESTING-DP-TRIGGER-REPEATABILITY-V30-001"
+  ],
+  "relationships": [],
+  "limitations": [
+    "Created from an explicitly reviewed external source evidence envelope.",
+    "Verification is scoped to the source and applicable version recorded here; later versions are not inferred.",
+    "VERIFIED applies to the content of the official v30 patch notes and their stated v30 scope.",
+    "The note establishes a Death Penalty battle-restart fix only; it does not state that Death Penalty was intentionally changed to deterministic behavior.",
+    "The note does not identify an RNG algorithm, seed, sequence, or relationship with Fleet Spawn, Death Defy, or Wave Skip.",
+    "No universal player outcome or exact internal implementation detail is inferred beyond the published wording."
+  ],
+  "sourceRecord": {
+    "sourceEvidenceEnvelope": {
+      "formatVersion": 1,
+      "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+      "source": {
+        "sourceType": "OFFICIAL",
+        "sourceId": "techtreegames-official",
+        "sourceName": "Tech Tree Games — v30 Patch Notes",
+        "sourceReference": "https://techtreegames.zendesk.com/hc/en-us/articles/59768853610395-v30-Patch-Notes-2026-12-07",
+        "sourceVersion": "v30; official patch notes dated 2026-12-07",
+        "publicationDate": "2026-12-07",
+        "retrievedAt": "2026-12-09",
+        "evidence": "The official Tech Tree Games v30 Patch Notes page, dated 2026-12-07, lists under Bugfixes → Gameplay: “The Death Penalty module now works correctly when restarting a battle.”",
+        "limitations": [
+          "VERIFIED applies to the content of the official v30 patch notes and their stated v30 scope.",
+          "The note establishes a Death Penalty battle-restart fix only; it does not state that Death Penalty was intentionally changed to deterministic behavior.",
+          "The note does not identify an RNG algorithm, seed, sequence, or relationship with Fleet Spawn, Death Defy, or Wave Skip.",
+          "No universal player outcome or exact internal implementation detail is inferred beyond the published wording."
+        ]
+      }
+    },
+    "reviewDecision": {
+      "decision": "APPROVE",
+      "reviewer": "Samantha GKB ingestion assistant",
+      "reviewedAt": "2026-12-09",
+      "note": "NEW_CANDIDATE — VERIFIED only as an accurate statement in the official v30 patch notes; do not infer RNG implementation changes.",
+      "canonical": {
+        "claimId": "CLM-D19-OFFICIAL-V30-DEATH-PENALTY-RESTART-FIX-001",
+        "domain": "game-version-history",
+        "subject": "patchNotes.v30.deathPenaltyRestartFix.official-2026-12-07",
+        "claim": "Tech Tree Games' official v30 patch notes dated 2026-12-07 state that the Death Penalty module now works correctly when restarting a battle.",
+        "classification": "OBJECTIVE",
+        "verificationStatus": "VERIFIED",
+        "applicableGameVersion": "v30",
+        "evidence": "The official Tech Tree Games v30 Patch Notes page, dated 2026-12-07, lists under Bugfixes → Gameplay: “The Death Penalty module now works correctly when restarting a battle.”",
+        "relatedClaims": [
+          "CLM-D04-PLAYER-TESTING-DP-TRIGGER-REPEATABILITY-V30-001"
+        ],
+        "relationships": [],
+        "limitations": [
+          "VERIFIED applies to the content of the official v30 patch notes and their stated v30 scope.",
+          "The note establishes a Death Penalty battle-restart fix only; it does not state that Death Penalty was intentionally changed to deterministic behavior.",
+          "The note does not identify an RNG algorithm, seed, sequence, or relationship with Fleet Spawn, Death Defy, or Wave Skip.",
+          "No universal player outcome or exact internal implementation detail is inferred beyond the published wording."
+        ]
+      }
+    }
+  }
+}
