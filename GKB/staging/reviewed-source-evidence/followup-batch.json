@@ -16549,8 +16549,81 @@
           "CLM-D02-PLAYER-TESTING-MYTHIC-FLEET-SPAWN-SCHEDULE-001"
         ]
       }
+    },
+    {
+      "domainNumber": 4,
+      "domainId": "combat-mechanics",
+      "key": "d04-player-testing-dp-repeatability-v30-2026-12-09",
+      "records": [
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "PLAYER_TESTING",
+              "sourceId": "player-testing-report",
+              "sourceName": "Player testing — owner-provided research reports",
+              "sourceReference": "Owner-provided Mythic Tournament Fleet Spawn & Death Penalty Trigger Determinism report supplied in this conversation",
+              "sourceVersion": "Pre-v30 samples (exact builds unknown); post-v30 sample (exact build/configuration not supplied)",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-09",
+              "evidence": "The owner-provided report records two pre-patch Mythic Tournament samples in which Death Penalty-related Overcharge kills occurred at varying waves: W25–W65 across 18 runs, and W25–W45 across a separate 8-run sample. For 13 consecutive post-v30 runs, the report records no DP kill at W5 or W15 and Commander killed by DP at W25, where Commander was part of the expected Fleet spawn. The repeated post-v30 result is reported for the player's tested configuration only.",
+              "limitations": [
+                "PLAYER_TESTING / USER-PROVIDED observation; raw run-by-run logs were not supplied.",
+                "Exact pre-patch game versions/builds are not identified; the post-patch sample is attributed to v30 by the report, but exact build identifiers are absent.",
+                "The two pre-patch samples (18 runs and 8 runs) are separate samples; their wave ranges are preserved independently.",
+                "The 13 consecutive post-v30 runs support repeatability only under the tested configuration and do not establish universal deterministic behavior across players or configurations.",
+                "Tower/module configuration, Death Penalty rarity/substats, restart conditions, and other controlled variables were not fully supplied.",
+                "The v30 official patch note confirms a Death Penalty battle-restart fix only; it does not state that DP RNG was intentionally made deterministic or that its internal algorithm changed.",
+                "No evidence establishes a shared RNG sequence or seed between Death Penalty, Fleet Spawn, Death Defy, and Wave Skip. Death Defy and Wave Skip require independent testing."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-09",
+            "note": "NEW_CANDIDATE — preserve separate pre-patch samples and the 13-run post-v30 observation as USER-PROVIDED; do not claim universal determinism or shared RNG.",
+            "canonical": {
+              "claimId": "CLM-D04-PLAYER-TESTING-DP-TRIGGER-REPEATABILITY-V30-001",
+              "domain": "combat-mechanics",
+              "subject": "module.unique.deathPenalty.triggerRepeatability.player-report-2026-12-09",
+              "claim": "The player reports that pre-v30 Mythic Tournament Death Penalty-related Overcharge kills varied across runs: W25–W65 in an 18-run sample and W25–W45 in a separate 8-run sample. In 13 consecutive post-v30 runs under the tested configuration, no DP kill was reported at W5 or W15, and the Commander in the W25 Fleet spawn was killed by DP. This supports repeatable outcomes in that tested configuration only; it does not establish a universal deterministic algorithm or a shared RNG sequence with Fleet Spawn, Death Defy, or Wave Skip.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "USER-PROVIDED",
+              "applicableGameVersion": null,
+              "evidence": "The owner-provided report records two pre-patch Mythic Tournament samples in which Death Penalty-related Overcharge kills occurred at varying waves: W25–W65 across 18 runs, and W25–W45 across a separate 8-run sample. For 13 consecutive post-v30 runs, the report records no DP kill at W5 or W15 and Commander killed by DP at W25, where Commander was part of the expected Fleet spawn. The repeated post-v30 result is reported for the player's tested configuration only.",
+              "relatedClaims": [
+                "CLM-D02-PLAYER-TESTING-MYTHIC-FLEET-SPAWN-SCHEDULE-001",
+                "CLM-D09-MYTOWER-MODULE-DEATH-PENALTY-GLOSSARY-001"
+              ],
+              "relationships": [],
+              "limitations": [
+                "PLAYER_TESTING / USER-PROVIDED observation; raw run-by-run logs were not supplied.",
+                "Exact pre-patch game versions/builds are not identified; the post-patch sample is attributed to v30 by the report, but exact build identifiers are absent.",
+                "The two pre-patch samples (18 runs and 8 runs) are separate samples; their wave ranges are preserved independently.",
+                "The 13 consecutive post-v30 runs support repeatability only under the tested configuration and do not establish universal deterministic behavior across players or configurations.",
+                "Tower/module configuration, Death Penalty rarity/substats, restart conditions, and other controlled variables were not fully supplied.",
+                "The v30 official patch note confirms a Death Penalty battle-restart fix only; it does not state that DP RNG was intentionally made deterministic or that its internal algorithm changed.",
+                "No evidence establishes a shared RNG sequence or seed between Death Penalty, Fleet Spawn, Death Defy, and Wave Skip. Death Defy and Wave Skip require independent testing."
+              ]
+            }
+          }
+        }
+      ],
+      "publishAuthorization": {
+        "format": "SAMANTHA_GKB_EXPLICIT_PUBLISH_AUTHORIZATION",
+        "formatVersion": 1,
+        "repository": "gamesloricca-afk/SamanthaTheTower",
+        "branch": "GKB",
+        "batchKey": "d04-player-testing-dp-repeatability-v30-2026-12-09",
+        "claimCount": 1,
+        "claimIds": [
+          "CLM-D04-PLAYER-TESTING-DP-TRIGGER-REPEATABILITY-V30-001"
+        ]
+      }
     }
   ],
   "authorizationRevision": 38,
-  "activePublishBatchKey": null
+  "activePublishBatchKey": "d04-player-testing-dp-repeatability-v30-2026-12-09"
 }
