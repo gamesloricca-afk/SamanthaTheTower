@@ -1192,3 +1192,41 @@ Cross-checks from the exact source tables:
 - Canonical inventory remains **5,535**. No canonical claim file, schema, adapter, workflow, or source registry entry was changed in this pass. No domain was reopened.
 - Branches immediately before this progress update: GKB ad32cfd0866e23dadbf039bc43b045bf687f506e; TestAccount 45c4992d5e696796e239b744304cb8472d8afba2; main eecda8f5d782496286fc04be671e586ca962ff0f (untouched).
 - Next useful evidence: a version-bound official source, GRE runtime observation, or reproducible in-game capture that can independently validate the Toolkit's historical formulas; for the table crosswalk, a complete version-bound MyTower capture or direct inspection of the original Effective Paths spreadsheet would improve source lineage. Do not treat row alignment as proof of game truth.
+
+
+
+## New evidence intake — Mythic Tournament Fleet spawn and Death Penalty trigger report — 2026-12-09
+
+**Status: Domain 02 reopened; source-governance and existing-pipeline support prepared; no claim batch staged or published yet.** This intake follows the completed 20-domain baseline and resumes at the earliest affected domain, Domain 02 — Enemies. Domain 04 — Combat Mechanics and Domain 19 — Game Version History are downstream follow-ups and will not be processed until the Domain 02 batch is reconciled, validated, and persisted.
+
+### Mandatory preflight and repository state
+
+- Re-read the complete `GKB/DataIntegration-Plan.md` and all 1,195 lines of the current `GKB/DataIntegration-Progress.md` from branch `GKB`.
+- Repository: `gamesloricca-afk/SamanthaTheTower`.
+- Branch heads at this intake: GKB `1167c5109880cdf1aefeac3da89f362a75339377` before source-governance/pipeline preparation; TestAccount `45c4992d5e696796e239b744304cb8472d8afba2`; main `eecda8f5d782496286fc04be671e586ca962ff0f` (not modified).
+- SDK target remains `thetowersdk@0.14.1`, exact commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`. The new player-testing report does not claim SDK evidence or assign an SDK version to its observations.
+- Canonical baseline before this intake: **5,535 claim files**; Domain 02 Enemies 1,421; Domain 04 Combat Mechanics 99; Domain 09 Modules 328; Domain 19 Game Version History 11. The 20-domain registry and all existing canonical claims remain intact.
+- Re-read the existing Fleet claims `CLM-D02-FLEET-001` through `CLM-D02-FLEET-007`. They concern normal spawn-cap accounting and escort groups; none states the reported Mythic Tournament wave schedule. Re-read the Death Penalty module glossary `CLM-D09-MYTOWER-MODULE-DEATH-PENALTY-GLOSSARY-001` and SDK catalog claims `CLM-D09-SDK-011` through `CLM-D09-SDK-014`; they describe module identity, initials, and rarity bounds, not trigger timing or RNG determinism.
+- The complete recursive canonical tree at GKB HEAD contained 5,535 claim JSON files; no canonical claim file was changed during preflight.
+
+### Evidence received and source boundary
+
+- Owner-provided report: “Mythic Tournament Fleet Spawn & Death Penalty Trigger Determinism”, supplied in this conversation on 2026-12-09. It reports Fleet waves W5, W15, W25, W35, etc. (generalized as 5 + 10n); pre-patch Death Penalty/Overcharge variation in 18 runs (W25–W65) and a separate 8-run sample (W25–W45); and 13 consecutive post-v30 runs with no reported DP kill at W5/W15 and Commander killed by DP at W25.
+- These observations are classified as PLAYER_TESTING / USER-PROVIDED. The report does not include raw run-by-run logs, exact pre-patch game builds, complete test configuration, or independent replication across accounts/configurations. No universal RNG algorithm, shared seed, or universal post-v30 determinism is inferred.
+- The spawn schedule is an expected spawn statement, not a survival guarantee. Spawned Fleet composition and surviving Fleet composition remain separate.
+- Official context independently checked: Tech Tree Games' official “v30 Patch Notes - 2026-12-07” page states that “The Death Penalty module now works correctly when restarting a battle.” This verifies the official patch-note statement only. It does not claim that DP was intentionally made deterministic, that the RNG algorithm changed, or that DP shares a random sequence with Fleet Spawn, Death Defy, or Wave Skip.
+
+### Source governance and existing-pipeline preparation
+
+- Added source identity `player-testing-report` to the existing `GKB/sources/source-registry.json` as PLAYER_TESTING, with explicit owner-provided provenance and missing-log/configuration limitations. Registry commit: `67cc75f1927e25354dc9a610de8ffde573ce9e4e`. Registry identities: 11 → 12.
+- Extended the existing reviewed-source normalizer to preserve optional registered `sourceId` values in canonical provenance. Commit: `ab24a60891212feca20e0545e6ccf3586391a80e`.
+- Extended the existing reviewed-source normalizer test to cover PLAYER_TESTING / USER-PROVIDED records and source-ID preservation. Commit: `4d6b591aad209950ba138256cebda47dd7b5ebda`.
+- Extended the existing `.github/workflows/gkb-publish-domain02-fleet-sources.yml` to accept explicitly authorized player-testing follow-up batches for Domain 02 and Domain 04, while requiring PLAYER_TESTING source type, the registered `player-testing-report` source ID, the expected source-name prefix, and USER-PROVIDED claim status. It continues to use the existing normalizer, read-only duplicate guard, canonical publisher, integrity audit, and full GKB validator. Workflow commit: `596f551961a1b576c656f1a06082b1d229e4e37b`. No new adapter, workflow file, schema, directory, or domain was created.
+- These support commits do not publish claims. No new candidate has yet been counted as STAGED, REVIEWED, VALIDATED, PUBLISHED, or PERSISTED. No test or CI pass is claimed until the authorized workflow runs against the selected batch.
+
+### Next action and publication boundary
+
+- First process Domain 02 only: stage one source-scoped Fleet spawn schedule claim as PLAYER_TESTING / USER-PROVIDED, preserve the W5 + 10n pattern and all test limitations, run the existing preview and read-only duplicate guard, then publish only if the workflow's complete validation passes and persistence is fetched from branch GKB.
+- After Domain 02 is closed with its remaining gaps documented, reopen Domain 04 for the separate pre-/post-v30 Death Penalty observations. Then process the official v30 restart-fix statement in Domain 19 if it remains a distinct new candidate after duplicate reconciliation.
+- Keep Death Defy and Wave Skip RNG behavior UNKNOWN; do not create shared-RNG relationships without independent evidence.
+- All writes remain restricted to branch `GKB`; `main` and `TestAccount` remain untouched.
