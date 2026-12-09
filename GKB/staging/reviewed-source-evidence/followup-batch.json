@@ -16483,8 +16483,74 @@
           }
         }
       ]
+    },
+    {
+      "domainNumber": 2,
+      "domainId": "enemies",
+      "key": "d02-player-testing-fleet-spawn-2026-12-09",
+      "records": [
+        {
+          "envelope": {
+            "formatVersion": 1,
+            "recordKind": "REVIEWED_EXTERNAL_SOURCE_ENVELOPE",
+            "source": {
+              "sourceType": "PLAYER_TESTING",
+              "sourceId": "player-testing-report",
+              "sourceName": "Player testing — owner-provided research reports",
+              "sourceReference": "Owner-provided Mythic Tournament Fleet Spawn & Death Penalty Trigger Determinism report supplied in this conversation",
+              "sourceVersion": "Mythic Tournament; report supplied 2026-12-09; exact game build and test configuration not supplied",
+              "publicationDate": null,
+              "retrievedAt": "2026-12-09",
+              "evidence": "The owner-provided report states that three Fleet types—Sabo, Overcharge (OC), and Commander—consistently spawn in Mythic Tournament on W5, W15, W25, W35, W45, W55, and so on, generalized as Wave = 5 + (10 × n), n = 0, 1, 2, ... . The report describes expected Fleet spawning, not guaranteed survival; a spawned Fleet member may be killed before normal combat resolution.",
+              "limitations": [
+                "PLAYER_TESTING / USER-PROVIDED observation from the owner-submitted report; it is not independent proof of universal game behavior.",
+                "Raw run-by-run logs were not supplied with the report.",
+                "Exact game build/version and complete tower/module/battle configuration for the Fleet schedule observations were not supplied.",
+                "The pattern is reported for the tested Mythic Tournament conditions and must not be generalized to other modes or configurations without additional evidence.",
+                "Expected Fleet spawning is distinct from surviving Fleet composition; spawned members may be killed before normal combat resolution."
+              ]
+            }
+          },
+          "review": {
+            "decision": "APPROVE",
+            "reviewer": "Samantha GKB ingestion assistant",
+            "reviewedAt": "2026-12-09",
+            "note": "NEW_CANDIDATE — preserve the owner-reported spawn schedule as USER-PROVIDED; do not infer survival, universal configuration coverage, or shared RNG behavior.",
+            "canonical": {
+              "claimId": "CLM-D02-PLAYER-TESTING-MYTHIC-FLEET-SPAWN-SCHEDULE-001",
+              "domain": "enemies",
+              "subject": "tournament.mythic.fleet.spawnSchedule.player-report-2026-12-09",
+              "claim": "The player reports that in Mythic Tournament, Sabo, Overcharge (OC), and Commander Fleet types consistently spawn on waves W5, W15, W25, W35, W45, W55, and so on (Wave = 5 + 10 × n, where n = 0, 1, 2, ...). This is a reported expected spawn schedule; it does not guarantee that each spawned Fleet member survives to normal combat resolution.",
+              "classification": "OBJECTIVE",
+              "verificationStatus": "USER-PROVIDED",
+              "applicableGameVersion": null,
+              "evidence": "The owner-provided report states that three Fleet types—Sabo, Overcharge (OC), and Commander—consistently spawn in Mythic Tournament on W5, W15, W25, W35, W45, W55, and so on, generalized as Wave = 5 + (10 × n), n = 0, 1, 2, ... . The report describes expected Fleet spawning, not guaranteed survival; a spawned Fleet member may be killed before normal combat resolution.",
+              "relatedClaims": [],
+              "relationships": [],
+              "limitations": [
+                "PLAYER_TESTING / USER-PROVIDED observation from the owner-submitted report; it is not independent proof of universal game behavior.",
+                "Raw run-by-run logs were not supplied with the report.",
+                "Exact game build/version and complete tower/module/battle configuration for the Fleet schedule observations were not supplied.",
+                "The pattern is reported for the tested Mythic Tournament conditions and must not be generalized to other modes or configurations without additional evidence.",
+                "Expected Fleet spawning is distinct from surviving Fleet composition; spawned members may be killed before normal combat resolution."
+              ]
+            }
+          }
+        }
+      ],
+      "publishAuthorization": {
+        "format": "SAMANTHA_GKB_EXPLICIT_PUBLISH_AUTHORIZATION",
+        "formatVersion": 1,
+        "repository": "gamesloricca-afk/SamanthaTheTower",
+        "branch": "GKB",
+        "batchKey": "d02-player-testing-fleet-spawn-2026-12-09",
+        "claimCount": 1,
+        "claimIds": [
+          "CLM-D02-PLAYER-TESTING-MYTHIC-FLEET-SPAWN-SCHEDULE-001"
+        ]
+      }
     }
   ],
   "authorizationRevision": 38,
-  "activePublishBatchKey": null
+  "activePublishBatchKey": "d02-player-testing-fleet-spawn-2026-12-09"
 }
