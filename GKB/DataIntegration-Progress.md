@@ -1161,3 +1161,34 @@ Reviewed exact source files at Tower Idle Toolkit commit `fc58d3e493487d7396f199
 - Branches checked before this progress update: GKB `da3a4f422947e70eb46a11173325ce96ab7dbe2b`; TestAccount `45c4992d5e696796e239b744304cb8472d8afba2`; main `eecda8f5d782496286fc04be671e586ca962ff0f` (untouched).
 - The three CI workflows for the preceding source-governance commit `da3a4f422947e70eb46a11173325ce96ab7dbe2b` all completed SUCCESS: GKB PR Regression `48184810898`; GKB Origin and SDK Compatibility `48184810944`; GRE Structural Metadata Inventory `48184810846`.
 - The source-registry change is persisted; no historical formula candidate was promoted beyond the evidence supported by the source.
+
+
+### Targeted table reconciliation — Tower Idle Toolkit vs MyTower.app and existing GKB — 2026-12-09
+
+**Scope:** exact historical Toolkit data at tower-idle-toolkit@0.21.21-1, commit fc58d3e493487d7396f199577d2a942bc9c5fd6a; MyTower MyTower.App/Workshop.md at TestAccount HEAD 45c4992d5e696796e239b744304cb8472d8afba2 (indexed captures inspected 2026-12-05, direct-access audit 2026-12-07); existing canonical Workshop claims and all 79 Domain 17 SDK claim files.
+
+#### Source-row alignment discovered
+
+The Toolkit src/data/workshop.json stores a row at index n with the value before the next purchase and the cost for that next purchase. MyTower's indexed table presents the resulting post-purchase value at level n+1, paired with that same purchase cost. These are offset display/index conventions, not contradictory values.
+
+Cross-checks from the exact source tables:
+- **Attack Speed:** Toolkit row 0 = value 1.00, cost 30 coins / 5 cash; row 1 = 1.05, cost 56 / 7; row 2 = 1.10, cost 92 / 10. MyTower levels 1–3 show 1.05, 1.10, 1.15 with costs 30 / 5, 56 / 7, 92 / 10 respectively. Toolkit terminal row 99 is approximately 5.95 with zero next-purchase cost; MyTower page reports 99 purchasable levels.
+- **Critical Chance:** Toolkit row 0 = value 1, cost 50 / 4; row 1 = 2, cost 76 / 6; row 4 = 5, cost 206 / 18. MyTower levels 1, 2, and 5 show values 2, 3, and 6 with those corresponding costs 50 / 4, 76 / 6, and 206 / 18; MyTower reports 79 purchasable levels.
+- **Land Mine Damage:** Toolkit row 0 = value 100, cost 500 / 25; row 1 = 110, cost 755 / 34. MyTower levels 1 and 2 show values 110 and 120 with those same corresponding purchase costs. MyTower reports 200 purchasable levels; the indexed capture remains incomplete.
+
+**Reconciliation:** these three table subjects are SAME_SUBJECT_REVIEW at source-table level, with a consistent one-row index offset. They are not EXACT_DUPLICATE records because the source row semantics differ. No conflict is indicated by these samples. This mapping is a source-display interpretation only; it does not prove that either fan-made dataset reflects a particular current game build.
+
+#### Existing canonical records reviewed
+
+- Domain 06 records inspected: CLM-D06-MYTOWER-ATTACK-SPEED-OPENING-001, CLM-D06-MYTOWER-CRITICAL-CHANCE-OPENING-001, CLM-D06-MYTOWER-LAND-MINE-DAMAGE-OPENING-001, and CLM-D06-SDK-001 through CLM-D06-SDK-005. The MyTower claims retain their indexed-capture and inaccessible-page limitations. The Toolkit cross-check clarifies row/cost alignment but does not upgrade their verification status.
+- Domain 17: all 79 existing CLM-D17-SDK-001 through CLM-D17-SDK-079 files were enumerated and reviewed for overlap. Toolkit Workshop constants/data share subjects and values with existing SDK assertions for Critical Chance, Critical Factor, Super Crit Mult, and Attack Speed (including the base/minimum, maximum, and level counts). The source statements remain distinct: the current canonical claims say what the pinned SDK records, while Toolkit records its own historical table/constants. No claim was rewritten and no provenance was attached to a claim whose wording does not assert Toolkit data.
+- The Toolkit's damageFormula.ts, statFormula.ts, spawnFormula.ts, and plusFormulas.ts remain source-code implementation evidence. The Domain 17 inventory contains no atomic claim for the complete Toolkit damage expression, and no matching canonical claim was established here for the Golden Combo or Mine Charge expressions. The enemy stat/spawn functions are not independently validated against current game behavior; the full 1,421-file Domain 02 inventory was not exhaustively reconciled in this targeted pass.
+
+#### Publication decision and accounting
+
+- Table-row crosswalk observations: 3 subjects reviewed; 0 claim-level duplicate-guard classifications; 0 conflicts established; 0 new canonical claim candidates promoted.
+- Toolkit formulas: INSUFFICIENT_EVIDENCE for universal game-mechanics publication pending version-matched independent evidence. Their code behavior can be described as a property of this historical source, but publishing source-code descriptions as additional canonical game claims would duplicate software-model detail without improving verified game knowledge.
+- EXTRACTED: 3 source-table cross-checks plus 4 formula implementation reviews. STAGED 0; REVIEWED for canonical claim publication 0; VALIDATED 0; PUBLISHED 0; PERSISTED 0.
+- Canonical inventory remains **5,535**. No canonical claim file, schema, adapter, workflow, or source registry entry was changed in this pass. No domain was reopened.
+- Branches immediately before this progress update: GKB ad32cfd0866e23dadbf039bc43b045bf687f506e; TestAccount 45c4992d5e696796e239b744304cb8472d8afba2; main eecda8f5d782496286fc04be671e586ca962ff0f (untouched).
+- Next useful evidence: a version-bound official source, GRE runtime observation, or reproducible in-game capture that can independently validate the Toolkit's historical formulas; for the table crosswalk, a complete version-bound MyTower capture or direct inspection of the original Effective Paths spreadsheet would improve source lineage. Do not treat row alignment as proof of game truth.
