@@ -225,6 +225,27 @@
         "The package test script is a placeholder that exits with 'no test specified'; no upstream test-suite pass is claimed.",
         "No toolkit claim has been imported or linked to this source identity yet; source registry membership does not verify claims or rank sources."
       ]
+    },
+    {
+      "sourceId": "player-testing-report",
+      "sourceName": "Player testing — owner-provided research reports",
+      "sourceType": "PLAYER_TESTING",
+      "publisher": null,
+      "platform": "Owner-provided in-game test reports",
+      "canonicalReference": null,
+      "aliases": [
+        "Player-reported Mythic Tournament testing",
+        "Owner-provided Mythic Tournament Fleet and Death Penalty observations"
+      ],
+      "identityBasis": "A source identity for player testing reports supplied directly by the GKB owner, with observations and sample sizes attributed to the report rather than to an independently retrieved publication.",
+      "license": null,
+      "attribution": "Attribute as owner-provided/player-reported testing; preserve sample sizes, test context, and missing-log limitations. Do not imply independent validation.",
+      "notes": [
+        "PLAYER_TESTING source identity; registry membership does not verify the reported game behavior.",
+        "The Mythic Tournament Fleet/Death Penalty report supplied 2026-12-09 does not include raw run-by-run logs, exact build identifiers, or full test configuration.",
+        "Keep observations USER-PROVIDED unless independently corroborated; do not generalize one player's deterministic outcomes to all configurations.",
+        "Do not infer shared RNG behavior among Fleet Spawn, Death Penalty, Death Defy, and Wave Skip."
+      ]
     }
   ],
   "comparisonPolicy": {
