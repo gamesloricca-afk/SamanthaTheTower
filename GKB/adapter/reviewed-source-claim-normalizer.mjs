@@ -14,7 +14,7 @@ export function buildCanonicalClaimFromReviewedSourceEvidence(e,r){
  if(status==='VERIFIED'&&!(typeof c.evidence==='string'&&c.evidence.trim()))throw Error('VERIFIED requires evidence');
  if(status==='CONFLICTING'&&!c.conflict)throw Error('CONFLICTING requires conflict metadata');
  const claim={claimId:c.claimId,domain:c.domain,subject:c.subject,claim:c.claim,classification:c.classification,verificationStatus:status,applicableGameVersion:c.applicableGameVersion??null,lastReviewedAt:r.reviewedAt,
- provenance:[{sourceType:s.sourceType,sourceName:s.sourceName,sourceReference:s.sourceReference,sourceVersion:s.sourceVersion??null,sdkPackage:null,sdkVersion:null,publicationDate:s.publicationDate??null,retrievedAt:s.retrievedAt,evidence:s.evidence,limitations:clone(s.limitations)}],
+ provenance:[{sourceType:s.sourceType,...(typeof s.sourceId==='string'&&s.sourceId.trim()?{sourceId:s.sourceId}:{}),sourceName:s.sourceName,sourceReference:s.sourceReference,sourceVersion:s.sourceVersion??null,sdkPackage:null,sdkVersion:null,publicationDate:s.publicationDate??null,retrievedAt:s.retrievedAt,evidence:s.evidence,limitations:clone(s.limitations)}],
  relatedClaims:Array.isArray(c.relatedClaims)?clone(c.relatedClaims):[],relationships:Array.isArray(c.relationships)?clone(c.relationships):[],
  limitations:['Created from an explicitly reviewed external source evidence envelope.','Verification is scoped to the source and applicable version recorded here; later versions are not inferred.',...(c.limitations??[])],sourceRecord:{sourceEvidenceEnvelope:clone(e),reviewDecision:clone(r)}};
  if(c.conflict)claim.conflict=clone(c.conflict);if(Array.isArray(c.supersedesClaimIds))claim.supersedesClaimIds=clone(c.supersedesClaimIds);
