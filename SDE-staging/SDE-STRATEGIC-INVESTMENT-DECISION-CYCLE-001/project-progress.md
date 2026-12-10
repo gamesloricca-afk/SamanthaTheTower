@@ -1,7 +1,7 @@
 # SDE-STRATEGIC-INVESTMENT-DECISION-CYCLE-001 — Progress
 
 **Last updated:** 2026-12-10  
-**Status:** ACTION_OBJECTIVE_MODEL_DRAFTED; VALIDATOR_TESTS_PASS_11_OF_11
+**Status:** AOM_TO_V3_VALIDATOR_INTEGRATION_BLOCKED_BY_EXECUTION_ENVIRONMENT
 
 ## Completed
 - [x] Audited current SDE contracts, policy, evaluator, feasibility logic, and documented test status.
@@ -51,7 +51,7 @@ The 11 Action & Objective Model tests were run in a temporary local Node.js harn
 - [x] Added schema-shaped synthetic v3 request fixture and a negative fixture with syntactically allowed but semantically ineligible SJI evidence.
 - [x] Added synthetic AOM sidecar showing fields retained outside the closed v3 request.
 - [x] Source-reviewed fixtures against the active v3 schema and semantic validator rules.
-- [ ] Runtime execution through Ajv and the actual SDE Node.js validator remains pending; no test pass is claimed.
+- [ ] Runtime execution through Ajv and the actual SDE Node.js validator remains blocked; no fixture runtime pass/fail is claimed.
 
 ## Findings / safeguards
 - Unknown AOM cost remains outside v3 costs; it is not emitted as zero because v3 requires costType and provenance.
@@ -61,5 +61,18 @@ The 11 Action & Objective Model tests were run in a temporary local Node.js harn
 - GKB claim status requires owner-approved conservative normalization; original status/version/conflict details stay traceable in the sidecar.
 
 ## Next
-- [ ] Execute fixtures with actual SDE v3 validator in an authorized cross-branch test harness or SDE checkout; record exact environment and result.
+- [x] Inspected the active SDE v3 dispatcher, Ajv 2020 schema validator, and evidence-manifest resolver read-only.
+- [x] Checked the available execution environment and GitHub workflow constraints.
+- [ ] Re-run both fixtures through the actual `validateRequest()` dispatcher when an approved cross-branch harness or SDE checkout becomes available.
 - [ ] Any adapter implementation, contract change, or owner-branch promotion requires separate authorization.
+
+
+## SDE-AOM-V3-VALIDATOR-INTEGRATION-TEST-001 — 2026-12-10
+- **Authorization:** Project Owner authorized bounded validator integration testing in TestAccount/SDE-staging.
+- **Outcome:** BLOCKED — actual runtime execution could not be performed within the permitted repository boundaries and available environment.
+- **Read-only source inspection:** SDE HEAD `9f62654ccd8eb31aa5a5a2c0d0b6dff7a773b140`; `validate-request.mjs` dispatches schemaVersion `3.0.0` to `validate-request-v3.mjs`; v3 validator imports Ajv 2020 and `evidence-manifest.mjs`. Eligible evidence statuses are `verified` or `supported`; known account facts require an eligible registered SJI source.
+- **TestAccount HEAD inspected:** `f825858b7a1af93b24191c9b66bb8719fa787788`.
+- **Local environment:** Node.js `v22.16.0`, npm `10.9.2`; `ajv/dist/2020.js` is not installed (`ERR_MODULE_NOT_FOUND`). A read-only `git clone --depth 1 --branch SDE` attempt failed because `github.com` could not be resolved (DNS/network unavailable).
+- **Workflow boundary:** `.github/workflows/sde-tests.yml` is on SDE and triggers only on push/pull_request to SDE for `SDE/**` or that workflow file. It does not consume TestAccount fixtures. Latest inspected SDE run `48137816686` succeeded on the SDE HEAD above, but is not evidence that these fixtures were run.
+- **Not performed:** No Ajv execution, no `validateRequest()` execution against either fixture, no cross-branch workflow dispatch, no changes to SDE/AUDIT/SJI/GKB/SOP/main, no workflow addition outside the staging folder, and no branch creation.
+- **Disposition:** Keep fixture expectations as source-derived hypotheses only. Valid fixture is expected to be accepted; ineligible-evidence fixture is expected to be rejected semantically, but neither outcome is runtime-confirmed.
