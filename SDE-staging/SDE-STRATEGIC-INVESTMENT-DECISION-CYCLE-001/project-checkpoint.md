@@ -52,3 +52,13 @@ Map the staged fields against Decision Request v3 and actual SJI/GKB evidence co
 - Environment: Node `v22.16.0`; npm `10.9.2`; Ajv missing; network/DNS prevented read-only checkout.
 - Existing SDE workflow does not run TestAccount fixtures; adding a workflow outside SDE-staging would violate the folder boundary.
 - No runtime result; do not mark either fixture pass/fail. No owner branch changed.
+
+
+## SDE workflow integration checkpoint — 2026-12-10
+- **Workflow:** `.github/workflows/sde-v3-fixture-integration.yml` on branch SDE.
+- **Purpose:** execute the actual SDE v3 request dispatcher against the two synthetic fixtures stored on TestAccount.
+- **Current SDE HEAD:** `c320582e35a6e0faea092a244c2dd581f896769b`; workflow blob `4911e0c5a71a45b85ffb46ed3376ec3cd5174ede`.
+- **First Actions run:** `48527565309` failed before dependency installation/tests because npm cache setup referenced a nonexistent `SDE/package-lock.json`. Cache configuration has been removed.
+- **Runtime status:** PENDING. The corrected workflow has not yet produced an observed run; do not mark either fixture as passed or rejected at runtime.
+- **Next:** trigger the corrected workflow on a qualifying SDE push or through GitHub Actions where manual dispatch is available, then record the actual assertions/logs.
+- **Boundary:** workflow-only exception explicitly authorized by Project Owner. No SDE source/contract changes, no other owner-branch edits, no new branch.
