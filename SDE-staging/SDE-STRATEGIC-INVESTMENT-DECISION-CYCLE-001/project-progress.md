@@ -89,7 +89,7 @@ The 11 Action & Objective Model tests were run in a temporary local Node.js harn
 
 
 ### Runtime integration result — 2026-12-10
-- <badge color="success">PASS</badge> GitHub Actions run `48527703959` completed successfully.
+- **PASS:** GitHub Actions run `48527703959` completed successfully.
 - The actual SDE v3 dispatcher `validateRequest()` ran against both fixtures from the TestAccount branch.
 - Valid fixture: accepted with zero validation errors.
 - Ineligible-evidence fixture: rejected for the expected semantic reason, `unverified` SJI source status.
