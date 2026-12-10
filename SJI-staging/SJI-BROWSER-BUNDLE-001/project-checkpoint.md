@@ -1,50 +1,33 @@
 # SJI Browser Bundle Prototype 001 — Project Checkpoint
 
 - **Task:** SJI-BROWSER-BUNDLE-001
-- **Status:** 17-READER BRIDGE INTEGRATED — BROWSER BUILD + SYNTHETIC SMOKE TEST PASSED
-- **Branch:** TestAccount
-- **Folder:** SJI-staging/SJI-BROWSER-BUNDLE-001
-- **Original authorization:** Project Owner approval received on 2026-12-04
-- **Bridge integration authorization:** Project Owner approval received on 2026-12-10
-- **Integration commit:** bfae81d2ee20773b6882cd4e4f4dd5d94ec042ed
-- **TowerSDK:** 0.14.1
-- **Upstream source commit:** 9a95672578fa064d71ddd54fad2ce5027a310b3a
-- **CI run:** 48581724624 — SUCCESS
-- **Artifact:** 16422551409 — SJI-TowerSDK-browser-bundle-0.14.1
-
-## Scope
-
-Wire the existing SJI SDK reader bridge into the browser-targeted entrypoint and validate it using synthetic data only. Preserve the existing public SDK package boundary, file-size limit, source envelope, and privacy constraints.
+- **Status:** Synthetic 17-reader CI passed; Tr3-only validation workflow added, result pending
+- **Branch/folder:** TestAccount / SJI-staging/SJI-BROWSER-BUNDLE-001
+- **Authorizations:** Initial prototype 2026-12-04; bridge integration and Tr3 validation 2026-12-10
+- **TowerSDK:** 0.14.1; upstream commit 9a95672578fa064d71ddd54fad2ce5027a310b3a
+- **Synthetic CI:** 48581724624 — SUCCESS
+- **Tr3 workflow:** added; execution result pending
 
 ## Included
+- Browser File/Blob reader, 25 MiB limit, public TowerSDK save entry point.
+- Seventeen reader domains and SDK Battle History duration helper.
+- Per-reader states/coverage; raw sdkRoot retained in memory.
+- Tr3-only runner and workflow, scoped to fixtures/player-saves/tr3.json.
 
-- Browser File/Blob arrayBuffer input and 25 MiB default file-size limit.
-- Public TowerSDK save entry point only.
-- Seventeen SDK reader domains: Workshop, Modules, Cards, Labs, Perks, Relics, Bots, Guardians, Ultimate Weapons, Lifetime, Purchases, Vault, Themes, Current Run, Runtime Controls, Dissonance Cycle Waves, and Battle History.
-- SDK readDurationSecondsFromSave helper connected to SJI Battle History adaptation.
-- Per-reader state and coverage metadata; raw sdkRoot retained unchanged.
-- Caller-supplied snapshotRef required for SJI Battle History provenance.
-- Browser-target build report and synthetic smoke tests.
+## Synthetic CI evidence
+- Run 48581724624 succeeded using TowerSDK 0.14.1.
+- All 17 reader exports available and invoked: 13 read, 2 no_data, 2 empty.
+- Bots, Guardians, UW, Battle History helper, malformed JSON rejection, binary input rejection, and size limit passed.
+- Bundle 3,694,645 bytes; SHA-256 1a69b50e38a38e229fad7ccb42fc8490cf23e8a1e3657c608b2e56826e99ea8d.
+- Artifact 16422551409; synthetic data only.
 
-## CI verification — 2026-12-10
+## Tr3 validation boundary
+- Reads Tr3 fixture only; read-only source handling.
+- Loricca, Tom, VX, and existing four-fixture runner excluded.
+- Report contains aggregate parser/root counts, reader states, result shapes, and Battle History count/status only.
+- No raw JSON, player values, names, identifiers, warning text, error messages, or stack traces.
+- Aggregate artifact retention seven days.
+- Current result: PENDING; inspect dedicated workflow before claiming success.
 
-- Run 48581724624: SUCCESS; all job steps completed.
-- Browser ESM build passed using actual pinned TowerSDK 0.14.1 package.
-- Smoke test: all 17 reader exports available and invoked; 13 read, 2 no_data, 2 empty.
-- Bots, Guardians, UW and Battle History SDK helper integration passed.
-- Malformed JSON, unsupported binary input, and file-size limit checks passed.
-- Bundle size 3,694,645 bytes; SHA-256 1a69b50e38a38e229fad7ccb42fc8490cf23e8a1e3657c608b2e56826e99ea8d.
-- Artifact ID 16422551409, 988,971 bytes, expires 2026-12-24.
-- Synthetic data only; no player save was read.
-
-## Explicitly excluded
-
-- ChatGPT file-upload execution or AppBlock integration.
-- Production runtime, backend, API, server, database, object storage, or persistent account context.
-- Personal player-save fixtures, raw account data, and live game-semantic validation.
-- SDK fork or changes to upstream source.
-- Changes to main, AUDIT, GKB, SDE, SJI, or SOP.
-
-## Remaining validation
-
-Real-browser execution, ChatGPT upload execution, game-version compatibility, semantic correctness on representative player saves, standalone bridge test suite, downstream SJI→SDE contract tests, and full 16-section UAP acceptance remain open. This prototype does not establish Samantha operational readiness.
+## Excluded / remaining
+No ChatGPT upload runtime, real-browser acceptance, backend/API/server/database, SDK fork, owner-branch changes, semantic/game-version validation, downstream SJI→SDE acceptance, or full 16-section UAP acceptance. Samantha operational readiness is not established.
