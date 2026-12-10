@@ -10,3 +10,8 @@
 - Re-audited SDE implementation and AUDIT governance context.
 - Drafted general decision-cycle architecture.
 - Added dependency-package prototype and 11 synthetic tests (previous staging test run passed 11/11).
+
+## 2026-12-10 — Decision Request v3 compatibility audit
+- Recorded AOM-to-v3 field mapping and SJI/GKB evidence-contract findings in the SDE task folder.
+- Updated task-level and staging-root progress/checkpoint/changelog records.
+- Kept all work inside TestAccount/SDE-staging; no branch or owner contract changes.
