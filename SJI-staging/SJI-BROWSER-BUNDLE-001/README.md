@@ -1,6 +1,6 @@
 # SJI Browser Bundle Prototype 001
 
-**Status:** 17-reader bridge integrated; synthetic CI passed; Tr3 single-fixture validation workflow added — result pending  
+**Status:** 17-reader synthetic CI passed; Tr3 single-fixture read-only validation PASSED  
 **Branch:** TestAccount  
 **SDK:** thetowersdk 0.14.1  
 **Upstream source commit:** 9a95672578fa064d71ddd54fad2ce5027a310b3a
@@ -22,7 +22,15 @@ Browser-targeted staging bundle for local official The Tower External Tools Expo
 ## Build and test
 Run npm install --ignore-scripts --no-audit --no-fund --package-lock=false, npm run build, and npm test from this directory with Node.js 20+.
 
-The Tr3 workflow builds the same bundle and executes the Tr3-only runner. Its aggregate artifact has seven-day retention. A pass demonstrates reader execution on that fixture, not semantic correctness or universal compatibility.
+## Tr3 real-fixture validation — PASS
+- Workflow run 48583452570; job tr3-single-fixture succeeded.
+- Exact fixture scope: fixtures/player-saves/tr3.json only; 573,666 bytes read.
+- TowerSDK 0.14.1 parser succeeded; 437 root fields.
+- Reader coverage: 17 requested / 17 returned; all 17 states were read; zero unavailable/error states.
+- SDK Battle History reader returned 27 rows; SJI Battle History adapter returned adapted with 27 runs.
+- Themes reader returned 154 items. All other reader results were summarized by aggregate shape only.
+- Aggregate artifact 16421913388, 1,104 bytes, expires 2026-12-17; SHA-256 b2bdac2b73212cf47f1324ad1f6ab38ecf326ccd8e1f9ad8137aced2a9466794.
+- Report/logs contain aggregate counts and shape metadata only; no raw JSON, player values, names, identifiers, warning text, error messages, or stacks.
 
 ## Evidence limits
-Synthetic CI run 48581724624 passed the browser build and synthetic smoke test. Tr3-specific execution remains pending until its dedicated workflow and artifact are inspected. The Tr3 test runs under Node/GitHub Actions, not a real browser or ChatGPT upload surface. Game-version compatibility, semantic correctness, and full UAP acceptance remain unverified.
+The Tr3 run demonstrates that the pinned SDK parser and all 17 reader calls returned on this fixture. It does not prove that every returned field/value is semantically correct, that the SDK matches the account's game version, or that the UAP is complete. The test ran under Node/GitHub Actions, not a real browser or ChatGPT upload surface. Samantha operational readiness remains unproven.
