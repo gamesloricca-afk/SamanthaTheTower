@@ -27,3 +27,10 @@
 - No official SDE schema or policy version was changed.
 - Staging code is not integrated into the canonical evaluator or Samantha runtime.
 - The 11/11 Action & Objective Model test result is from a temporary local Node.js harness, not GitHub Actions or a full repository checkout.
+
+## 2026-12-10 — Decision Request v3 compatibility audit
+- [x] Completed read-only AOM ↔ Decision Request v3 mapping.
+- [x] Reviewed SJI account-evidence and farming-economy contracts.
+- [x] Reviewed GKB claim schema, canonical search output, and integration boundaries.
+- [x] Added task-level compatibility report and updated task/root project records.
+- [ ] Projection specification and evidence normalization remain a separately authorized next task.
