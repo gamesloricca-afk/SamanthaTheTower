@@ -1,77 +1,64 @@
 # SJI-SDK-TO-UAP-TRACEABILITY-001
 
-**Status:** SDK INVENTORY COMPLETE; STAGED READER BRIDGE IMPLEMENTED; BROWSER RUNTIME WIRING AND FULL UAP ACCEPTANCE OPEN  
+**Status:** SDK INVENTORY COMPLETE; 17-READER BRIDGE IMPLEMENTED AND BROWSER-INTEGRATED; FULL UAP ACCEPTANCE OPEN  
 **Branch:** TestAccount  
 **Owner domain:** SJI  
-**Scope authorization:** Project Owner approved read-only SDK → UAP traceability, without parser or runtime implementation.  
-**Execution boundary:** No source code, schema, parser, workflow, fixture, player save, or existing artifact was modified.
+**Authorization:** Project Owner approved SDK inventory, bridge code/tests in this folder, and subsequent browser entrypoint integration in the existing SJI-BROWSER-BUNDLE-001 folder.  
+**Execution boundary:** All changes remain on TestAccount. No official owner branch, SDK source, player fixture, or other module branch was modified.
 
 ## Purpose
 
-Trace each of the 16 presentation sections in the AUDIT UAP contract to the existing TowerSDK 0.14.1 extraction envelope, the seven invoked typed extractors, additional SDK root fields, catalog/crosswalk work, and Samantha-derived or manually supplied information.
+Trace the 16 presentation sections in the AUDIT UAP contract to the pinned TowerSDK 0.14.1 save readers, raw root fields, catalog/crosswalk work, and Samantha-derived or manually supplied information.
 
-This folder now contains the original source trace plus a synthetic-tested SJI SDK reader bridge. It does not yet replace the existing browser bundle entrypoint, validate every game semantic, execute a new SDK run, or establish end-to-end acceptance.
+This folder contains the source trace, the SDK reader inventory, and the SJI bridge used by the existing browser bundle.
 
 ## Main finding
 
-The pinned runner emits the raw envelope:
+The original browser entrypoint called seven typed domains. The new entrypoint now calls the 17 reader bindings declared in the bridge:
 
-- `sdk`
-- `source`
-- `compatibilityStatus`
-- `sourceAuthority`
-- `sdkRoot`
-- `extracts`
+1. Workshop
+2. Modules
+3. Cards
+4. Labs
+5. Perks
+6. Relics
+7. Bots
+8. Guardians
+9. Ultimate Weapons
+10. Lifetime
+11. Purchases
+12. Vault
+13. Themes
+14. Current Run
+15. Runtime Controls
+16. Dissonance Cycle Waves
+17. Battle History
 
-The current runner's `extracts` contains exactly seven invoked domains:
+Battle History uses SDK-normalized importable rows and the SDK readDurationSecondsFromSave helper. The browser output preserves sdkRoot and adds per-reader state/coverage. The SJI Battle History adapter requires an explicit caller-supplied snapshotRef.
 
-1. `workshop`
-2. `modules`
-3. `cards`
-4. `labs`
-5. `perks`
-6. `relics`
-7. `battleHistory`
+## CI evidence — 2026-12-10
 
-The full `sdkRoot` is also preserved and is the documented source for many other UAP areas. Therefore, the 16-section chat UAP is **not** equivalent to the seven typed extractor outputs. Several sections require root-field interpretation, SDK catalog resolution, additional reader calls not present in the current runner, derived calculations, or explicit manual declarations.
+- Browser bundle integration commit: bfae81d2ee20773b6882cd4e4f4dd5d94ec042ed.
+- GitHub Actions run 48581724624: SUCCESS.
+- Actual pinned TowerSDK 0.14.1 package installed and used.
+- All 17 reader exports were available and invoked against synthetic export data: 13 read, 2 no_data, 2 empty; zero unavailable or error states.
+- Bots, Guardians, Ultimate Weapons, Battle History normalization, and duration helper checks passed.
+- This is synthetic SDK-backed integration evidence only; no player account file was read.
 
 ## Deliverables
 
-- [SDK-TO-UAP-MAPPING.md](SDK-TO-UAP-MAPPING.md) — section-by-section mapping for all 16 UAP sections.
-- [PROVENANCE-COVERAGE-GAPS.md](PROVENANCE-COVERAGE-GAPS.md) — evidence classes, boundaries, open gaps, and acceptance conditions.\n- [SDK-READER-INVENTORY.md](SDK-READER-INVENTORY.md) — inventory of 17 pinned public save-root reader/helper exports.\n- [sji-sdk-reader-bridge.mjs](sji-sdk-reader-bridge.mjs) — SJI staging bridge for typed SDK readers and normalized Battle History.\n- [sji-sdk-reader-bridge.test.mjs](sji-sdk-reader-bridge.test.mjs) — synthetic unit tests for reader orchestration and Battle History adaptation.
-- [project-changelog.md](project-changelog.md)
-- [project-checkpoint.md](project-checkpoint.md)
-- [project-progress.md](project-progress.md)
+- SDK-TO-UAP-MAPPING.md — mapping for all 16 UAP sections.
+- PROVENANCE-COVERAGE-GAPS.md — evidence classes, boundaries, gaps, and acceptance conditions.
+- SDK-READER-INVENTORY.md — inventory of 17 pinned public reader/helper exports.
+- sji-sdk-reader-bridge.mjs — SDK reader orchestration and Battle History adaptation.
+- sji-sdk-reader-bridge.test.mjs — isolated synthetic bridge unit tests.
+- project-changelog.md, project-checkpoint.md, project-progress.md.
 
-## Evidence baseline
+## Remaining limitations
 
-| Item | Reference |
-|---|---|
-| Repository branch under audit | `TestAccount` |
-| TestAccount tree HEAD observed | `52fd3c433f94d69110aa278b35e7b49c5de760fd` |
-| SJI branch HEAD observed | `320675bd8e167c38f10211a5ebaf5013e7cb7146` |
-| AUDIT branch HEAD observed | `70398e6ed7194afd81c005e7cb394797f84ca0e4` |
-| SDK | `thetowersdk@0.14.1` |
-| SDK source commit | `9a95672578fa064d71ddd54fad2ce5027a310b3a` |
-| Existing raw extraction test artifact | Loricca TowerSDK UAP 0.14.1; inspected for structural keys/types only |
-| SDK compatibility declaration | `UNVERIFIED_GAME_VERSION` |
-| Source authority declaration | `SUPPORTING_ONLY` |
-
-The published Loricca test artifact was not reproduced in these documents. No player-specific values, identifiers, or account conclusions are recorded here.
-
-## Conclusion
-
-There is a real TowerSDK extraction path and a preserved raw SDK envelope. There is also substantial static mapping/catalog/formula work. However, there is no demonstrated automatic, semantically accepted producer for all 16 UAP sections. The current evidence supports a **partial traceability map**, not a claim of complete SDK-generated UAP.
-
-## Non-goals and authorization boundary
-
-This task did not:
-
-- add or change a parser, adapter, SDK invocation, schema, runtime, or workflow;
-- execute SDK against any player file;
-- read Tr3, Tom, or VX player fixtures;
-- modify SJI, AUDIT, GKB, SDE, SOP, or main;
-- publish player-specific data;
-- reconcile or merge the 16-section UAP, 18-area SJI logical profile, and 10-section Player Report into a new schema.
-
-The Project Owner has since authorized SDK reader inventory, SJI reader alignment code and synthetic tests within this same folder. Browser bundle wiring, live player tests, schema reconciliation, and runtime acceptance remain separate scope boundaries.
+- SDK game-version compatibility remains UNVERIFIED_GAME_VERSION.
+- Source authority remains SUPPORTING_ONLY.
+- Tournament rank/result semantics remain open.
+- The 16-section UAP also requires Samantha validation, provenance, mapping, and interpretation; 17 SDK readers do not imply semantic completion of all 16 sections.
+- Real-browser execution, ChatGPT upload execution, representative account validation, downstream SJI→SDE contract tests, and full UAP acceptance remain open.
+- Samantha remains NOT OPERATIONAL pending full end-to-end acceptance.
