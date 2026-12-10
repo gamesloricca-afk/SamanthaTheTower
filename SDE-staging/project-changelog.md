@@ -33,3 +33,9 @@
 - Recorded initial setup failure and corrected npm cache configuration.
 - Corrected workflow is committed at SDE HEAD `c320582e35a6e0faea092a244c2dd581f896769b`; runtime fixture assertions are still pending.
 - No other owner-branch changes or branch creation.
+
+
+## 2026-12-10 — SDE v3 integration runtime pass
+- Recorded successful GitHub Actions run `48527703959`.
+- Both fixture assertions passed: valid request accepted; ineligible SJI evidence rejected for the expected semantic reason.
+- Confirmed the SDE branch delta contains only the authorized workflow file.
