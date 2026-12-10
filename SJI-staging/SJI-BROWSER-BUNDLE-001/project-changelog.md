@@ -10,18 +10,20 @@
 - Wired existing SJI SDK reader bridge into the browser entrypoint.
 - Imported and invoked 17 public SDK reader exports, including Bots, Guardians, UW, and normalized Battle History.
 - Connected SDK readDurationSecondsFromSave to SJI Battle History adapter.
-- Added per-reader state/coverage output while preserving sdkRoot and source/authority envelope.
-- Expanded synthetic smoke tests and build report.
 - CI run 48581724624 passed using synthetic data only; no player save was read.
 
 ## 2026-12-10 — Authorized Tr3 single-fixture validation
 - Owner authorized read-only use of fixtures/player-saves/tr3.json only; Loricca excluded.
-- Added Tr3-only runner and dedicated workflow in existing TestAccount folder.
 - Workflow run 48583452570: SUCCESS. Node.js v24.22.3; TowerSDK 0.14.1.
 - Parser read the 573,666-byte fixture and returned a root with 437 fields.
 - All 17/17 readers returned with status read; zero unavailable/error states.
-- SDK Battle History returned 27 rows; SJI adapter status adapted with 27 runs. Themes returned 154 items.
+- SDK Battle History returned 27 rows; SJI adapter returned adapted with 27 runs.
 - Aggregate-only report artifact 16421913388; 1,104 bytes; expires 2026-12-17.
-- Report/logs omit raw JSON, player values, names, identifiers, warning text, error messages, and stacks.
-- This proves reader execution, not field-level semantic correctness, game-version compatibility, or complete UAP acceptance.
-- No fixture, SDK source, owner branch, branch structure, or other branch was modified. No new branch/folder created.
+
+## 2026-12-10 — Authorized schema-only Tr3 field manifest
+- Added schema manifest helper and synthetic unit test. The manifest emits field paths, structural types, presence, provisional UAP section association, and mapping status only.
+- Added CANDIDATE, UNMAPPED, and NOT_PRESENT classifications. VERIFIED is not assigned without separate semantic/type-contract validation.
+- UAP sections 14–16 are marked not applicable to direct SDK reader fields because they are SJI-generated quality/identifier/provenance layers.
+- Updated the Tr3-only runner/workflow to test the manifest and regenerate the schema-only artifact from tr3.json only.
+- Rerun result is pending GitHub Actions; no success is claimed until completion.
+- No fixture, SDK source, owner branch, other branch, or new folder was changed.
