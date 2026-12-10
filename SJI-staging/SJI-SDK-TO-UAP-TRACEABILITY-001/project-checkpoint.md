@@ -2,36 +2,38 @@
 
 **Checkpoint date:** 2026-12-10  
 **Branch:** TestAccount  
-**Status:** READ-ONLY TRACE COMPLETE; IMPLEMENTATION NOT IN SCOPE
+**Status:** SDK INVENTORY DOCUMENTED; STAGED BRIDGE IMPLEMENTED; RUNTIME WIRING OPEN
 
-## Completed checkpoint
+## Completed
 
-- [x] Confirmed the raw TowerSDK envelope shape.
-- [x] Confirmed current runner invokes exactly seven typed extractors: Workshop, Modules, Cards, Labs, Perks, Relics, Battle History.
-- [x] Inspected normalized root field names and top-level value types from the already-published structural test artifact without recording player values.
-- [x] Mapped all 16 presentation sections in the AUDIT UAP contract.
-- [x] Distinguished raw SDK root, typed SDK extraction, SDK catalog lookup, SJI/Samantha-derived values, and manual/player-declared inputs.
-- [x] Traced limited SJI Battle History/Coins account adapter and derived Coins/hour account-context path.
-- [x] Cross-checked existing field/catalog and formula reconciliation records.
-- [x] Recorded explicit gaps in reader coverage, presets, Tournament Results, formulas, provenance, and acceptance.
-- [x] Preserved branch boundaries: only this new folder was added on TestAccount.
+- [x] Original read-only traceability of all 16 UAP sections retained.
+- [x] Confirmed pinned TowerSDK 0.14.1 public save API exports 17 root-reader/helper functions relevant to SJI account and run context.
+- [x] Added reader inventory covering Workshop, Modules, Cards, Labs, Perks, Relics, Bots, Guardians, Ultimate Weapons, Lifetime, Battle History, Purchases, Vault, Themes, Current Run, Runtime Controls and Dissonance Cycle Waves.
+- [x] Added a staging bridge that invokes those 17 SDK exports by exact name and preserves raw `sdkRoot`.
+- [x] Added per-reader statuses that distinguish read, empty, no data, missing export and thrown error.
+- [x] Added Battle History adapter consuming SDK-normalized importable rows and delegating duration decoding to SDK helper.
+- [x] Added seven synthetic test cases; local Node.js 22.16.0 run passed 7/7.
+- [x] All code and documentation changes remain in this existing folder on TestAccount.
 
-## Key conclusions
+## Findings / limitations
 
-1. TowerSDK is the source of the raw extraction envelope and its returned SDK data.
-2. The current runner's typed `extracts` contains seven domains, not all 16 UAP sections.
-3. Several UAP sections depend on raw-root interpretation, SDK catalogs, other documented reader contracts, or derived/manual inputs.
-4. A complete automatic 16-section UAP generator and semantic acceptance remain unproven.
-5. UAP 16 sections, SJI logical profile 18 areas, and Player Report 10 sections are separate structures pending approved reconciliation.
+1. SDK 0.14.1 has specific Bots, Guardians and UW readers; they are not absent from SDK.
+2. The original browser bundle entrypoint still calls seven readers only. The new bridge is not yet imported by that entrypoint.
+3. The bridge unit tests use synthetic SDK API stubs. They prove orchestration and adapter behavior, not execution of the actual SDK package.
+4. Tournament rank/result inner semantics remain open; Battle History is not a substitute for Tournament Results.
+5. The 16-section UAP includes Samantha validation, provenance and interpretation layers; 17 SDK reader exports do not imply 16-section semantic completion.
+6. SDK compatibility remains `UNVERIFIED_GAME_VERSION`; source authority remains `SUPPORTING_ONLY`.
 
 ## Not performed
 
-- No code or runtime implementation.
-- No live SDK execution or player fixture processing.
-- No new tests or CI.
-- No updates to AUDIT, SJI, GKB, SDE, SOP, or main.
-- No claim of operational readiness.
+- No changes to official SJI branch, SDK upstream source, GKB, SDE, SOP, AUDIT or main.
+- No browser bundle entrypoint changes outside this task folder.
+- No live player-save execution or account-specific output.
+- No full 16-section UAP assembly or operational acceptance.
 
-## Next decision
+## Next steps
 
-A follow-on task would need a separately authorized scope. The next lowest-risk design task is to reconcile the three existing profile/report structures and define a field-level provenance registry specification. Any executable reader/generator or live account acceptance is a separate authorization.
+- Integrate this bridge into the existing browser bundle entrypoint under a separately bounded staging change if the Project Owner authorizes edits to that existing bundle folder.
+- Add SDK-backed synthetic fixtures for each reader and validate actual SDK return shapes.
+- Replace the existing SJI Battle History raw-root adapter path with the SDK-normalized bridge output, then rerun the established SJI→SDE contract tests.
+- Continue field-level catalog, preset, Tournament Results, provenance and formula reconciliation.
