@@ -44,3 +44,11 @@ Map the staged fields against Decision Request v3 and actual SJI/GKB evidence co
 - **Key unresolved:** production GKB status normalization and end-to-end SJI source-manifest assembly need owner review and runtime test.
 - **Boundary:** TestAccount/SDE-staging only; no owner-branch contract or code changed.
 - **Next gate:** actual validator execution needs an authorized test harness/available checkout. Adapter implementation and promotion require separate authorization.
+
+
+## Validator integration checkpoint — 2026-12-10
+- **Status:** BLOCKED_BY_EXECUTION_ENVIRONMENT; authorized runtime test investigated but not executed.
+- SDE HEAD: `9f62654ccd8eb31aa5a5a2c0d0b6dff7a773b140`; TestAccount HEAD: `f825858b7a1af93b24191c9b66bb8719fa787788`.
+- Environment: Node `v22.16.0`; npm `10.9.2`; Ajv missing; network/DNS prevented read-only checkout.
+- Existing SDE workflow does not run TestAccount fixtures; adding a workflow outside SDE-staging would violate the folder boundary.
+- No runtime result; do not mark either fixture pass/fail. No owner branch changed.
