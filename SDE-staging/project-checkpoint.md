@@ -52,3 +52,10 @@ No new branch. No files modified outside TestAccount/SDE-staging. No owner-branc
 - Negative fixture: rejected semantically due to unverified SJI evidence.
 - SDE branch delta from the inspected pre-task head is limited to `.github/workflows/sde-v3-fixture-integration.yml`.
 - No SDE source/contract or other owner-branch files changed.
+
+
+## 2026-12-10 — AOM-to-v3 adapter readiness checkpoint
+- Assessment: SDE-STRATEGIC-INVESTMENT-DECISION-CYCLE-001/adapter-readiness-assessment.md.
+- Conservative adapter feasible; lossless mapping is not. Production readiness blocked by upstream evidence contracts, status normalization, sidecar persistence/security and objective-selection decisions.
+- A 24-case acceptance matrix is specified but not executed.
+- No code or owner-branch contracts changed; implementation requires separate authorization.
