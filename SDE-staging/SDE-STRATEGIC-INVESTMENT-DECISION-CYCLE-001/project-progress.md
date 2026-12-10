@@ -96,3 +96,13 @@ The 11 Action & Objective Model tests were run in a temporary local Node.js harn
 - All checkout, Node setup, dependency installation, and assertion steps completed successfully.
 - The earlier run `48527565309` failed only at setup-node due the nonexistent npm cache path; the cache configuration was removed before the successful run.
 - SDE changes are limited to the single authorized workflow file. Compare from pre-task SDE HEAD `9f62654ccd8eb31aa5a5a2c0d0b6dff7a773b140` to final HEAD `c320582e35a6e0faea092a244c2dd581f896769b` reports exactly one added file: `.github/workflows/sde-v3-fixture-integration.yml`.
+
+
+## SDE-AOM-V3-ADAPTER-READINESS-001 — 2026-12-10
+- **Status:** DESIGN ASSESSMENT COMPLETE; adapter implementation NOT AUTHORIZED by this task.
+- [x] Re-inspected the AOM structural validator and tests, projection spec, evidence normalization matrix, SDE v3 schema, actual semantic validator/evidence resolver, and AUDIT REC-SDE-002 status.
+- [x] Assessed a pure deterministic projection boundary, external source-provider responsibilities, and separate AOM sidecar persistence.
+- [x] Recorded P0 owner blockers (SJI source handoff, GKB status normalization, evidence resolution, sidecar security/persistence, primary-objective selection).
+- [x] Added a 24-case proposed adapter acceptance matrix.
+- **Conclusion:** Technically feasible as a conservative projection plus sidecar; not production-ready and not lossless. No adapter code, adapter tests, source integration, contract/evaluator changes, or runtime wiring were created.
+- **Next gate:** obtain SJI/GKB/SDE owner decisions on evidence handoff and status normalization. Adapter implementation requires separate explicit authorization.
