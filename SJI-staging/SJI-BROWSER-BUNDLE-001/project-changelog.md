@@ -25,5 +25,9 @@
 - Added CANDIDATE, UNMAPPED, and NOT_PRESENT classifications. VERIFIED is not assigned without separate semantic/type-contract validation.
 - UAP sections 14–16 are marked not applicable to direct SDK reader fields because they are SJI-generated quality/identifier/provenance layers.
 - Updated the Tr3-only runner/workflow to test the manifest and regenerate the schema-only artifact from tr3.json only.
-- Rerun result is pending GitHub Actions; no success is claimed until completion.
+- Workflow run 48586096437: SUCCESS; job 149292842446; helper test, browser bundle build, and Tr3 schema validation all passed.
+- Tr3 manifest: 1,322 field paths — 763 CANDIDATE, 543 UNMAPPED, 16 NOT_PRESENT; traversal visited 1,306 nodes and was not truncated.
+- Privacy inspection found no player/account identifier-like field paths; report contains no account values, raw JSON, or error messages.
+- Artifact 16424291350; 12,006 bytes; SHA-256 1913b1181ecf0de34c356a94c892c94197027677bd03a66844596cdeb72ba01e; expires 2026-12-17.
+- The counts are structural inventory, not semantic coverage or a UAP completeness score.
 - No fixture, SDK source, owner branch, other branch, or new folder was changed.

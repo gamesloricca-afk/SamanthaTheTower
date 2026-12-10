@@ -1,6 +1,6 @@
 # SJI Browser Bundle Prototype 001
 
-**Status:** 17-reader synthetic CI passed; Tr3 reader execution previously passed; schema-only field manifest rerun pending  
+**Status:** 17-reader synthetic CI passed; Tr3 schema-only manifest validation PASSED  
 **Branch:** TestAccount  
 **SDK:** thetowersdk 0.14.1  
 **Upstream source commit:** 9a95672578fa064d71ddd54fad2ce5027a310b3a
@@ -25,8 +25,18 @@ The Tr3 runner emits field paths, data types, presence states, provisional UAP s
 - NOT_PRESENT means a named static root candidate is absent in this snapshot.
 - VERIFIED is not assigned by presence alone.
 - Sections 14–16 are SJI-generated quality/identifier/provenance layers, not direct SDK fields.
-- Array paths use [*]; dynamic keys and player/account identity keys are excluded.
+- Array paths use [*]; dynamic object keys and identity-like keys are excluded.
 - Manifest caps and truncation status are recorded.
 
+## Tr3 schema-only validation — PASS
+- Workflow 48586096437; job 149292842446 succeeded.
+- Fixture: fixtures/player-saves/tr3.json only; 573,666 bytes.
+- Parser: PASSED; 437 root fields.
+- Readers: 17/17 returned; all states read; zero unavailable/error.
+- Battle History: 27 SDK rows; SJI adapter adapted 27 runs.
+- Manifest: 1,322 field paths — 763 CANDIDATE, 543 UNMAPPED, 16 NOT_PRESENT; no VERIFIED fields.
+- Traversal: 1,306 nodes; not truncated.
+- Artifact 16424291350; 12,006 bytes; SHA-256 1913b1181ecf0de34c356a94c892c94197027677bd03a66844596cdeb72ba01e; expires 2026-12-17.
+
 ## Evidence limits
-The previous Tr3 run proves that the pinned SDK parser and all 17 reader calls returned on this fixture. The new schema manifest adds structural field evidence only. It does not prove field semantics, game-version compatibility, or complete 16-section UAP coverage. The rerun is pending CI. Samantha operational readiness remains unproven.
+The Tr3 run demonstrates reader execution and a schema-only inventory for one fixture. It does not prove semantic correctness of field values, game-version compatibility, or complete 16-section UAP coverage. Node/GitHub Actions validation is not real-browser or ChatGPT upload acceptance. Samantha operational readiness remains unproven.
