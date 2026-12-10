@@ -1,31 +1,41 @@
 # SJI Browser Bundle Prototype 001 — Project Checkpoint
 
 - **Task:** SJI-BROWSER-BUNDLE-001
-- **Status:** 17-READER BRIDGE WIRED — LATEST BROWSER BUILD / SMOKE TEST PENDING CI
+- **Status:** 17-READER BRIDGE INTEGRATED — BROWSER BUILD + SYNTHETIC SMOKE TEST PASSED
 - **Branch:** TestAccount
 - **Folder:** SJI-staging/SJI-BROWSER-BUNDLE-001
 - **Original authorization:** Project Owner approval received on 2026-12-04
 - **Bridge integration authorization:** Project Owner approval received on 2026-12-10
-- **Current TestAccount base HEAD before integration:** 85ee8621ec7683bf834cf14bc7e240dac8b545bf
+- **Integration commit:** bfae81d2ee20773b6882cd4e4f4dd5d94ec042ed
 - **TowerSDK:** 0.14.1
 - **Upstream source commit:** 9a95672578fa064d71ddd54fad2ce5027a310b3a
+- **CI run:** 48581724624 — SUCCESS
+- **Artifact:** 16422551409 — SJI-TowerSDK-browser-bundle-0.14.1
 
 ## Scope
 
-Wire the already-existing SJI SDK reader bridge into the browser-targeted entrypoint and validate it using synthetic data only. Preserve the existing public SDK package boundary, file-size limit, source envelope, and privacy constraints.
+Wire the existing SJI SDK reader bridge into the browser-targeted entrypoint and validate it using synthetic data only. Preserve the existing public SDK package boundary, file-size limit, source envelope, and privacy constraints.
 
 ## Included
 
-- Browser File/Blob arrayBuffer input.
-- 25 MiB default file-size limit.
+- Browser File/Blob arrayBuffer input and 25 MiB default file-size limit.
 - Public TowerSDK save entry point only.
 - Seventeen SDK reader domains: Workshop, Modules, Cards, Labs, Perks, Relics, Bots, Guardians, Ultimate Weapons, Lifetime, Purchases, Vault, Themes, Current Run, Runtime Controls, Dissonance Cycle Waves, and Battle History.
 - SDK readDurationSecondsFromSave helper connected to SJI Battle History adaptation.
 - Per-reader state and coverage metadata; raw sdkRoot retained unchanged.
 - Caller-supplied snapshotRef required for SJI Battle History provenance.
-- SDK/game-version compatibility remains explicitly unverified.
-- SDK-derived output remains supporting-only and does not replace Player-Declared Authority.
 - Browser-target build report and synthetic smoke tests.
+
+## CI verification — 2026-12-10
+
+- Run 48581724624: SUCCESS; all job steps completed.
+- Browser ESM build passed using actual pinned TowerSDK 0.14.1 package.
+- Smoke test: all 17 reader exports available and invoked; 13 read, 2 no_data, 2 empty.
+- Bots, Guardians, UW and Battle History SDK helper integration passed.
+- Malformed JSON, unsupported binary input, and file-size limit checks passed.
+- Bundle size 3,694,645 bytes; SHA-256 1a69b50e38a38e229fad7ccb42fc8490cf23e8a1e3657c608b2e56826e99ea8d.
+- Artifact ID 16422551409, 988,971 bytes, expires 2026-12-24.
+- Synthetic data only; no player save was read.
 
 ## Explicitly excluded
 
@@ -35,17 +45,6 @@ Wire the already-existing SJI SDK reader bridge into the browser-targeted entryp
 - SDK fork or changes to upstream source.
 - Changes to main, AUDIT, GKB, SDE, SJI, or SOP.
 
-## Previous CI baseline
+## Remaining validation
 
-Run 47312335500 passed the earlier seven-reader prototype on 2026-12-04. It is historical evidence only and does not validate this 17-reader integration.
-
-## Current validation gate
-
-1. GitHub Actions installs the exact pinned dependencies.
-2. Browser ESM build resolves all public SDK reader imports and bundles the bridge.
-3. Synthetic File API smoke test verifies 17 reader domains, including Bots, Guardians and Ultimate Weapons.
-4. Battle History is normalized by the SDK and duration parsing delegates to the SDK helper.
-5. Invalid JSON, unsupported binary input, and file-size limit are rejected.
-6. Build report contains the reader list and output hash without player values.
-
-A passing CI run proves browser-target bundling and the synthetic Node File API smoke test only. It does not prove real-browser execution, ChatGPT upload, semantic game-version compatibility, or Samantha end-to-end operation.
+Real-browser execution, ChatGPT upload execution, game-version compatibility, semantic correctness on representative player saves, standalone bridge test suite, downstream SJI→SDE contract tests, and full 16-section UAP acceptance remain open. This prototype does not establish Samantha operational readiness.
