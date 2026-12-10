@@ -72,3 +72,13 @@ Map the staged fields against Decision Request v3 and actual SJI/GKB evidence co
 - The workflow ran against SDE owner-branch validator code and read-only TestAccount fixtures.
 - Final SDE HEAD: `c320582e35a6e0faea092a244c2dd581f896769b`; only changed path relative to pre-task SDE HEAD is the authorized workflow file.
 - **Scope boundary:** no validator, schema, policy, evaluator, canonical data, or other owner-branch changes; no branch creation.
+
+
+## AOM-to-v3 adapter readiness checkpoint — 2026-12-10
+- **Assessment:** adapter-readiness-assessment.md.
+- **Decision:** A bounded pure projection adapter is feasible without changing v3, but production implementation is blocked by unresolved upstream contracts and governance decisions.
+- **Required architecture:** AOM validation → authoritative evidence resolution → deterministic v3 projection → unchanged AOM sidecar + field trace → actual SDE v3 dispatcher validation.
+- **P0 blockers:** SJI accountContext/evidenceSources handoff confirmation; GKB claim-status to SDE source-status policy; stable source resolution/freshness rules; sidecar persistence/privacy/account isolation; explicit primary-objective selection.
+- **Test plan:** 24 proposed cases; not executed because no adapter exists.
+- **Scope:** one assessment document added to TestAccount/SDE-staging only. No adapter code, tests, owner-branch contracts, source providers, or runtime wiring changed.
+- **Next:** resolve owner decisions and seek separate implementation authorization.
