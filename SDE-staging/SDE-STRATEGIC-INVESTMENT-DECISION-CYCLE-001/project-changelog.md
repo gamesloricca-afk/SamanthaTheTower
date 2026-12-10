@@ -47,3 +47,11 @@
 - First run `48527565309` failed at setup-node; corrected workflow is at SDE HEAD `c320582e35a6e0faea092a244c2dd581f896769b`, but no run for that latest commit has yet been observed.
 - Runtime fixture results remain pending; no pass/fail is claimed.
 - No validator/schema/policy/evaluator/canonical data changes, no other owner-branch edits, and no branch creation.
+
+
+## 2026-12-10 — Runtime validator integration passed
+- Corrected workflow run `48527703959` completed successfully.
+- Valid v3 fixture passed through the actual SDE dispatcher with zero errors.
+- Ineligible-evidence fixture was rejected for the expected semantic reason (`unverified` SJI evidence source).
+- Confirmed all workflow steps completed, including SDE/TestAccount checkout and pinned dependency installation.
+- Compared SDE branch changes: exactly one file added, the explicitly authorized integration workflow.
