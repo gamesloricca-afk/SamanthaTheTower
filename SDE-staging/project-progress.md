@@ -46,3 +46,12 @@
 - [x] Read-only inspection of the actual SDE v3 dispatcher, Ajv validator, evidence resolver, workflow triggers, and current branch heads.
 - [ ] Runtime fixture execution remains BLOCKED: Ajv is unavailable locally, network/DNS prevents checkout, and the existing SDE workflow does not run TestAccount fixtures.
 - No runtime pass/fail is claimed; details are in the SDE strategic-decision task record.
+
+
+## 2026-12-10 — Authorized SDE validator integration workflow
+- [x] Received explicit Project Owner authorization for one workflow-only exception on branch SDE.
+- [x] Added and verified `.github/workflows/sde-v3-fixture-integration.yml` on SDE.
+- [x] Workflow checks out SDE validator code and TestAccount fixtures separately and invokes the actual v3 dispatcher.
+- [x] Removed npm cache configuration after the first run showed that `SDE/package-lock.json` does not exist.
+- [ ] Runtime assertions remain pending: first run `48527565309` failed in setup-node; no run for corrected SDE HEAD `c320582e35a6e0faea092a244c2dd581f896769b` is yet visible.
+- No SDE source/contract changes, no other owner-branch edits, and no new branch.
