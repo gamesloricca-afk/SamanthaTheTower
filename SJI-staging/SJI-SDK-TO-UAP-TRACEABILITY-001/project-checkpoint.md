@@ -12,7 +12,7 @@
 - [x] Added a staging bridge that invokes those 17 SDK exports by exact name and preserves raw `sdkRoot`.
 - [x] Added per-reader statuses that distinguish read, empty, no data, missing export and thrown error.
 - [x] Added Battle History adapter consuming SDK-normalized importable rows and delegating duration decoding to SDK helper.
-- [x] Added seven synthetic test cases; local Node.js 22.16.0 run passed 7/7.
+- [x] Added eight synthetic test cases; local Node.js 22.16.0 run passed 8/8.
 - [x] All code and documentation changes remain in this existing folder on TestAccount.
 
 ## Findings / limitations
