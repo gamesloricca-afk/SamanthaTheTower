@@ -65,12 +65,13 @@ export function buildDependencyPackage({ targetActionId, actions, dependencies =
       });
       const total = totals.get(key);
       if (!total.actionIds.includes(actionId)) total.actionIds.push(actionId);
+      if (cost.state !== undefined && !["known", "unknown"].includes(cost.state)) {
+        return invalid("unsupported_cost_state");
+      }
       if (cost.state === "unknown" || cost.amount === null || cost.amount === undefined) {
         total.unknownCount += 1;
         total.status = "indeterminate";
         unresolvedCosts.push({ actionId, costIndex: index, resource: cost.resource, unit: cost.unit, state: "unknown" });
-      } else if (cost.state !== undefined && cost.state !== "known") {
-        return invalid("unsupported_cost_state");
       } else if (typeof cost.amount !== "number" || !Number.isFinite(cost.amount) || cost.amount < 0) {
         return invalid("cost_amount_must_be_nonnegative_finite_or_unknown");
       } else {
