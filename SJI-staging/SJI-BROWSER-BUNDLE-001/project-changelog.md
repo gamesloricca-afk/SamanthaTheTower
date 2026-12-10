@@ -16,10 +16,12 @@
 
 ## 2026-12-10 — Authorized Tr3 single-fixture validation
 - Owner authorized read-only use of fixtures/player-saves/tr3.json only; Loricca excluded.
-- Added Tr3-only runner in this existing folder and a dedicated workflow.
-- Runner invokes the integrated 17-reader browser bundle and emits aggregate shapes/counts/statuses only.
-- No raw JSON, player values, names, identifiers, warning text, error messages, or stacks are serialized.
-- Workflow does not invoke the four-fixture runner and does not read Loricca, Tom, or VX.
-- Aggregate artifact retention: seven days.
-- Workflow result pending inspection; no Tr3 pass is claimed yet.
+- Added Tr3-only runner and dedicated workflow in existing TestAccount folder.
+- Workflow run 48583452570: SUCCESS. Node.js v24.22.3; TowerSDK 0.14.1.
+- Parser read the 573,666-byte fixture and returned a root with 437 fields.
+- All 17/17 readers returned with status read; zero unavailable/error states.
+- SDK Battle History returned 27 rows; SJI adapter status adapted with 27 runs. Themes returned 154 items.
+- Aggregate-only report artifact 16421913388; 1,104 bytes; expires 2026-12-17.
+- Report/logs omit raw JSON, player values, names, identifiers, warning text, error messages, and stacks.
+- This proves reader execution, not field-level semantic correctness, game-version compatibility, or complete UAP acceptance.
 - No fixture, SDK source, owner branch, branch structure, or other branch was modified. No new branch/folder created.
