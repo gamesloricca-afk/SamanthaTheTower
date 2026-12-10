@@ -27,3 +27,20 @@
 
 ## Test limitation
 The 11 Action & Objective Model tests were run in a temporary local Node.js harness, not GitHub Actions and not a full repository checkout. The dependency-package prototype's earlier 11/11 result is a separate prior staging test. The SDE owner-branch 59/59 result remains repository-reported and was not rerun.
+
+## 2026-12-10 — Decision Request v3 compatibility audit
+- [x] Inspected the AUDIT recommendation backlog and current REC-SDE-002 integration boundary.
+- [x] Read-only mapped Action & Objective Model fields against the active SDE Decision Request v3 schema and semantic validator.
+- [x] Inspected SJI account-evidence/farming-economy outputs and GKB canonical claim/search/integration contracts.
+- [x] Recorded direct, partial/lossy, and unsupported field mappings plus evidence-manifest gaps in `decision-request-v3-compatibility-report.md`.
+- [x] Confirmed that the current AOM is not losslessly representable in v3; no contract or policy change is justified without a separate proposal.
+
+## Findings
+- V3 supports the evaluation envelope but does not carry typed objective hierarchy, action state/lifecycle, full metric target/window semantics, constraint thresholds/evidence declarations, or reversibility.
+- AOM evidenceRefs are bare strings; v3 requires a resolvable evidence manifest with owner/status and semantic provenance checks.
+- SJI facts align structurally with v3 accountContext, but its evidenceSources must also be projected into top-level evidence.sources.
+- GKB claim status and source provenance status require a conservative explicit mapping; do not equate every canonical claim with verified evidence.
+
+## Next
+- [ ] Prepare a bounded AOM-to-v3 projection specification and evidence normalization table. This requires separate authorization before adding new artifacts or code.
+- [ ] Keep owner-branch contracts and implementations unchanged.
