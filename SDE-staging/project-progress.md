@@ -34,3 +34,9 @@
 - [x] Reviewed GKB claim schema, canonical search output, and integration boundaries.
 - [x] Added task-level compatibility report and updated task/root project records.
 - [ ] Projection specification and evidence normalization remain a separately authorized next task.
+
+## 2026-12-10 — AOM-to-v3 projection specification
+- [x] Added projection specification and SJI/GKB evidence normalization matrix.
+- [x] Added synthetic v3 request fixtures (normal and semantically ineligible evidence) and AOM sidecar example.
+- [x] Added validation notes; static/source review complete, runtime execution pending.
+- [ ] Actual SDE validator execution remains a follow-up gate; no adapter implementation or contract change authorized by this task.
