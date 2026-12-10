@@ -44,3 +44,11 @@ No new branch. No files modified outside TestAccount/SDE-staging. No owner-branc
 - First run `48527565309` failed at dependency setup due a nonexistent npm lockfile cache path; corrected workflow removes caching.
 - Corrected workflow is verified at SDE HEAD `c320582e35a6e0faea092a244c2dd581f896769b`. No runtime result yet.
 - The workflow-only exception does not authorize source, schema, policy, evaluator, or canonical-data changes.
+
+
+## 2026-12-10 — Runtime result
+- **PASS:** GitHub Actions run `48527703959`.
+- Valid fixture: accepted (zero errors).
+- Negative fixture: rejected semantically due to unverified SJI evidence.
+- SDE branch delta from the inspected pre-task head is limited to `.github/workflows/sde-v3-fixture-integration.yml`.
+- No SDE source/contract or other owner-branch files changed.
