@@ -1,7 +1,7 @@
 # SDE-STRATEGIC-INVESTMENT-DECISION-CYCLE-001 — Progress
 
 **Last updated:** 2026-12-10  
-**Status:** AOM_TO_V3_VALIDATOR_INTEGRATION_BLOCKED_BY_EXECUTION_ENVIRONMENT
+**Status:** AOM_TO_V3_VALIDATOR_INTEGRATION_RUNTIME_PASS_2_FIXTURES
 
 ## Completed
 - [x] Audited current SDE contracts, policy, evaluator, feasibility logic, and documented test status.
@@ -86,3 +86,13 @@ The 11 Action & Objective Model tests were run in a temporary local Node.js harn
 - **First run:** GitHub Actions run `48527565309` failed during setup-node because the SDE branch has no `SDE/package-lock.json` for the configured npm cache. The workflow was corrected to remove npm caching.
 - **Current status:** workflow file is verified at SDE HEAD `c320582e35a6e0faea092a244c2dd581f896769b`. No workflow run is currently associated with that latest commit, so neither fixture has a runtime pass/fail result yet. The connected GitHub actions tools available here do not expose a workflow-dispatch operation.
 - **Boundary:** only the authorized workflow file was added/updated on SDE. No SDE validator, schema, policy, evaluator, or canonical data was changed; no other owner branch was modified; no new branch was created.
+
+
+### Runtime integration result — 2026-12-10
+- <badge color="success">PASS</badge> GitHub Actions run `48527703959` completed successfully.
+- The actual SDE v3 dispatcher `validateRequest()` ran against both fixtures from the TestAccount branch.
+- Valid fixture: accepted with zero validation errors.
+- Ineligible-evidence fixture: rejected for the expected semantic reason, `unverified` SJI source status.
+- All checkout, Node setup, dependency installation, and assertion steps completed successfully.
+- The earlier run `48527565309` failed only at setup-node due the nonexistent npm cache path; the cache configuration was removed before the successful run.
+- SDE changes are limited to the single authorized workflow file. Compare from pre-task SDE HEAD `9f62654ccd8eb31aa5a5a2c0d0b6dff7a773b140` to final HEAD `c320582e35a6e0faea092a244c2dd581f896769b` reports exactly one added file: `.github/workflows/sde-v3-fixture-integration.yml`.
