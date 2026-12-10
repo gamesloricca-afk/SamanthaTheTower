@@ -21,9 +21,9 @@ test("bridge invokes all pinned SDK domain readers and preserves their exact out
 
   assert.equal(result.sdk.version, "0.14.1");
   assert.equal(result.sdkRoot, root);
-  assert.equal(result.readerCoverage.requested, 11);
-  assert.equal(result.readerCoverage.returned, 11);
-  assert.equal(result.readerCoverage.counts.read, 11);
+  assert.equal(result.readerCoverage.requested, 17);
+  assert.equal(result.readerCoverage.returned, 17);
+  assert.equal(result.readerCoverage.counts.read, 17);
   for (const { domain, reader } of SJI_SDK_READER_BINDINGS) {
     assert.deepEqual(result.extracts[domain], { reader, rootVersion: 39 });
     assert.equal(result.readerStates[domain].reader, reader);
