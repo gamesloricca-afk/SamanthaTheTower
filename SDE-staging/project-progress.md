@@ -55,3 +55,11 @@
 - [x] Removed npm cache configuration after the first run showed that `SDE/package-lock.json` does not exist.
 - [ ] Runtime assertions remain pending: first run `48527565309` failed in setup-node; no run for corrected SDE HEAD `c320582e35a6e0faea092a244c2dd581f896769b` is yet visible.
 - No SDE source/contract changes, no other owner-branch edits, and no new branch.
+
+
+## 2026-12-10 — SDE v3 fixture runtime validation passed
+- [x] GitHub Actions run `48527703959` completed successfully.
+- [x] Valid fixture accepted by the actual SDE v3 dispatcher with zero errors.
+- [x] Ineligible-evidence fixture rejected for the expected `unverified` SJI source-status reason.
+- [x] Confirmed SDE diff contains only the authorized workflow file.
+- The earlier setup-only failure is retained in the task record; it was corrected before this successful run.
