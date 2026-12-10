@@ -76,3 +76,13 @@ The 11 Action & Objective Model tests were run in a temporary local Node.js harn
 - **Workflow boundary:** `.github/workflows/sde-tests.yml` is on SDE and triggers only on push/pull_request to SDE for `SDE/**` or that workflow file. It does not consume TestAccount fixtures. Latest inspected SDE run `48137816686` succeeded on the SDE HEAD above, but is not evidence that these fixtures were run.
 - **Not performed:** No Ajv execution, no `validateRequest()` execution against either fixture, no cross-branch workflow dispatch, no changes to SDE/AUDIT/SJI/GKB/SOP/main, no workflow addition outside the staging folder, and no branch creation.
 - **Disposition:** Keep fixture expectations as source-derived hypotheses only. Valid fixture is expected to be accepted; ineligible-evidence fixture is expected to be rejected semantically, but neither outcome is runtime-confirmed.
+
+
+## 2026-12-10 — SDE branch workflow exception and fixture integration
+- **Authorization:** Project Owner explicitly authorized the narrowly scoped exception to add one integration workflow directly to branch SDE.
+- **Added:** `.github/workflows/sde-v3-fixture-integration.yml` on SDE. It checks out the SDE owner branch and TestAccount fixture branch separately, installs the pinned SDE package dependency, and calls the actual `validateRequest()` dispatcher for both synthetic fixtures.
+- **Assertions:** the valid fixture must return no validation errors; the ineligible-evidence fixture must be rejected for the semantic reason that its SJI source status is `unverified`.
+- **Workflow commits:** initial `a8da3c0deef0b9290f4881c20c5859a5860cde74`; cache setup correction `45998a49d677c4522b37696d5e1df1ef94f7030e`; trigger refinement `c320582e35a6e0faea092a244c2dd581f896769b`.
+- **First run:** GitHub Actions run `48527565309` failed during setup-node because the SDE branch has no `SDE/package-lock.json` for the configured npm cache. The workflow was corrected to remove npm caching.
+- **Current status:** workflow file is verified at SDE HEAD `c320582e35a6e0faea092a244c2dd581f896769b`. No workflow run is currently associated with that latest commit, so neither fixture has a runtime pass/fail result yet. The connected GitHub actions tools available here do not expose a workflow-dispatch operation.
+- **Boundary:** only the authorized workflow file was added/updated on SDE. No SDE validator, schema, policy, evaluator, or canonical data was changed; no other owner branch was modified; no new branch was created.
