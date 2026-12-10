@@ -25,9 +25,13 @@
 - Added CANDIDATE, UNMAPPED, and NOT_PRESENT classifications. VERIFIED is not assigned without separate semantic/type-contract validation.
 - UAP sections 14–16 are marked not applicable to direct SDK reader fields because they are SJI-generated quality/identifier/provenance layers.
 - Updated the Tr3-only runner/workflow to test the manifest and regenerate the schema-only artifact from tr3.json only.
-- Workflow run 48586096437: SUCCESS; job 149292842446; helper test, browser bundle build, and Tr3 schema validation all passed.
-- Tr3 manifest: 1,322 field paths — 763 CANDIDATE, 543 UNMAPPED, 16 NOT_PRESENT; traversal visited 1,306 nodes and was not truncated.
-- Privacy inspection found no player/account identifier-like field paths; report contains no account values, raw JSON, or error messages.
-- Artifact 16424291350; 12,006 bytes; SHA-256 1913b1181ecf0de34c356a94c892c94197027677bd03a66844596cdeb72ba01e; expires 2026-12-17.
-- The counts are structural inventory, not semantic coverage or a UAP completeness score.
+
+## 2026-12-10 — Final Tr3 schema-only rerun
+- Workflow run 48586672326: SUCCESS; job 149294958187; helper tests, browser bundle build, and Tr3 schema validation passed.
+- Array item types are now explicitly represented, including primitive arrays such as Themes and object arrays such as Battle History.
+- Final manifest: 1,525 field paths — 873 CANDIDATE, 636 UNMAPPED, 16 NOT_PRESENT; VERIFIED remains 0.
+- Traversal visited 1,306 nodes, inspected up to 200 array objects per path, and was not truncated.
+- Privacy inspection found zero identity-like field paths matching the player/account/user identifier guard; report contains no account values, raw JSON, or error messages.
+- Artifact 16423999618; 13,216 bytes; SHA-256 f759d9d0d704bc8b207cb364e925884df7c96a51a84a52beca3ca34820647984; expires 2026-12-17.
+- Counts are structural inventory, not semantic coverage or a UAP completeness score.
 - No fixture, SDK source, owner branch, other branch, or new folder was changed.

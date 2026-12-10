@@ -19,7 +19,7 @@ Browser-targeted staging bundle for local official The Tower External Tools Expo
 - No backend, API, server, database, object storage, or persistent account store.
 
 ## Schema-only field manifest
-The Tr3 runner emits field paths, data types, presence states, provisional UAP section associations, and mapping status. It does not emit account values or raw JSON.
+The Tr3 runner emits field paths, data types, array item types, presence states, provisional UAP section associations, and mapping status. It does not emit account values or raw JSON.
 - CANDIDATE is a provisional association, not semantic verification.
 - UNMAPPED means no explicit UAP section association is encoded in the manifest.
 - NOT_PRESENT means a named static root candidate is absent in this snapshot.
@@ -29,14 +29,14 @@ The Tr3 runner emits field paths, data types, presence states, provisional UAP s
 - Manifest caps and truncation status are recorded.
 
 ## Tr3 schema-only validation — PASS
-- Workflow 48586096437; job 149292842446 succeeded.
+- Workflow 48586672326; job 149294958187 succeeded.
 - Fixture: fixtures/player-saves/tr3.json only; 573,666 bytes.
 - Parser: PASSED; 437 root fields.
 - Readers: 17/17 returned; all states read; zero unavailable/error.
 - Battle History: 27 SDK rows; SJI adapter adapted 27 runs.
-- Manifest: 1,322 field paths — 763 CANDIDATE, 543 UNMAPPED, 16 NOT_PRESENT; no VERIFIED fields.
+- Manifest: 1,525 field paths — 873 CANDIDATE, 636 UNMAPPED, 16 NOT_PRESENT; no VERIFIED fields.
 - Traversal: 1,306 nodes; not truncated.
-- Artifact 16424291350; 12,006 bytes; SHA-256 1913b1181ecf0de34c356a94c892c94197027677bd03a66844596cdeb72ba01e; expires 2026-12-17.
+- Artifact 16423999618; 13,216 bytes; SHA-256 f759d9d0d704bc8b207cb364e925884df7c96a51a84a52beca3ca34820647984; expires 2026-12-17.
 
 ## Evidence limits
 The Tr3 run demonstrates reader execution and a schema-only inventory for one fixture. It does not prove semantic correctness of field values, game-version compatibility, or complete 16-section UAP coverage. Node/GitHub Actions validation is not real-browser or ChatGPT upload acceptance. Samantha operational readiness remains unproven.

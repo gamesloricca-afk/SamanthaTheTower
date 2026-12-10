@@ -9,10 +9,11 @@
 | Existing SJI bridge integration | COMPLETE | 17 reader/helper exports |
 | 17-reader synthetic invocation | PASSED | CI 48581724624 |
 | Tr3-only parser/read validation | PASSED | Workflow 48583452570 |
-| Schema-only manifest helper | PASSED | Synthetic tests in workflow 48586096437 |
-| Browser ESM build | PASSED | Workflow 48586096437 |
-| Tr3 schema-only rerun | PASSED | Workflow 48586096437 |
-| Manifest field inventory | PASSED — STRUCTURAL | 1,322 paths |
+| Schema-only manifest helper | PASSED | Workflow 48586672326 |
+| Primitive/object array item types | PASSED | Wildcard paths included |
+| Browser ESM build | PASSED | Workflow 48586672326 |
+| Tr3 schema-only rerun | PASSED | Workflow 48586672326 |
+| Manifest field inventory | PASSED — STRUCTURAL | 1,525 paths |
 | Field semantic correctness | NOT VERIFIED | Candidate mapping is not semantic acceptance |
 | Game-version compatibility | UNVERIFIED | UNVERIFIED_GAME_VERSION |
 | Full 16-section UAP | NOT ACCEPTED | Field/formula/provenance acceptance remains open |
@@ -20,13 +21,13 @@
 | Samantha end-to-end operation | NOT PROVEN | Full pipeline acceptance remains open |
 
 ## Manifest result
-- CANDIDATE: 763 field paths.
-- UNMAPPED: 543 field paths.
+- CANDIDATE: 873 field paths.
+- UNMAPPED: 636 field paths.
 - NOT_PRESENT: 16 static root candidates absent from this Tr3 snapshot.
 - VERIFIED: 0; no field was promoted from presence/type alone.
-- Total: 1,322 field paths.
+- Total: 1,525 field paths.
 - 1,306 nodes visited; traversal not truncated.
-- Array paths use [*]; maximum 200 array objects inspected per path.
+- Array item types are included using wildcard paths, including object and primitive arrays.
 - UAP sections 14–16 are SJI-generated quality, identifier and provenance layers, not direct SDK reader fields.
 
 ## Privacy and scope
@@ -35,7 +36,7 @@
 - No player values, raw JSON, player/account identifier-like paths, dynamic object keys, or error messages were emitted.
 - Loricca, Tom, and VX remain excluded.
 - No fixture, SDK source, owner branch, other branch, or new folder was changed.
-- Artifact 16424291350; 12,006 bytes; SHA-256 1913b1181ecf0de34c356a94c892c94197027677bd03a66844596cdeb72ba01e; expires 2026-12-17.
+- Artifact 16423999618; 13,216 bytes; SHA-256 f759d9d0d704bc8b207cb364e925884df7c96a51a84a52beca3ca34820647984; expires 2026-12-17.
 
 ## Next actions
 1. Reconcile candidate/unmapped fields against exact TowerSDK 0.14.1 type definitions and the UAP crosswalk.
