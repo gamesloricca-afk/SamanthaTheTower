@@ -34,3 +34,13 @@ Map the staged fields against Decision Request v3 and actual SJI/GKB evidence co
 - **Main blockers:** typed AOM fields absent from closed v3 objects; AOM evidence refs lack owner/status; SJI top-level evidence manifest handoff not demonstrated; GKB claim-status/source-status mapping undefined.
 - **Boundary:** no adapter/code/schema/test changes; no owner branches modified.
 - **Next gate:** separate authorization for a projection-specification task. Do not infer approval for implementation or contract changes from this audit.
+
+## AOM-to-v3 projection checkpoint — 2026-12-10
+- **Design status:** DRAFT COMPLETE; no mapper implemented.
+- **Projection spec:** `aom-to-v3-projection-spec.md`.
+- **Evidence mapping:** `evidence-normalization-matrix.md`.
+- **Fixtures:** valid-shaped request, ineligible-evidence negative request, and sidecar example under `examples/`.
+- **Validation:** source-level review only. Expected valid fixture semantic pass and negative fixture semantic rejection are traced to actual v3 validator rules; neither was executed through Ajv/Node in this environment.
+- **Key unresolved:** production GKB status normalization and end-to-end SJI source-manifest assembly need owner review and runtime test.
+- **Boundary:** TestAccount/SDE-staging only; no owner-branch contract or code changed.
+- **Next gate:** actual validator execution needs an authorized test harness/available checkout. Adapter implementation and promotion require separate authorization.
