@@ -27,3 +27,25 @@ These checks are **source-level/static reviews**, not execution of Ajv or the SD
 - Do not claim an SDE test suite pass.
 - Before any integration or promotion, run both fixtures through the actual `validateRequest()` dispatcher on the SDE owner branch or an authorized cross-branch test harness, and record the exact command, Node/Ajv versions, stdout/stderr, and commit SHAs.
 - Expected negative fixture behavior is semantic rejection, not JSON Schema rejection.
+
+
+## SDE-AOM-V3-VALIDATOR-INTEGRATION-TEST-001 — execution attempt (2026-12-10)
+
+**Result: BLOCKED; runtime validation not performed.**
+
+### Read-only implementation facts
+- SDE HEAD inspected: `9f62654ccd8eb31aa5a5a2c0d0b6dff7a773b140`.
+- `src/validation/validate-request.mjs` dispatches schemaVersion `3.0.0` to `validate-request-v3.mjs`.
+- The v3 validator compiles `contracts/decision-request.v3.schema.json` with `Ajv2020`, then checks evidence through `evidence-manifest.mjs`.
+- Eligible statuses are `verified` and `supported`; known account facts require a registered eligible SJI source. This supports expected behavior by source trace only.
+### Execution environment and workflow checks
+- Local runtime: Node.js `v22.16.0`; npm `10.9.2`.
+- `import('ajv/dist/2020.js')` failed with `ERR_MODULE_NOT_FOUND`.
+- Read-only `git clone --depth 1 --branch SDE` failed because `github.com` could not be resolved.
+- Existing `.github/workflows/sde-tests.yml` runs only for push/pull_request to SDE when `SDE/**` or that workflow changes. It does not accept TestAccount fixtures. Adding a workflow outside SDE-staging would violate project rules.
+- Latest inspected SDE run `48137816686` succeeded on the inspected SDE HEAD; it did not execute these fixtures.
+### Final status
+- Valid fixture: expected semantic acceptance by source trace only; **not executed**.
+- Ineligible-evidence fixture: expected semantic rejection by source trace only; **not executed**.
+- JSON parsing/source review from the prior task is distinct from Ajv schema execution.
+- Do not report an SDE v3 runtime test pass or fail. Resume when an approved cross-branch harness or available SDE checkout with Ajv can run the actual dispatcher against the staging fixtures.
