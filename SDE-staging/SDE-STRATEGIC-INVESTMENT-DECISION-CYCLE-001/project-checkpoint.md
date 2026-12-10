@@ -59,8 +59,8 @@ Map the staged fields against Decision Request v3 and actual SJI/GKB evidence co
 - **Purpose:** execute the actual SDE v3 request dispatcher against the two synthetic fixtures stored on TestAccount.
 - **Current SDE HEAD:** `c320582e35a6e0faea092a244c2dd581f896769b`; workflow blob `4911e0c5a71a45b85ffb46ed3376ec3cd5174ede`.
 - **First Actions run:** `48527565309` failed before dependency installation/tests because npm cache setup referenced a nonexistent `SDE/package-lock.json`. Cache configuration has been removed.
-- **Runtime status:** PENDING. The corrected workflow has not yet produced an observed run; do not mark either fixture as passed or rejected at runtime.
-- **Next:** trigger the corrected workflow on a qualifying SDE push or through GitHub Actions where manual dispatch is available, then record the actual assertions/logs.
+- **Runtime status at this interim checkpoint:** PENDING; subsequently superseded by the successful run recorded in the Final runtime checkpoint below.
+- **Next at this interim checkpoint:** await a qualifying workflow run; this was resolved by run `48527703959`.
 - **Boundary:** workflow-only exception explicitly authorized by Project Owner. No SDE source/contract changes, no other owner-branch edits, no new branch.
 
 
