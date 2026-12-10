@@ -17,3 +17,10 @@ Map fields to Decision Request v3 and inspect SJI/GKB evidence contracts read-on
 
 ## Governance
 No new branch. No files modified outside TestAccount/SDE-staging. No owner-branch promotion authorized.
+
+## 2026-12-10 — Compatibility audit checkpoint
+- AOM to active Decision Request v3: PARTIAL_COMPATIBILITY; not lossless.
+- SJI facts can populate accountContext with evidence-source references, but top-level evidence.sources assembly still needs a verified adapter path.
+- GKB claims retain richer claim/provenance/version/conflict context than v3's compact evidence manifest; mapping needs explicit conservative rules.
+- Several AOM fields have no typed v3 destination. Preserve them upstream or propose a separately versioned contract only after owner review.
+- No owner branch was changed. Next projection specification requires separate authorization.
