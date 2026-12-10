@@ -22,6 +22,12 @@ export const SJI_SDK_READER_BINDINGS = Object.freeze([
   { domain: "guardians", reader: "readGuardiansFromSaveRoot" },
   { domain: "ultimateWeapons", reader: "readUltimateWeaponsFromSaveRoot" },
   { domain: "lifetime", reader: "readLifetimeFromSaveRoot" },
+  { domain: "purchases", reader: "readPurchasesFromSaveRoot" },
+  { domain: "vault", reader: "readVaultFromSaveRoot" },
+  { domain: "themes", reader: "readCollectedThemeNamesFromSaveRoot" },
+  { domain: "currentRun", reader: "readCurrentRunFromSaveRoot" },
+  { domain: "runtimeControls", reader: "readRuntimeControlsFromSaveRoot" },
+  { domain: "dissonanceCycleWaves", reader: "readDissonanceCycleWavesFromSaveRoot" },
   // This SDK helper returns importable Battle History entries with legacy and
   // *ThisRound fields stitched to canonical keys, respecting serialized size.
   { domain: "battleHistory", reader: "listImportableBattleRuns" }
