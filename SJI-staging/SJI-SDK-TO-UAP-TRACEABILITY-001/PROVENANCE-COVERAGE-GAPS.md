@@ -98,3 +98,12 @@ These implementations support a specific SJI→SDE account-context handoff. They
 **Traceability status: PARTIAL / DOCUMENTED.**
 
 The evidence supports a real TowerSDK raw extraction path and seven typed extractor outputs, plus substantial additional source/catalog/formula research. It does not support the stronger statement that TowerSDK alone produces a complete, semantically validated 16-section UAP. The 16-section UAP is a Samantha presentation assembled from multiple evidence classes and still has unresolved field, catalog, preset, formula, and provenance coverage.
+
+
+## 8. 2026-12-10 staged reader-alignment update
+
+The new `SDK-READER-INVENTORY.md` records 17 public save-root reader/helper exports in the pinned SDK 0.14.1 source mirror. The staged bridge now invokes those 17 exports by exact function name when supplied the SDK save API. This extends the seven-reader inventory and explicitly includes Bots, Guardians, UW, Lifetime, Purchases, Vault, Themes, Current Run, Runtime Controls and Dissonance Cycle Waves.
+
+The bridge does not treat all results as successful data: null, empty, missing export and thrown reader error are distinct per-domain states. The raw SDK root is retained unchanged. Battle History adaptation is based on SDK `listImportableBattleRuns` output and SDK `readDurationSecondsFromSave` duration semantics. Unknown tournament classification remains UNKNOWN; no fallback to farming is permitted.
+
+**Implementation boundary:** this is a synthetic-tested staging bridge only. The existing browser bundle entrypoint and the official SJI branch were not changed. Therefore the deployed/current browser runner still has seven typed extracts until a separately scoped integration into its entrypoint is approved. No claim of 17-reader runtime execution, full UAP semantic coverage, or operational readiness is made.
