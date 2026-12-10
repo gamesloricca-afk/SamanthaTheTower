@@ -1,0 +1,72 @@
+name: SDE v3 TestAccount Fixture Integration
+
+on:
+  push:
+    branches: [SDE]
+    paths:
+      - ".github/workflows/sde-v3-fixture-integration.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate-testaccount-fixtures:
+    name: Validate TestAccount v3 fixtures with SDE owner validator
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout SDE owner branch
+        uses: actions/checkout@v4
+        with:
+          ref: SDE
+          path: SDE-source
+          persist-credentials: false
+
+      - name: Checkout TestAccount fixtures (read-only input)
+        uses: actions/checkout@v4
+        with:
+          ref: TestAccount
+          path: TestAccount-source
+          persist-credentials: false
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+          cache-dependency-path: SDE-source/SDE/package-lock.json
+
+      - name: Install SDE pinned dependencies
+        working-directory: SDE-source/SDE
+        run: npm install --no-audit --no-fund
+
+      - name: Run v3 dispatcher against both TestAccount fixtures
+        working-directory: SDE-source/SDE
+        run: |
+          node --input-type=module <<'NODE'
+          import assert from "node:assert/strict";
+          import { readFile } from "node:fs/promises";
+          import { validateRequest } from "./src/validation/validate-request.mjs";
+
+          const fixtureRoot = "../../TestAccount-source/SDE-staging/SDE-STRATEGIC-INVESTMENT-DECISION-CYCLE-001/examples";
+          const readFixture = async (name) =>
+            JSON.parse(await readFile(new URL(`${fixtureRoot}/${name}`, `file://${process.cwd()}/`), "utf8"));
+
+          const valid = await readFixture("decision-request-v3.synthetic.valid.json");
+          const validErrors = validateRequest(valid);
+          assert.deepEqual(
+            validErrors,
+            [],
+            `Expected valid fixture to pass; received:\\n${validErrors.join("\\n")}`
+          );
+          console.log("PASS: valid fixture accepted by the SDE v3 dispatcher.");
+
+          const ineligible = await readFixture("decision-request-v3.synthetic.ineligible-evidence.json");
+          const ineligibleErrors = validateRequest(ineligible);
+          assert.ok(
+            ineligibleErrors.some((error) => error.includes('ineligible source status "unverified"')),
+            `Expected semantic rejection for unverified SJI evidence; received:\\n${ineligibleErrors.join("\\n")}`
+          );
+          console.log("PASS: ineligible-evidence fixture rejected for the expected semantic reason.");
+          console.log("All SDE v3 TestAccount fixture integration assertions passed.");
+          NODE
