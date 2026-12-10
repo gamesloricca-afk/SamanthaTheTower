@@ -126,3 +126,12 @@ test("rejects negative and non-finite costs", () => {
     assert.equal(result.status, "invalid");
   }
 });
+
+test("rejects unsupported cost states instead of treating them as unknown", () => {
+  const result = buildDependencyPackage({
+    targetActionId: "A",
+    actions: [action("A", [{ resource: "Coins", unit: "count", state: "unsupported" }])]
+  });
+  assert.equal(result.status, "invalid");
+  assert.equal(result.reason, "unsupported_cost_state");
+});
