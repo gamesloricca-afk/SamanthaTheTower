@@ -47,6 +47,25 @@ function walk(value, path, section, mappingStatus, entries, depth, budget) {
   if (value === null || typeof value !== "object") return;
   if (Array.isArray(value)) {
     const union = new Map();
+    const itemTypes = new Set(value.slice(0, 200).map(typeOf));
+    const itemPath = `${path}[*]`;
+    if (itemTypes.size > 0) {
+      entries.set(itemPath, {
+        path: itemPath,
+        dataType: [...itemTypes].sort().join("|"),
+        presence: value.length === 0 ? "EMPTY_ARRAY" : "PRESENT",
+        uapSection: section ?? null,
+        mappingStatus
+      });
+    } else {
+      entries.set(itemPath, {
+        path: itemPath,
+        dataType: "UNKNOWN_EMPTY_ARRAY_ITEM_TYPE",
+        presence: "EMPTY_ARRAY",
+        uapSection: section ?? null,
+        mappingStatus
+      });
+    }
     for (const item of value.slice(0, 200)) {
       if (item && typeof item === "object" && !Array.isArray(item)) {
         for (const key of Object.keys(item)) {
@@ -56,7 +75,7 @@ function walk(value, path, section, mappingStatus, entries, depth, budget) {
       }
     }
     for (const [key, child] of union) {
-      walk(child, `${path}[*].${key}`, section, mappingStatus, entries, depth + 1, budget);
+      walk(child, `${itemPath}.${key}`, section, mappingStatus, entries, depth + 1, budget);
     }
     return;
   }
