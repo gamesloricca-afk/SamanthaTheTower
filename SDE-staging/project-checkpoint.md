@@ -24,3 +24,9 @@ No new branch. No files modified outside TestAccount/SDE-staging. No owner-branc
 - GKB claims retain richer claim/provenance/version/conflict context than v3's compact evidence manifest; mapping needs explicit conservative rules.
 - Several AOM fields have no typed v3 destination. Preserve them upstream or propose a separately versioned contract only after owner review.
 - No owner branch was changed. Next projection specification requires separate authorization.
+
+## 2026-12-10 — Projection design checkpoint
+- AOM-to-v3 projection rules and evidence normalization matrix drafted in the SDE task folder.
+- Synthetic request fixtures were checked against actual v3 schema/validator source rules by inspection, not executed.
+- The negative fixture is designed to pass schema shape but fail semantic evidence eligibility due to unverified SJI source status.
+- No new runtime behavior, evaluator change, or owner-branch modification.
