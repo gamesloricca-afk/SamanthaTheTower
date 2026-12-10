@@ -1,33 +1,29 @@
 # SDE Staging — Project Progress
 
 **Last updated:** 2026-12-10  
-**Overall status:** AUDIT COMPLETE; SPECIFICATION DRAFTED; DEPENDENCY-PACKAGE PROTOTYPE TESTED (11/11)
+**Overall status:** AUDIT COMPLETE; GENERAL SPECIFICATION DRAFTED; DEPENDENCY PROTOTYPE TESTED; ACTION & OBJECTIVE MODEL TESTED (11/11)
 
 ## Completed
 - [x] Re-audited the SDE owner branch and relevant AUDIT governance records.
 - [x] Inspected README, framework, request/result contracts, evaluation policy, validator, feasibility checker, evaluator, package manifest, and test layout.
-- [x] Recorded that owner-branch documentation reports 59/59 standalone tests passing; this count was not rerun in this staging session.
-- [x] Identified the distinction between evaluation status and recommended player action.
-- [x] Drafted a general Strategic Investment Decision Cycle specification.
-- [x] Added an isolated dependency-package prototype and 11 synthetic unit tests.
-- [x] Ran 11/11 tests successfully in a temporary local Node.js harness mirroring the committed prototype and test cases.
+- [x] Identified gaps in general dependency-package reconstruction, objective hierarchy, scenario projection, Pareto comparison, and outcome feedback.
+- [x] Drafted the general Strategic Investment Decision Cycle.
+- [x] Added an isolated dependency-package prototype and 11 synthetic tests (previous staging run: 11/11).
+- [x] Added the Action & Objective Model draft, structural validator, and synthetic example.
+- [x] Ran 11/11 Action & Objective Model tests in a temporary local Node.js harness.
 
 ## In progress
-- [ ] Review the staged model against active contracts and MasterPrompt boundaries.
-- [ ] Prepare a bounded follow-up proposal for scenario projection, Pareto comparison, and outcome feedback.
+- [ ] Map Action & Objective Model fields against Decision Request v3 and actual SJI/GKB evidence contracts.
 
 ## Pending
-- [ ] Decide whether the staged dependency-package model should be promoted into a future owner-branch proposal.
-- [ ] Define evidence contracts for objective metrics, action effects, and outcome measurements.
-- [ ] Specify player-declared constraints versus SJI-validated account facts.
-- [ ] Design projections only after supported inputs and formulas are available.
-- [ ] Version and approve any future request/result contract change separately.
+- [ ] Multi-scenario resource and time projection.
+- [ ] Pareto comparison and explicit no-action alternatives.
+- [ ] Outcome feedback and causal-attribution safeguards.
+- [ ] Any owner-branch contract or implementation proposal.
 
 ## Constraints
-- No SDE owner-branch file was modified.
+- No SDE, AUDIT, or other owner branch was modified.
 - No new branch was created.
 - No official SDE schema or policy version was changed.
-- The dependency prototype is isolated staging code, not integrated into the SDE evaluator.
-- No live Samantha runtime or player-facing end-to-end capability is claimed.
-- The 59/59 owner-branch result is repository-reported evidence, not independently rerun here.
-- The 11/11 staging test result is from a temporary local Node.js harness, not a GitHub Actions run or full repository checkout.
+- Staging code is not integrated into the canonical evaluator or Samantha runtime.
+- The 11/11 Action & Objective Model test result is from a temporary local Node.js harness, not GitHub Actions or a full repository checkout.
