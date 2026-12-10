@@ -55,3 +55,9 @@
 - Ineligible-evidence fixture was rejected for the expected semantic reason (`unverified` SJI evidence source).
 - Confirmed all workflow steps completed, including SDE/TestAccount checkout and pinned dependency installation.
 - Compared SDE branch changes: exactly one file added, the explicitly authorized integration workflow.
+
+
+## 2026-12-10 — AOM-to-v3 adapter readiness assessment
+- Added adapter-readiness-assessment.md with feasibility decision, proposed pure-adapter boundary, source-provider/sidecar separation, projection behavior, P0/P1 blockers, and a 24-case future acceptance matrix.
+- Determined that a conservative projection adapter is feasible but not production-ready and cannot be lossless under the closed v3 schema.
+- No implementation, tests, source integrations, SDE contracts, evaluator, policy, or runtime wiring changed.
