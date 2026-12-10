@@ -26,3 +26,10 @@
 ## 2026-12-10 — AOM-to-v3 validator integration
 - Recorded blocked runtime validation attempt and source-level findings in the existing SDE staging task folder.
 - No changes outside TestAccount/SDE-staging, no workflow addition, no owner-branch edits, no new branch.
+
+
+## 2026-12-10 — SDE validator workflow exception
+- Added the authorized v3 fixture integration workflow to SDE.
+- Recorded initial setup failure and corrected npm cache configuration.
+- Corrected workflow is committed at SDE HEAD `c320582e35a6e0faea092a244c2dd581f896769b`; runtime fixture assertions are still pending.
+- No other owner-branch changes or branch creation.
