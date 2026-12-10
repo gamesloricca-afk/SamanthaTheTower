@@ -15,3 +15,9 @@
 - Recorded AOM-to-v3 field mapping and SJI/GKB evidence-contract findings in the SDE task folder.
 - Updated task-level and staging-root progress/checkpoint/changelog records.
 - Kept all work inside TestAccount/SDE-staging; no branch or owner contract changes.
+
+## 2026-12-10 — AOM-to-v3 projection design
+- Added projection specification, evidence normalization matrix, synthetic v3 fixtures, sidecar example, and validation notes under the existing SDE-staging task folder.
+- Updated task-level and staging-root progress/checkpoint/changelog.
+- Runtime validation through Ajv/actual SDE validator remains explicitly pending; no test pass claimed.
+- No branch creation or owner-branch changes.
