@@ -1,45 +1,49 @@
 # Project Progress — SJI-SDK-TO-UAP-TRACEABILITY-001
 
-**Overall:** <badge>READ-ONLY TRACE COMPLETE</badge>  
-**Traceability:** PARTIAL / DOCUMENTED  
-**End-to-end UAP acceptance:** NOT PROVEN
+**Overall:** <badge>STAGED READER BRIDGE IMPLEMENTED</badge>  
+**SDK inventory:** 17 PUBLIC READER EXPORTS DOCUMENTED  
+**Synthetic bridge tests:** 7/7 PASS (local Node.js 22.16.0)  
+**Browser runtime integration:** OPEN  
+**Full UAP acceptance:** NOT PROVEN
 
 ## Completed
 
-- [x] Reviewed the AUDIT UAP 16-section presentation contract.
-- [x] Reviewed the SJI 18-area logical UAP protocol boundary.
-- [x] Reviewed the SJI Player Report v1.1.0 ten-section specification and field mapping.
-- [x] Reviewed the pinned TowerSDK 0.14.1 extraction runner and structural contract.
-- [x] Confirmed the runner invokes seven typed extractors only.
-- [x] Inspected root field names and structural types from the previously authorized/published test UAP artifact; no player-specific values recorded.
-- [x] Mapped each of the 16 UAP presentation sections to source candidates and dependencies.
-- [x] Traced SJI Battle History/Coins adapter and derived farming-economy facts.
-- [x] Reviewed static catalog and formula reconciliation and captured remaining blockers.
-- [x] Recorded provenance and acceptance gaps.
+- [x] Reviewed AUDIT UAP 16-section presentation contract and existing SJI report/protocol boundaries.
+- [x] Traced the original seven-reader browser extraction envelope and raw SDK root.
+- [x] Mapped the 16 UAP sections to SDK raw fields, typed readers, catalogs, derived values, manual values and gaps.
+- [x] Inventoried 17 pinned TowerSDK 0.14.1 public save-root reader/helper exports.
+- [x] Confirmed dedicated typed readers for Bots, Guardians and Ultimate Weapons.
+- [x] Implemented `sji-sdk-reader-bridge.mjs` to orchestrate all 17 reader exports while preserving raw root and per-reader state.
+- [x] Implemented Battle History adapter based on SDK-normalized rows and SDK duration helper.
+- [x] Added synthetic tests and isolated package test script; local test result 7/7 PASS.
+- [x] Updated SDK inventory, mapping, provenance gap analysis, changelog and checkpoint.
 
 ## Findings by status
 
 | Area | Status |
 |---|---|
 | Raw SDK envelope | STRUCTURALLY DOCUMENTED |
-| Seven invoked typed extractors | STRUCTURALLY DOCUMENTED |
-| Additional root-domain candidates | IDENTIFIED; semantic mapping varies |
-| SDK catalog dependencies | PARTIALLY DOCUMENTED |
-| SJI-derived Coins/hour | IMPLEMENTED IN SJI; NOT A RAW SDK FIELD |
-| All 16 UAP section mappings | DOCUMENTED AT SOURCE-CANDIDATE LEVEL; PARTIAL |
-| Field-level provenance for every displayed value | NOT ESTABLISHED |
+| Original browser runner | SEVEN READERS; NOT YET WIRED TO BRIDGE |
+| Pinned SDK save-root reader inventory | 17 EXPORTS SOURCE-VERIFIED |
+| Staged SDK reader orchestration | IMPLEMENTED; SYNTHETIC UNIT PASS |
+| Bots / Guardians / UW typed reader bindings | INCLUDED IN STAGED BRIDGE; NOT YET EXECUTED AGAINST SDK PACKAGE |
+| Battle History adapter | SDK NORMALIZED-ROW CONTRACT IMPLEMENTED; SYNTHETIC PASS |
+| SDK-backed build / actual SDK invocation | NOT RUN |
+| Field-level UAP provenance | PARTIAL |
+| Tournament rank/result semantics | OPEN |
 | Full UAP generation | NOT PROVEN |
-| Full semantic/live acceptance | NOT RUN |
 | SDK game-version compatibility | UNVERIFIED_GAME_VERSION |
+| Operational readiness | NOT ESTABLISHED |
 
-## Remaining / follow-on candidates
+## Remaining
 
-- Reconcile the 16-section UAP, 18-area SJI logical profile, and 10-section Player Report contracts.
-- Define a field-level UAP provenance and coverage registry specification.
-- Close account-dependent preset selection and Tournament Results mappings.
-- Close complete Core effect-ID→UW target and module effect-ID→Workshop formula coverage.
-- Only after a separate authorization, consider reader/generator implementation or live acceptance.
+- Wire bridge into the existing browser bundle entrypoint (requires editing the existing bundle folder, which was intentionally not touched in this scoped pass).
+- Run actual SDK-backed bundle build and synthetic export tests for all reader outputs.
+- Replace existing SJI Battle History root parsing with SDK normalized reader output and rerun downstream contract tests.
+- Close the exact Tournament Results schema, preset selectors, catalog/version mapping, formula coverage and field-level provenance.
+- Reconcile 16-section UAP, 18-area SJI logical profile and 10-section Player Report without conflating contracts.
+- Run authorized representative account acceptance only after synthetic SDK-backed acceptance; live player data remains out of scope here.
 
 ## Authorization boundary
 
-This task's authorization covered read-only traceability documentation only. Do not interpret it as authorization to add readers, code, schemas, tests, workflows, execute player saves, or modify any other branch.
+All modifications in this phase are confined to this existing folder on TestAccount. No official SJI branch, SDK source, other owner branch, player data, or browser bundle entrypoint was modified. Samantha remains NOT OPERATIONAL until full end-to-end acceptance.
