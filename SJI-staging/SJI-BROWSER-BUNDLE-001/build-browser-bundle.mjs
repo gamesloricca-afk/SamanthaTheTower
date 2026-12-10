@@ -38,6 +38,25 @@ await Promise.all([
 
 const bundle = await readFile(outputFile);
 const fileStats = await stat(outputFile);
+const includedReaders = [
+  "readWorkshopFromSaveRoot",
+  "readModulesFromSaveRoot",
+  "readCardsFromSaveRoot",
+  "readLabsFromSaveRoot",
+  "readPerkChoicesFromSaveRoot",
+  "readRelicsFromSaveRoot",
+  "readBotsFromSaveRoot",
+  "readGuardiansFromSaveRoot",
+  "readUltimateWeaponsFromSaveRoot",
+  "readLifetimeFromSaveRoot",
+  "readPurchasesFromSaveRoot",
+  "readVaultFromSaveRoot",
+  "readCollectedThemeNamesFromSaveRoot",
+  "readCurrentRunFromSaveRoot",
+  "readRuntimeControlsFromSaveRoot",
+  "readDissonanceCycleWavesFromSaveRoot",
+  "listImportableBattleRuns"
+];
 const report = {
   status: "BROWSER_TARGET_BUILD_PASSED",
   sdk: {
@@ -59,15 +78,12 @@ const report = {
     bytes: fileStats.size,
     sha256: createHash("sha256").update(bundle).digest("hex")
   },
-  includedExtractors: [
-    "readWorkshopFromSaveRoot",
-    "readModulesFromSaveRoot",
-    "readCardsFromSaveRoot",
-    "readLabsFromSaveRoot",
-    "readPerkChoicesFromSaveRoot",
-    "readRelicsFromSaveRoot",
-    "findBattleHistoryItems"
-  ],
+  readerBridge: {
+    module: "../SJI-SDK-TO-UAP-TRACEABILITY-001/sji-sdk-reader-bridge.mjs",
+    requestedDomains: includedReaders.length,
+    includedReaders,
+    battleHistoryDurationHelper: "readDurationSecondsFromSave"
+  },
   privacy: "No player data is read during build; no account values are included in this report."
 };
 
