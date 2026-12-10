@@ -4,6 +4,7 @@ on:
   push:
     branches: [SDE]
     paths:
+      - "SDE/**"
       - ".github/workflows/sde-v3-fixture-integration.yml"
   workflow_dispatch:
 
