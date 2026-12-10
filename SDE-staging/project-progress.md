@@ -63,3 +63,11 @@
 - [x] Ineligible-evidence fixture rejected for the expected `unverified` SJI source-status reason.
 - [x] Confirmed SDE diff contains only the authorized workflow file.
 - The earlier setup-only failure is retained in the task record; it was corrected before this successful run.
+
+
+## 2026-12-10 — AOM-to-v3 adapter readiness
+- [x] Completed read-only adapter feasibility/readiness assessment in the existing SDE staging task folder.
+- [x] Defined a proposed pure projection boundary and separate evidence-provider/sidecar responsibilities.
+- [x] Identified P0 SJI/GKB/source-resolution/sidecar/objective-selection blockers.
+- [x] Added 24 proposed adapter acceptance scenarios.
+- **Outcome:** Feasible as a conservative projection plus sidecar; not production-ready and not implemented. Further implementation needs separate authorization.
