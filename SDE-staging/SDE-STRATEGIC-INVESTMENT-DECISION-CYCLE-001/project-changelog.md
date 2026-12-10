@@ -19,3 +19,10 @@
 - Added `decision-request-v3-compatibility-report.md` with field-by-field mapping, SJI/GKB evidence compatibility, unresolved gaps, safe projection rules, and next-step proposal.
 - Confirmed partial rather than lossless compatibility with active Decision Request v3.
 - No owner-branch, schema, policy, evaluator, adapter, test, or canonical-data changes.
+
+## 2026-12-10 — AOM-to-v3 projection specification
+- Added `aom-to-v3-projection-spec.md` defining conservative field projection and projection blockers.
+- Added `evidence-normalization-matrix.md` for SJI facts, GKB claims, AOM refs, and SDE v3 evidence-use rules.
+- Added synthetic v3 valid-shaped and ineligible-evidence request fixtures, plus a preserved AOM sidecar example.
+- Added `synthetic-fixture-validation-notes.md` documenting source-level checks and explicitly recording that Ajv/Node runtime validation has not been run.
+- No adapter, schema, evaluator, policy, result, canonical claim, or owner-branch change.
