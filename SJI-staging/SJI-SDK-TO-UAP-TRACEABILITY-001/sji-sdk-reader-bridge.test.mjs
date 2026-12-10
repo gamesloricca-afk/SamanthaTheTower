@@ -14,7 +14,7 @@ function fakeSdkApi(overrides = {}) {
   return { ...api, ...overrides };
 }
 
-test("bridge invokes all pinned SDK domain readers and preserves their exact outputs", () => {
+test("bridge invokes all 17 pinned SDK domain readers and preserves their exact outputs", () => {
   const root = { versionNumber: 39, unknownFutureField: { keep: true } };
   const api = fakeSdkApi();
   const result = readSjiSdkDomains(root, api);
