@@ -2,7 +2,7 @@
 
 **Overall:** <badge>STAGED READER BRIDGE IMPLEMENTED</badge>  
 **SDK inventory:** 17 PUBLIC READER EXPORTS DOCUMENTED  
-**Synthetic bridge tests:** 7/7 PASS (local Node.js 22.16.0)  
+**Synthetic bridge tests:** 8/8 PASS (local Node.js 22.16.0)  
 **Browser runtime integration:** OPEN  
 **Full UAP acceptance:** NOT PROVEN
 
@@ -15,7 +15,7 @@
 - [x] Confirmed dedicated typed readers for Bots, Guardians and Ultimate Weapons.
 - [x] Implemented `sji-sdk-reader-bridge.mjs` to orchestrate all 17 reader exports while preserving raw root and per-reader state.
 - [x] Implemented Battle History adapter based on SDK-normalized rows and SDK duration helper.
-- [x] Added synthetic tests and isolated package test script; local test result 7/7 PASS.
+- [x] Added synthetic tests and isolated package test script; local test result 8/8 PASS.
 - [x] Updated SDK inventory, mapping, provenance gap analysis, changelog and checkpoint.
 
 ## Findings by status
