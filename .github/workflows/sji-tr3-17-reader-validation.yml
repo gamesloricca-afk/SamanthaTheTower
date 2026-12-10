@@ -31,6 +31,7 @@ jobs:
       - name: Install pinned browser-bundle dependencies
         working-directory: SJI-staging/SJI-BROWSER-BUNDLE-001
         run: npm install --ignore-scripts --no-audit --no-fund --package-lock=false
+      # Keep array element types in the schema manifest (including primitive arrays).
       - name: Test schema-only manifest
         working-directory: SJI-staging/SJI-BROWSER-BUNDLE-001
         run: node tr3-schema-manifest.test.mjs
