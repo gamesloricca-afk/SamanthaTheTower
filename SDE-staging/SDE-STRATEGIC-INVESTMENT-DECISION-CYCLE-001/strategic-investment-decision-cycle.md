@@ -117,7 +117,7 @@ A staged capability must not be presented as active in the SDE owner-branch eval
 
 ## 12. Staged implementation sequence
 1. Dependency package reconstruction — bounded prototype now staged.
-2. Action/effect model and objective metrics — define typed inputs and evidence ownership.
+2. Action/effect model and objective metrics — draft staged in action-objective-model.md with a structural validator and synthetic example; integration mapping remains pending.
 3. Resource/time projection — only with validated formulas and scenario assumptions.
 4. No-action alternatives and Pareto comparison — comparable dimensions only; no scalar score.
 5. Outcome feedback — measurement and causal-attribution guardrails.
