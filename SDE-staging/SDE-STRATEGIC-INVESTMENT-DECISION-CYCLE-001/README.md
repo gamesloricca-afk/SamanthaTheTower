@@ -3,7 +3,7 @@
 **Owner:** SDE  
 **Working branch:** TestAccount  
 **Staging root:** SDE-staging  
-**Status:** Audit and architecture specification complete; dependency-package prototype staged; test execution pending.
+**Status:** Audit and architecture specification complete; dependency-package prototype staged; 11/11 synthetic tests passed in a temporary local Node.js harness (not GitHub Actions).
 
 ## Purpose
 Extend the existing SDE foundation toward a general Strategic Investment Decision Engine. This task does not replace the existing evaluator. It stages the first bounded missing capability: reconstructing a required investment package from explicit action dependencies and aggregating costs without mixing resources or hiding unknown amounts.
