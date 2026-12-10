@@ -132,7 +132,7 @@ function nonEmpty(value, path, add) {
   if (typeof value !== "string" || !value.trim()) add(path, "nonempty_string_required");
 }
 function optionalFinite(value, path, add) {
-  if (!Number.isFinite(value)) add(path, "finite_number_required");
+  if (value !== undefined && !Number.isFinite(value)) add(path, "finite_number_required");
 }
 function isObject(value) {
   return value !== null && typeof value === "object" && !Array.isArray(value);
