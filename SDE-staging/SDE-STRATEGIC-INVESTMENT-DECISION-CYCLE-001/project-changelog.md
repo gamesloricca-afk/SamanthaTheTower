@@ -14,3 +14,8 @@
 - Drafted the general Strategic Investment Decision Cycle.
 - Added stage-only dependency-package prototype and 11 synthetic tests.
 - No files on owner branches were changed.
+
+## 2026-12-10 — Decision Request v3 compatibility audit
+- Added `decision-request-v3-compatibility-report.md` with field-by-field mapping, SJI/GKB evidence compatibility, unresolved gaps, safe projection rules, and next-step proposal.
+- Confirmed partial rather than lossless compatibility with active Decision Request v3.
+- No owner-branch, schema, policy, evaluator, adapter, test, or canonical-data changes.
