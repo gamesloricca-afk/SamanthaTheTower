@@ -1,6 +1,6 @@
 # SJI-SDK-TO-UAP-TRACEABILITY-001
 
-**Status:** READ-ONLY TRACE COMPLETE — FIELD COVERAGE PARTIAL; NO UAP GENERATOR ACCEPTANCE  
+**Status:** SDK INVENTORY COMPLETE; STAGED READER BRIDGE IMPLEMENTED; BROWSER RUNTIME WIRING AND FULL UAP ACCEPTANCE OPEN  
 **Branch:** TestAccount  
 **Owner domain:** SJI  
 **Scope authorization:** Project Owner approved read-only SDK → UAP traceability, without parser or runtime implementation.  
@@ -10,7 +10,7 @@
 
 Trace each of the 16 presentation sections in the AUDIT UAP contract to the existing TowerSDK 0.14.1 extraction envelope, the seven invoked typed extractors, additional SDK root fields, catalog/crosswalk work, and Samantha-derived or manually supplied information.
 
-This is a documentation-only evidence map. It does not implement a UAP producer, validate every game semantic, execute a new SDK run, or establish end-to-end acceptance.
+This folder now contains the original source trace plus a synthetic-tested SJI SDK reader bridge. It does not yet replace the existing browser bundle entrypoint, validate every game semantic, execute a new SDK run, or establish end-to-end acceptance.
 
 ## Main finding
 
@@ -38,7 +38,7 @@ The full `sdkRoot` is also preserved and is the documented source for many other
 ## Deliverables
 
 - [SDK-TO-UAP-MAPPING.md](SDK-TO-UAP-MAPPING.md) — section-by-section mapping for all 16 UAP sections.
-- [PROVENANCE-COVERAGE-GAPS.md](PROVENANCE-COVERAGE-GAPS.md) — evidence classes, boundaries, open gaps, and acceptance conditions.
+- [PROVENANCE-COVERAGE-GAPS.md](PROVENANCE-COVERAGE-GAPS.md) — evidence classes, boundaries, open gaps, and acceptance conditions.\n- [SDK-READER-INVENTORY.md](SDK-READER-INVENTORY.md) — inventory of 17 pinned public save-root reader/helper exports.\n- [sji-sdk-reader-bridge.mjs](sji-sdk-reader-bridge.mjs) — SJI staging bridge for typed SDK readers and normalized Battle History.\n- [sji-sdk-reader-bridge.test.mjs](sji-sdk-reader-bridge.test.mjs) — synthetic unit tests for reader orchestration and Battle History adaptation.
 - [project-changelog.md](project-changelog.md)
 - [project-checkpoint.md](project-checkpoint.md)
 - [project-progress.md](project-progress.md)
@@ -74,4 +74,4 @@ This task did not:
 - publish player-specific data;
 - reconcile or merge the 16-section UAP, 18-area SJI logical profile, and 10-section Player Report into a new schema.
 
-Any implementation, live player test, schema reconciliation, or runtime acceptance requires a separate scope and explicit authorization.
+The Project Owner has since authorized SDK reader inventory, SJI reader alignment code and synthetic tests within this same folder. Browser bundle wiring, live player tests, schema reconciliation, and runtime acceptance remain separate scope boundaries.
