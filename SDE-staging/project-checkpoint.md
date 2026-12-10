@@ -36,3 +36,11 @@ No new branch. No files modified outside TestAccount/SDE-staging. No owner-branc
 - Authorized integration test investigated; status BLOCKED_BY_EXECUTION_ENVIRONMENT.
 - Active SDE validator source inspected read-only; actual fixture execution not achieved.
 - No owner branch, workflow, or branch structure changed. See task-level checkpoint for exact SHAs and environment details.
+
+
+## 2026-12-10 — SDE workflow exception checkpoint
+- Workflow `.github/workflows/sde-v3-fixture-integration.yml` added to SDE under explicit, narrow Project Owner authorization.
+- It tests both TestAccount fixtures through the actual SDE v3 dispatcher; intended assertions are explicit in the workflow.
+- First run `48527565309` failed at dependency setup due a nonexistent npm lockfile cache path; corrected workflow removes caching.
+- Corrected workflow is verified at SDE HEAD `c320582e35a6e0faea092a244c2dd581f896769b`. No runtime result yet.
+- The workflow-only exception does not authorize source, schema, policy, evaluator, or canonical-data changes.
