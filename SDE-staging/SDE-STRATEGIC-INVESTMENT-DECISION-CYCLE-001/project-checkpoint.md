@@ -62,3 +62,13 @@ Map the staged fields against Decision Request v3 and actual SJI/GKB evidence co
 - **Runtime status:** PENDING. The corrected workflow has not yet produced an observed run; do not mark either fixture as passed or rejected at runtime.
 - **Next:** trigger the corrected workflow on a qualifying SDE push or through GitHub Actions where manual dispatch is available, then record the actual assertions/logs.
 - **Boundary:** workflow-only exception explicitly authorized by Project Owner. No SDE source/contract changes, no other owner-branch edits, no new branch.
+
+
+### Final runtime checkpoint — 2026-12-10
+- **Status:** PASS — 2/2 fixture assertions.
+- **GitHub Actions run:** `48527703959` (completed / success).
+- **Valid fixture:** `validateRequest()` returned an empty error list.
+- **Negative fixture:** validator returned the expected ineligible-source-status error for `unverified` SJI evidence.
+- The workflow ran against SDE owner-branch validator code and read-only TestAccount fixtures.
+- Final SDE HEAD: `c320582e35a6e0faea092a244c2dd581f896769b`; only changed path relative to pre-task SDE HEAD is the authorized workflow file.
+- **Scope boundary:** no validator, schema, policy, evaluator, canonical data, or other owner-branch changes; no branch creation.
