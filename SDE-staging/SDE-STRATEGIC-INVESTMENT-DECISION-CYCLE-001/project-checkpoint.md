@@ -3,26 +3,26 @@
 **Date:** 2026-12-10  
 **Branch:** TestAccount
 
-## Checkpoint state
-The read-only audit and general architecture specification are complete. A stage-only dependency-package module and synthetic test suite have been added. The prototype test cases passed 11/11 in a temporary local Node.js harness mirroring the committed code and test cases.
+## Current checkpoint
+The read-only audit and general architecture specification are complete. Two isolated staging capabilities now exist:
+1. Dependency-package reconstruction, with 11 synthetic tests previously passing.
+2. Action & Objective Model structural validation, with 11/11 synthetic tests passing in a temporary local Node.js harness.
 
-## Acceptance criteria
-1. Dependency closure follows only explicit mandatory REQUIRES edges.
-2. Prerequisite actions are ordered before dependent actions.
-3. Shared prerequisites are included once.
-4. Missing nodes, duplicate identifiers, invalid edge types, and dependency cycles are surfaced as invalid.
-5. Costs are grouped only by identical resource and unit.
-6. Unknown costs remain visible and make the affected aggregate indeterminate; they are never treated as zero.
-7. Unsupported cost states are rejected rather than silently treated as unknown.
-8. SUPPORTS and other non-mandatory relationships do not silently become mandatory package members.
-9. No scalar investment score, resource exchange rate, or recommendation is emitted.
+## Action & Objective Model coverage
+- Primary, secondary, and long-term objective groups.
+- Player-declared hard/soft constraints.
+- Success metrics with units, direction, baseline/target, measurement window, and explicit not-yet-measurable state.
+- Candidate actions with current/desired states, multi-resource costs, metric-linked effects, duration, completion conditions, evidence references, reversibility, and risks.
+- Unique identifiers and metric reference validation.
+- Supported effects require evidence references.
+- Unknown cost/effect states remain explicit; unknown values are not converted to zero.
+- No scoring, projection, feasibility determination, recommendation, or causal claim.
 
 ## Test result
-- 11 passed
-- 0 failed
-- Runtime: Node.js v22.16.0
-- Execution: temporary local Node.js harness
-- Not run: GitHub Actions, full repository checkout, SDE owner-branch suite
+- Action & Objective Model: 11 passed, 0 failed.
+- Runtime: Node.js v22.16.0.
+- Execution: temporary local Node.js harness.
+- Not run: GitHub Actions, full repository checkout, SDE owner-branch suite.
 
-## Guardrails
-Synthetic data only. The module is not connected to the existing SDE evaluator or runtime. Owner-branch promotion is not authorized by this checkpoint.
+## Next checkpoint
+Map the staged fields against Decision Request v3 and actual SJI/GKB evidence contracts. Do not change owner-branch contracts or implementation without separate approval.
