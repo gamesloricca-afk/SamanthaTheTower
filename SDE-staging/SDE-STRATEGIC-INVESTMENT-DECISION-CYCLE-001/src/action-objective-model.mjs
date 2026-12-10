@@ -14,17 +14,19 @@ export function validateActionObjectiveContext(input) {
   }
   validateDuration(input.timeHorizon, "$.timeHorizon", add, false);
 
+  const objectiveIds = new Set();
   const objectives = input.objectives;
   if (!isObject(objectives)) add("$.objectives", "object_required");
   else {
     for (const group of ["primary", "secondary", "longTerm"]) {
       if (!Array.isArray(objectives[group])) add(`$.objectives.${group}`, "array_required");
-      else objectives[group].forEach((item, i) => validateObjective(item, `$.objectives.${group}[${i}]`, add));
+      else objectives[group].forEach((item, i) => validateObjective(item, `$.objectives.${group}[${i}]`, objectiveIds, add));
     }
   }
 
+  const constraintIds = new Set();
   if (!Array.isArray(input.constraints)) add("$.constraints", "array_required");
-  else input.constraints.forEach((item, i) => validateConstraint(item, `$.constraints[${i}]`, add));
+  else input.constraints.forEach((item, i) => validateConstraint(item, `$.constraints[${i}]`, constraintIds, add));
 
   const metricIds = new Set();
   if (!Array.isArray(input.successMetrics)) add("$.successMetrics", "array_required");
@@ -55,16 +57,16 @@ export function validateActionObjectiveContext(input) {
   return { status: errors.length ? "invalid" : "valid", errors };
 }
 
-function validateObjective(item, path, add) {
+function validateObjective(item, path, seen, add) {
   if (!isObject(item)) return add(path, "object_required");
-  nonEmpty(item.objectiveId, `${path}.objectiveId`, add);
+  uniqueId(item.objectiveId, seen, `${path}.objectiveId`, add);
   nonEmpty(item.statement, `${path}.statement`, add);
   if (item.priorityLabel !== undefined) nonEmpty(item.priorityLabel, `${path}.priorityLabel`, add);
   validateStringArray(item.evidenceRefs, `${path}.evidenceRefs`, add);
 }
-function validateConstraint(item, path, add) {
+function validateConstraint(item, path, seen, add) {
   if (!isObject(item)) return add(path, "object_required");
-  nonEmpty(item.constraintId, `${path}.constraintId`, add);
+  uniqueId(item.constraintId, seen, `${path}.constraintId`, add);
   nonEmpty(item.statement, `${path}.statement`, add);
   if (!CONSTRAINT_KINDS.has(item.kind)) add(`${path}.kind`, "unsupported_constraint_kind");
   if (item.threshold !== undefined) optionalFinite(item.threshold, `${path}.threshold`, add);
