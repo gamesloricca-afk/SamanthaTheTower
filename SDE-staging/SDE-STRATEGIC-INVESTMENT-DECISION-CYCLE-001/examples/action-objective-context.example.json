@@ -1,0 +1,98 @@
+{
+  "decisionId": "EXAMPLE-DECISION-FARM-001",
+  "observedAt": "2026-12-10T10:00:00Z",
+  "timeHorizon": {
+    "amount": 14,
+    "unit": "days",
+    "state": "known"
+  },
+  "objectives": {
+    "primary": [
+      {
+        "objectiveId": "OBJ-FARM-001",
+        "statement": "Improve farming income",
+        "priorityLabel": "player-primary",
+        "evidenceRefs": []
+      }
+    ],
+    "secondary": [
+      {
+        "objectiveId": "OBJ-TOURNEY-001",
+        "statement": "Avoid materially reducing tournament readiness",
+        "priorityLabel": "player-secondary",
+        "evidenceRefs": []
+      }
+    ],
+    "longTerm": [
+      {
+        "objectiveId": "OBJ-PROGRESSION-001",
+        "statement": "Reach the next declared progression milestone",
+        "evidenceRefs": []
+      }
+    ]
+  },
+  "constraints": [
+    {
+      "constraintId": "CON-RESERVE-001",
+      "statement": "Do not spend Stones reserved for the next UW purchase",
+      "kind": "hard",
+      "evidenceRefs": []
+    }
+  ],
+  "successMetrics": [
+    {
+      "metricId": "METRIC-CPH-001",
+      "name": "Coins per hour",
+      "unit": "Coins/hour",
+      "direction": "increase",
+      "measurementStatus": "not_yet_measurable",
+      "measurementWindow": {
+        "amount": 10,
+        "unit": "runs",
+        "state": "known"
+      },
+      "evidenceRefs": []
+    }
+  ],
+  "actions": [
+    {
+      "actionId": "ACTION-LAB-EXAMPLE-001",
+      "domain": "Labs",
+      "actionType": "start_research",
+      "target": "Example research",
+      "currentState": {
+        "research": "not_started"
+      },
+      "desiredState": {
+        "research": "started"
+      },
+      "costs": [
+        {
+          "resource": "Coins",
+          "unit": "count",
+          "state": "unknown"
+        }
+      ],
+      "effects": [
+        {
+          "metricId": "METRIC-CPH-001",
+          "direction": "increase",
+          "status": "unknown",
+          "evidenceRefs": []
+        }
+      ],
+      "duration": {
+        "unit": "hours",
+        "state": "unknown"
+      },
+      "completionConditions": [
+        "Research reaches completion"
+      ],
+      "evidenceRefs": [],
+      "reversibility": "unknown",
+      "risks": [
+        "Illustrative only; no effect estimate supplied"
+      ]
+    }
+  ]
+}
