@@ -81,3 +81,11 @@ test("rejects malformed timestamps and missing objective groups", () => {
   assert.ok(result.errors.some(e => e.code === "iso_timestamp_required"));
   assert.ok(result.errors.some(e => e.path === "$.objectives.secondary"));
 });
+
+test("rejects duplicate objective and constraint identifiers", () => {
+  const x = valid();
+  x.objectives.secondary.push({ ...x.objectives.primary[0] });
+  x.constraints.push({ ...x.constraints[0] });
+  const result = validateActionObjectiveContext(x);
+  assert.equal(result.errors.filter(e => e.code === "duplicate_identifier").length, 2);
+});
