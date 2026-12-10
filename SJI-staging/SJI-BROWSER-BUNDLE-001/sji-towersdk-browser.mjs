@@ -6,23 +6,54 @@ import {
   readLabsFromSaveRoot,
   readPerkChoicesFromSaveRoot,
   readRelicsFromSaveRoot,
-  findBattleHistoryItems
+  readBotsFromSaveRoot,
+  readGuardiansFromSaveRoot,
+  readUltimateWeaponsFromSaveRoot,
+  readLifetimeFromSaveRoot,
+  readPurchasesFromSaveRoot,
+  readVaultFromSaveRoot,
+  readCollectedThemeNamesFromSaveRoot,
+  readCurrentRunFromSaveRoot,
+  readRuntimeControlsFromSaveRoot,
+  readDissonanceCycleWavesFromSaveRoot,
+  listImportableBattleRuns,
+  readDurationSecondsFromSave
 } from "thetowersdk/save";
 
-export const SDK_VERSION = "0.14.1";
+import {
+  SJI_SDK_READER_BINDINGS,
+  SJI_TOWER_SDK_VERSION,
+  readSjiSdkDomains,
+  adaptSjiBattleHistoryFromSdk
+} from "../SJI-SDK-TO-UAP-TRACEABILITY-001/sji-sdk-reader-bridge.mjs";
+
+export const SDK_VERSION = SJI_TOWER_SDK_VERSION;
 export const MAX_FILE_BYTES = 25 * 1024 * 1024;
 
-const EXTRACTORS = Object.freeze({
-  workshop: readWorkshopFromSaveRoot,
-  modules: readModulesFromSaveRoot,
-  cards: readCardsFromSaveRoot,
-  labs: readLabsFromSaveRoot,
-  perks: readPerkChoicesFromSaveRoot,
-  relics: readRelicsFromSaveRoot,
-  battleHistory: findBattleHistoryItems
+const SDK_SAVE_API = Object.freeze({
+  readWorkshopFromSaveRoot,
+  readModulesFromSaveRoot,
+  readCardsFromSaveRoot,
+  readLabsFromSaveRoot,
+  readPerkChoicesFromSaveRoot,
+  readRelicsFromSaveRoot,
+  readBotsFromSaveRoot,
+  readGuardiansFromSaveRoot,
+  readUltimateWeaponsFromSaveRoot,
+  readLifetimeFromSaveRoot,
+  readPurchasesFromSaveRoot,
+  readVaultFromSaveRoot,
+  readCollectedThemeNamesFromSaveRoot,
+  readCurrentRunFromSaveRoot,
+  readRuntimeControlsFromSaveRoot,
+  readDissonanceCycleWavesFromSaveRoot,
+  listImportableBattleRuns,
+  readDurationSecondsFromSave
 });
 
-export const EXTRACTOR_NAMES = Object.freeze(Object.keys(EXTRACTORS));
+export const EXTRACTOR_NAMES = Object.freeze(
+  SJI_SDK_READER_BINDINGS.map(({ domain }) => domain)
+);
 
 function isRecord(value) {
   return value !== null && typeof value === "object" && !Array.isArray(value);
@@ -30,7 +61,8 @@ function isRecord(value) {
 
 /**
  * Read an official External Tools Export locally from a browser File/Blob.
- * The SDK-normalized root and extractor values are returned in memory only.
+ * SDK decoding and domain interpretation remain owned by TowerSDK 0.14.1.
+ * Raw sdkRoot is preserved; reader failures are reported per domain.
  */
 export async function readSjiBrowserExport(file, options = {}) {
   if (!file || typeof file.arrayBuffer !== "function") {
@@ -56,10 +88,17 @@ export async function readSjiBrowserExport(file, options = {}) {
     throw new TypeError("Unsupported input. Select the official The Tower tool_export.json export.");
   }
 
-  const extracts = {};
-  for (const [name, extractor] of Object.entries(EXTRACTORS)) {
-    extracts[name] = extractor(sdkRoot);
-  }
+  const sdkRead = readSjiSdkDomains(sdkRoot, SDK_SAVE_API, {
+    sdkVersion: SDK_VERSION
+  });
+  const sjiBattleHistory = adaptSjiBattleHistoryFromSdk(
+    sdkRead.extracts.battleHistory,
+    {
+      readDurationSecondsFromSave,
+      snapshotRef: options.snapshotRef,
+      observedAt: options.observedAt ?? null
+    }
+  );
 
   return {
     sdk: {
@@ -72,7 +111,10 @@ export async function readSjiBrowserExport(file, options = {}) {
     },
     compatibilityStatus: "UNVERIFIED_GAME_VERSION",
     sourceAuthority: "SUPPORTING_ONLY",
-    sdkRoot,
-    extracts
+    sdkRoot: sdkRead.sdkRoot,
+    extracts: sdkRead.extracts,
+    readerStates: sdkRead.readerStates,
+    readerCoverage: sdkRead.readerCoverage,
+    sjiBattleHistory
   };
 }
