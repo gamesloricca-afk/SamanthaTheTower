@@ -1,8 +1,11 @@
 # SDE Staging — Project Changelog
 
-## 2026-12-05 — Initial staging scaffold
-- Created `SDE-staging/` under the existing `TestAccount` branch, following Project Owner authorization.
-- Added README, progress, checkpoint, and changelog records.
-- Defined SDE scope and explicit ownership boundaries.
-- Recorded known status: SDE core standalone implementation/CI verification exists; live cross-module handoff and operational acceptance remain unverified.
-- No SDE source, schema, fixture, tests, CI workflow, or production branch was modified.
+## 2026-12-10 — Strategic Investment Decision Cycle audit and staging
+- Re-audited SDE owner-branch documentation, active contracts, policy, validator, feasibility logic, evaluator, package manifest, and test layout.
+- Re-read the AUDIT SDE assessment, recommendation backlog, and governing MasterPrompt boundaries.
+- Confirmed the existing SDE core is an implemented standalone candidate; did not rebuild or modify it.
+- Identified gaps in general dependency-package reconstruction, explicit action recommendation, general resource projection, multi-alternative package comparison, and complete outcome feedback.
+- Identified a provenance gap in the Lab purchase assessment path: the helper uses numeric Lab costs and a CPH fact without independently resolving their provenance inside that function.
+- Added task-specific audit and architecture documents plus an isolated dependency-package prototype and synthetic tests.
+- No SDE or AUDIT branch files were changed; no new branch was created.
+- Staging test execution remains pending until the committed artifact is checked.
