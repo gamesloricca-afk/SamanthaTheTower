@@ -8,15 +8,17 @@
 - Added a browser ESM entry using the public thetowersdk/save API and the seven selected SJI extractors.
 - Added a browser-target build script, synthetic-only smoke test, and CI workflow.
 - Added a 25 MiB input bound; no upload, network call, persistent storage, or account fixture is part of this prototype.
-- Build/test execution is pending the first GitHub Actions run.
 - No other branch, SJI owner branch, player-save fixture, or existing parser was changed.
 
+## 2026-12-10 — Authorized 17-reader bridge integration
 
-## 2026-12-04 — First browser-target CI success
-
-- GitHub Actions run 47312335500 completed SUCCESS.
-- Browser ESM build passed; synthetic smoke test passed.
-- The seven selected extractors were invoked without exception against synthetic-only data.
-- Malformed JSON, unsupported binary/private-save input, and the configured size limit were rejected by the smoke test.
-- Artifact SJI-TowerSDK-browser-bundle-0.14.1 (ID 15829865656; 987,436 bytes; 14-day retention) contains the bundle, build report, LICENSE, and NOTICE.
-- Evidence boundary remains unchanged: Node File API smoke test only; no real browser, ChatGPT upload, semantic game-version validation, or Samantha end-to-end execution.
+- Project Owner authorized wiring the existing SJI SDK reader bridge into this browser bundle.
+- Replaced the seven-reader entrypoint list with explicit imports for the 17 SDK reader exports declared by the bridge.
+- Preserved the public thetowersdk/save entry point and pinned SDK version 0.14.1.
+- Connected the SDK-normalized Battle History reader and SDK readDurationSecondsFromSave helper to the SJI adapter.
+- Added per-reader state/coverage output while preserving sdkRoot and the existing source, compatibility, and authority envelope fields.
+- Snapshot provenance is not fabricated: the SJI Battle History adapter receives options.snapshotRef and returns a non-adapted status when the caller omits it.
+- Expanded the synthetic smoke test to check all 17 exports, Bots/Guardians/UW availability, Battle History adaptation, invalid input, and file-size bounds.
+- Updated the build report to enumerate the bridge readers and duration helper.
+- Latest CI result for this revision: PENDING; no build/test pass is claimed until the new workflow completes.
+- Scope remained on the existing TestAccount branch and existing SJI staging task folders. No new branch/folder, player fixture, SDK source, owner branch, or persistent runtime was added.
