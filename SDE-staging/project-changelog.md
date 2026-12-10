@@ -21,3 +21,8 @@
 - Updated task-level and staging-root progress/checkpoint/changelog.
 - Runtime validation through Ajv/actual SDE validator remains explicitly pending; no test pass claimed.
 - No branch creation or owner-branch changes.
+
+
+## 2026-12-10 — AOM-to-v3 validator integration
+- Recorded blocked runtime validation attempt and source-level findings in the existing SDE staging task folder.
+- No changes outside TestAccount/SDE-staging, no workflow addition, no owner-branch edits, no new branch.
