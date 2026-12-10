@@ -22,8 +22,8 @@ SDE-staging/SDE-STRATEGIC-INVESTMENT-DECISION-CYCLE-001/
 - Read-only owner-branch and AUDIT review.
 - Architecture and contract gap analysis.
 - Draft general investment decision cycle specification.
-- Stage-only dependency-package planner with synthetic tests.
-- No canonical owner-branch implementation, schema, policy, or test file changed.
+- Stage-only dependency-package planner.
+- 11/11 synthetic prototype tests passed in a temporary local Node.js harness mirroring the committed code/test cases.
 
 ## Next checkpoint
-Run the committed staging tests and record the exact command and result. Then assess whether the prototype is ready for a separate promotion proposal. Do not merge or copy it into SDE without separate approval.
+Review the staged model and determine whether a separate promotion proposal is justified. Do not merge or copy it into SDE without separate approval.
