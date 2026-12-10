@@ -84,7 +84,7 @@ The 11 Action & Objective Model tests were run in a temporary local Node.js harn
 - **Assertions:** the valid fixture must return no validation errors; the ineligible-evidence fixture must be rejected for the semantic reason that its SJI source status is `unverified`.
 - **Workflow commits:** initial `a8da3c0deef0b9290f4881c20c5859a5860cde74`; cache setup correction `45998a49d677c4522b37696d5e1df1ef94f7030e`; trigger refinement `c320582e35a6e0faea092a244c2dd581f896769b`.
 - **First run:** GitHub Actions run `48527565309` failed during setup-node because the SDE branch has no `SDE/package-lock.json` for the configured npm cache. The workflow was corrected to remove npm caching.
-- **Current status:** workflow file is verified at SDE HEAD `c320582e35a6e0faea092a244c2dd581f896769b`. No workflow run is currently associated with that latest commit, so neither fixture has a runtime pass/fail result yet. The connected GitHub actions tools available here do not expose a workflow-dispatch operation.
+- **Status at initial documentation checkpoint:** workflow file was verified at SDE HEAD `c320582e35a6e0faea092a244c2dd581f896769b`; the corrected run had not yet appeared. This interim status was superseded by the successful runtime result recorded below.
 - **Boundary:** only the authorized workflow file was added/updated on SDE. No SDE validator, schema, policy, evaluator, or canonical data was changed; no other owner branch was modified; no new branch was created.
 
 
