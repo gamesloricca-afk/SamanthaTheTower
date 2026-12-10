@@ -40,3 +40,9 @@
 - [x] Added synthetic v3 request fixtures (normal and semantically ineligible evidence) and AOM sidecar example.
 - [x] Added validation notes; static/source review complete, runtime execution pending.
 - [ ] Actual SDE validator execution remains a follow-up gate; no adapter implementation or contract change authorized by this task.
+
+
+## 2026-12-10 — AOM-to-v3 validator integration
+- [x] Read-only inspection of the actual SDE v3 dispatcher, Ajv validator, evidence resolver, workflow triggers, and current branch heads.
+- [ ] Runtime fixture execution remains BLOCKED: Ajv is unavailable locally, network/DNS prevents checkout, and the existing SDE workflow does not run TestAccount fixtures.
+- No runtime pass/fail is claimed; details are in the SDE strategic-decision task record.
