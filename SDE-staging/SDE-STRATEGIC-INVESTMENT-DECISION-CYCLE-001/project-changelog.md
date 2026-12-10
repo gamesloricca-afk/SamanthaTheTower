@@ -37,3 +37,13 @@
 - **Workflow boundary:** `.github/workflows/sde-tests.yml` is on SDE and triggers only on push/pull_request to SDE for `SDE/**` or that workflow file. It does not consume TestAccount fixtures. Latest inspected SDE run `48137816686` succeeded on the SDE HEAD above, but is not evidence that these fixtures were run.
 - **Not performed:** No Ajv execution, no `validateRequest()` execution against either fixture, no cross-branch workflow dispatch, no changes to SDE/AUDIT/SJI/GKB/SOP/main, no workflow addition outside the staging folder, and no branch creation.
 - **Disposition:** Keep fixture expectations as source-derived hypotheses only. Valid fixture is expected to be accepted; ineligible-evidence fixture is expected to be rejected semantically, but neither outcome is runtime-confirmed.
+
+
+## 2026-12-10 — Authorized SDE workflow exception
+- Added `.github/workflows/sde-v3-fixture-integration.yml` directly to branch SDE under explicit Project Owner authorization.
+- Workflow checks out SDE validator code and TestAccount fixtures read-only, then asserts valid-fixture acceptance and semantic rejection of unverified SJI evidence.
+- Corrected setup-node configuration after the first run failed because the branch has no package-lock file for npm caching.
+- Refined push path filters to run when SDE source or this workflow changes.
+- First run `48527565309` failed at setup-node; corrected workflow is at SDE HEAD `c320582e35a6e0faea092a244c2dd581f896769b`, but no run for that latest commit has yet been observed.
+- Runtime fixture results remain pending; no pass/fail is claimed.
+- No validator/schema/policy/evaluator/canonical data changes, no other owner-branch edits, and no branch creation.
