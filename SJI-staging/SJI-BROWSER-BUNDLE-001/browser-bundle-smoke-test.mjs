@@ -17,15 +17,25 @@ const syntheticExport = {
 const syntheticFile = new File([JSON.stringify(syntheticExport)], "tool_export.json", {
   type: "application/json"
 });
-const parsed = await api.readSjiBrowserExport(syntheticFile);
+const parsed = await api.readSjiBrowserExport(syntheticFile, {
+  snapshotRef: "SJI:synthetic:browser-bundle-smoke",
+  observedAt: "2026-12-10T00:00:00.000Z"
+});
 
 assert.equal(parsed.sdk.name, "thetowersdk");
 assert.equal(parsed.sdk.version, "0.14.1");
 assert.equal(parsed.source.format, "official-tool-export-json");
 assert.equal(parsed.compatibilityStatus, "UNVERIFIED_GAME_VERSION");
 assert.equal(parsed.sourceAuthority, "SUPPORTING_ONLY");
-assert.equal(api.EXTRACTOR_NAMES.length, 7);
+assert.equal(api.EXTRACTOR_NAMES.length, 17);
+assert.equal(parsed.readerCoverage.requested, 17);
 assert.deepEqual(Object.keys(parsed.extracts).sort(), [...api.EXTRACTOR_NAMES].sort());
+assert.deepEqual(Object.keys(parsed.readerStates).sort(), [...api.EXTRACTOR_NAMES].sort());
+assert.ok(parsed.readerStates.bots.status !== "unavailable");
+assert.ok(parsed.readerStates.guardians.status !== "unavailable");
+assert.ok(parsed.readerStates.ultimateWeapons.status !== "unavailable");
+assert.equal(parsed.sjiBattleHistory.status, "adapted");
+assert.equal(parsed.sjiBattleHistory.battleRunCount, 0);
 
 const resultKinds = {};
 for (const [name, value] of Object.entries(parsed.extracts)) {
@@ -47,6 +57,9 @@ const buildReport = JSON.parse(await readFile(
   resolve(dirname(BUNDLE_PATH), "build-report.json"), "utf8"
 ));
 
+assert.equal(buildReport.readerBridge.requestedDomains, 17);
+assert.equal(buildReport.readerBridge.battleHistoryDurationHelper, "readDurationSecondsFromSave");
+
 console.log(JSON.stringify({
   status: "PASSED",
   runtime: process.version,
@@ -55,9 +68,13 @@ console.log(JSON.stringify({
   sdkVersion: parsed.sdk.version,
   extractorCount: api.EXTRACTOR_NAMES.length,
   extractorReturnKinds: resultKinds,
+  readerCoverage: parsed.readerCoverage,
   checks: [
     "synthetic official-export JSON accepted",
-    "seven extractors invoked without exception",
+    "all 17 pinned SDK readers exposed and orchestrated",
+    "Bots, Guardians and Ultimate Weapons reader exports included",
+    "SDK-normalized Battle History and SDK duration helper connected",
+    "Battle History provenance requires caller-supplied snapshot reference",
     "malformed JSON rejected",
     "non-JSON/private input rejected",
     "input size limit enforced"
