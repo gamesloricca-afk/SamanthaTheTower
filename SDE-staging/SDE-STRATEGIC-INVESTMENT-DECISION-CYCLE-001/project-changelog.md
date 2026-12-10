@@ -44,8 +44,8 @@
 - Workflow checks out SDE validator code and TestAccount fixtures read-only, then asserts valid-fixture acceptance and semantic rejection of unverified SJI evidence.
 - Corrected setup-node configuration after the first run failed because the branch has no package-lock file for npm caching.
 - Refined push path filters to run when SDE source or this workflow changes.
-- First run `48527565309` failed at setup-node; corrected workflow is at SDE HEAD `c320582e35a6e0faea092a244c2dd581f896769b`, but no run for that latest commit has yet been observed.
-- Runtime fixture results remain pending; no pass/fail is claimed.
+- First run `48527565309` failed at setup-node; at this interim entry the corrected run had not yet appeared. The subsequent successful run is recorded below.
+- Runtime fixture results were pending at this interim entry; superseded by the successful run recorded below.
 - No validator/schema/policy/evaluator/canonical data changes, no other owner-branch edits, and no branch creation.
 
 
