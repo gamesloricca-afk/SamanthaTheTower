@@ -1,0 +1,130 @@
+{
+  "schemaVersion": "3.0.0",
+  "requestId": "SYNTH-AOM-V3-001",
+  "policyVersion": "2.0.0",
+  "objective": {
+    "description": "Improve farming income",
+    "timeHorizon": "14 days",
+    "priorityContext": [
+      "Secondary: avoid materially reducing tournament readiness",
+      "Long-term: reach the next declared progression milestone"
+    ]
+  },
+  "contextStatus": "partial",
+  "accountContext": {
+    "owner": "SJI",
+    "status": "partial",
+    "accountRef": "synthetic-account-snapshot-001",
+    "observedAt": "2026-12-10T10:00:00Z",
+    "facts": [
+      {
+        "field": "coins",
+        "state": "known",
+        "value": 125000000,
+        "unit": "Coins",
+        "provenance": {
+          "ref": "synthetic:SJI:snapshot-001",
+          "owner": "SJI",
+          "status": "verified"
+        }
+      },
+      {
+        "field": "reservedCoins",
+        "state": "missing",
+        "value": null,
+        "unit": "Coins",
+        "provenance": null
+      }
+    ]
+  },
+  "alternatives": [
+    {
+      "id": "ACTION-LAB-EXAMPLE-001",
+      "label": "Labs — start research — Example research",
+      "constraintChecks": [
+        {
+          "constraintId": "CON-RESERVE-001",
+          "status": "unknown",
+          "evidenceRef": null,
+          "note": "Reservation amount is not observed; no pass/fail conclusion."
+        }
+      ],
+      "criteria": [
+        {
+          "criterionId": "account_fit",
+          "assessment": "unknown"
+        },
+        {
+          "criterionId": "objective_fit",
+          "assessment": "unknown"
+        },
+        {
+          "criterionId": "existing_synergy",
+          "assessment": "unknown"
+        },
+        {
+          "criterionId": "resource_cost",
+          "assessment": "unknown"
+        },
+        {
+          "criterionId": "opportunity_cost",
+          "assessment": "unknown"
+        },
+        {
+          "criterionId": "immediate_value",
+          "assessment": "unknown"
+        },
+        {
+          "criterionId": "long_term_value",
+          "assessment": "unknown"
+        },
+        {
+          "criterionId": "reliability",
+          "assessment": "unknown"
+        },
+        {
+          "criterionId": "flexibility",
+          "assessment": "unknown"
+        }
+      ],
+      "costs": [],
+      "benefits": [
+        {
+          "metric": "coins_per_hour",
+          "state": "unknown"
+        }
+      ],
+      "risks": [
+        {
+          "description": "Illustrative only; no effect estimate supplied.",
+          "severity": "unknown",
+          "likelihood": "unknown"
+        }
+      ]
+    }
+  ],
+  "constraints": [
+    {
+      "id": "CON-RESERVE-001",
+      "description": "Do not spend Stones reserved for the next UW purchase",
+      "hard": true
+    }
+  ],
+  "evidence": {
+    "status": "supported",
+    "confidence": "Low",
+    "sources": [
+      {
+        "ref": "synthetic:SJI:snapshot-001",
+        "owner": "SJI",
+        "status": "verified",
+        "retrievedAt": "2026-12-10T10:00:00Z"
+      }
+    ]
+  },
+  "sensitivity": {
+    "enabled": false,
+    "method": "one_factor_at_a_time",
+    "assumptions": []
+  }
+}
