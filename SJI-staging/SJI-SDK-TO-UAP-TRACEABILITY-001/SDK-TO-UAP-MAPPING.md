@@ -76,3 +76,14 @@ No approved one-to-one schema reconciliation was found in this read-only pass. K
 ## Interpretation
 
 The SDK is the origin of the raw envelope and its returned typed domains. It is not accurate to say the 16-section UAP is wholly emitted by the SDK. The 16-section UAP is a presentation artifact that may combine ROOT, TYPED-7, SDK-CATALOG, DERIVED, and MANUAL evidence, with explicit gaps.
+
+
+## 2026-12-10 — SDK reader inventory and staged SJI alignment
+
+The pinned SDK `src/save/index.ts` exposes more than the seven functions in the original browser runner. The staging inventory identifies 17 public root-reader/helper functions relevant to account, progression, and run context. In particular, Bots, Guardians, and Ultimate Weapons have implemented typed readers: `readBotsFromSaveRoot`, `readGuardiansFromSaveRoot`, and `readUltimateWeaponsFromSaveRoot`.
+
+A staging bridge is now present in `sji-sdk-reader-bridge.mjs`. It orchestrates the 17 reader exports through dependency injection, preserves the original `sdkRoot`, and records per-reader states (`read`, `empty`, `no_data`, `unavailable`, `error`). Its Battle History adapter consumes SDK-normalized `listImportableBattleRuns` rows and delegates duration decoding to SDK `readDurationSecondsFromSave`, instead of duplicating the SDK duration heuristic.
+
+Synthetic tests cover all reader bindings, Bots/Guardians/UW inclusion, null-vs-empty-vs-unavailable states, reader failure isolation, Battle History field normalization handoff, duration delegation, run classification, zero preservation, and fail-closed input conditions. Local Node.js test execution: 7/7 PASS.
+
+**Not yet complete:** the existing `SJI-BROWSER-BUNDLE-001/sji-towersdk-browser.mjs` entrypoint still invokes the original seven readers and does not import this bridge. No file outside this task folder was changed. The bridge is a staged implementation component; SDK-backed bundle build, browser runtime wiring, account-evidence adapter replacement, and real-export acceptance remain open.
