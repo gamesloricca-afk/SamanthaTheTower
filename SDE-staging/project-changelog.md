@@ -39,3 +39,9 @@
 - Recorded successful GitHub Actions run `48527703959`.
 - Both fixture assertions passed: valid request accepted; ineligible SJI evidence rejected for the expected semantic reason.
 - Confirmed the SDE branch delta contains only the authorized workflow file.
+
+
+## 2026-12-10 — AOM-to-v3 adapter readiness assessment
+- Added the adapter readiness assessment and 24-case proposed test matrix under the existing SDE task folder.
+- Recorded the decision that implementation is feasible only as a conservative projection plus sidecar and remains blocked pending SJI/GKB owner decisions.
+- No adapter code, tests, source integrations, SDE contract/evaluator changes, or runtime wiring.
