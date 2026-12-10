@@ -1,22 +1,32 @@
 # SDE Staging — Project Progress
 
-**Last updated:** 2026-12-05  
-**Overall status:** STAGING SCAFFOLD CREATED
+**Last updated:** 2026-12-10  
+**Overall status:** AUDIT COMPLETE; GENERAL ARCHITECTURE SPECIFICATION DRAFTED; DEPENDENCY-PACKAGE PROTOTYPE STAGED
 
 ## Completed
-- [x] Confirmed SDE ownership and scope from the SDE branch README.
-- [x] Created the SDE staging documentation area in the existing `TestAccount` branch.
-- [x] Recorded current known readiness boundaries from the AUDIT backlog.
+- [x] Re-audited the SDE owner branch and relevant AUDIT governance records.
+- [x] Inspected README, framework, request/result contracts, evaluation policy, validator, feasibility checker, evaluator, package manifest, and test layout.
+- [x] Recorded that owner-branch documentation reports 59/59 standalone tests passing; this count was not rerun in this staging session.
+- [x] Identified the distinction between evaluation status and recommended player action.
+- [x] Drafted a general Strategic Investment Decision Cycle specification.
+- [x] Added an isolated dependency-package prototype and synthetic unit tests.
 
 ## In progress
-- [ ] No SDE feature work currently in progress.
+- [ ] Execute and record staging prototype tests against the committed source.
+- [ ] Review the staged model against active contracts and MasterPrompt boundaries.
+- [ ] Prepare a bounded follow-up proposal for scenario projection, Pareto comparison, and outcome feedback.
 
 ## Pending
-- [ ] Inventory existing SDE contracts, evaluator, validator, and test coverage before proposing a first staging task.
-- [ ] Select a bounded, SDE-owned capability for synthetic-only validation.
-- [ ] Request explicit authorization before adding implementation, fixtures, tests, or workflow changes.
+- [ ] Decide whether the staged dependency-package model should be promoted into a future owner-branch proposal.
+- [ ] Define evidence contracts for objective metrics, action effects, and outcome measurements.
+- [ ] Specify player-declared constraints versus SJI-validated account facts.
+- [ ] Design projections only after supported inputs and formulas are available.
+- [ ] Version and approve any future request/result contract change separately.
 
 ## Constraints
-- SDE core is recorded by AUDIT as standalone implemented and CI-verified, including v2/v3 contract handling and provenance hardening.
-- Live ChatGPT-native request construction and SJI/GKB/REL handoff remain unverified.
-- Staging work must not claim integrated runtime or Samantha operational readiness without end-to-end evidence.
+- No SDE owner-branch file was modified.
+- No new branch was created.
+- No official SDE schema or policy version was changed.
+- The dependency prototype is isolated staging code, not integrated into the SDE evaluator.
+- No live Samantha runtime or player-facing end-to-end capability is claimed.
+- The 59/59 owner-branch result is repository-reported evidence, not independently rerun here.
