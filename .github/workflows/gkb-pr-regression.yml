@@ -72,6 +72,10 @@ jobs:
         working-directory: GKB/runtime
         run: npm run audit:canonical-integrity
 
+      - name: Test canonical source registry and provenance audit
+        working-directory: GKB/runtime
+        run: npm run test:source-provenance-audit
+
       - name: Automatically triage all staged GRE candidate envelopes
         working-directory: GKB/runtime
         run: npm run review:gre-candidates:all
