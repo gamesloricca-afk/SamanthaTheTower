@@ -3,7 +3,7 @@
 ## Current state
 
 - Status: **COMPLETE FOR THE CURRENTLY INSPECTED SOURCE SNAPSHOTS — all 20 domains have been processed in the required order, reconciled, validated, and their remaining evidence gaps documented. The 2026-12-09 Mythic Tournament Fleet / Death Penalty report has been persisted as separate claims in Domains 02, 04, and 19. No domain or publishing batch is currently active; new evidence may reopen the relevant domain.**
-- Last checked: 2026-12-09
+- Last checked: 2026-12-14
 - Canonical target: GKB branch only
 - Completed domains: **20/20**
 - Current domain: **None — all domains closed for inspected source coverage**
@@ -20,9 +20,9 @@
 - Workflow verification: the player-testing publication authorization commits `3adc403653f409d0feea08f377ae290a19729f00` and `ac9e0724d486688545e9b4867c3468e7fe340f12` each have successful reviewed-source publication, GKB PR Regression, GKB Origin/SDK Compatibility, and GRE Structural Metadata Inventory runs; the official v30 publication authorization `ef0e8ecd2884afabc7e8017e6aa08e8d7f9e03d2` has successful official/reviewed-source publication, PR Regression, Origin/SDK Compatibility, and GRE Structural Metadata Inventory runs. Unrelated domain workflows were skipped as expected.
 - Current canonical counts: Enemies 1,422; Combat Mechanics 100; Game Version History 12. The complete GKB validator result recorded for each publication batch is 49 passed, 0 failed. Canonical integrity audits were `PASSED_WITH_WARNINGS`, with 0 errors; warning totals are documented in the domain-specific sections below and are not represented as warning-free.
 
-## Current repository and source heads
+## Historical repository and source checkpoints
 - Repository: `gamesloricca-afk/SamanthaTheTower`
-- Current heads before this progress correction: GKB 8b24151187b8a104bd5a62adfb21e8fcee3bbb78; TestAccount 45c4992d5e696796e239b744304cb8472d8afba2; main eecda8f5d782496286fc04be671e586ca962ff0f (not modified). SDK remains pinned to thetowersdk@0.14.1, release commit 9a95672578fa064d71ddd54fad2ce5027a310b3a.
+- Historical branch heads at an earlier checkpoint: GKB 8b24151187b8a104bd5a62adfb21e8fcee3bbb78; TestAccount 45c4992d5e696796e239b744304cb8472d8afba2; main eecda8f5d782496286fc04be671e586ca962ff0f. These are historical checkpoints, not current branch heads. SDK remains pinned to thetowersdk@0.14.1 release commit 9a95672578fa064d71ddd54fad2ce5027a310b3a.
 - `GKB` HEAD at the start of the targeted Perks maintenance: `9b6edda7d30a69e34808bfa0550bad98ecd5bd9b`. Workflow extension commit: `e239ef75a75f920b5e3679e80d738596f861a48b`; reviewed-source preview commit: `9a43a0953af3514590c6a2857ab12317aeded1b2`; publication-authorization commit: `15f2f25f9729b03701d6363780b9921c9e242719`; canonical claim publication commit: `881f7a573a5e3389b246a2370d0cdb97cb2389f9`. Active batch selection was then cleared; `GKB` HEAD immediately before this progress update: `93b7a1abb94de9bad451000b85f07425bbd1dc79`.
 - `TestAccount` HEAD: `ff783d9bdddfc98c0760ad68c7951e8fe75e9a7c`
 - `TestAccount` advanced from `ec648d4ebbb9f24de01d656df867b4360f0736ff` during this review; the intervening commit changed only `SJI-staging/UO-11-UAP-GOLDEN-OUTPUT-001/`. No GRE, MyTower.App, or SDK snapshot paths in scope changed.
@@ -30,9 +30,9 @@
 - TestAccount advanced from `320e79b93b95f12c7891fcbfcb4df678be9aaaeb` to `41396c7106157183c16c2610b6d99261fae6fd51`; that commit changes only `SJI-staging/SJI-STATIC-FIELD-CATALOG-FORMULA-001/VALIDATION-RESULTS.md`. Re-fetched Domain 03 sources at the current head: MyTower `Data.md` blob `9186170e45336f8e9b521aa9f5d7b4f664efbf70`, `Help.md` blob `59291fd58fd61f66d235c2bc1827f30b200075bf`; GRE JSON `b65ff036f8e243814977aa2cff82c60a24a066ec`, Markdown `88ad3e01bd8ebed427b330ce02a87563bcee834b`, and Audit 04 `3b6bbbe560a2f2823f2179cb648b8bb9245570de`. These in-scope blobs are unchanged.
 - `main` HEAD last observed: `eecda8f5d782496286fc04be671e586ca962ff0f`; not modified.
 - SDK: `thetowersdk@0.14.1`, release commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`. The exact commit resolves in the upstream repository; TestAccount's package snapshot manifest declares version 0.14.1.
-- GRE Domain 01 source JSON at current TestAccount HEAD: blob `9e254db404a2b4760d6864483b32a7a81a9fa15e`.
-- GRE Domain 02 source JSON at current TestAccount HEAD: blob `4e2419bbb156bac83e343ffdc9a5a7dcff3ae4b0`; companion Markdown `73674dd08de172fc4da63a6524d4a2ffb3bc2610`; audit blobs `b0c4c9217832857f491d215f19b4eae3cb3e7ab0` and `b35dae9dd655508a6c0395fc7fedc0c7025d5b4c`. These match the D02 staged snapshot.
-- MyTower.App current inspected blobs include `README.md` `372829efc48ab1147ebe9cb2f8c7c6fb82b49704`, `Data.md` `23431e824ad1bfff48c8c1dbce12f64dafa99473`, `Help.md` `89e951460ffbaa628633924de0a33d5799bb735d`, `Inventory.md` `be598ea30a862968507fd021303e1695bbaf5607`, and Domain 05 `UltimateWeapons.md` `fb35adbbce4edf60c4319d5718fd911e91868405`. The Help and UltimateWeapons files were re-fetched at TestAccount HEAD `ff783d9bdddfc98c0760ad68c7951e8fe75e9a7c` for Domain 05.
+- GRE Domain 01 source JSON at TestAccount HEAD `d4deafbe911d0410d7814de2a6af3cc92a7c0fe9`: blob `9e254db404a2b4760d6864483b32a7a81a9fa15e`.
+- GRE Domain 02 source JSON at TestAccount HEAD `d4deafbe911d0410d7814de2a6af3cc92a7c0fe9`: blob `4e2419bbb156bac83e343ffdc9a5a7dcff3ae4b0`; companion Markdown `73674dd08de172fc4da63a6524d4a2ffb3bc2610`; audit blobs `b0c4c9217832857f491d215f19b4eae3cb3e7ab0` and `b35dae9dd655508a6c0395fc7fedc0c7025d5b4c`. These match the D02 staged snapshot.
+- MyTower.App current inspected blobs at TestAccount HEAD `d4deafbe911d0410d7814de2a6af3cc92a7c0fe9` include `README.md` `a3b85764c7eb509632dd182c3a90d9ba55725ba7`, `Data.md` `23431e824ad1bfff48c8c1dbce12f64dafa99473`, `Help.md` `89e951460ffbaa628633924de0a33d5799bb735d`, `Inventory.md` `be598ea30a862968507fd021303e1695bbaf5607`, and Domain 05 `UltimateWeapons.md` `4fca4f3b984f66cebfffa52785c7def58da0b8bc`. A recursive tree comparison from the previously recorded TestAccount HEAD `45c4992d5e696796e239b744304cb8472d8afba2` to the current head found no changed GRE or MyTower.App paths.
 
 ## Canonical baseline and structure
 - Canonical domain registry: 20 domains; unchanged.
@@ -1343,3 +1343,78 @@ Cross-checks from the exact source tables:
 - Pre-update GKB HEAD: `0d315322e6a4330cce26855145ad6ff65b3f70ef`.
 - Progress tracker pre-update blob: `16be957eff0310a22d9ee0779c109ad20b145d10`.
 - Tracker reconciliation publication commit: `ee6259cb1edf02fe12721c4719919107a0f75311`; fetched-back progress blob SHA: `e2770a1a5657d84569b2d19dea5012dffc28bdc2`. The commit was verified to modify only `GKB/DataIntegration-Progress.md`.
+
+
+## Provenance and conflict audit — 2026-12-14
+
+**Scope: read-only canonical audit and source-provenance audit. No canonical claim content, verification status, source record, or conflict resolution was changed.**
+
+### Mandatory preflight and current repository state
+
+- Re-read the complete `GKB/DataIntegration-Plan.md` (blob `7e441ac1376204bd58116396027af82ca9abe72c`) and complete `GKB/DataIntegration-Progress.md` (pre-update blob `151e0e29241e38af76ed181e8734261271e04f81`, 1,346 lines).
+- Current branch heads before this progress update:
+  - GKB: `80d4db3fd8ce26cac8ade87d1d1c0e71e3811c9b`.
+  - TestAccount: `d4deafbe911d0410d7814de2a6af3cc92a7c0fe9`.
+  - main: `eecda8f5d782496286fc04be671e586ca962ff0f` (untouched).
+  - TheTowerSDK: pinned `thetowersdk@0.14.1`, exact commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`.
+- TestAccount advanced 138 commits from the previously recorded `45c4992d5e696796e239b744304cb8472d8afba2`. Comparing recursive trees found 63 changed paths overall and **zero changed paths under GRE or MyTower.App**. The changes are outside the game-source corpus; no new source snapshot was inferred from unrelated staging work.
+- Recursive GKB tree at HEAD `80d4db3fd8ce26cac8ade87d1d1c0e71e3811c9b`: 5,538 canonical claim JSON files across all 20 registered domains. The counts match the tracker inventory exactly.
+- The exact SDK 0.14.1 release commit resolves upstream to “Release thetowersdk 0.14.1”; no SDK version or commit was changed.
+
+### Existing audit test wired into the existing regression workflow
+
+- The existing `GKB/adapter/source-provenance-audit.mjs` and `GKB/tests/source-provenance-audit.test.mjs` already existed. The regression workflow previously ran canonical integrity audit but did not invoke the source-provenance audit test.
+- Added one step to the existing `.github/workflows/gkb-pr-regression.yml` to run `npm run test:source-provenance-audit`. No new workflow, adapter, schema, report file, or pipeline was created.
+- Workflow-only commit: `80d4db3fd8ce26cac8ade87d1d1c0e71e3811c9b`; workflow blob: `c8055aa795cfafda02cda5fa72effdf2db934763`.
+- GitHub Actions run `49213018275`: **SUCCESS**. The workflow executed the existing consolidated GKB validation, canonical integrity audit, source-provenance audit test, GRE candidate triage, origin checks, and SDK compatibility checks. No claim publication step was invoked.
+
+### Source registry and provenance audit — current HEAD
+
+- Source registry: 12 identities, 12 unique source IDs; no duplicate IDs or ambiguous aliases detected. Source-selection policy remains disabled (`rankSources=false`, `selectWinner=false`); conflicts remain side-by-side.
+- Existing source-provenance audit test: **PASSED** on the current GKB commit.
+- Audit counts: 9 snapshot manifests; latest-snapshot pointer matches its manifest; 5,684 provenance records; 3,615 records already linked to registered source IDs; 2,069 records have no `sourceId` (source-name suggestions are informational only; no source ID was auto-assigned).
+- The 2,069 missing-sourceId records are a metadata coverage gap, not unknown-source-ID errors. The test passed its registry schema, unique identity, alias, source-selection-policy, snapshot manifest, and latest-pointer checks.
+- Source registry metadata still has 22 null/unknown descriptive fields: publisher 7, license 10, attribution 4, canonicalReference 1, platform 0. These are explicitly unknown, not evidence of invalid sources. No license or attribution value was inferred.
+- Registry blob: `eca14f1975ae93f88ca60ccccbc7946d22b2a3f2`.
+
+### Canonical integrity audit — current HEAD
+
+- Executed by GitHub Actions run `49213018275` against 5,538 claims.
+- Result: `PASSED_WITH_WARNINGS`; 13,094 total findings, **0 errors**, 7,816 warnings, 5,278 informational findings.
+- Breakdown:
+  - `PROVENANCE_COMPLETENESS`: 7,604 warnings, consisting of 5,362 missing `publicationDate` entries and 2,242 missing `sourceVersion` entries. No missing required provenance record/sourceType/sourceName error was reported.
+  - `DATE_AND_VERSION_CONTEXT`: 6 warnings for SDK version without an SDK package identifier; 5,272 informational findings for unknown/unrecorded applicable game version.
+  - `CLAIM_SUBJECT_DUPLICATES`: 98 warnings. This check groups normalized subject strings only; it does not prove exact duplicates or conflicts.
+  - `CONFLICT_GROUP_CONSISTENCY`: 108 warnings and 6 informational findings.
+  - JSON readability, claim schema, claim-ID uniqueness, domain/storage mapping, self/duplicate reference, reference resolution, and canonical storage layout checks reported zero issues.
+- The 98 same-subject groups remain a manual reconciliation queue, not a count of confirmed duplicates. Sample review:
+  - `CLM-D03-SDK-BC-001` and `CLM-D03-SDK-BC-002` share a subject but assert different predicates (`definedName` versus `tierTableName`); both remain separate source-scoped SDK assertions and reference the broader canonical Battle Conditions claim. This is not an exact duplicate.
+  - `CLM-D10-SDK-033` and `CLM-D10-SDK-044` contain the same Cards assertion text. The latter is explicitly described in its review note/sourceRecord as the corrected graph-node mapping that supersedes the earlier misattributed record. The canonical record does not expose an explicit `supersedesClaimIds` link; classify as a correction/supersession relationship gap requiring review, not as two independent game facts. Neither record was changed.
+- The six conflict-group informational findings mean claims in the same conflict group have differing explanatory notes. This is not itself a status mismatch or a source winner.
+
+### Conflict metadata reconciliation
+
+- The 108 conflict warnings are **54 cross-group references, each counted twice** by the existing checker: once because the target claim does not carry the same `conflictId`, and once because it is outside the group of claims carrying that ID. They affect 10 conflict IDs:
+  - `CNF-D11-THUNDER-MAX-LEVEL-SDK-INTERNAL-001`: 4 warnings.
+  - `CNF-D11-BOTBOT-SDK-TOWERHUB-TRACK-CAPS-001`: 2.
+  - `CNF-D02-EN-001-THORNS-RESISTANCE`: 6.
+  - `CNF-D09-MODULE-MERGE-MODEL`: 34.
+  - `GKB-CONFLICT-PERKS-FIRST-PERK-CHOICE-LEVELS-001`: 6.
+  - `GKB-CONFLICT-PERKS-POOL-RATES-001`: 10.
+  - `GKB-CONFLICT-PERKS-WAVE-REQUIREMENT-001`: 2.
+  - `GKB-CONFLICT-PERKS-UW-PERK-COUNT-001`: 22.
+  - `CNF-D05-UW-001`: 18.
+  - `CNF-D05-UW-GC-001`: 4.
+- These are metadata membership/reference discrepancies, not 54 newly discovered game-mechanics conflicts. Manual review must decide whether each target is a true competing position that needs the same conflict group, or a contextual/related claim that should not be in `conflict.relatedClaimIds`. Do not bulk-add conflict IDs or remove references.
+- Example: `CNF-D02-EN-001-THORNS-RESISTANCE` references `CLM-D02-DEV-001`, but the official V28.3 patch-note statement describes Thorns effectiveness/remaining-health calculation and does not give a Fleet resistance percentage. It is contextual evidence, not an equivalent 85%/90% numeric position. Preserve that distinction.
+- Example: `CNF-D09-MODULE-MERGE-MODEL`: `CLM-D09-GRE-010` links 17 SDK claim IDs that do not carry the same conflict ID. The separate Domain 09 conflict register includes the source positions; the canonical claim-level group metadata is not fully symmetric.
+- Current persisted Domain 09 conflict register contains 8 entries, all **OPEN**: slot-8 unlock level; module merge model; Towerstats unique-effect count/Tactical Barrage coverage; Orbital Augment damage basis; Galaxy Compressor Poison Swamp exclusion; Cannon substats; Armor substats; Core substats. No winner selected. The other domain conflict IDs listed above remain source-specific and unresolved as recorded in the domain history; this audit does not resolve them.
+
+### Accounting, safeguards, and next action
+
+- Claims extracted for publication: 0.
+- Claims staged / reviewed / validated / published / persisted: 0 / 0 / 0 / 0 / 0.
+- Canonical claim files created / modified / deleted: 0 / 0 / 0.
+- Canonical count before / after audit: 5,538 / 5,538; net new persisted claims: 0.
+- Files changed in this audit continuation: existing `.github/workflows/gkb-pr-regression.yml` and this existing progress tracker only. No source registry, claim, schema, adapter, publisher, or conflict register was edited.
+- Next action: manually reconcile the 98 same-subject groups and 54 conflict metadata cross-links, starting with the D10 corrected assertion pair and D09 merge-model group; separately triage the 2,069 sourceId gaps using source-name/alias evidence only. Publication dates, source versions, and applicable game versions must remain unknown unless supported by source evidence. No domain should be reopened and no conflict winner should be selected merely to reduce audit warning counts.
