@@ -1418,3 +1418,42 @@ Cross-checks from the exact source tables:
 - Canonical count before / after audit: 5,538 / 5,538; net new persisted claims: 0.
 - Files changed in this audit continuation: existing `.github/workflows/gkb-pr-regression.yml` and this existing progress tracker only. No source registry, claim, schema, adapter, publisher, or conflict register was edited.
 - Next action: manually reconcile the 98 same-subject groups and 54 conflict metadata cross-links, starting with the D10 corrected assertion pair and D09 merge-model group; separately triage the 2,069 sourceId gaps using source-name/alias evidence only. Publication dates, source versions, and applicable game versions must remain unknown unless supported by source evidence. No domain should be reopened and no conflict winner should be selected merely to reduce audit warning counts.
+
+
+## Provenance and conflict audit — manual reconciliation continuation, 2026-12-14
+
+**Scope: read-only review of the first two manual queues. No canonical claim, verification status, source registry, conflict register, or conflict resolution was changed.**
+
+### Pre-write branch and source comparison
+
+- Branch heads rechecked immediately before this progress-only update:
+  - GKB: `d18c95fac0aaff7eeda18cdab4ce40098bd8d04d`.
+  - TestAccount: `d4deafbe911d0410d7814de2a6af3cc92a7c0fe9`.
+  - main: `eecda8f5d782496286fc04be671e586ca962ff0f` (untouched).
+  - TheTowerSDK: pinned `thetowersdk@0.14.1`, commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`.
+- TestAccount is 138 commits ahead of the previously recorded `45c4992d5e696796e239b744304cb8472d8afba2`. Recursive tree comparison found 63 changed paths; **zero** changed paths are under `GRE/` or `MyTower.App/`. All 63 changed paths are outside the GKB game-source corpus. Therefore this TestAccount advance does not supply a new GRE or MyTower.App knowledge snapshot. (The GitHub compare endpoint exposed 50 file entries; the recursive tree/blob comparison is the basis for the 63-path total.)
+- The current GKB head at pre-write check is `d18c95fac0aaff7eeda18cdab4ce40098bd8d04d`; its parent is `80d4db3fd8ce26cac8ade87d1d1c0e71e3811c9b`. The intervening commit changes only this progress tracker. main remains unchanged.
+
+### Domain 10 — Cards same-subject pair
+
+- Compared `CLM-D10-SDK-033` and `CLM-D10-SDK-044` from their canonical JSON records and the pinned SDK source `src/knowledge/compartments/cards.ts` at commit `9a95672578fa064d71ddd54fad2ce5027a310b3a` (blob `670f467e1f109711631f22731c929e02e214cf0c`).
+- Both canonical claims state the same proposition: the SDK Cards graph records `card.value.distinctValueTypes = 4`; both remain `EXTERNAL-UNVERIFIED`, with no applicable game version.
+- `CLM-D10-SDK-033` is misattributed: its `sourceRecord.sourceAssertion` identifies `module.unique.InfinityThreshold` / `moduleType = Generator`, and its staging metadata points to the wrong node index (33). This source assertion does not support the Cards claim.
+- `CLM-D10-SDK-044` records the corrected Cards mapping (node index 60; `card.value`, predicate `distinctValueTypes`, value 4). The pinned Cards source contains the matching assertion at line 225 and identifies the catalog provenance as `thetowersdk/data cards`.
+- Reconciliation: **SAME_SUBJECT_REVIEW — correction/supersession relationship gap**, not an exact duplicate and not two independent game facts. Claim 044 explicitly says it supersedes the misattributed record 033, but the canonical record does not expose an explicit `supersedesClaimIds` link. No claim or status was edited. A future owner-approved metadata correction may need an explicit supersession link and a reviewed historical disposition for 033; do not infer a new game fact from this pair.
+
+### Domain 09 — module merge conflict group
+
+- Re-read `GKB/reports/gre-domain-09-conflict-register-2026-12-01.json`, canonical `CLM-D09-GRE-010`, its preserved GRE source snapshot, linked SDK assertions, and the pinned SDK source `src/data/modules/merge.ts` at commit `9a95672578fa064d71ddd54fad2ce5027a310b3a` (blob `be703781e63a09fca9f2ee0a3736574c2a99937c)); also inspected `tests/data/module-merge.test.ts`.
+- The SDK preserves two distinct representations: a nine-row `MODULE_MERGE_RECIPES` code model and a six-row `MODULE_MERGE_COST_PER_COMMUNITY_GUIDE` cumulative cost table. The source comment explicitly says the Legendary → Legendary+ row agrees but Legendary+ → Mythic does not reconcile: the code model requires one Legendary+ fodder module (eight drawn Epics by its helper), while the guide table states four duplicates plus 36 rares. The SDK source explicitly declines to adjust either side.
+- The conflict register remains **OPEN**. TowerLoop's independently recorded nine-row merge table matches the SDK code-model recipes, including the disputed Legendary+ → Mythic recipe. Tower Hub supports rarity ceilings and explains same-name versus wildcard material icons, but does not provide the cumulative cost schedule. Thus TowerLoop corroborates the recipe position but does not reconcile or invalidate the six-row cumulative guide-cost table; no winner is established.
+- `CLM-D09-GRE-010` carries `CNF-D09-MODULE-MERGE-MODEL` and links 17 SDK code-model assertions (`CLM-D09-SDK-237` through `CLM-D09-SDK-253`). The conflict register lists those 17 claims as canonical members of the conflict record, while the linked claim records do not carry the same claim-level `conflictId`. The integrity checker consequently emits 34 warnings (two per linked target: group mismatch and outside-member reference). These are **metadata symmetry findings**, not 17 additional independent gameplay conflicts. The 17 assertions describe the SDK code-model position; their group membership should be reviewed against the register before any metadata edit.
+- Reconciliation: **CONFLICT remains OPEN**; retain both source representations and the corroborating TowerLoop position separately. No claim, conflict membership, status, or winner was changed.
+
+### Continuation accounting and next actions
+
+- Claims extracted / staged / reviewed / validated / published / persisted in this continuation: **0 / 0 / 0 / 0 / 0 / 0**.
+- Canonical claim files created / modified / deleted: **0 / 0 / 0**. Canonical count remains **5,538**.
+- Manual queues advanced: D10 corrected Cards pair reviewed; D09 merge-model conflict and its 17 linked code-model assertions reviewed. These reviews do not close the broader 98 same-subject groups or 54 cross-group references.
+- Existing audit baseline remains unchanged: source-provenance test PASSED; canonical integrity audit `PASSED_WITH_WARNINGS`, 0 errors, 7,816 warnings, 5,278 informational findings. No validator was rerun by this continuation.
+- Next: continue manual classification of the remaining same-subject groups and conflict-reference sets, then separately triage the 2,069 provenance records missing `sourceId` using source-name/alias evidence only. Do not auto-assign IDs, invent publication/source/game versions, alter verification statuses, or resolve conflicts to reduce warning counts.
