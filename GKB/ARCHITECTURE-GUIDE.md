@@ -1,10 +1,10 @@
 # Samantha GKB — Architecture Guide
 
-**Map:** v1.6.0 | **Branch:** GKB | **Inspected head:** `1d8827d7b86afe7e197e1cc251b61a1222bf662f` | **Date:** 2026-12-03
+**Map:** v1.6.0 | **Branch:** GKB | **Historical inspection snapshot:** 2026-12-03 | **Snapshot HEAD:** `1d8827d7b86afe7e197e1cc251b61a1222bf662f` | **Status:** HISTORICAL_REFERENCE
 
 ## Purpose
 
-This is the concise orientation guide. [ARCHITECTURE-REFERENCE.md](ARCHITECTURE-REFERENCE.md) is the detailed technical reference; [GKB-ARCHITECTURE-MAP.json](GKB-ARCHITECTURE-MAP.json) is the machine-readable inventory. The three documents have complementary roles and should be reconciled, not treated as substitutes.
+This is a concise orientation guide for the 2026-12-03 repository snapshot, not a live statement of current branch state. [ARCHITECTURE-REFERENCE.md](ARCHITECTURE-REFERENCE.md) is the detailed technical reference; [GKB-ARCHITECTURE-MAP.json](GKB-ARCHITECTURE-MAP.json) is the machine-readable inventory for its own recorded snapshot. For the latest domain-index inventory, use [GKB README](README.md). The three architecture documents have complementary roles and should be reconciled, not treated as substitutes.
 GKB is Samantha's central integration hub and system of record for approved **universal** The Tower knowledge. It stores claims with sources, versions, evidence, limitations, and disagreements. It does not own player accounts, presets, or player-specific experiments.
 
 ## System ownership
