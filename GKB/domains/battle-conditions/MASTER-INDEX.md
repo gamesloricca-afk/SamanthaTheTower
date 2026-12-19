@@ -18,6 +18,33 @@ Use the claim record itself before answering a factual question. Do not infer a 
 - The repository CLI searches canonical claim files only. It is a repository maintenance/retrieval tool, not a ChatGPT-hosted or player-facing runtime.
 - Rebuild this index when canonical files are added, removed, or renamed. Never edit claim JSON through this index-maintenance task.
 
+## Topic-based retrieval
+
+This index does not assign claims to semantic topics from Claim ID prefixes. Use the read-only canonical search to retrieve records by their actual `subject` field or by text contained in the complete canonical record.
+
+From `GKB/runtime`:
+
+```sh
+# Search the subject field for a topic fragment
+npm run search:canonical -- --domain DOMAIN_ID --subject "SUBJECT_FRAGMENT" --json
+
+# Search all canonical record fields (claim text, subject, evidence, provenance, limitations, etc.)
+npm run search:canonical -- --domain DOMAIN_ID --query "TERM1 TERM2" --json
+
+# Page through a large result set
+npm run search:canonical -- --domain DOMAIN_ID --query "TERM1" --limit 100 --offset 0 --json
+```
+
+Replace `DOMAIN_ID` with the Domain ID at the top of this index and replace the uppercase placeholders with the topic or terms being investigated.
+
+**Search semantics and limits**
+- `--subject` performs a case-insensitive substring match on the canonical `subject` field.
+- `--query` requires every whitespace-separated term to occur somewhere in the serialized canonical record. A match may come from claim text, evidence, provenance, or limitations; it is not proof that the record substantively supports the topic.
+- Review each returned record's complete `claim`, `subject`, `provenance`, `verificationStatus`, `applicableGameVersion`, `relationships`, and `limitations` before using it.
+- Results are retrieval candidates, not a semantic classification, evidence-quality ranking, verification decision, or conflict resolution.
+- Use `--limit` and `--offset` when `truncated` is true; do not treat the first page as complete.
+- The command is read-only and searches canonical claim files only. It does not inspect staging records or change canonical data.
+
 ## Claim ID index
 
 The headings below group identifiers by their literal ID prefix only. They are not semantic topic classifications.
