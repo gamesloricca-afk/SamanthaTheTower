@@ -6,7 +6,8 @@
 **Repository:** gamesloricca-afk/SamanthaTheTower  
 **Reference branch:** `GKB`  
 **Inspection snapshot:** 2026-12-03  
-**Status:** Reconciled against GKB HEAD `1d8827d7b86afe7e197e1cc251b61a1222bf662f`; integration implementation remains at the statuses shown below. Counts are tree inventory, not test-pass or evidence-quality claims.
+**Snapshot HEAD:** `1d8827d7b86afe7e197e1cc251b61a1222bf662f`  
+**Status:** HISTORICAL_REFERENCE — this document records the 2026-12-03 architecture snapshot and must not be read as current branch or integration status. For the latest domain-index inventory, use [GKB README](README.md). Counts are tree inventory, not test-pass or evidence-quality claims.
 
 ## 1. Purpose and reading rules
 
@@ -102,7 +103,7 @@ The domain registry contains 20 domains:
 19. Game Version History
 20. Experimental and Community Knowledge
 
-The current canonical claim library contains **5,283 individual claim files across all 20 registered domains**. Counts below are derived from claim-file paths at the inspected GKB HEAD; they do not establish evidence completeness or verification status.
+At the historical inspection snapshot (GKB HEAD `1d8827d7b86afe7e197e1cc251b61a1222bf662f`), the canonical claim library contained **5,283 individual claim files across all 20 registered domains**. Counts below are derived from claim-file paths at that inspected HEAD; they do not establish evidence completeness or verification status.
 
 | Canonical domain | Claim files |
 |---|---:|
