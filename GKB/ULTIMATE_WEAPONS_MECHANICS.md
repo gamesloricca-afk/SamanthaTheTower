@@ -1,14 +1,15 @@
 ULTIMATE WEAPONS MECHANICS
 
 Document ID: GKB-UW-001
-Version: 1.0.1
-Date: 2026-11-07
-Status: Draft – Pending Owner Approval
+Version: 1.0.2
+Original date: 2026-11-07
+Revision date: 2026-12-19
+Status: HISTORICAL_REFERENCE — NON_CANONICAL
 Category: GKB – Game Mechanics Reference
 
 Canonical navigation: [Ultimate Weapons — Canonical Master Index](domains/ultimate-weapons/MASTER-INDEX.md).
 
-Reading boundary: This narrative document remains a historical draft (`Draft – Pending Owner Approval`). Use the linked canonical Claim ID records for claim text, provenance, verification status, version scope, limitations, and relationships. Legacy evidence labels in this draft are not canonical verification statuses and must not be mapped automatically.
+Reading boundary: This narrative document is retained as a historical reference and has not been fully reconciled against every canonical claim. It is not an authoritative source for current game facts. Use the linked canonical Claim ID records for claim text, provenance, verification status, version scope, limitations, and relationships. Legacy evidence labels in this document are not canonical verification statuses and must not be mapped automatically.
 
 ---
 
