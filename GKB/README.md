@@ -19,7 +19,7 @@ The architecture documentation is maintained in three complementary files:
 - [Architecture Reference](ARCHITECTURE-REFERENCE.md) — detailed technical inventory, implementation behavior, and known limitations.
 - [Integration Contracts](INTEGRATION-CONTRACTS.md) — ownership boundaries, inbound/outbound data contracts, implementation status, and connector acceptance criteria.
 
-The map is complete for the inspected repository snapshot. This does not mean all connectors or all canonical knowledge domains are implemented. Update the map when repository structure, interfaces, or integration status materially changes.
+The architecture map is a dated repository snapshot and may lag the current branch head. The domain master indexes below are generated from the inspected canonical claim paths; neither artifact establishes evidence completeness. Update the map when repository structure, interfaces, or integration status materially changes.
 
 ## 1. Scope
 
@@ -58,12 +58,41 @@ Fan-made sources can disagree. Preserve each reported claim with its source and 
 
 Imported SDK/GRE information is not automatically Samantha-verified. Structural metadata, automatic triage, and successful tests establish only what those checks actually examine—not that a game mechanic is true.
 
+## Domain master indexes
+
+Each domain has one navigation document linking to every canonical Claim ID present at the inspected GKB snapshot. These indexes do not replace claim JSON or assert evidence quality or verification status. The index snapshot is GKB commit `131347f76fa7e4ecb9fdfd6e4f9f8954a3d8dde2` (2026-12-14); refresh indexes after canonical claim files change.
+
+| Domain | Claim files | Master index |
+|---|---:|---|
+| Game Fundamentals | 2,362 | [Open index](domains/game-fundamentals/MASTER-INDEX.md) |
+| Enemies | 1,422 | [Open index](domains/enemies/MASTER-INDEX.md) |
+| Battle Conditions | 43 | [Open index](domains/battle-conditions/MASTER-INDEX.md) |
+| Combat Mechanics | 100 | [Open index](domains/combat-mechanics/MASTER-INDEX.md) |
+| Ultimate Weapons | 148 | [Open index](domains/ultimate-weapons/MASTER-INDEX.md) |
+| Workshop | 28 | [Open index](domains/workshop/MASTER-INDEX.md) |
+| Workshop Enhancements | 35 | [Open index](domains/workshop-enhancements/MASTER-INDEX.md) |
+| Research | 315 | [Open index](domains/research/MASTER-INDEX.md) |
+| Modules | 328 | [Open index](domains/modules/MASTER-INDEX.md) |
+| Cards and Masteries | 186 | [Open index](domains/cards-and-masteries/MASTER-INDEX.md) |
+| Bots | 46 | [Open index](domains/bots/MASTER-INDEX.md) |
+| Guardians | 61 | [Open index](domains/guardians/MASTER-INDEX.md) |
+| Perks | 157 | [Open index](domains/perks/MASTER-INDEX.md) |
+| Relics | 45 | [Open index](domains/relics/MASTER-INDEX.md) |
+| Vault | 47 | [Open index](domains/vault/MASTER-INDEX.md) |
+| Economy and Progression | 80 | [Open index](domains/economy-and-progression/MASTER-INDEX.md) |
+| Formulas and Calculations | 83 | [Open index](domains/formulas-and-calculations/MASTER-INDEX.md) |
+| Strategies and Build Interactions | 13 | [Open index](domains/strategies-and-build-interactions/MASTER-INDEX.md) |
+| Game Version History | 12 | [Open index](domains/game-version-history/MASTER-INDEX.md) |
+| Experimental and Community Knowledge | 27 | [Open index](domains/experimental-and-community-knowledge/MASTER-INDEX.md) |
+
+**Total: 5,538 canonical claim files across 20 domains.** Counts are storage inventory only.
+
 ## 3. Current repository contents
 
 | Area | Current contents and purpose |
 |---|---|
 | `schema/` | Canonical claim, domain, source-origin, SDK staging, GRE staging, and review-decision schemas |
-| `domains/` | 20-domain registry and 5,283 canonical claim files across all 20 domains; `modules-unique.json` remains a separate auxiliary catalog |
+| `domains/` | 20-domain registry and 5,538 canonical claim files across all 20 domains; `modules-unique.json` remains a separate auxiliary catalog |
 | `sources/` | Source-origin registry and SDK import baseline |
 | `adapter/` | SDK inspection/staging, provenance and compatibility checks, GRE staging/review, evidence search, and controlled-import previews |
 | `staging/` | Persistent SDK snapshots/objects and GRE review workspace |
@@ -89,7 +118,7 @@ The GRE Evidence Navigator and Metadata Explorer are command-line tools and evid
 
 ### Important current limitation
 
-The inspected GKB tree contains **5,283 canonical claim files across all 20 registered domains**. This is a storage/population count, not proof that every claim is VERIFIED, evidence-complete, current, or equally well supported. GKB also does not provide a complete player-facing application interface.
+The inspected GKB tree contains **5,538 canonical claim files across all 20 registered domains**. This is a storage/population count, not proof that every claim is VERIFIED, evidence-complete, current, or equally well supported. GKB also does not provide a complete player-facing application interface.
 
 Controlled import adapters generate non-writing previews. The separate explicit publisher can write approved preview claims into canonical domain files. Staged records and previews are not canonical claims; passing structural checks does not establish that a game mechanic is true.
 
@@ -205,7 +234,7 @@ A historical validation report is not proof that the current branch head has jus
 
 Keep the next work focused:
 
-1. **Canonical quality and coverage:** assess evidence quality, provenance completeness, version scope, conflicts, and domain coverage across the existing 5,283 claims; do not infer quality from volume.
+1. **Canonical quality and coverage:** assess evidence quality, provenance completeness, version scope, conflicts, and domain coverage across the existing 5,538 claims; do not infer quality from volume.
 2. **Controlled publishing:** the explicit `canonical-publisher.mjs` write boundary is implemented, requires an explicit APPROVE decision, prevents duplicate IDs/overwrites, and is limited to 100 claims per batch. Preserve these gates.
 3. **Search completeness:** `canonical-search.mjs` returns a shallow copy of each stored record (`...record`), preserving enumerable top-level fields such as `sourceRecord` and unknown top-level properties, then applies defaults to selected optional fields and adds the canonical relative file path. Existing tests explicitly cover `sourceRecord`, nested unknown source data, and an unknown top-level field. This is not a deep-clone or immutability guarantee; dedicated field-specific regression assertions for `legacyEvidenceStatus` and `supersedesClaimIds` are not present.
 4. **REL integration:** REL is a logical relationship/retrieval capability, not a separate branch or hosted service. Its TestAccount staging prototype is not a deployed runtime or automatically integrated into GKB.
