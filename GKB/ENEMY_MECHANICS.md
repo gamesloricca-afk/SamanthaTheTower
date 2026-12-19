@@ -3,14 +3,15 @@ ENEMY MECHANICS
 Project: Samantha – The Tower
 Database: Game Knowledge Base (GKB)
 Document ID: GKB-ENEMY-001
-Version: 1.2.0
-Date: 2026-11-07
-Status: Draft – Pending Owner Approval
+Version: 1.2.1
+Original date: 2026-11-07
+Revision date: 2026-12-19
+Status: HISTORICAL_REFERENCE — NON_CANONICAL
 Owner: Samantha Project Owner
 
 Canonical navigation: [Enemies — Canonical Master Index](domains/enemies/MASTER-INDEX.md).
 
-Reading boundary: This narrative document remains a historical draft (`Draft – Pending Owner Approval`). Use the linked canonical Claim ID records for claim text, provenance, verification status, version scope, limitations, and relationships. Legacy evidence labels in this draft are not canonical verification statuses and must not be mapped automatically.
+Reading boundary: This narrative document is retained as a historical reference and has not been fully reconciled against every canonical claim. It is not an authoritative source for current game facts. Use the linked canonical Claim ID records for claim text, provenance, verification status, version scope, limitations, and relationships. Legacy evidence labels in this document are not canonical verification statuses and must not be mapped automatically.
 
 ---
 
