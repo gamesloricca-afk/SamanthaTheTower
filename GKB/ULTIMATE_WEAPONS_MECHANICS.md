@@ -6,6 +6,10 @@ Date: 2026-11-07
 Status: Draft – Pending Owner Approval
 Category: GKB – Game Mechanics Reference
 
+Canonical navigation: [Ultimate Weapons — Canonical Master Index](domains/ultimate-weapons/MASTER-INDEX.md).
+
+Reading boundary: This narrative document remains a historical draft (`Draft – Pending Owner Approval`). Use the linked canonical Claim ID records for claim text, provenance, verification status, version scope, limitations, and relationships. Legacy evidence labels in this draft are not canonical verification statuses and must not be mapped automatically.
+
 ---
 
 1. Purpose
