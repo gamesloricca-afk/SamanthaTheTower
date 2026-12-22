@@ -1501,3 +1501,20 @@ Cross-checks from the exact source tables:
 - The 98-group duplicate queue is based on the earlier canonical integrity audit; the checker groups normalized subject strings and does not establish duplicate facts. The D03 pair above is classified as distinct atomic assertions. No current canonical integrity validator was run in this continuation; previous audit totals are historical baselines only.
 - The 54 conflict cross-links still require individual review; the D02 set is classified contextually and not resolved. The D09 34-warning group remains separately documented.
 - Provenance queue remains **2,069** missing `sourceId` records. No source IDs were assigned. Next action: continue from remaining same-subject groups and conflict cross-links, then use the existing source-provenance audit's alias suggestions for manual triage. Do not infer source identity, publication date, source version, or game version from a vague source name.
+
+
+### Domain 03 — additional same-subject groups: Dissonance mappings and Echo lab
+
+- Reviewed four additional normalized-subject groups from the canonical audit findings:
+  - `dissonance.Defense`: `CLM-D03-SDK-BC-006` records `boostsStat = "health"`; `CLM-D03-SDK-BC-010` records `echoResearchIndex = 240`.
+  - `dissonance.Utility`: `CLM-D03-SDK-BC-007` records `boostsStat = "coin"`; `CLM-D03-SDK-BC-011` records `echoResearchIndex = 238`.
+  - `dissonance.UltimateWeapon`: `CLM-D03-SDK-BC-008` records `boostsStat = "ultimateWeaponDamage"`; `CLM-D03-SDK-BC-012` records `echoResearchIndex = 241`.
+  - `dissonance.echo`: `CLM-D03-SDK-BC-013` records `benefitPerLevel = 0.005`; `CLM-D03-SDK-BC-014` records `maxBenefit = 0.105`.
+- All eight claims retain `EXTERNAL-UNVERIFIED`, no applicable game version, and the same pinned SDK package/commit provenance. Source compartment `src/knowledge/compartments/dissonance.ts` at commit `9a95672578fa064d71ddd54fad2ce5027a310b3a` emits distinct `boostsStat` and `echoResearchIndex` assertions for each trade entry, and separate `benefitPerLevel` and `maxBenefit` assertions for the Echo lab (blob `10c7e6bbf77187d392ddecd7e797fc4b71f54d99`, lines 181–205; trade table lines 42–51).
+- Reconciliation for all four groups: **SAME_SUBJECT_REVIEW — distinct predicates/values in the same SDK object**, not exact duplicates and not conflicts. The same subject identifies the Dissonance category or Echo lab object; it does not make separate graph predicates duplicate facts. No claim, status, or relationship was changed.
+
+### Updated manual review tally
+
+- Same-subject groups manually reviewed in the current audit continuation: **6 groups total** (D10 Cards correction pair, D03 Attack, Defense, Utility, UltimateWeapon, and Echo). The four additional D03 groups above are distinct source-scoped atomic assertions.
+- Conflict cross-link sets manually reviewed: **2** (D09 module merge group and D02 Fleet Thorns contextual official evidence). D09 remains OPEN; D02 numeric resistance positions remain OPEN and the V28.3 patch-note claim remains contextual, not a competing numeric position.
+- This is a manual review tally, not a re-run of the current 98-group audit. The historical canonical audit findings remain the baseline until the existing validator is rerun against a current checkout.
