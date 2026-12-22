@@ -1457,3 +1457,47 @@ Cross-checks from the exact source tables:
 - Manual queues advanced: D10 corrected Cards pair reviewed; D09 merge-model conflict and its 17 linked code-model assertions reviewed. These reviews do not close the broader 98 same-subject groups or 54 cross-group references.
 - Existing audit baseline remains unchanged: source-provenance test PASSED; canonical integrity audit `PASSED_WITH_WARNINGS`, 0 errors, 7,816 warnings, 5,278 informational findings. No validator was rerun by this continuation.
 - Next: continue manual classification of the remaining same-subject groups and conflict-reference sets, then separately triage the 2,069 provenance records missing `sourceId` using source-name/alias evidence only. Do not auto-assign IDs, invent publication/source/game versions, alter verification statuses, or resolve conflicts to reduce warning counts.
+
+
+## Provenance and conflict audit — continuation, 2026-12-22
+
+**Scope: read-only manual classification. Canonical claims, statuses, source registry, conflict objects, and conflict resolutions were not modified.**
+
+### Mandatory preflight and current repository state
+
+- Re-read the complete `GKB/DataIntegration-Plan.md` and `GKB/DataIntegration-Progress.md` from current `GKB` before resuming.
+- Branch heads immediately before this progress-only update:
+  - GKB: `a4826aaa484b5e201a467e8726aba0ba16416a24`.
+  - TestAccount: `77f61bedca4387997d08c0523c9de70325ff098f`.
+  - main: `eecda8f5d782496286fc04be671e586ca962ff0f` (untouched).
+  - TheTowerSDK: `thetowersdk@0.14.1`, exact commit `9a95672578fa064d71ddd54fad2ce5027a310b3a` (commit object verified directly; the tag-ref endpoint is unavailable, so the recorded release commit remains the pin).
+- Recursive tree comparison from the prior audit commit `131347f76fa7e4ecb9fdfd6e4f9f8954a3d8dde2` to current GKB found 47 changed paths, all domain indexes/documentation and top-level reference docs; **zero canonical claim JSON paths changed**. Current canonical inventory remains **5,538** claim files across 20 domains.
+- TestAccount advanced from `d4deafbe911d0410d7814de2a6af3cc92a7c0fe9` to `77f61bedca4387997d08c0523c9de70325ff098f`. No new GRE/MyTower source ingestion was attempted in this continuation; no in-scope source snapshot is inferred from the branch-head change.
+- GKB progress tracker blob at pre-write: `ade11510e41bac2b2f137ce152563710283a4ff8`. Only this existing progress file is being updated. No main-branch write.
+
+### Domain 03 — same-subject group: Dissonance Attack
+
+- Compared canonical `CLM-D03-SDK-BC-005` and `CLM-D03-SDK-BC-009`.
+- Both use subject `dissonance.Attack`, but assert distinct atomic predicates from the same pinned SDK graph node 000236:
+  - `boostsStat = "damage"`.
+  - `echoResearchIndex = 239`.
+- Both point to `src/knowledge/compartments/dissonance.ts` at SDK commit `9a95672578fa064d71ddd54fad2ce5027a310b3a` (blob `10c7e6bbf77187d392ddecd7e797fc4b71f54d99`). The source defines the Attack mapping with `researchIndex: 239` and `boosts: 'damage'` (line 43); the graph compartment emits separate `boostsStat` and `echoResearchIndex` assertions (lines 185 and 191).
+- Both remain `EXTERNAL-UNVERIFIED`, with `applicableGameVersion: null`; their source record identifies the same graph node and preserves SDK source context. Their related claim reference to `CLM-D03-BC-002` is contextual.
+- Reconciliation: **SAME_SUBJECT_REVIEW — distinct source-scoped atomic assertions**, not an exact duplicate and not a conflict. Same subject is an object key; the predicate and value differ. No claim or relationship was changed.
+
+### Domain 02 — conflict cross-link: Fleet Thorns resistance
+
+- Re-read canonical `CLM-D02-SDK-EN-090`, `CLM-D02-FAN-001`, `CLM-D02-REDDIT-001`, `CLM-D02-TOWERHUB-001`, and `CLM-D02-DEV-001`.
+- The open group `CNF-D02-EN-001-THORNS-RESISTANCE` preserves four numeric source positions: SDK and Tower Hub report 85%; Fandom and a Reddit comment report 90%. The first four claims remain source-specific and `CONFLICTING`; no value is selected.
+- `CLM-D02-DEV-001` records the official V28.3 patch-note statement that Fleet Thorns effectiveness changed from 10% to 15%, and that damage uses remaining health rather than absolute health. Its own limitation explicitly says the patch notes do not state a value labelled resistance and that 15% effectiveness must not be converted into 85% resistance.
+- The official claim has no claim-level `conflict.conflictId`; it is included in the `conflict.relatedClaimIds` arrays of the Fandom, Reddit, and Tower Hub claims. This accounts for **6** of the existing conflict-group consistency warnings (3 contextual links × 2 checker findings each). The official patch-note claim is contextual evidence about calculation/effectiveness, not a fifth competing numeric resistance position.
+- Its generic `relatedClaims` references to the source-specific claims remain a separate contextual relationship. Reconciliation: **CONFLICT remains OPEN; contextual cross-reference is not conflict membership**. Do not add the official claim to the numeric conflict group. The potential metadata cleanup (remove the contextual official claim from the three conflict-member arrays while retaining its general related-claim references) is recorded for owner-reviewed correction; no claim metadata was changed in this read-only audit.
+
+### Continuation accounting and next actions
+
+- Claims extracted / staged / reviewed / validated / published / persisted in this continuation: **0 / 0 / 0 / 0 / 0 / 0**.
+- Canonical claim files created / modified / deleted: **0 / 0 / 0**; count remains **5,538**.
+- Additional manual classifications completed: **1 same-subject group** (D03 Dissonance Attack); **1 conflict cross-link set** (D02 Fleet Thorns contextual official evidence). Previously reviewed D10 Cards pair and D09 Modules merge conflict remain unchanged.
+- The 98-group duplicate queue is based on the earlier canonical integrity audit; the checker groups normalized subject strings and does not establish duplicate facts. The D03 pair above is classified as distinct atomic assertions. No current canonical integrity validator was run in this continuation; previous audit totals are historical baselines only.
+- The 54 conflict cross-links still require individual review; the D02 set is classified contextually and not resolved. The D09 34-warning group remains separately documented.
+- Provenance queue remains **2,069** missing `sourceId` records. No source IDs were assigned. Next action: continue from remaining same-subject groups and conflict cross-links, then use the existing source-provenance audit's alias suggestions for manual triage. Do not infer source identity, publication date, source version, or game version from a vague source name.
