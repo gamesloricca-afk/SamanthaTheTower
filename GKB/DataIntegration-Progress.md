@@ -1518,3 +1518,14 @@ Cross-checks from the exact source tables:
 - Same-subject groups manually reviewed in the current audit continuation: **6 groups total** (D10 Cards correction pair, D03 Attack, Defense, Utility, UltimateWeapon, and Echo). The four additional D03 groups above are distinct source-scoped atomic assertions.
 - Conflict cross-link sets manually reviewed: **2** (D09 module merge group and D02 Fleet Thorns contextual official evidence). D09 remains OPEN; D02 numeric resistance positions remain OPEN and the V28.3 patch-note claim remains contextual, not a competing numeric position.
 - This is a manual review tally, not a re-run of the current 98-group audit. The historical canonical audit findings remain the baseline until the existing validator is rerun against a current checkout.
+
+
+### Domain 03 — same-subject group: Dissonant Echo tier-range assertions
+
+- Compared `CLM-D03-SDK-BC-015` and `CLM-D03-SDK-BC-016`; both have subject `dissonance.echoTierRange` and point to SDK graph node 000237.
+- The claims assert different predicates:
+  - `includesTiersAbove = true`.
+  - `includesCurrentTier = false`.
+- Their source-record descriptions distinguish contributions from tiers above the evaluated tier from the current tier's direct boost; they remain separate SDK model assertions, not two restatements of one proposition. Both retain `EXTERNAL-UNVERIFIED`, no applicable game version, and pinned SDK source context.
+- Reconciliation: **SAME_SUBJECT_REVIEW — distinct predicates**, not an exact duplicate and not a conflict. No canonical record was changed.
+- Updated current audit tally: **7 same-subject groups manually reviewed** (D10 Cards correction pair; D03 Attack, Defense, Utility, UltimateWeapon, Echo, and Echo tier-range). The broader 98-group baseline remains historical pending a current full validator run.
