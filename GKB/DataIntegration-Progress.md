@@ -1529,3 +1529,87 @@ Cross-checks from the exact source tables:
 - Their source-record descriptions distinguish contributions from tiers above the evaluated tier from the current tier's direct boost; they remain separate SDK model assertions, not two restatements of one proposition. Both retain `EXTERNAL-UNVERIFIED`, no applicable game version, and pinned SDK source context.
 - Reconciliation: **SAME_SUBJECT_REVIEW — distinct predicates**, not an exact duplicate and not a conflict. No canonical record was changed.
 - Updated current audit tally: **7 same-subject groups manually reviewed** (D10 Cards correction pair; D03 Attack, Defense, Utility, UltimateWeapon, Echo, and Echo tier-range). The broader 98-group baseline remains historical pending a current full validator run.
+
+
+
+## Provenance and conflict audit — continuation, 2026-12-25
+
+**Scope: read-only manual reconciliation of Domain 02 and Domain 05 same-subject groups, plus Domain 05 and Domain 11 conflict cross-links. No canonical claim, verification status, source registry, conflict object, or conflict resolution was changed.**
+
+### Mandatory preflight and pre-write repository state
+
+- Re-read the complete integration plan and progress tracker from the current `GKB` branch before resuming.
+- Branch heads checked immediately before this progress-only update:
+  - GKB: `be00e56018becf4b8d7d4726ac84deb85ffb2fc5`.
+  - TestAccount: `77f61bedca4387997d08c0523c9de70325ff098f`.
+  - main: `eecda8f5d782496286fc04be671e586ca962ff0f` (untouched).
+  - TheTowerSDK: `thetowersdk@0.14.1`, pinned commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`.
+- Current progress tracker blob before this update: `2abff8d69eab01a9537d4d5d69a9a1e58d0ccfba`. The only intended write is this existing progress tracker on branch `GKB`.
+- The current canonical inventory remains the previously verified **5,538** claim files. This continuation did not run the full canonical integrity validator; historical warning totals remain historical and are not presented as current validator output.
+
+### Domain 02 — same-subject groups
+
+**Boss reroll proc**
+- Re-read `GKB-ENEMIES-0119` and `GKB-ENEMIES-0699` from their canonical JSON files.
+- Both state the pinned SDK's Boss reroll-shard proc is 15%, both remain `EXTERNAL-UNVERIFIED`, and both cite `src/mechanics/enemies/drops-game-data.ts` at SDK commit `9a95672578fa064d71ddd54fad2ce5027a310b3a`, source blob `8425bcb6ede1b9b4c426ef0f06967eb37e8fd9fe`.
+- Re-read the pinned source: `BOSS_REROLL_SHARDS_PROC = 0.15` (line 31).
+- Reconciliation: **EXACT_DUPLICATE at the source-proposition level**. The wording and evidence detail differ, but both report the same constant from the same source blob. Preserve both IDs and their distinct audit provenance; no consolidation or supersession was performed.
+
+**Fetch reroll count**
+- Re-read `GKB-ENEMIES-0124` and `GKB-ENEMIES-0711`.
+- Both state that Fetch reroll count uses the same tier-base plus rounded reroll-lab calculation as Boss reroll shards. Both cite the same SDK source blob `8425bcb6ede1b9b4c426ef0f06967eb37e8fd9fe` and remain `EXTERNAL-UNVERIFIED`.
+- Pinned source lines 85–100 show `getFetchRerollShardCount` delegates directly to `getBossRerollShardCount`.
+- Reconciliation: **EXACT_DUPLICATE at the proposition level**. Preserve both IDs and provenance; no records were changed.
+
+**Elite spawn chance**
+- Re-read `CLM-D02-SDK-EN-007` through `CLM-D02-SDK-EN-011`. All share subject `enemy.eliteSpawnChance`, the same pinned SDK source reference `src/data/charts/data.ts`, and the same Elite Spawn Chance table context.
+- They assert five different predicates: `tierRatio = 0.9`; `tierBlockCount = 2`; `ratioHoldsAcrossTierFifteenToSixteen = false`; `missingCellCount = 3`; and `maxSinglePercent = 100`.
+- All five remain `EXTERNAL-UNVERIFIED`; the graph/source metadata's `verified_here` label is not Samantha verification and was not promoted.
+- Reconciliation: **SAME_SUBJECT_REVIEW — distinct source-scoped atomic assertions**, not duplicates or a conflict. The shared subject identifies one table/model; predicates and values are distinct.
+
+### Domain 05 — same-subject group: Spotlight catalog
+
+- Re-read `CLM-D05-UW-016` through `CLM-D05-UW-020`. All share subject `ultimateWeapon.spotlight` and cite the pinned `src/data/ultimate-weapons/stones.data.ts` catalog.
+- They assert separate fields: `statCount = 4`; `baseStatCount = 3`; `hasCooldownStat = false`; `stonesToMaxAllStats = 90536`; and `plusStat = "Light Range"`.
+- Each remains `EXTERNAL-UNVERIFIED`. The records explicitly limit their meaning to the pinned SDK catalog/reference data, not independently tested live-game behavior.
+- Re-read the pinned SDK catalog and UW+ compartment. The catalog treats the fourth stat as the UW+ ability, while the separate UW+ mapping names Spotlight's enhancement Light Range. The five claims therefore describe distinct properties of one catalog object.
+- Reconciliation: **SAME_SUBJECT_REVIEW — distinct predicates/fields**, not duplicates or a conflict. No subject or claim metadata was changed.
+
+### Domain 05 — conflict cross-links
+
+**`CNF-D05-UW-001` — UW+ tier declaration versus per-weapon fourth-stat ladders**
+- Re-read `CLM-D05-UW-106` and its nine linked claims: `CLM-D05-UW-024`, `-033`, `-042`, `-051`, `-060`, `-069`, `-078`, `-087`, and `-096`.
+- The UW+ knowledge source `src/knowledge/compartments/uw-plus.ts` declares `UW_PLUS_MAX_TIER = 15` and describes 15 upgrade tiers above unlock. The stone-chart catalog in `src/data/ultimate-weapons/stones.data.ts` records the per-weapon fourth-stat ladders with differing row counts, including Spotlight Light Range levels 0–19 (20 rows). The SDK test checks the fourth-stat-to-UW+ mapping but does not reconcile the row-count discrepancy with the UW+ tier declaration.
+- The linked per-weapon claims are the opposing catalog position, not merely unrelated context. The conflict membership is substantively relevant but not symmetric at claim level: `CLM-D05-UW-106` carries `CNF-D05-UW-001`, while the nine linked target claims do not carry that same conflict ID.
+- Reconciliation: **CONFLICT remains OPEN**. Preserve the SDK's UW+ declaration and all per-weapon catalog row-count assertions; no winning interpretation or live-game behavior is selected.
+
+**`CNF-D05-UW-GC-001` — Golden Combo table wording versus helper formula**
+- Re-read `CLM-D05-UW-121`, `CLM-D05-UW-113`, and `CLM-D05-UW-118), plus pinned SDK sources `src/knowledge/compartments/uw-plus.ts` and `src/mechanics/combat/golden-combo.ts`.
+- The UW+ table's Golden Combo effect string says “X% PER COMBO”; the separate helper computes `benefitBase^combo - 1`. The SDK comments describe an exponential correction, but the table wording remains. The helper is labelled a reference model with independent validation not recorded; no live-game method body establishes the winner.
+- The two linked claims directly represent the competing table-description and helper-formula positions. They do not carry the same conflict ID as `CLM-D05-UW-121`, so the group has a claim-level metadata symmetry gap.
+- Reconciliation: **CONFLICT remains OPEN**. Preserve both SDK source positions; no winner selected.
+
+### Domain 11 — conflict cross-links
+
+**`CNF-D11-THUNDER-MAX-LEVEL-SDK-INTERNAL-001`**
+- Re-read `CLM-D11-SDK-035`, `CLM-D11-MYTOWER-THUNDER-STANDARD-001`, and `CLM-D11-TOWERHUB-THUNDER-001`.
+- The conflict is between the SDK knowledge-graph aggregate assertion `maxUpgradeLevel = 30` and the same SDK's `BOT_UPGRADES_DATA` / v29.0.0 fixture, whose highest per-stat cap is 20. MyTower and Tower Hub also report the data-table per-stat caps; they corroborate that side rather than introduce a third competing numeric position.
+- `CLM-D11-SDK-035` includes the MyTower and Tower Hub claims in `conflict.relatedClaimIds`, while their generic `relatedClaims` references also preserve the contextual relationship. The two source claims do not themselves state the graph's aggregate 30 value and are not independent conflicting positions.
+- Reconciliation: **CONFLICT remains OPEN; the MyTower/Tower Hub links are contextual corroboration, not separate conflict positions**. Their inclusion in the conflict-specific link array is a candidate metadata cleanup, but no link or claim was changed.
+
+**`CNF-D11-BOTBOT-SDK-TOWERHUB-TRACK-CAPS-001`**
+- Re-read `CLM-D11-SDK-038` and linked `CLM-D11-SDK-026`.
+- Claim 038 preserves the pinned SDK Bot Bot table values and separately records the older Tower Hub dedicated-page discrepancies in Range and Bonus narrative. Claim 026 states the highest maxLevel among the four SDK Bot Bot base stats is 30; that agrees with claim 038's Duration maxLevel 30 and is not the competing Tower Hub Range/Bonus position.
+- Claim 026 is therefore contextual SDK catalog information, not an opposing source position for this conflict. It appears in claim 038's `conflict.relatedClaimIds` without carrying the same conflict ID; the generic `relatedClaims` reference already preserves the useful context.
+- Reconciliation: **CONFLICT remains OPEN; the link to claim 026 is contextual, not a competing position**. No conflict metadata or claim was changed.
+
+### Updated audit tally and accounting
+
+- Same-subject groups manually reviewed in the current continuation: **4** (two D02 exact-duplicate pairs; one D02 Elite Spawn Chance atomic-assertion group; one D05 Spotlight catalog group).
+- Cumulative manually reviewed same-subject groups across the documented continuations: **11**. This is a manual tally against the historical 98-group queue, not a regenerated current duplicate report.
+- Conflict cross-link sets manually reviewed in this continuation: **4** (D05 UW+ tier rows; D05 Golden Combo; D11 Thunder Bot; D11 Bot Bot). All four conflict objects remain **OPEN**; no source winner was selected.
+- Claims extracted / staged / reviewed / validated / published / persisted in this continuation: **0 / 0 / 0 / 0 / 0 / 0**.
+- Canonical claim files created / modified / deleted: **0 / 0 / 0**. Canonical inventory before / after: **5,538 / 5,538**; net new persisted claims: **0**.
+- Only this existing progress tracker is being changed. No source registry, claim JSON, schema, adapter, publisher, conflict register, or `main` branch was modified.
+- No full canonical validator was run during this continuation. The prior `PASSED_WITH_WARNINGS` totals remain historical, not a current validation result.
+- Next: continue manual same-subject review from the remaining queue, then review the remaining conflict cross-link sets and triage the 2,069 historical provenance records missing `sourceId` using the existing alias suggestions only. Do not auto-assign IDs, infer unknown dates/versions, alter verification statuses, or resolve open conflicts.
