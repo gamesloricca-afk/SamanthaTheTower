@@ -33,7 +33,7 @@ Required fields:
 - `readerStates.ultimateWeapons.status`: must be `read`.
 - `ultimateWeapons.slots`: complete typed slot list with boolean `unlocked` values.
 - `ultimateWeapons.warnings`: must be empty for this pilot.
-- `accountFacts.stones`: finite nonnegative Power Stones balance, state `known`, with SJI provenance.
+- `accountFacts.stones`: finite nonnegative current Power Stones balance, state `known`, with SJI provenance. The raw save-root field is `stones`; do not use lifetime `totalStonesEarned` as current balance.
 - `observedAt`: timestamp of the account snapshot.
 - `snapshotRef`: non-empty reference to the source snapshot.
 
@@ -46,6 +46,8 @@ SDK mapping inspected in the pinned 0.14.1 save-format fixture:
 - Count owned weapons only from complete, boolean `slots[].unlocked` values. Do not infer count from an undocumented index.
 
 The current offered-UW list is not an SJI fact. It must be explicitly confirmed by the player and kept as player-declared context.
+
+The SDK lifetime reader maps `totalStonesEarned` to a lifetime-earned field, not current balance. The pilot calls SJI `extractMappedFacts()` for raw `stones` using a synthetic version-matched GKB field-map record. That mapping record is test-only; live use requires an eligible canonical GKB field mapping.
 
 ## 4. GKB input contract
 
