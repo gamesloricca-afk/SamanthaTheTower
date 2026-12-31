@@ -16,7 +16,7 @@
 ## Chain Lightning pilot — completed staging artifacts
 - [x] Inspected SDE v3 contract, evaluator, evidence manifest, and policy.
 - [x] Inspected the SJI SDK 0.14.1 typed UW reader, SDK save-format fixture, and staged 17-reader bridge.
-- [x] Identified the discrepancy between the older seven-extractor mapping/runtime record and the newer 17-reader bridge/inventory.
+- [x] Identified stale seven-reader mapping/runtime documents versus the current 17-reader browser entrypoint and bridge; verified browser-bundle CI run `48581724624` passed.
 - [x] Inspected GKB Chain Lightning claims and current/older MyTower UW snapshots; recorded version and evidence limitations.
 - [x] Added pilot specification and source/evidence audit.
 - [x] Added native reasoning acceptance cases.
@@ -71,6 +71,11 @@
 
 
 ## 2026-12-31 — Latest full CI confirmation
-- [x] GitHub Actions run `52885760558` passed all steps against TestAccount commit `8d9fd1a10bc053705d5c089926974a897a25ceac`.
-- [x] Nine adapter tests, actual TowerSDK/SJI bridge execution, and two canonical SDE v3 integration scenarios passed.
+- [x] GitHub Actions run `52886030187` passed all steps against TestAccount commit `8b722fb757bc02f424830f76d68c4b18edbdc989`.
+- [x] Nine adapter tests, actual TowerSDK 0.14.1, 17-reader SJI bridge, canonical SJI `extractMappedFacts()`, and two canonical SDE v3 integration scenarios passed.
 - [ ] Live game-version compatibility and canonical GKB unlock-cost evidence remain open.
+
+## 2026-12-31 — SJI account-evidence mapper integration
+- [x] Executed canonical SJI `extractMappedFacts()` against synthetic `stones` raw-field data using synthetic GKB mapping evidence.
+- [x] Full CI run `52886030187` passed all steps.
+- [ ] Canonical current-`stones` field mapping and positional UW cost evidence remain pending for live use.
