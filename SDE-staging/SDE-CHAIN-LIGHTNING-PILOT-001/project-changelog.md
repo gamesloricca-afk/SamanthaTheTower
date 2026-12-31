@@ -33,3 +33,9 @@
 - The pilot adapter accepted the normalized SJI envelope plus synthetic GKB cost evidence, and the canonical SDE v3 evaluator returned `comparative_only` with no recommendation.
 - GitHub Actions run `52885638568` completed successfully. The first SDK run failed because the synthetic JSON lacked a recognized save signature field; adding an empty `researchLevel` array fixed the fixture. This was a fixture-shape correction, not an SDK source change.
 - This proves the SDK/SJI bridge path against a synthetic save only. It does not prove the SDK 0.14.1 catalog matches the current live game version.
+
+
+## 2026-12-31 — Latest full CI confirmation
+- GitHub Actions run `52885760558` passed all steps against exact TestAccount commit `8d9fd1a10bc053705d5c089926974a897a25ceac`.
+- The workflow ran 9/9 adapter tests, actual TowerSDK 0.14.1 + SJI bridge integration, and 2/2 canonical SDE v3 scenarios.
+- All test inputs remained synthetic. Live game-version compatibility and canonical GKB cost evidence remain open.
