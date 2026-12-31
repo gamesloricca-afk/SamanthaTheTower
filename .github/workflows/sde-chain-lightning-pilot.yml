@@ -29,6 +29,13 @@ jobs:
           ref: SDE
           path: SDE-source
 
+      - name: Checkout canonical SJI source separately
+        uses: actions/checkout@v4
+        with:
+          repository: gamesloricca-afk/SamanthaTheTower
+          ref: SJI
+          path: SJI-source
+
       - name: Set up Node.js
         uses: actions/setup-node@v4
         with:
@@ -46,9 +53,10 @@ jobs:
         working-directory: pilot-workspace
         run: npm run test:adapter --prefix SDE-staging/SDE-CHAIN-LIGHTNING-PILOT-001
 
-      - name: Run actual TowerSDK 0.14.1 through the SJI bridge
+      - name: Run actual TowerSDK 0.14.1 through SJI bridge and field mapper
         working-directory: pilot-workspace/SDE-staging/SDE-CHAIN-LIGHTNING-PILOT-001
         env:
+          SJI_SOURCE_DIR: ${{ github.workspace }}/SJI-source/SJI
           SDE_SOURCE_DIR: ${{ github.workspace }}/SDE-source/SDE
         run: node run-sji-sdk-bridge-integration.mjs
 
