@@ -41,3 +41,13 @@
 - No real player data or identifiers were used.
 - No live-game cost is hardcoded or claimed verified.
 - A passing synthetic integration does not establish full SJI–GKB–SDE runtime integration or Samantha production readiness.
+
+
+## 2026-12-31 — Actual SDK/SJI bridge pass
+- [x] Added a synthetic save-root JSON with the minimum TowerSDK tool-export signature.
+- [x] Executed the real TowerSDK 0.14.1 `readToolExportJson` parser.
+- [x] Executed the existing SJI 17-domain bridge with the real SDK public API.
+- [x] Verified the actual UW reader returned 9 slots, Chain Lightning slot 0 locked, three synthetic owned UWs, and no reader warnings.
+- [x] Passed the normalized SJI output through the pilot adapter and canonical SDE v3 evaluator.
+- [x] GitHub Actions run `52885638568`: adapter 9/9, SDK/SJI bridge 1/1, SDE integration 2/2 passed.
+- [ ] Live SDK/game-version compatibility remains unverified; synthetic version compatibility is not a live compatibility assertion.
