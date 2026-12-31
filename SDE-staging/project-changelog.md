@@ -57,3 +57,11 @@
 - Affordable fixture returned `comparative_only` with BUY_NOW feasible; unaffordable fixture returned `comparative_only` with BUY_NOW infeasible. Neither emitted a forced recommendation.
 - One manual native reasoning acceptance pass covered NR-01 through NR-08; repeated-run consistency remains untested.
 - Live-game readiness remains blocked by SDK/game-version compatibility and missing eligible canonical GKB unlock-cost evidence.
+
+
+## 2026-12-31 — Actual TowerSDK/SJI bridge pass added to Chain Lightning pilot
+- GitHub Actions run `52885638568` passed the real TowerSDK 0.14.1 JSON export reader against a synthetic save-root fixture, the existing 17-domain SJI bridge, the pilot adapter, and canonical SDE v3.
+- Adapter tests: 9/9; actual SDK/SJI bridge: PASS; canonical SDE scenarios: 2/2.
+- Synthetic UW output: 9 SDK slots, Chain Lightning slot 0 locked, 3 synthetic UWs owned, 420 synthetic Power Stones.
+- First attempt failed because the synthetic JSON lacked a recognized save signature field; the fixture was corrected with `researchLevel: []` and the next run passed.
+- Current live game-version compatibility and eligible canonical GKB unlock-cost evidence remain unresolved.
