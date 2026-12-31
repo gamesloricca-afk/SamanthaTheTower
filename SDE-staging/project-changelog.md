@@ -65,3 +65,8 @@
 - Synthetic UW output: 9 SDK slots, Chain Lightning slot 0 locked, 3 synthetic UWs owned, 420 synthetic Power Stones.
 - First attempt failed because the synthetic JSON lacked a recognized save signature field; the fixture was corrected with `researchLevel: []` and the next run passed.
 - Current live game-version compatibility and eligible canonical GKB unlock-cost evidence remain unresolved.
+
+
+## 2026-12-31 — Latest full Chain Lightning CI
+- Run `52885760558` passed the full synthetic path: TowerSDK 0.14.1 parser → SJI bridge → staging adapter → canonical SDE v3.
+- Nine adapter tests and two SDE scenarios passed. No live player data or verified live-game cost was used.
