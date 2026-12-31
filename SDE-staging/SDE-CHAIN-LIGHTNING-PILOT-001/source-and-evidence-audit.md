@@ -9,9 +9,9 @@
 2. The same fixture documents `stones` as a raw save-root balance candidate.
 3. The SDK 0.14.1 Ultimate Weapons reader exposes typed `slots`, `meta`, `warnings`, and `baseStatChunkingPlausible`.
 4. The staged SJI bridge lists 17 SDK reader bindings, including `readUltimateWeaponsFromSaveRoot`.
-5. The bridge unit tests use fake SDK functions. They verify orchestration and shape preservation, not execution of the real SDK reader against a current player export.
-6. The older SDK-to-UAP mapping document describes a seven-extractor runner and marks UW typed coverage partial. This conflicts with the newer 17-reader bridge and inventory. The older mapping document must not be treated as proof that UW extraction is absent or complete.
-7. The existing four-fixture runtime test harness lists only seven extractors and does not include the UW reader. Its runtime test therefore does not close the UW-specific integration gap.
+5. The current browser entrypoint `SJI-BROWSER-BUNDLE-001/sji-towersdk-browser.mjs` imports all 17 readers and calls the staged bridge. Browser-bundle CI run `48581724624` passed with the actual pinned TowerSDK 0.14.1 and synthetic export; the SJI README records 13 readers as read, 2 no_data, 2 empty, and zero unavailable/error states.
+6. Older `SDK-TO-UAP-MAPPING.md` and `SDK-READER-INVENTORY.md` text still describes the original seven-reader runner or says browser integration is pending. A separate `SJI-STAGING-002` four-fixture harness also exercises seven readers. These are older artifacts and must not be mistaken for the current 17-reader browser entrypoint.
+7. The Chain Lightning pilot additionally executed the actual TowerSDK 0.14.1 parser and current 17-reader bridge against a synthetic save. GitHub Actions run `52886030187` passed the SDK reader, SJI field mapper, adapter, and canonical SDE v3 path.
 
 ## SDK/game-version compatibility
 
@@ -58,3 +58,10 @@ The pilot now executes the actual TowerSDK 0.14.1 JSON export reader and the exi
 - GitHub Actions run `52885638568` passed the adapter tests, SDK/SJI bridge step, and canonical SDE integration step.
 
 This is stronger than a fake-reader unit test, but it remains synthetic. The SDK parser's signature check does not prove that a current player export's version tuple is compatible with the nine-slot catalog. The live compatibility gate remains open.
+
+
+## Current Power Stones balance mapping
+
+The SDK lifetime reader maps `totalStonesEarned` to `stonesEarned` (lifetime earned); it does not provide the current spendable `stones` balance. The pilot reads the raw save-root `stones` field and passes it through the canonical SJI `extractMappedFacts()` helper using a synthetic, version-matched GKB field-mapping evidence record. It then wraps the mapped value in a synthetic SJI snapshot evidence reference for the SDE request.
+
+This proves the staging field-mapping path, but the GKB field-mapping record is synthetic. A live decision still requires an eligible, version-applicable canonical mapping for the current `stones` field. Do not substitute `totalStonesEarned` for the current balance.
