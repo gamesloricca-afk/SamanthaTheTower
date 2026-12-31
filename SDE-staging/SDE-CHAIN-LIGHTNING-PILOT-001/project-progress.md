@@ -1,0 +1,43 @@
+# Chain Lightning Pilot — Project Progress
+
+**Last updated:** 2026-12-31  
+**Status:** SYNTHETIC ADAPTER AND CANONICAL SDE INTEGRATION PASS; LIVE-GAME EVIDENCE GATES OPEN
+
+## Completed
+- [x] Defined the bounded decision question: BUY_NOW vs SAVE_FOR_FUTURE vs DEFER_PENDING_INFORMATION.
+- [x] Defined the minimum cognitive flow and response contract.
+- [x] Audited SJI SDK 0.14.1 UW field mapping and the staged 17-reader bridge.
+- [x] Recorded the older seven-extractor mapping/runtime discrepancy.
+- [x] Audited Chain Lightning claims and UW unlock-cost snapshots in GKB/TestAccount.
+- [x] Added a fail-closed SJI/GKB-to-Decision-Request-v3 staging adapter.
+- [x] Required explicit source ownership/registration, eligible evidence, version match, complete slot mapping, and positional unlock ordinal match.
+- [x] Added synthetic affordable and unaffordable fixtures.
+- [x] Added nine adapter tests.
+- [x] Added an integration runner that imports the actual SDE v3 evaluator from a separate SDE branch checkout.
+- [x] GitHub Actions run `52885294017`: 9/9 adapter tests and 2/2 canonical SDE integration scenarios passed.
+- [x] Completed NR-01 to NR-08 in one manual native reasoning acceptance pass.
+
+## Executable integration results
+- Affordable synthetic case: request validation PASS; BUY_NOW feasible; SDE `comparative_only`; recommendation null.
+- Unaffordable synthetic case: request validation PASS; BUY_NOW infeasible; SDE `comparative_only`; recommendation null.
+- No scalar score or alternative ranking was used.
+- CI dependency installation reported one moderate-severity npm audit finding; no package update or remediation was made.
+
+## In progress
+- [ ] Repeat native reasoning tests in separate runs to assess consistency.
+- [ ] Review the npm audit finding before any dependency update (outside this pilot's authorized scope).
+
+## Pending — live-game gates
+- [ ] Confirm SDK/game-version compatibility for UW slot count and identity.
+- [ ] Run the actual TowerSDK UW reader against an approved synthetic export.
+- [ ] Obtain a canonical eligible GKB positional UW unlock-cost claim with version/provenance.
+- [ ] Verify the GKB source-registration path consumed by the adapter.
+- [ ] Confirm current offered-UW choices from player declaration.
+- [ ] Add evidence for account synergy and player objective before evaluating strategic value.
+- [ ] Only then test an account-shaped live-game decision.
+
+## Constraints
+- No owner branch was modified.
+- No real player data or identifiers were used.
+- No live-game cost is hardcoded or claimed verified.
+- A passing synthetic integration does not establish full SJI–GKB–SDE runtime integration or Samantha production readiness.
