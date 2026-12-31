@@ -1,7 +1,7 @@
 # SDE Staging — Project Progress
 
 **Last updated:** 2026-12-31  
-**Overall status:** PRIOR SDE STAGING WORK RECORDED; CHAIN LIGHTNING PILOT IMPLEMENTED WITH SYNTHETIC INPUTS; CANONICAL SDE RUNTIME CHECK PENDING
+**Overall status:** PRIOR SDE STAGING WORK RECORDED; CHAIN LIGHTNING PILOT SYNTHETIC INTEGRATION PASS; LIVE-GAME EVIDENCE GATES OPEN
 
 ## Completed
 - [x] Re-audited the SDE owner branch and relevant AUDIT governance records.
@@ -50,3 +50,13 @@
 - AOM-to-v3 mapping, evidence normalization, projection specification, and 24 proposed adapter acceptance scenarios were documented.
 - A conservative projection plus sidecar was assessed as feasible, but production readiness remained blocked by upstream evidence contracts, status normalization, sidecar persistence/security, and objective-selection decisions.
 - Earlier staging test outcomes remain historical records and were not re-run as part of the Chain Lightning pilot.
+
+
+## 2026-12-31 — Chain Lightning pilot result
+- [x] Exact-commit GitHub Actions run `52885294017` passed.
+- [x] Adapter tests passed 9/9.
+- [x] Canonical SDE v3 integration scenarios passed 2/2.
+- [x] One manual native reasoning pass NR-01 through NR-08 passed.
+- [ ] Repeated native reasoning consistency runs remain pending.
+- [ ] Live SDK/game-version compatibility, real SDK UW reader validation, and eligible canonical GKB unlock-cost evidence remain pending.
+- The pilot is a synthetic staging success, not a live-game recommendation or full Samantha readiness result.
