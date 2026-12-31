@@ -1,7 +1,7 @@
 # Chain Lightning Pilot — Project Progress
 
 **Last updated:** 2026-12-31  
-**Status:** SYNTHETIC ADAPTER AND CANONICAL SDE INTEGRATION PASS; LIVE-GAME EVIDENCE GATES OPEN
+**Status:** ACTUAL SDK/SJI BRIDGE + CANONICAL SDE SYNTHETIC INTEGRATION PASS; LIVE-GAME EVIDENCE GATES OPEN
 
 ## Completed
 - [x] Defined the bounded decision question: BUY_NOW vs SAVE_FOR_FUTURE vs DEFER_PENDING_INFORMATION.
@@ -29,7 +29,7 @@
 
 ## Pending — live-game gates
 - [ ] Confirm SDK/game-version compatibility for UW slot count and identity.
-- [ ] Run the actual TowerSDK UW reader against an approved synthetic export.
+- [x] Run the actual TowerSDK UW reader against an approved synthetic export; synthetic-only output validated, not current live-version compatibility.
 - [ ] Obtain a canonical eligible GKB positional UW unlock-cost claim with version/provenance.
 - [ ] Verify the GKB source-registration path consumed by the adapter.
 - [ ] Confirm current offered-UW choices from player declaration.
@@ -49,5 +49,9 @@
 - [x] Executed the existing SJI 17-domain bridge with the real SDK public API.
 - [x] Verified the actual UW reader returned 9 slots, Chain Lightning slot 0 locked, three synthetic owned UWs, and no reader warnings.
 - [x] Passed the normalized SJI output through the pilot adapter and canonical SDE v3 evaluator.
-- [x] GitHub Actions run `52885638568`: adapter 9/9, SDK/SJI bridge 1/1, SDE integration 2/2 passed.
+- [x] GitHub Actions runs `52885638568` and `52885760558`: adapter 9/9, actual SDK/SJI bridge PASS, SDE integration 2/2 passed.
 - [ ] Live SDK/game-version compatibility remains unverified; synthetic version compatibility is not a live compatibility assertion.
+
+
+## Latest CI confirmation
+- [x] Full workflow run `52885760558` passed on exact TestAccount commit `8d9fd1a10bc053705d5c089926974a897a25ceac`.
