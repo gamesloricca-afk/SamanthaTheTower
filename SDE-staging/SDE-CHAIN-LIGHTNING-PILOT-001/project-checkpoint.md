@@ -6,7 +6,7 @@
 
 ## Current status
 
-**STAGING PILOT — SYNTHETIC TESTS PASS**
+**STAGING PILOT — ACTUAL SDK/SJI BRIDGE + CANONICAL SDE SYNTHETIC INTEGRATION PASS**
 
 The pilot adapter and canonical SDE v3 evaluator passed synthetic integration. This is not a live-game recommendation readiness declaration.
 
@@ -30,7 +30,7 @@ The pilot adapter and canonical SDE v3 evaluator passed synthetic integration. T
 ## Remaining blockers before live account use
 
 1. Verify current game-version compatibility of the pinned SDK UW slot catalog.
-2. Execute the actual SDK UW reader against an authorized synthetic export and inspect its real output and warnings. Existing bridge unit tests use fake SDK functions; they are not this test.
+2. Validate the SDK 0.14.1 UW catalog against the current live game-version tuple. The actual SDK reader has passed on a synthetic save, but the live-version mapping remains unverified.
 3. Add or identify a canonical eligible GKB claim for positional UW unlock costs, with current applicable game version and provenance.
 4. Establish a trusted GKB-to-SDE evidence registration path; the pilot currently consumes a normalized staging input.
 5. Confirm current offered-UW choices from the player; this is not inferred from save data.
@@ -54,3 +54,9 @@ The pilot adapter and canonical SDE v3 evaluator passed synthetic integration. T
 - SDE returned `comparative_only` in both affordable and unaffordable cases; no forced recommendation.
 - The first SDK run rejected the incomplete synthetic JSON signature; adding `researchLevel: []` corrected the fixture and the next run passed.
 - Current live game-version compatibility remains unverified; the synthetic test's compatibility flag is fixture-only.
+
+
+## Latest full CI confirmation
+- **PASS:** GitHub Actions run `52885760558` against TestAccount commit `8d9fd1a10bc053705d5c089926974a897a25ceac`.
+- All workflow steps passed: dependency installation, 9 adapter tests, actual TowerSDK 0.14.1 + SJI bridge integration, and 2 canonical SDE v3 scenarios.
+- The test uses synthetic save and cost data only.
