@@ -42,6 +42,8 @@ The pilot must not produce a forced winner. Under the current SDE policy, if mul
 - [Source and evidence audit](source-and-evidence-audit.md)
 - [Native reasoning acceptance cases](native-reasoning-acceptance.md)
 - [Synthetic input](fixtures/synthetic-inputs.json)
+- [Synthetic raw save root](fixtures/synthetic-save-root.json)
+- [Actual TowerSDK/SJI bridge runner](run-sji-sdk-bridge-integration.mjs)
 - [SJI-to-SDE adapter](src/build-chain-lightning-request.mjs)
 - [Adapter tests](tests/build-chain-lightning-request.test.mjs)
 - [Executable SDE integration runner](run-sde-v3-integration.mjs)
