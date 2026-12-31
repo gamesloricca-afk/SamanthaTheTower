@@ -58,3 +58,12 @@ No new branch. No owner-branch promotion authorized. The Chain Lightning pilot i
 - Current SDE policy is expected to return `comparative_only` when SAVE and DEFER remain feasible; no scalar ranking is introduced.
 - **Pending:** GitHub Actions run `52885115664` was queued at checkpoint time. Do not record a runtime pass until its final conclusion and job steps are inspected.
 - **Live-data gate remains blocked:** current SDK/game-version compatibility and canonical GKB positional UW unlock-cost evidence are unresolved.
+
+
+## 2026-12-31 — Chain Lightning synthetic integration result
+- **PASS:** GitHub Actions run `52885294017` against exact TestAccount commit `dcab7a494bf975edf5922687f38681efb55725b4`.
+- Adapter tests: 9/9 passed. Canonical SDE v3 integration scenarios: 2/2 passed.
+- Affordable synthetic case: BUY_NOW feasible; result `comparative_only`; no recommendation.
+- Unaffordable synthetic case: BUY_NOW infeasible; result `comparative_only`; no recommendation.
+- Native reasoning NR-01–NR-08 passed in one manual pass.
+- Live-game evidence gates remain open; see `SDE-CHAIN-LIGHTNING-PILOT-001/project-checkpoint.md`.
