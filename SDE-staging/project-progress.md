@@ -60,3 +60,11 @@
 - [ ] Repeated native reasoning consistency runs remain pending.
 - [ ] Live SDK/game-version compatibility, real SDK UW reader validation, and eligible canonical GKB unlock-cost evidence remain pending.
 - The pilot is a synthetic staging success, not a live-game recommendation or full Samantha readiness result.
+
+
+## 2026-12-31 — Actual SDK/SJI bridge pass
+- [x] Executed TowerSDK 0.14.1 parser and the existing SJI bridge against a synthetic save-root JSON.
+- [x] Actual UW reader returned 9 slots, Chain Lightning slot 0 locked, three synthetic owned UWs, and no warnings.
+- [x] Passed SJI output through the staging adapter and canonical SDE v3 evaluator.
+- [x] GitHub Actions run `52885638568`: adapter 9/9, SDK/SJI bridge PASS, SDE scenarios 2/2.
+- [ ] Live SDK/game-version compatibility and canonical GKB positional unlock-cost evidence remain pending.
