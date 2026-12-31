@@ -16,10 +16,10 @@ jobs:
   chain-lightning-synthetic-integration:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout TestAccount staging
+      - name: Checkout exact TestAccount commit
         uses: actions/checkout@v4
         with:
-          ref: TestAccount
+          ref: ${{ github.sha }}
           path: pilot-workspace
 
       - name: Checkout canonical SDE source separately
