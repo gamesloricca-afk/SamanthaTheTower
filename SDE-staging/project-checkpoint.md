@@ -67,3 +67,10 @@ No new branch. No owner-branch promotion authorized. The Chain Lightning pilot i
 - Unaffordable synthetic case: BUY_NOW infeasible; result `comparative_only`; no recommendation.
 - Native reasoning NR-01–NR-08 passed in one manual pass.
 - Live-game evidence gates remain open; see `SDE-CHAIN-LIGHTNING-PILOT-001/project-checkpoint.md`.
+
+
+## 2026-12-31 — Actual TowerSDK/SJI bridge checkpoint
+- **PASS:** GitHub Actions run `52885638568` tested exact TestAccount commit `0cb78db3b1579a269a248204f92522cc2a7af876`.
+- Actual TowerSDK 0.14.1 parsed the synthetic save; the existing SJI bridge returned the UW domain as `read`.
+- The adapter and canonical SDE v3 completed the synthetic affordable/unaffordable scenarios successfully.
+- This does not close the live SDK/game-version compatibility or GKB evidence gates.
