@@ -80,3 +80,9 @@ No new branch. No owner-branch promotion authorized. The Chain Lightning pilot i
 - **PASS:** GitHub Actions run `52885760558` on TestAccount commit `8d9fd1a10bc053705d5c089926974a897a25ceac`.
 - All steps passed, including 9 adapter tests, actual TowerSDK 0.14.1/SJI bridge execution, and 2 canonical SDE v3 scenarios.
 - Live game-version compatibility and canonical GKB cost evidence remain unresolved.
+
+
+## 2026-12-31 — SJI account-evidence mapper integration
+- **PASS:** GitHub Actions run `52886030187` against TestAccount commit `8b722fb757bc02f424830f76d68c4b18edbdc989`.
+- The run executed TowerSDK 0.14.1, the current 17-reader SJI bridge, canonical SJI `extractMappedFacts()`, the staging adapter, and canonical SDE v3.
+- The Power Stones mapping used a synthetic GKB field-map evidence record. A canonical live-game field mapping remains unresolved.
