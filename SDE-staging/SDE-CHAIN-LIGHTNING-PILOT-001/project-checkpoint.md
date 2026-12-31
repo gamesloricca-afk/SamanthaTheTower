@@ -6,7 +6,7 @@
 
 ## Current status
 
-<badge>STAGING PILOT — SYNTHETIC TESTS PASS</badge>
+**STAGING PILOT — SYNTHETIC TESTS PASS**
 
 The pilot adapter and canonical SDE v3 evaluator passed synthetic integration. This is not a live-game recommendation readiness declaration.
 
