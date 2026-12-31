@@ -1,0 +1,13 @@
+{
+  "name": "sde-chain-lightning-pilot-001",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Synthetic SJI/GKB-to-SDE Chain Lightning purchase decision pilot.",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test:adapter": "node --test tests/*.test.mjs",
+    "test:sde-integration": "node run-sde-v3-integration.mjs",
+    "test": "npm run test:adapter && npm run test:sde-integration"
+  }
+}
