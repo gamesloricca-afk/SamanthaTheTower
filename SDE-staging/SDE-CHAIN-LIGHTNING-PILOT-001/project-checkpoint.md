@@ -44,3 +44,13 @@ The pilot adapter and canonical SDE v3 evaluator passed synthetic integration. T
 - All new code, fixtures, docs, and workflows are in TestAccount or its existing `.github/workflows` directory.
 - All fixtures are synthetic; no real player JSON or account identifiers are included.
 - Synthetic cost 300 Power Stones is test-only and is not a verified live-game price.
+
+
+## Actual SDK/SJI runtime validation
+- **PASS:** GitHub Actions run `52885638568` against TestAccount commit `0cb78db3b1579a269a248204f92522cc2a7af876`.
+- TowerSDK `0.14.1` parsed the synthetic save-root JSON; the actual SJI bridge invoked the actual SDK reader.
+- UW reader status: `read`; SDK catalog slot count: 9; Chain Lightning slot 0: locked; synthetic owned-UW count: 3; synthetic Power Stones: 420.
+- Adapter tests: 9/9 passed. Canonical SDE v3 integration scenarios: 2/2 passed.
+- SDE returned `comparative_only` in both affordable and unaffordable cases; no forced recommendation.
+- The first SDK run rejected the incomplete synthetic JSON signature; adding `researchLevel: []` corrected the fixture and the next run passed.
+- Current live game-version compatibility remains unverified; the synthetic test's compatibility flag is fixture-only.
