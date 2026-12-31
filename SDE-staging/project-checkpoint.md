@@ -1,22 +1,17 @@
 # SDE Staging — Project Checkpoint
 
-**Checkpoint date:** 2026-12-10  
+**Checkpoint date:** 2026-12-31  
 **Branch:** TestAccount  
 **Folder:** SDE-staging
 
 ## Current checkpoint
-The SDE audit and general decision-cycle specification are complete. The staging folder now contains:
-- Dependency-package prototype and synthetic test suite (previous staging test result: 11/11).
-- Action & Objective Model draft, structural validator, synthetic example, and test suite (latest local test result: 11/11).
+The SDE audit and general decision-cycle specification are complete. The staging folder contains prior dependency-package and Action & Objective Model prototypes, plus the newly authorized Chain Lightning pilot.
 
 ## Current boundary
-The Action & Objective Model is a structural staging model. It does not authenticate evidence, verify SJI/GKB references against their canonical schemas, calculate feasibility, estimate strategic effects, project resources, rank alternatives, or make recommendations.
-
-## Next work
-Map fields to Decision Request v3 and inspect SJI/GKB evidence contracts read-only. If existing contracts cannot represent required fields, submit a written proposal before any canonical changes.
+The Action & Objective Model remains a structural staging model. It does not authenticate evidence, verify SJI/GKB references against their canonical schemas, calculate feasibility, estimate strategic effects, project resources, rank alternatives, or make recommendations.
 
 ## Governance
-No new branch. No files modified outside TestAccount/SDE-staging. No owner-branch promotion authorized.
+No new branch. No owner-branch promotion authorized. The Chain Lightning pilot is isolated under TestAccount/SDE-staging and uses synthetic fixtures only.
 
 ## 2026-12-10 — Compatibility audit checkpoint
 - AOM to active Decision Request v3: PARTIAL_COMPATIBILITY; not lossless.
@@ -31,12 +26,10 @@ No new branch. No files modified outside TestAccount/SDE-staging. No owner-branc
 - The negative fixture is designed to pass schema shape but fail semantic evidence eligibility due to unverified SJI source status.
 - No new runtime behavior, evaluator change, or owner-branch modification.
 
-
 ## 2026-12-10 — Validator integration checkpoint
 - Authorized integration test investigated; status BLOCKED_BY_EXECUTION_ENVIRONMENT.
 - Active SDE validator source inspected read-only; actual fixture execution not achieved.
 - No owner branch, workflow, or branch structure changed. See task-level checkpoint for exact SHAs and environment details.
-
 
 ## 2026-12-10 — SDE workflow exception checkpoint
 - Workflow `.github/workflows/sde-v3-fixture-integration.yml` added to SDE under explicit, narrow Project Owner authorization.
@@ -45,17 +38,23 @@ No new branch. No files modified outside TestAccount/SDE-staging. No owner-branc
 - Corrected workflow is verified at SDE HEAD `c320582e35a6e0faea092a244c2dd581f896769b`. No runtime result yet.
 - The workflow-only exception does not authorize source, schema, policy, evaluator, or canonical-data changes.
 
-
 ## 2026-12-10 — Runtime result
 - **PASS:** GitHub Actions run `48527703959`.
 - Valid fixture: accepted (zero errors).
 - Negative fixture: rejected semantically due to unverified SJI evidence.
-- SDE branch delta from the inspected pre-task head is limited to `.github/workflows/sde-v3-fixture-integration.yml`.
+- SDE branch delta from the inspected pre-task head is limited to the authorized workflow file.
 - No SDE source/contract or other owner-branch files changed.
-
 
 ## 2026-12-10 — AOM-to-v3 adapter readiness checkpoint
 - Assessment: SDE-STRATEGIC-INVESTMENT-DECISION-CYCLE-001/adapter-readiness-assessment.md.
 - Conservative adapter feasible; lossless mapping is not. Production readiness blocked by upstream evidence contracts, status normalization, sidecar persistence/security and objective-selection decisions.
 - A 24-case acceptance matrix is specified but not executed.
 - No code or owner-branch contracts changed; implementation requires separate authorization.
+
+## 2026-12-31 — Chain Lightning pilot checkpoint
+- Created `SDE-CHAIN-LIGHTNING-PILOT-001` under the existing SDE staging root.
+- Added a fail-closed SJI/GKB-to-Decision-Request-v3 projection adapter and synthetic fixtures for affordable and unaffordable cases.
+- Added adapter unit tests and a workflow to invoke the actual SDE evaluator from a separate checkout of branch SDE.
+- Current SDE policy is expected to return `comparative_only` when SAVE and DEFER remain feasible; no scalar ranking is introduced.
+- **Pending:** GitHub Actions run `52885115664` was queued at checkpoint time. Do not record a runtime pass until its final conclusion and job steps are inspected.
+- **Live-data gate remains blocked:** current SDK/game-version compatibility and canonical GKB positional UW unlock-cost evidence are unresolved.
