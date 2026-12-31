@@ -49,9 +49,17 @@
 - [x] Executed the existing SJI 17-domain bridge with the real SDK public API.
 - [x] Verified the actual UW reader returned 9 slots, Chain Lightning slot 0 locked, three synthetic owned UWs, and no reader warnings.
 - [x] Passed the normalized SJI output through the pilot adapter and canonical SDE v3 evaluator.
-- [x] GitHub Actions runs `52885638568` and `52885760558`: adapter 9/9, actual SDK/SJI bridge PASS, SDE integration 2/2 passed.
+- [x] GitHub Actions run `52886030187`: adapter 9/9, actual TowerSDK 0.14.1 + 17-reader SJI bridge + canonical SJI field mapper PASS, SDE integration 2/2 passed.
 - [ ] Live SDK/game-version compatibility remains unverified; synthetic version compatibility is not a live compatibility assertion.
+- [ ] Current `stones` field mapping and positional UW cost mapping require eligible canonical GKB evidence; the pilot used synthetic field-map/cost evidence only.
 
 
 ## Latest CI confirmation
 - [x] Full workflow run `52885760558` passed on exact TestAccount commit `8d9fd1a10bc053705d5c089926974a897a25ceac`.
+
+## 2026-12-31 — SJI field-mapper integration
+- [x] Invoked canonical SJI `extractMappedFacts()` from the SJI branch in the synthetic integration workflow.
+- [x] Verified raw `stones` maps to known 420 through a synthetic, version-matched GKB mapping record.
+- [x] Wrapped the result in synthetic SJI account evidence and passed it through the adapter and canonical SDE v3.
+- [x] GitHub Actions run `52886030187`: all steps passed.
+- [ ] Replace synthetic field-map and cost records with eligible canonical GKB evidence before any live decision.
