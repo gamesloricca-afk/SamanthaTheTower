@@ -1,0 +1,104 @@
+{
+  "fixtureNotice": "All values in this file are synthetic and do not represent any real player or a verified live-game cost.",
+  "completeAffordable": {
+    "requestId": "SDE-CL-PILOT-SYNTH-AFFORDABLE",
+    "playerDeclaration": {
+      "offeredUltimateWeapons": ["Chain Lightning", "Smart Missiles"],
+      "declaredAt": "2026-12-31T00:00:00Z"
+    },
+    "objective": {
+      "description": "Synthetic scenario: compare unlocking Chain Lightning now, saving Power Stones, or deferring pending more information.",
+      "timeHorizon": "player-defined future UW choice"
+    },
+    "sji": {
+      "sdkVersion": "0.14.1",
+      "gameVersion": "synthetic-v29.1.4",
+      "gameVersionCompatibility": "verified",
+      "expectedUwSlotCount": 9,
+      "snapshotRef": "SJI:SYNTH:ACCOUNT-AFFORDABLE",
+      "observedAt": "2026-12-31T00:00:00Z",
+      "readerStates": { "ultimateWeapons": { "status": "read" } },
+      "ultimateWeapons": {
+        "slots": [
+          { "slotIndex": 0, "unlocked": false },
+          { "slotIndex": 1, "unlocked": true },
+          { "slotIndex": 2, "unlocked": true },
+          { "slotIndex": 3, "unlocked": true },
+          { "slotIndex": 4, "unlocked": false },
+          { "slotIndex": 5, "unlocked": false },
+          { "slotIndex": 6, "unlocked": false },
+          { "slotIndex": 7, "unlocked": false },
+          { "slotIndex": 8, "unlocked": false }
+        ],
+        "warnings": []
+      },
+      "accountFacts": {
+        "stones": {
+          "state": "known",
+          "value": 420,
+          "provenance": { "ref": "SJI:SYNTH:ACCOUNT-AFFORDABLE", "status": "supported" }
+        }
+      }
+    },
+    "gkb": {
+      "unlockCost": {
+        "claimId": "CLM-SYNTH-UW-UNLOCK-004",
+        "unlockOrdinal": 4,
+        "costStones": 300,
+        "applicableGameVersion": "synthetic-v29.1.4",
+        "evidenceRef": "GKB:SYNTH:UW-UNLOCK-004",
+        "evidenceStatus": "supported"
+      }
+    }
+  },
+  "completeUnaffordable": {
+    "requestId": "SDE-CL-PILOT-SYNTH-UNAFFORDABLE",
+    "playerDeclaration": {
+      "offeredUltimateWeapons": ["Chain Lightning", "Death Wave"],
+      "declaredAt": "2026-12-31T00:00:00Z"
+    },
+    "objective": {
+      "description": "Synthetic scenario: compare Chain Lightning now, saving, or deferring."
+    },
+    "sji": {
+      "sdkVersion": "0.14.1",
+      "gameVersion": "synthetic-v29.1.4",
+      "gameVersionCompatibility": "verified",
+      "expectedUwSlotCount": 9,
+      "snapshotRef": "SJI:SYNTH:ACCOUNT-UNAFFORDABLE",
+      "observedAt": "2026-12-31T00:00:00Z",
+      "readerStates": { "ultimateWeapons": { "status": "read" } },
+      "ultimateWeapons": {
+        "slots": [
+          { "slotIndex": 0, "unlocked": false },
+          { "slotIndex": 1, "unlocked": true },
+          { "slotIndex": 2, "unlocked": true },
+          { "slotIndex": 3, "unlocked": true },
+          { "slotIndex": 4, "unlocked": false },
+          { "slotIndex": 5, "unlocked": false },
+          { "slotIndex": 6, "unlocked": false },
+          { "slotIndex": 7, "unlocked": false },
+          { "slotIndex": 8, "unlocked": false }
+        ],
+        "warnings": []
+      },
+      "accountFacts": {
+        "stones": {
+          "state": "known",
+          "value": 250,
+          "provenance": { "ref": "SJI:SYNTH:ACCOUNT-UNAFFORDABLE", "status": "supported" }
+        }
+      }
+    },
+    "gkb": {
+      "unlockCost": {
+        "claimId": "CLM-SYNTH-UW-UNLOCK-004",
+        "unlockOrdinal": 4,
+        "costStones": 300,
+        "applicableGameVersion": "synthetic-v29.1.4",
+        "evidenceRef": "GKB:SYNTH:UW-UNLOCK-004",
+        "evidenceStatus": "supported"
+      }
+    }
+  }
+}
