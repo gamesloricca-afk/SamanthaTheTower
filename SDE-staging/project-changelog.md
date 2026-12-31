@@ -70,3 +70,9 @@
 ## 2026-12-31 — Latest full Chain Lightning CI
 - Run `52885760558` passed the full synthetic path: TowerSDK 0.14.1 parser → SJI bridge → staging adapter → canonical SDE v3.
 - Nine adapter tests and two SDE scenarios passed. No live player data or verified live-game cost was used.
+
+
+## 2026-12-31 — SJI account-evidence mapper integration
+- Added canonical SJI `extractMappedFacts()` to the synthetic pilot path using a separate read-only checkout of branch SJI.
+- GitHub Actions run `52886030187` passed the complete synthetic path: TowerSDK 0.14.1 → 17-reader SJI bridge → SJI field mapper → staging adapter → canonical SDE v3.
+- No canonical SJI or GKB files were changed; current stones field mapping and UW cost evidence remain synthetic.
