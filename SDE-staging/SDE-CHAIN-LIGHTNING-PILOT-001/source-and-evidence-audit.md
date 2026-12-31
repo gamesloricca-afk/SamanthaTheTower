@@ -46,3 +46,15 @@ The adapter and CI fixtures use clearly labelled synthetic evidence only. A real
 5. the relevant strategic objective and any material build synergy are supplied.
 
 No canonical GKB or SJI file was modified during this audit.
+
+
+## Pilot runtime follow-up — 2026-12-31
+
+The pilot now executes the actual TowerSDK 0.14.1 JSON export reader and the existing TestAccount SJI bridge against a synthetic save-root fixture.
+
+- The SDK parser requires at least one recognized save signature field (`researchLevel`, `battleHistory`, `upgradeWorkshopLevel`, or `inventory`). The first minimal fixture omitted these and was rejected as unrelated JSON. Adding an empty `researchLevel` array satisfied the signature check.
+- The real SJI bridge invoked the real SDK public API. The UW reader returned status `read`, nine slots, Chain Lightning at slot 0 locked, three synthetic owned UWs, and no warnings.
+- The normalized SJI envelope then passed through the staging adapter and the canonical SDE v3 evaluator. The final result was `comparative_only`.
+- GitHub Actions run `52885638568` passed the adapter tests, SDK/SJI bridge step, and canonical SDE integration step.
+
+This is stronger than a fake-reader unit test, but it remains synthetic. The SDK parser's signature check does not prove that a current player export's version tuple is compatible with the nine-slot catalog. The live compatibility gate remains open.
