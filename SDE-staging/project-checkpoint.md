@@ -74,3 +74,9 @@ No new branch. No owner-branch promotion authorized. The Chain Lightning pilot i
 - Actual TowerSDK 0.14.1 parsed the synthetic save; the existing SJI bridge returned the UW domain as `read`.
 - The adapter and canonical SDE v3 completed the synthetic affordable/unaffordable scenarios successfully.
 - This does not close the live SDK/game-version compatibility or GKB evidence gates.
+
+
+## 2026-12-31 — Latest full Chain Lightning CI
+- **PASS:** GitHub Actions run `52885760558` on TestAccount commit `8d9fd1a10bc053705d5c089926974a897a25ceac`.
+- All steps passed, including 9 adapter tests, actual TowerSDK 0.14.1/SJI bridge execution, and 2 canonical SDE v3 scenarios.
+- Live game-version compatibility and canonical GKB cost evidence remain unresolved.
