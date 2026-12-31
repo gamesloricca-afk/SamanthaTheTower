@@ -1,7 +1,7 @@
 # SDE Staging — Project Progress
 
 **Last updated:** 2026-12-31  
-**Overall status:** PRIOR SDE STAGING WORK RECORDED; CHAIN LIGHTNING PILOT SYNTHETIC INTEGRATION PASS; LIVE-GAME EVIDENCE GATES OPEN
+**Overall status:** CHAIN LIGHTNING PILOT ACTUAL SDK/SJI BRIDGE + CANONICAL SDE SYNTHETIC INTEGRATION PASS; LIVE-GAME EVIDENCE GATES OPEN
 
 ## Completed
 - [x] Re-audited the SDE owner branch and relevant AUDIT governance records.
@@ -25,13 +25,13 @@
 - [x] Added adapter tests and a TestAccount-only GitHub Actions workflow invoking the canonical SDE branch separately.
 
 ## In progress
-- [ ] Confirm GitHub Actions run `52885115664` final status and inspect each job step.
-- [ ] Fix any adapter, fixture, workflow, or canonical SDE compatibility failures revealed by the run.
-- [ ] Execute native reasoning acceptance cases and record observed results separately from executable tests.
+- [x] Inspected initial GitHub Actions run `52885115664`; it was superseded by corrected fixture runs.
+- [x] Corrected the synthetic SDK export fixture after the SDK parser rejected its missing save-signature field; subsequent full CI passed.
+- [x] Completed one manual native reasoning acceptance pass NR-01 through NR-08; repeated-run consistency remains pending.
 
 ## Pending — live-game evidence gates
 - [ ] Establish current SDK/game-version compatibility for the UW slot catalog.
-- [ ] Execute the actual SDK UW reader against an authorized synthetic export and verify slot identity, warnings, and output.
+- [x] Executed TowerSDK 0.14.1 UW reader through the SJI bridge against a synthetic save; live game-version compatibility remains pending.
 - [ ] Establish a canonical, eligible, version-matched GKB claim for positional UW unlock costs.
 - [ ] Confirm how the current offered-UW choice is represented (player declaration; not inferred from save data).
 - [ ] Supply strategic objective/build context sufficient to assess Chain Lightning benefits and opportunity cost.
@@ -68,3 +68,9 @@
 - [x] Passed SJI output through the staging adapter and canonical SDE v3 evaluator.
 - [x] GitHub Actions run `52885638568`: adapter 9/9, SDK/SJI bridge PASS, SDE scenarios 2/2.
 - [ ] Live SDK/game-version compatibility and canonical GKB positional unlock-cost evidence remain pending.
+
+
+## 2026-12-31 — Latest full CI confirmation
+- [x] GitHub Actions run `52885760558` passed all steps against TestAccount commit `8d9fd1a10bc053705d5c089926974a897a25ceac`.
+- [x] Nine adapter tests, actual TowerSDK/SJI bridge execution, and two canonical SDE v3 integration scenarios passed.
+- [ ] Live game-version compatibility and canonical GKB unlock-cost evidence remain open.
