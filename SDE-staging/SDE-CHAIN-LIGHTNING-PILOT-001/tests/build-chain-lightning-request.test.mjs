@@ -19,6 +19,8 @@ function makeInput(overrides = {}) {
       description: "Synthetic pilot: compare Chain Lightning now against saving or deferring."
     },
     sji: {
+      owner: "SJI",
+      evidenceSourceRegistered: true,
       sdkVersion: "0.14.1",
       gameVersion: "synthetic-v29.1.4",
       gameVersionCompatibility: "verified",
@@ -31,11 +33,13 @@ function makeInput(overrides = {}) {
         stones: {
           state: "known",
           value: 420,
-          provenance: { ref: "SJI:SYNTH:ACCOUNT-001", status: "supported" }
+          provenance: { owner: "SJI", ref: "SJI:SYNTH:ACCOUNT-001", status: "supported" }
         }
       }
     },
     gkb: {
+      owner: "GKB",
+      evidenceSourceRegistered: true,
       unlockCost: {
         claimId: "CLM-SYNTH-UW-UNLOCK-004",
         unlockOrdinal: 4,
@@ -99,7 +103,7 @@ test("does not model an already-owned Chain Lightning as a new unlock", () => {
 test("requires eligible version-matched GKB cost evidence and matching unlock ordinal", () => {
   const unverified = makeInput();
   unverified.gkb.unlockCost.evidenceStatus = "external-unverified";
-  assert.equal(buildChainLightningDecisionRequest(unverified).reason, "eligible_versioned_gkb_unlock_cost_claim_missing");
+  assert.equal(buildChainLightningDecisionRequest(unverified).reason, "registered_eligible_versioned_gkb_unlock_cost_claim_missing");
 
   const wrongOrdinal = makeInput();
   wrongOrdinal.gkb.unlockCost.unlockOrdinal = 3;
@@ -108,6 +112,20 @@ test("requires eligible version-matched GKB cost evidence and matching unlock or
   const wrongVersion = makeInput();
   wrongVersion.gkb.unlockCost.applicableGameVersion = "synthetic-other-version";
   assert.equal(buildChainLightningDecisionRequest(wrongVersion).reason, "gkb_cost_game_version_does_not_match_sji_save");
+});
+
+test("requires explicit SJI and GKB source ownership and registration", () => {
+  const wrongSjiOwner = makeInput();
+  wrongSjiOwner.sji.owner = "external";
+  assert.equal(buildChainLightningDecisionRequest(wrongSjiOwner).reason, "registered_sji_account_evidence_required");
+
+  const unregisteredGkb = makeInput();
+  unregisteredGkb.gkb.evidenceSourceRegistered = false;
+  assert.equal(buildChainLightningDecisionRequest(unregisteredGkb).reason, "registered_eligible_versioned_gkb_unlock_cost_claim_missing");
+
+  const wrongFactOwner = makeInput();
+  wrongFactOwner.sji.accountFacts.stones.provenance.owner = "GKB";
+  assert.equal(buildChainLightningDecisionRequest(wrongFactOwner).reason, "power_stones_fact_requires_registered_eligible_sji_provenance");
 });
 
 test("does not accept an unknown or malformed Power Stones balance", () => {
