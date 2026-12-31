@@ -1,0 +1,48 @@
+# Source and Evidence Audit — Chain Lightning Pilot
+
+**Inspection date:** 2026-12-31  
+**Scope:** read-only inspection of existing SJI, GKB, SDE, and TestAccount files.
+
+## SJI findings
+
+1. The pinned SDK save-format fixture documents `ultimateWeaponUnlocked` as a boolean list indexed by weapon order; index 0 is Chain Lightning.
+2. The same fixture documents `stones` as a raw save-root balance candidate.
+3. The SDK 0.14.1 Ultimate Weapons reader exposes typed `slots`, `meta`, `warnings`, and `baseStatChunkingPlausible`.
+4. The staged SJI bridge lists 17 SDK reader bindings, including `readUltimateWeaponsFromSaveRoot`.
+5. The bridge unit tests use fake SDK functions. They verify orchestration and shape preservation, not execution of the real SDK reader against a current player export.
+6. The older SDK-to-UAP mapping document describes a seven-extractor runner and marks UW typed coverage partial. This conflicts with the newer 17-reader bridge and inventory. The older mapping document must not be treated as proof that UW extraction is absent or complete.
+7. The existing four-fixture runtime test harness lists only seven extractors and does not include the UW reader. Its runtime test therefore does not close the UW-specific integration gap.
+
+## SDK/game-version compatibility
+
+- The inspected TowerSDK 0.14.1 save-format fixture contains nine UW slots and maps slot 0 to Chain Lightning.
+- A newer TestAccount MyTower Help snapshot describes ten UWs, including The Dome.
+- The newer Help snapshot does not state an applicable game version.
+- Therefore the 0.14.1 nine-slot mapping cannot be assumed to match every current save version. A version-tuple compatibility check and UW reader warning review are required before live account data can be used.
+
+## GKB findings
+
+- `GKB/domains/ultimate-weapons/MASTER-INDEX.md` requires each claim record to be read directly; index presence is not evidence of verification.
+- Existing Chain Lightning targeting and kill-trigger claims are marked `EXTERNAL-UNVERIFIED`, have no applicable game version, and cite the MyTower Help page.
+- `MyTower.App/UltimateWeapons.md` is an older nine-UW snapshot. It lists the first nine positional unlock costs and says the first nine unlocks total 9,705 stones.
+- `MyTower.App/Files/UltimateWeapons` is a newer Help snapshot describing ten UWs and a tenth unlock cost. The page is community-authored and has no explicit applicable game version in the inspected text.
+- No canonical, eligible GKB claim for the current positional UW unlock-cost table was identified in the inspected evidence. The older and newer source snapshots are not promoted to verified GKB evidence by this pilot.
+
+## SDE findings
+
+- Decision Request v3 supports evidence-bounded alternatives, hard constraints, costs, benefits, risks, and nine criteria.
+- The current evaluation policy has no numeric weights or scalar score.
+- The evaluator returns `comparative_only` when multiple alternatives remain feasible; it does not rank them.
+- Cost provenance is expected to resolve to GKB in the v3 validator.
+- SDE does not retrieve or validate upstream SJI/GKB data; the adapter must supply correctly registered evidence references.
+
+## Consequence for this pilot
+
+The adapter and CI fixtures use clearly labelled synthetic evidence only. A real player recommendation is **BLOCKED** until:
+1. SJI confirms the current game-version tuple is compatible with the SDK UW catalog and reader output;
+2. SJI's real SDK-backed UW reader is exercised against an approved synthetic or otherwise authorized test export;
+3. GKB provides a canonical, eligible, version-matched positional unlock-cost claim;
+4. the player confirms Chain Lightning is in the current offered choices;
+5. the relevant strategic objective and any material build synergy are supplied.
+
+No canonical GKB or SJI file was modified during this audit.
