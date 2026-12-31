@@ -39,3 +39,9 @@
 - GitHub Actions run `52885760558` passed all steps against exact TestAccount commit `8d9fd1a10bc053705d5c089926974a897a25ceac`.
 - The workflow ran 9/9 adapter tests, actual TowerSDK 0.14.1 + SJI bridge integration, and 2/2 canonical SDE v3 scenarios.
 - All test inputs remained synthetic. Live game-version compatibility and canonical GKB cost evidence remain open.
+
+## 2026-12-31 — SJI account-evidence mapper integration
+- Extended the synthetic runtime path to invoke canonical `SJI/src/account-evidence.mjs` `extractMappedFacts()` from a separate read-only checkout of branch SJI.
+- The raw `stones` field was mapped using a synthetic version-matched GKB field-mapping evidence record, then wrapped in a synthetic SJI snapshot evidence reference.
+- GitHub Actions run `52886030187` passed all steps: 9/9 adapter tests, actual TowerSDK 0.14.1 + 17-reader SJI bridge + SJI field mapper, and 2/2 canonical SDE v3 scenarios.
+- This does not establish a canonical live-game mapping for `stones`; the GKB field-map evidence remains synthetic.
