@@ -49,3 +49,11 @@
 - Added a TestAccount-only GitHub Actions workflow that checks out the canonical SDE branch separately; no SDE owner-branch source or contract was modified.
 - Synthetic cost values are test-only. No live-game UW cost was promoted to canonical evidence.
 - Runtime workflow result is pending at this changelog revision.
+
+
+## 2026-12-31 — Chain Lightning pilot synthetic integration passed
+- GitHub Actions run `52885294017` completed successfully against exact TestAccount commit `dcab7a494bf975edf5922687f38681efb55725b4`.
+- Nine adapter tests and two canonical SDE v3 integration scenarios passed.
+- Affordable fixture returned `comparative_only` with BUY_NOW feasible; unaffordable fixture returned `comparative_only` with BUY_NOW infeasible. Neither emitted a forced recommendation.
+- One manual native reasoning acceptance pass covered NR-01 through NR-08; repeated-run consistency remains untested.
+- Live-game readiness remains blocked by SDK/game-version compatibility and missing eligible canonical GKB unlock-cost evidence.
