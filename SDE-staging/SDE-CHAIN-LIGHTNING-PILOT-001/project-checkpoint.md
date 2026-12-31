@@ -1,0 +1,46 @@
+# Chain Lightning Pilot — Project Checkpoint
+
+**Checkpoint date:** 2026-12-31  
+**Branch:** TestAccount  
+**Task folder:** SDE-staging/SDE-CHAIN-LIGHTNING-PILOT-001
+
+## Current status
+
+<badge>STAGING PILOT — SYNTHETIC TESTS PASS</badge>
+
+The pilot adapter and canonical SDE v3 evaluator passed synthetic integration. This is not a live-game recommendation readiness declaration.
+
+## Executable results
+
+- GitHub Actions run: `52885294017` — SUCCESS.
+- TestAccount commit tested: `dcab7a494bf975edf5922687f38681efb55725b4`.
+- Canonical SDE branch commit tested: `c320582e35a6e0faea092a244c2dd581f896769b`.
+- Adapter tests: 9/9 PASS.
+- Canonical SDE integration scenarios: 2/2 PASS.
+- Affordable synthetic case: BUY_NOW feasible; SDE result `comparative_only`; no recommendation.
+- Unaffordable synthetic case: BUY_NOW infeasible; SDE result `comparative_only`; no recommendation.
+- CI used Node.js 22.24.0.
+- npm dependency installation reported one moderate-severity audit finding; not modified or remediated in this pilot.
+
+## Native reasoning results
+
+- NR-01 to NR-08: PASS in one manual reasoning acceptance pass.
+- This is not repeated-run consistency proof.
+
+## Remaining blockers before live account use
+
+1. Verify current game-version compatibility of the pinned SDK UW slot catalog.
+2. Execute the actual SDK UW reader against an authorized synthetic export and inspect its real output and warnings. Existing bridge unit tests use fake SDK functions; they are not this test.
+3. Add or identify a canonical eligible GKB claim for positional UW unlock costs, with current applicable game version and provenance.
+4. Establish a trusted GKB-to-SDE evidence registration path; the pilot currently consumes a normalized staging input.
+5. Confirm current offered-UW choices from the player; this is not inferred from save data.
+6. Supply account synergy and objective evidence sufficient to assess Chain Lightning's strategic value.
+7. Run repeated native reasoning acceptance passes and compare results.
+
+## Governance
+
+- No branch created.
+- No canonical SDE/SJI/GKB/SOP/AUDIT/main files modified.
+- All new code, fixtures, docs, and workflows are in TestAccount or its existing `.github/workflows` directory.
+- All fixtures are synthetic; no real player JSON or account identifiers are included.
+- Synthetic cost 300 Power Stones is test-only and is not a verified live-game price.
