@@ -5,9 +5,13 @@
   "type": "module",
   "description": "Synthetic SJI/GKB-to-SDE Chain Lightning purchase decision pilot.",
   "engines": { "node": ">=20" },
+  "dependencies": {
+    "thetowersdk": "0.14.1"
+  },
   "scripts": {
     "test:adapter": "node --test tests/*.test.mjs",
+    "test:sji-sdk-integration": "node run-sji-sdk-bridge-integration.mjs",
     "test:sde-integration": "node run-sde-v3-integration.mjs",
-    "test": "npm run test:adapter && npm run test:sde-integration"
+    "test": "npm run test:adapter && npm run test:sji-sdk-integration && npm run test:sde-integration"
   }
 }
