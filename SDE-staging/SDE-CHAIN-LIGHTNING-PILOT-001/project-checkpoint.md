@@ -60,3 +60,11 @@ The pilot adapter and canonical SDE v3 evaluator passed synthetic integration. T
 - **PASS:** GitHub Actions run `52885760558` against TestAccount commit `8d9fd1a10bc053705d5c089926974a897a25ceac`.
 - All workflow steps passed: dependency installation, 9 adapter tests, actual TowerSDK 0.14.1 + SJI bridge integration, and 2 canonical SDE v3 scenarios.
 - The test uses synthetic save and cost data only.
+
+## Latest full SJI/SDE integration confirmation
+- **PASS:** GitHub Actions run `52886030187` against TestAccount commit `8b722fb757bc02f424830f76d68c4b18edbdc989`.
+- Read-only checkouts of canonical SJI and SDE branches were used.
+- The path executed TowerSDK 0.14.1 JSON parsing, the 17-reader SJI bridge, canonical SJI `extractMappedFacts()`, the staging adapter, and canonical SDE v3.
+- Nine adapter tests and two SDE integration scenarios passed.
+- Current Power Stones value 420 was synthetic and mapped through a synthetic GKB field-map evidence record; it is not a live verified field mapping.
+- The current game-version/UW slot compatibility and eligible GKB positional unlock-cost claim remain open.
