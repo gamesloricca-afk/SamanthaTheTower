@@ -20,7 +20,9 @@ export function buildChainLightningDecisionRequest(input) {
     return blocked("clarification_required", "chain_lightning_must_be_confirmed_in_current_player_offer");
   }
 
-  if (!isRecord(sji)) return blocked("blocked", "sji_account_envelope_missing");
+  if (!isRecord(sji) || sji.owner !== "SJI" || sji.evidenceSourceRegistered !== true) {
+    return blocked("blocked", "registered_sji_account_evidence_required");
+  }
   if (sji.sdkVersion !== "0.14.1") {
     return blocked("blocked", "unsupported_or_unpinned_sdk_version", { observedSdkVersion: sji.sdkVersion ?? null });
   }
@@ -58,19 +60,21 @@ export function buildChainLightningDecisionRequest(input) {
       typeof stones.value !== "number" || !Number.isFinite(stones.value) || stones.value < 0) {
     return blocked("blocked", "current_power_stones_balance_missing_or_invalid");
   }
-  if (!isRecord(stones.provenance) || typeof stones.provenance.ref !== "string" ||
+  if (!isRecord(stones.provenance) || stones.provenance.owner !== "SJI" ||
+      typeof stones.provenance.ref !== "string" || !stones.provenance.ref ||
       !ELIGIBLE.has(stones.provenance.status)) {
-    return blocked("blocked", "power_stones_fact_requires_eligible_sji_provenance");
+    return blocked("blocked", "power_stones_fact_requires_registered_eligible_sji_provenance");
   }
 
   const cost = gkb?.unlockCost;
-  if (!isRecord(cost) || typeof cost.claimId !== "string" || !cost.claimId.trim() ||
+  if (!isRecord(gkb) || gkb.owner !== "GKB" || gkb.evidenceSourceRegistered !== true ||
+      !isRecord(cost) || typeof cost.claimId !== "string" || !cost.claimId.trim() ||
       !Number.isInteger(cost.unlockOrdinal) ||
       typeof cost.costStones !== "number" || !Number.isFinite(cost.costStones) || cost.costStones < 0 ||
       typeof cost.applicableGameVersion !== "string" || !cost.applicableGameVersion ||
       typeof cost.evidenceRef !== "string" || !cost.evidenceRef ||
       !ELIGIBLE.has(cost.evidenceStatus)) {
-    return blocked("blocked", "eligible_versioned_gkb_unlock_cost_claim_missing");
+    return blocked("blocked", "registered_eligible_versioned_gkb_unlock_cost_claim_missing");
   }
   if (cost.applicableGameVersion !== sji.gameVersion) {
     return blocked("blocked", "gkb_cost_game_version_does_not_match_sji_save", {
