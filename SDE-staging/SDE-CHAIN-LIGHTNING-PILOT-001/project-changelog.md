@@ -24,3 +24,12 @@
 - Completed one manual pass over NR-01 through NR-08.
 - All eight expected behaviors passed in this single pass.
 - Repeated-run consistency, real SDK-backed UW extraction, and live-game evidence remain open.
+
+
+## 2026-12-31 — Actual TowerSDK + SJI bridge synthetic runtime pass
+- Added a minimal synthetic save-root JSON that satisfies the TowerSDK tool-export signature check.
+- Executed `readToolExportJson` from pinned TowerSDK 0.14.1, then invoked the existing 17-domain SJI bridge with the actual SDK public save API.
+- The actual SDK UW reader returned `read`; nine slots were returned, Chain Lightning slot 0 was locked, three synthetic UWs were owned, and the synthetic Power Stones balance was 420.
+- The pilot adapter accepted the normalized SJI envelope plus synthetic GKB cost evidence, and the canonical SDE v3 evaluator returned `comparative_only` with no recommendation.
+- GitHub Actions run `52885638568` completed successfully. The first SDK run failed because the synthetic JSON lacked a recognized save signature field; adding an empty `researchLevel` array fixed the fixture. This was a fixture-shape correction, not an SDK source change.
+- This proves the SDK/SJI bridge path against a synthetic save only. It does not prove the SDK 0.14.1 catalog matches the current live game version.
